@@ -1,0 +1,39 @@
+{
+  "desktop": {
+    "url": "http://127.0.0.1:8888/index.html",
+    "isMobile": false,
+    "throttle": false,
+    "loadTimeMs": 290,
+    "domContentLoadedMs": 179,
+    "fcpMs": null,
+    "domNodes": 782,
+    "requestCount": 17,
+    "totalBytesKb": 0,
+    "requestsByType": {
+      "document": 1,
+      "stylesheet": 3,
+      "image": 9,
+      "script": 2,
+      "fetch": 2
+    }
+  },
+  "mobileSlow": {
+    "url": "http://127.0.0.1:8888/index.html",
+    "isMobile": true,
+    "throttle": true,
+    "loadTimeMs": 20319,
+    "domContentLoadedMs": 7671,
+    "fcpMs": 7680,
+    "domNodes": 780,
+    "requestCount": 56,
+    "totalBytesKb": 457,
+    "requestsByType": {
+      "document": 3,
+      "image": 32,
+      "stylesheet": 3,
+      "script": 15,
+      "fetch": 2,
+      "xhr": 1
+    }
+  }
+}

@@ -34,6 +34,38 @@ document.addEventListener('DOMContentLoaded', async () => {
   // Update Page Title
   document.title = `${product.name} | Sahu Traders - Kothia, Samastipur`;
 
+  // Inject Product Schema JSON-LD
+  let schemaScript = document.getElementById('productSchemaJsonLd');
+  if (!schemaScript) {
+    schemaScript = document.createElement('script');
+    schemaScript.id = 'productSchemaJsonLd';
+    schemaScript.type = 'application/ld+json';
+    document.head.appendChild(schemaScript);
+  }
+  schemaScript.textContent = JSON.stringify({
+    '@context': 'https://schema.org',
+    '@type': 'Product',
+    name: product.name,
+    image: product.image || (product.images && product.images[0]),
+    description: product.description || product.name,
+    brand: {
+      '@type': 'Brand',
+      name: product.brand || 'Standard Grade'
+    },
+    offers: {
+      '@type': 'Offer',
+      priceCurrency: 'INR',
+      price: product.price || 0,
+      priceValidUntil: '2026-12-31',
+      availability: 'https://schema.org/InStock',
+      seller: {
+        '@type': 'HomeGoodsStore',
+        name: 'Sahu Traders',
+        telephone: '+919430047804'
+      }
+    }
+  });
+
   // Render Product Details
   const initialQty = product.minimumQuantity || 1;
   const hasPrice = product.price !== null && product.price !== undefined;

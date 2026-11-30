@@ -32,7 +32,8 @@
       "wall",
       "simpolo",
       "floor tiles"
-    ]
+    ],
+    "brandStatus": "confirmed"
   },
   {
     "id": "tile-02",
@@ -67,7 +68,8 @@
       "wall",
       "simpolo",
       "floor tiles"
-    ]
+    ],
+    "brandStatus": "confirmed"
   },
   {
     "id": "tile-03",
@@ -102,7 +104,8 @@
       "wall",
       "simpolo",
       "floor tiles"
-    ]
+    ],
+    "brandStatus": "confirmed"
   },
   {
     "id": "tile-04",
@@ -137,7 +140,8 @@
       "wall",
       "simpolo",
       "floor tiles"
-    ]
+    ],
+    "brandStatus": "confirmed"
   },
   {
     "id": "tile-05",
@@ -172,7 +176,8 @@
       "wall",
       "simpolo",
       "wooden finish tiles"
-    ]
+    ],
+    "brandStatus": "confirmed"
   },
   {
     "id": "tile-06",
@@ -207,7 +212,8 @@
       "wall",
       "simpolo",
       "floor tiles"
-    ]
+    ],
+    "brandStatus": "confirmed"
   },
   {
     "id": "tile-07",
@@ -242,7 +248,8 @@
       "wall",
       "simpolo",
       "floor tiles"
-    ]
+    ],
+    "brandStatus": "confirmed"
   },
   {
     "id": "tile-08",
@@ -277,7 +284,8 @@
       "wall",
       "simpolo",
       "floor tiles"
-    ]
+    ],
+    "brandStatus": "confirmed"
   },
   {
     "id": "tile-09",
@@ -312,7 +320,8 @@
       "wall",
       "simpolo",
       "wall tiles"
-    ]
+    ],
+    "brandStatus": "confirmed"
   },
   {
     "id": "tile-10",
@@ -347,7 +356,8 @@
       "wall",
       "simpolo",
       "bathroom tiles"
-    ]
+    ],
+    "brandStatus": "confirmed"
   },
   {
     "id": "tile-11",
@@ -355,7 +365,7 @@
     "category": "Tiles & Wall Tiles",
     "categorySlug": "tiles",
     "subcategory": "Kitchen Tiles",
-    "brand": "Sahu Traders Verified",
+    "brand": "Standard Commercial",
     "description": "High durability White Beveled Metro Subway Wall Tiles (100x300mm) engineered for superior residential and commercial architectural installations with stain and water resistance.",
     "specifications": {
       "Tile Size": "300x300mm",
@@ -382,7 +392,8 @@
       "wall",
       "simpolo",
       "kitchen tiles"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "tile-12",
@@ -390,7 +401,7 @@
     "category": "Tiles & Wall Tiles",
     "categorySlug": "tiles",
     "subcategory": "Kitchen Tiles",
-    "brand": "Sahu Traders Verified",
+    "brand": "Standard Commercial",
     "description": "High durability Moroccan Handcrafted Floral Ceramic Tiles (300x300mm) engineered for superior residential and commercial architectural installations with stain and water resistance.",
     "specifications": {
       "Tile Size": "300x300mm",
@@ -417,7 +428,8 @@
       "wall",
       "simpolo",
       "kitchen tiles"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "tile-13",
@@ -425,7 +437,7 @@
     "category": "Tiles & Wall Tiles",
     "categorySlug": "tiles",
     "subcategory": "Parking Tiles",
-    "brand": "Sahu Traders Verified",
+    "brand": "Standard Commercial",
     "description": "High durability Heavy Duty Checkered Anti-Skid Parking Paver Tiles (300x300mm) engineered for superior residential and commercial architectural installations with stain and water resistance.",
     "specifications": {
       "Tile Size": "300x300mm",
@@ -452,7 +464,8 @@
       "wall",
       "simpolo",
       "parking tiles"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "tile-14",
@@ -460,7 +473,7 @@
     "category": "Tiles & Wall Tiles",
     "categorySlug": "tiles",
     "subcategory": "Wooden Finish Tiles",
-    "brand": "Sahu Traders Verified",
+    "brand": "Standard Commercial",
     "description": "High durability Spanish Oak Natural Wood Finish Ceramic Floor Tiles (200x1000mm) engineered for superior residential and commercial architectural installations with stain and water resistance.",
     "specifications": {
       "Tile Size": "600x600mm",
@@ -487,7 +500,8 @@
       "wall",
       "simpolo",
       "wooden finish tiles"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "tile-15",
@@ -495,7 +509,7 @@
     "category": "Tiles & Wall Tiles",
     "categorySlug": "tiles",
     "subcategory": "Vitrified Tiles",
-    "brand": "Sahu Traders Verified",
+    "brand": "Standard Commercial",
     "description": "High durability Black Galaxy Granite Finish Double Charge Vitrified (600x600mm) engineered for superior residential and commercial architectural installations with stain and water resistance.",
     "specifications": {
       "Tile Size": "600x600mm",
@@ -522,7 +536,8 @@
       "wall",
       "simpolo",
       "vitrified tiles"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "tile-16",
@@ -530,7 +545,7 @@
     "category": "Tiles & Wall Tiles",
     "categorySlug": "tiles",
     "subcategory": "Floor Tiles",
-    "brand": "Sahu Traders Verified",
+    "brand": "Standard Commercial",
     "description": "High durability Crema Marfil Polished Vitrified Floor Tiles (800x800mm) engineered for superior residential and commercial architectural installations with stain and water resistance.",
     "specifications": {
       "Tile Size": "800x800mm",
@@ -557,7 +572,8 @@
       "wall",
       "simpolo",
       "floor tiles"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "tile-17",
@@ -565,7 +581,7 @@
     "category": "Tiles & Wall Tiles",
     "categorySlug": "tiles",
     "subcategory": "Bathroom Tiles",
-    "brand": "Sahu Traders Verified",
+    "brand": "Standard Commercial",
     "description": "High durability Anti-Skid Matte Bathroom Floor Tiles (300x300mm) engineered for superior residential and commercial architectural installations with stain and water resistance.",
     "specifications": {
       "Tile Size": "300x300mm",
@@ -592,7 +608,8 @@
       "wall",
       "simpolo",
       "bathroom tiles"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "tile-18",
@@ -600,7 +617,7 @@
     "category": "Tiles & Wall Tiles",
     "categorySlug": "tiles",
     "subcategory": "Bathroom Tiles",
-    "brand": "Sahu Traders Verified",
+    "brand": "Standard Commercial",
     "description": "High durability Aqua Blue Mosaic Highlighter Wall Tiles (300x450mm) engineered for superior residential and commercial architectural installations with stain and water resistance.",
     "specifications": {
       "Tile Size": "300x450mm",
@@ -627,7 +644,8 @@
       "wall",
       "simpolo",
       "bathroom tiles"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "tile-19",
@@ -635,7 +653,7 @@
     "category": "Tiles & Wall Tiles",
     "categorySlug": "tiles",
     "subcategory": "Digital Elevation Tiles",
-    "brand": "Sahu Traders Verified",
+    "brand": "Standard Commercial",
     "description": "High durability Rustic Stone Cladding 3D Exterior Elevation Tiles (300x600mm) engineered for superior residential and commercial architectural installations with stain and water resistance.",
     "specifications": {
       "Tile Size": "300x600mm",
@@ -662,7 +680,8 @@
       "wall",
       "simpolo",
       "digital elevation tiles"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "tile-20",
@@ -670,7 +689,7 @@
     "category": "Tiles & Wall Tiles",
     "categorySlug": "tiles",
     "subcategory": "Marble Finish Tiles",
-    "brand": "Sahu Traders Verified",
+    "brand": "Standard Commercial",
     "description": "High durability Italian Statuario Polished Glazed Vitrified Tiles (600x1200mm) engineered for superior residential and commercial architectural installations with stain and water resistance.",
     "specifications": {
       "Tile Size": "600x1200mm",
@@ -697,7 +716,8 @@
       "wall",
       "simpolo",
       "marble finish tiles"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "tile-21",
@@ -705,7 +725,7 @@
     "category": "Tiles & Wall Tiles",
     "categorySlug": "tiles",
     "subcategory": "Floor Tiles",
-    "brand": "Sahu Traders Verified",
+    "brand": "Standard Commercial",
     "description": "High durability Classic Travertine Beige Floor Vitrified Tiles (600x600mm) engineered for superior residential and commercial architectural installations with stain and water resistance.",
     "specifications": {
       "Tile Size": "600x600mm",
@@ -732,7 +752,8 @@
       "wall",
       "simpolo",
       "floor tiles"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "tile-22",
@@ -740,7 +761,7 @@
     "category": "Tiles & Wall Tiles",
     "categorySlug": "tiles",
     "subcategory": "Wooden Finish Tiles",
-    "brand": "Sahu Traders Verified",
+    "brand": "Standard Commercial",
     "description": "High durability Walnut Dark Wood Strip Porcelain Floor Tiles (600x1200mm) engineered for superior residential and commercial architectural installations with stain and water resistance.",
     "specifications": {
       "Tile Size": "600x1200mm",
@@ -767,7 +788,8 @@
       "wall",
       "simpolo",
       "wooden finish tiles"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "tile-23",
@@ -775,7 +797,7 @@
     "category": "Tiles & Wall Tiles",
     "categorySlug": "tiles",
     "subcategory": "Marble Finish Tiles",
-    "brand": "Sahu Traders Verified",
+    "brand": "Standard Commercial",
     "description": "High durability Armani Grey Marble Texture Living Room Tiles (800x1600mm) engineered for superior residential and commercial architectural installations with stain and water resistance.",
     "specifications": {
       "Tile Size": "800x1600mm",
@@ -802,7 +824,8 @@
       "wall",
       "simpolo",
       "marble finish tiles"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "tile-24",
@@ -810,7 +833,7 @@
     "category": "Tiles & Wall Tiles",
     "categorySlug": "tiles",
     "subcategory": "Outdoor Tiles",
-    "brand": "Sahu Traders Verified",
+    "brand": "Standard Commercial",
     "description": "High durability Terracotta Anti-Heat Cooling Roof Terrace Tiles (300x300mm) engineered for superior residential and commercial architectural installations with stain and water resistance.",
     "specifications": {
       "Tile Size": "300x300mm",
@@ -837,7 +860,8 @@
       "wall",
       "simpolo",
       "outdoor tiles"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "tile-25",
@@ -845,7 +869,7 @@
     "category": "Tiles & Wall Tiles",
     "categorySlug": "tiles",
     "subcategory": "Kitchen Tiles",
-    "brand": "Sahu Traders Verified",
+    "brand": "Standard Commercial",
     "description": "High durability Digital Geometric Pattern Kitchen Highlighter Tiles (300x450mm) engineered for superior residential and commercial architectural installations with stain and water resistance.",
     "specifications": {
       "Tile Size": "300x450mm",
@@ -872,7 +896,8 @@
       "wall",
       "simpolo",
       "kitchen tiles"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "tile-26",
@@ -880,7 +905,7 @@
     "category": "Tiles & Wall Tiles",
     "categorySlug": "tiles",
     "subcategory": "Vitrified Tiles",
-    "brand": "Sahu Traders Verified",
+    "brand": "Standard Commercial",
     "description": "High durability Double Charge Heavy Footfall Commercial Vitrified (600x600mm) engineered for superior residential and commercial architectural installations with stain and water resistance.",
     "specifications": {
       "Tile Size": "600x600mm",
@@ -907,7 +932,8 @@
       "wall",
       "simpolo",
       "vitrified tiles"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "tile-27",
@@ -915,7 +941,7 @@
     "category": "Tiles & Wall Tiles",
     "categorySlug": "tiles",
     "subcategory": "Outdoor Tiles",
-    "brand": "Sahu Traders Verified",
+    "brand": "Standard Commercial",
     "description": "High durability Grey Slate Textured Non-Slip Balcony Tiles (400x400mm) engineered for superior residential and commercial architectural installations with stain and water resistance.",
     "specifications": {
       "Tile Size": "300x300mm",
@@ -942,7 +968,8 @@
       "wall",
       "simpolo",
       "outdoor tiles"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "tile-28",
@@ -950,7 +977,7 @@
     "category": "Tiles & Wall Tiles",
     "categorySlug": "tiles",
     "subcategory": "Wall Tiles",
-    "brand": "Sahu Traders Verified",
+    "brand": "Standard Commercial",
     "description": "High durability White Carrara Hexagonal Mosaic Wall Tiles (300x300mm) engineered for superior residential and commercial architectural installations with stain and water resistance.",
     "specifications": {
       "Tile Size": "300x300mm",
@@ -977,7 +1004,8 @@
       "wall",
       "simpolo",
       "wall tiles"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "tile-29",
@@ -985,7 +1013,7 @@
     "category": "Tiles & Wall Tiles",
     "categorySlug": "tiles",
     "subcategory": "Floor Tiles",
-    "brand": "Sahu Traders Verified",
+    "brand": "Standard Commercial",
     "description": "High durability Industrial Flamed Granite Look Heavy Duty Tiles (600x600mm) engineered for superior residential and commercial architectural installations with stain and water resistance.",
     "specifications": {
       "Tile Size": "600x600mm",
@@ -1012,7 +1040,8 @@
       "wall",
       "simpolo",
       "floor tiles"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "tile-30",
@@ -1020,7 +1049,7 @@
     "category": "Tiles & Wall Tiles",
     "categorySlug": "tiles",
     "subcategory": "Floor Tiles",
-    "brand": "Sahu Traders Verified",
+    "brand": "Standard Commercial",
     "description": "High durability Beige Botticino Polished Floor Tiles (800x800mm) engineered for superior residential and commercial architectural installations with stain and water resistance.",
     "specifications": {
       "Tile Size": "800x800mm",
@@ -1047,7 +1076,8 @@
       "wall",
       "simpolo",
       "floor tiles"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "tile-31",
@@ -1055,7 +1085,7 @@
     "category": "Tiles & Wall Tiles",
     "categorySlug": "tiles",
     "subcategory": "Wall Tiles",
-    "brand": "Sahu Traders Verified",
+    "brand": "ACC",
     "description": "High durability Linear Wooden Slat Accent Wall Cladding (300x600mm) engineered for superior residential and commercial architectural installations with stain and water resistance.",
     "specifications": {
       "Tile Size": "300x600mm",
@@ -1082,7 +1112,8 @@
       "wall",
       "simpolo",
       "wall tiles"
-    ]
+    ],
+    "brandStatus": "confirmed"
   },
   {
     "id": "tile-32",
@@ -1090,7 +1121,7 @@
     "category": "Tiles & Wall Tiles",
     "categorySlug": "tiles",
     "subcategory": "Vitrified Tiles",
-    "brand": "Sahu Traders Verified",
+    "brand": "Standard Commercial",
     "description": "High durability Full Body Heavy Duty Vitrified Floor Tiles (600x600mm) engineered for superior residential and commercial architectural installations with stain and water resistance.",
     "specifications": {
       "Tile Size": "600x600mm",
@@ -1117,7 +1148,8 @@
       "wall",
       "simpolo",
       "vitrified tiles"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "tile-33",
@@ -1125,7 +1157,7 @@
     "category": "Tiles & Wall Tiles",
     "categorySlug": "tiles",
     "subcategory": "Kitchen Tiles",
-    "brand": "Sahu Traders Verified",
+    "brand": "Standard Commercial",
     "description": "High durability Emerald Green Subway Ceramic Kitchen Tiles (75x300mm) engineered for superior residential and commercial architectural installations with stain and water resistance.",
     "specifications": {
       "Tile Size": "300x300mm",
@@ -1152,7 +1184,8 @@
       "wall",
       "simpolo",
       "kitchen tiles"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "tile-34",
@@ -1160,7 +1193,7 @@
     "category": "Tiles & Wall Tiles",
     "categorySlug": "tiles",
     "subcategory": "Digital Elevation Tiles",
-    "brand": "Sahu Traders Verified",
+    "brand": "Standard Commercial",
     "description": "High durability Rustic Terracotta Brick Wall Facing Tiles (240x60mm) engineered for superior residential and commercial architectural installations with stain and water resistance.",
     "specifications": {
       "Tile Size": "300x300mm",
@@ -1187,7 +1220,8 @@
       "wall",
       "simpolo",
       "digital elevation tiles"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "tile-35",
@@ -1195,7 +1229,7 @@
     "category": "Tiles & Wall Tiles",
     "categorySlug": "tiles",
     "subcategory": "Floor Tiles",
-    "brand": "Sahu Traders Verified",
+    "brand": "Standard Commercial",
     "description": "High durability Super White Anti-Bacterial Hospital Grade Tiles (600x600mm) engineered for superior residential and commercial architectural installations with stain and water resistance.",
     "specifications": {
       "Tile Size": "600x600mm",
@@ -1222,7 +1256,8 @@
       "wall",
       "simpolo",
       "floor tiles"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "tile-36",
@@ -1230,7 +1265,7 @@
     "category": "Tiles & Wall Tiles",
     "categorySlug": "tiles",
     "subcategory": "Bathroom Tiles",
-    "brand": "Sahu Traders Verified",
+    "brand": "Standard Commercial",
     "description": "High durability Grey Travertine Bathroom Wall Ceramic Tiles (300x600mm) engineered for superior residential and commercial architectural installations with stain and water resistance.",
     "specifications": {
       "Tile Size": "300x600mm",
@@ -1257,7 +1292,8 @@
       "wall",
       "simpolo",
       "bathroom tiles"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "tile-37",
@@ -1265,7 +1301,7 @@
     "category": "Tiles & Wall Tiles",
     "categorySlug": "tiles",
     "subcategory": "Floor Tiles",
-    "brand": "Sahu Traders Verified",
+    "brand": "Standard Commercial",
     "description": "High durability Staircase Step & Riser Bullnose Vitrified Tiles (1200x300mm) engineered for superior residential and commercial architectural installations with stain and water resistance.",
     "specifications": {
       "Tile Size": "600x1200mm",
@@ -1292,7 +1328,8 @@
       "wall",
       "simpolo",
       "floor tiles"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "tile-38",
@@ -1300,7 +1337,7 @@
     "category": "Tiles & Wall Tiles",
     "categorySlug": "tiles",
     "subcategory": "Marble Finish Tiles",
-    "brand": "Sahu Traders Verified",
+    "brand": "Standard Commercial",
     "description": "High durability Nero Portoro Gold Vein Luxury Floor Slabs (800x1600mm) engineered for superior residential and commercial architectural installations with stain and water resistance.",
     "specifications": {
       "Tile Size": "800x1600mm",
@@ -1327,7 +1364,8 @@
       "wall",
       "simpolo",
       "marble finish tiles"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "tile-39",
@@ -1335,7 +1373,7 @@
     "category": "Tiles & Wall Tiles",
     "categorySlug": "tiles",
     "subcategory": "Outdoor Tiles",
-    "brand": "Sahu Traders Verified",
+    "brand": "Standard Commercial",
     "description": "High durability Beige Pebble Texture Outdoor Garden Pathway Tiles (400x400mm) engineered for superior residential and commercial architectural installations with stain and water resistance.",
     "specifications": {
       "Tile Size": "300x300mm",
@@ -1362,7 +1400,8 @@
       "wall",
       "simpolo",
       "outdoor tiles"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "tile-40",
@@ -1370,7 +1409,7 @@
     "category": "Tiles & Wall Tiles",
     "categorySlug": "tiles",
     "subcategory": "Wall Tiles",
-    "brand": "Sahu Traders Verified",
+    "brand": "Standard Commercial",
     "description": "High durability Monochrome Moroccan Geometric Border Tiles (200x200mm) engineered for superior residential and commercial architectural installations with stain and water resistance.",
     "specifications": {
       "Tile Size": "300x300mm",
@@ -1397,7 +1436,8 @@
       "wall",
       "simpolo",
       "wall tiles"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "tile-41",
@@ -1405,7 +1445,7 @@
     "category": "Tiles & Wall Tiles",
     "categorySlug": "tiles",
     "subcategory": "Vitrified Tiles",
-    "brand": "Sahu Traders Verified",
+    "brand": "Standard Commercial",
     "description": "High durability Concrete Grey Matte Vitrified Large Slab (1200x1200mm) engineered for superior residential and commercial architectural installations with stain and water resistance.",
     "specifications": {
       "Tile Size": "1200x1200mm",
@@ -1432,7 +1472,8 @@
       "wall",
       "simpolo",
       "vitrified tiles"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "tile-42",
@@ -1440,7 +1481,7 @@
     "category": "Tiles & Wall Tiles",
     "categorySlug": "tiles",
     "subcategory": "Marble Finish Tiles",
-    "brand": "Sahu Traders Verified",
+    "brand": "Standard Commercial",
     "description": "High durability Polished Onice Verde Onyx Marble Tile (600x1200mm) engineered for superior residential and commercial architectural installations with stain and water resistance.",
     "specifications": {
       "Tile Size": "600x1200mm",
@@ -1467,7 +1508,8 @@
       "wall",
       "simpolo",
       "marble finish tiles"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "cement-01",
@@ -1475,7 +1517,7 @@
     "category": "Cement",
     "categorySlug": "cement",
     "subcategory": "PPC Cement",
-    "brand": "Sahu Traders Verified",
+    "brand": "UltraTech",
     "description": "UltraTech Super Portland Pozzolana Cement (PPC 50kg) delivers optimal compressive strength, weather protection, and crack resistance for site construction in Bihar.",
     "specifications": {
       "Packaging": "50 kg Bag",
@@ -1502,7 +1544,8 @@
       "ppc",
       "white cement",
       "chuna"
-    ]
+    ],
+    "brandStatus": "confirmed"
   },
   {
     "id": "cement-02",
@@ -1510,7 +1553,7 @@
     "category": "Cement",
     "categorySlug": "cement",
     "subcategory": "PPC Cement",
-    "brand": "Sahu Traders Verified",
+    "brand": "ACC",
     "description": "ACC Gold Water Shield Waterproof Cement (50kg Bag) delivers optimal compressive strength, weather protection, and crack resistance for site construction in Bihar.",
     "specifications": {
       "Packaging": "50 kg Bag",
@@ -1537,7 +1580,8 @@
       "ppc",
       "white cement",
       "chuna"
-    ]
+    ],
+    "brandStatus": "confirmed"
   },
   {
     "id": "cement-03",
@@ -1545,7 +1589,7 @@
     "category": "Cement",
     "categorySlug": "cement",
     "subcategory": "PPC Cement",
-    "brand": "Sahu Traders Verified",
+    "brand": "Dalmia",
     "description": "Dalmia DSP High-Performance Foundation Cement (50kg) delivers optimal compressive strength, weather protection, and crack resistance for site construction in Bihar.",
     "specifications": {
       "Packaging": "50 kg Bag",
@@ -1572,7 +1616,8 @@
       "ppc",
       "white cement",
       "chuna"
-    ]
+    ],
+    "brandStatus": "confirmed"
   },
   {
     "id": "cement-04",
@@ -1580,7 +1625,7 @@
     "category": "Cement",
     "categorySlug": "cement",
     "subcategory": "OPC Cement",
-    "brand": "Sahu Traders Verified",
+    "brand": "Standard Commercial",
     "description": "Ordinary Portland Cement (OPC 53 Grade, 50kg Bag) delivers optimal compressive strength, weather protection, and crack resistance for site construction in Bihar.",
     "specifications": {
       "Packaging": "50 kg Bag",
@@ -1607,7 +1652,8 @@
       "ppc",
       "white cement",
       "chuna"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "cement-05",
@@ -1615,7 +1661,7 @@
     "category": "Cement",
     "categorySlug": "cement",
     "subcategory": "OPC Cement",
-    "brand": "Sahu Traders Verified",
+    "brand": "Standard Commercial",
     "description": "Ordinary Portland Cement (OPC 43 Grade, 50kg Bag) delivers optimal compressive strength, weather protection, and crack resistance for site construction in Bihar.",
     "specifications": {
       "Packaging": "50 kg Bag",
@@ -1642,7 +1688,8 @@
       "ppc",
       "white cement",
       "chuna"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "cement-06",
@@ -1650,7 +1697,7 @@
     "category": "Cement",
     "categorySlug": "cement",
     "subcategory": "OPC Cement",
-    "brand": "Sahu Traders Verified",
+    "brand": "Standard Commercial",
     "description": "Ordinary Portland Cement (OPC 33 Grade, 50kg Bag) delivers optimal compressive strength, weather protection, and crack resistance for site construction in Bihar.",
     "specifications": {
       "Packaging": "50 kg Bag",
@@ -1677,7 +1724,8 @@
       "ppc",
       "white cement",
       "chuna"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "cement-07",
@@ -1685,7 +1733,7 @@
     "category": "Cement",
     "categorySlug": "cement",
     "subcategory": "PSC Cement",
-    "brand": "Sahu Traders Verified",
+    "brand": "Standard Commercial",
     "description": "Portland Slag Cement (PSC High Slag Durability, 50kg) delivers optimal compressive strength, weather protection, and crack resistance for site construction in Bihar.",
     "specifications": {
       "Packaging": "50 kg Bag",
@@ -1712,7 +1760,8 @@
       "ppc",
       "white cement",
       "chuna"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "cement-08",
@@ -1720,7 +1769,7 @@
     "category": "Cement",
     "categorySlug": "cement",
     "subcategory": "White Cement",
-    "brand": "Sahu Traders Verified",
+    "brand": "Standard Commercial",
     "description": "Birla White Wall Seal White Cement (25kg Bag) delivers optimal compressive strength, weather protection, and crack resistance for site construction in Bihar.",
     "specifications": {
       "Packaging": "50 kg Bag",
@@ -1747,7 +1796,8 @@
       "ppc",
       "white cement",
       "chuna"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "cement-09",
@@ -1755,7 +1805,7 @@
     "category": "Cement",
     "categorySlug": "cement",
     "subcategory": "Specialty Cement",
-    "brand": "Sahu Traders Verified",
+    "brand": "Standard Commercial",
     "description": "Rapid Hardening Fast Setting Cement (50kg Bag) delivers optimal compressive strength, weather protection, and crack resistance for site construction in Bihar.",
     "specifications": {
       "Packaging": "50 kg Bag",
@@ -1782,7 +1832,8 @@
       "ppc",
       "white cement",
       "chuna"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "cement-10",
@@ -1790,7 +1841,7 @@
     "category": "Cement",
     "categorySlug": "cement",
     "subcategory": "Composite Cement",
-    "brand": "Sahu Traders Verified",
+    "brand": "Standard Commercial",
     "description": "Composite High-Performance Eco Cement (50kg Bag) delivers optimal compressive strength, weather protection, and crack resistance for site construction in Bihar.",
     "specifications": {
       "Packaging": "50 kg Bag",
@@ -1817,7 +1868,8 @@
       "ppc",
       "white cement",
       "chuna"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "cement-11",
@@ -1825,7 +1877,7 @@
     "category": "Cement",
     "categorySlug": "cement",
     "subcategory": "Specialty Cement",
-    "brand": "Sahu Traders Verified",
+    "brand": "Standard Commercial",
     "description": "Masonry Mortar Cement (Plastering Specialized, 50kg) delivers optimal compressive strength, weather protection, and crack resistance for site construction in Bihar.",
     "specifications": {
       "Packaging": "50 kg Bag",
@@ -1852,7 +1904,8 @@
       "ppc",
       "white cement",
       "chuna"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "cement-12",
@@ -1860,7 +1913,7 @@
     "category": "Cement",
     "categorySlug": "cement",
     "subcategory": "Specialty Cement",
-    "brand": "Sahu Traders Verified",
+    "brand": "Standard Commercial",
     "description": "Low Heat Mass Concrete Dam Cement (50kg Bag) delivers optimal compressive strength, weather protection, and crack resistance for site construction in Bihar.",
     "specifications": {
       "Packaging": "50 kg Bag",
@@ -1887,7 +1940,8 @@
       "ppc",
       "white cement",
       "chuna"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "sand-01",
@@ -1895,7 +1949,7 @@
     "category": "Sand (Balu)",
     "categorySlug": "sand",
     "subcategory": "Coarse Sand",
-    "brand": "Sahu Traders Verified",
+    "brand": "Standard Commercial",
     "description": "High purity Natural Coarse River Sand (Red Sone Sand for RCC Slab Casting) screened for optimal grain size distribution, low silt content (<3%), and structural bonding.",
     "specifications": {
       "Silt Content": "< 3%",
@@ -1920,7 +1974,8 @@
       "plaster balu",
       "mortar",
       "fine sand"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "sand-02",
@@ -1928,7 +1983,7 @@
     "category": "Sand (Balu)",
     "categorySlug": "sand",
     "subcategory": "Fine Sand",
-    "brand": "Sahu Traders Verified",
+    "brand": "Standard Commercial",
     "description": "High purity Fine Gangetic River Sand (Yellow Plastering Balu) screened for optimal grain size distribution, low silt content (<3%), and structural bonding.",
     "specifications": {
       "Silt Content": "< 3%",
@@ -1953,7 +2008,8 @@
       "plaster balu",
       "mortar",
       "fine sand"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "sand-03",
@@ -1961,7 +2017,7 @@
     "category": "Sand (Balu)",
     "categorySlug": "sand",
     "subcategory": "M-Sand",
-    "brand": "Sahu Traders Verified",
+    "brand": "Standard Commercial",
     "description": "High purity Manufactured M-Sand for High Strength Concrete Casting screened for optimal grain size distribution, low silt content (<3%), and structural bonding.",
     "specifications": {
       "Silt Content": "< 3%",
@@ -1986,7 +2042,8 @@
       "plaster balu",
       "mortar",
       "fine sand"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "sand-04",
@@ -1994,7 +2051,7 @@
     "category": "Sand (Balu)",
     "categorySlug": "sand",
     "subcategory": "Plastering Sand",
-    "brand": "Sahu Traders Verified",
+    "brand": "Standard Commercial",
     "description": "High purity Plastering P-Sand (Double Washed Silt-Free Masonry Sand) screened for optimal grain size distribution, low silt content (<3%), and structural bonding.",
     "specifications": {
       "Silt Content": "< 3%",
@@ -2019,7 +2076,8 @@
       "plaster balu",
       "mortar",
       "fine sand"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "sand-05",
@@ -2027,7 +2085,7 @@
     "category": "Sand (Balu)",
     "categorySlug": "sand",
     "subcategory": "Medium Sand",
-    "brand": "Sahu Traders Verified",
+    "brand": "Standard Commercial",
     "description": "High purity Washed Silica River Sand for Brick Masonry & Mortar screened for optimal grain size distribution, low silt content (<3%), and structural bonding.",
     "specifications": {
       "Silt Content": "< 3%",
@@ -2052,7 +2110,8 @@
       "plaster balu",
       "mortar",
       "fine sand"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "sand-06",
@@ -2060,7 +2119,7 @@
     "category": "Sand (Balu)",
     "categorySlug": "sand",
     "subcategory": "Medium Sand",
-    "brand": "Sahu Traders Verified",
+    "brand": "Standard Commercial",
     "description": "High purity Medium Grade Ganga Bed Sand for Flooring Sub-Base screened for optimal grain size distribution, low silt content (<3%), and structural bonding.",
     "specifications": {
       "Silt Content": "< 3%",
@@ -2085,7 +2144,8 @@
       "plaster balu",
       "mortar",
       "fine sand"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "sand-07",
@@ -2093,7 +2153,7 @@
     "category": "Sand (Balu)",
     "categorySlug": "sand",
     "subcategory": "Filling Sand",
-    "brand": "Sahu Traders Verified",
+    "brand": "Standard Commercial",
     "description": "High purity Foundation Plinth Filling Sand (Fine Silt Sand) screened for optimal grain size distribution, low silt content (<3%), and structural bonding.",
     "specifications": {
       "Silt Content": "< 3%",
@@ -2118,7 +2178,8 @@
       "plaster balu",
       "mortar",
       "fine sand"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "sand-08",
@@ -2126,7 +2187,7 @@
     "category": "Sand (Balu)",
     "categorySlug": "sand",
     "subcategory": "Bulk Truck Load",
-    "brand": "Sahu Traders Verified",
+    "brand": "Standard Commercial",
     "description": "High purity Bulk Truck Tipper Sone River Sand Load (400 CFT Full Load) screened for optimal grain size distribution, low silt content (<3%), and structural bonding.",
     "specifications": {
       "Silt Content": "< 3%",
@@ -2151,7 +2212,8 @@
       "plaster balu",
       "mortar",
       "fine sand"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "sand-09",
@@ -2159,7 +2221,7 @@
     "category": "Sand (Balu)",
     "categorySlug": "sand",
     "subcategory": "Coarse Sand",
-    "brand": "Sahu Traders Verified",
+    "brand": "Standard Commercial",
     "description": "High purity Ready-Mix Screened Clean Concrete Sand screened for optimal grain size distribution, low silt content (<3%), and structural bonding.",
     "specifications": {
       "Silt Content": "< 3%",
@@ -2184,7 +2246,8 @@
       "plaster balu",
       "mortar",
       "fine sand"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "agg-01",
@@ -2192,7 +2255,7 @@
     "category": "Aggregate (Gitti)",
     "categorySlug": "aggregate",
     "subcategory": "20mm Aggregate",
-    "brand": "Sahu Traders Verified",
+    "brand": "Standard Commercial",
     "description": "High hardness, angular machine-crushed 20mm Crushed Black Trap Stone Aggregate (Standard RCC Casting) providing interlocking matrix strength for RCC, foundations, and roads.",
     "specifications": {
       "Impact Value": "< 18%",
@@ -2218,7 +2281,8 @@
       "stone dust",
       "chipi",
       "ballast"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "agg-02",
@@ -2226,7 +2290,7 @@
     "category": "Aggregate (Gitti)",
     "categorySlug": "aggregate",
     "subcategory": "10mm Aggregate",
-    "brand": "Sahu Traders Verified",
+    "brand": "Standard Commercial",
     "description": "High hardness, angular machine-crushed 10mm Graded Concrete Chips (Beam & Column Structural Mix) providing interlocking matrix strength for RCC, foundations, and roads.",
     "specifications": {
       "Impact Value": "< 18%",
@@ -2252,7 +2316,8 @@
       "stone dust",
       "chipi",
       "ballast"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "agg-03",
@@ -2260,7 +2325,7 @@
     "category": "Aggregate (Gitti)",
     "categorySlug": "aggregate",
     "subcategory": "6mm Aggregate",
-    "brand": "Sahu Traders Verified",
+    "brand": "Standard Commercial",
     "description": "High hardness, angular machine-crushed 6mm Zero-Size Stone Dust & Pea Gravel (Flooring Base) providing interlocking matrix strength for RCC, foundations, and roads.",
     "specifications": {
       "Impact Value": "< 18%",
@@ -2286,7 +2351,8 @@
       "stone dust",
       "chipi",
       "ballast"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "agg-04",
@@ -2294,7 +2360,7 @@
     "category": "Aggregate (Gitti)",
     "categorySlug": "aggregate",
     "subcategory": "12mm Aggregate",
-    "brand": "Sahu Traders Verified",
+    "brand": "Standard Commercial",
     "description": "High hardness, angular machine-crushed 12mm Blue Metal Crushed Stone Aggregate providing interlocking matrix strength for RCC, foundations, and roads.",
     "specifications": {
       "Impact Value": "< 18%",
@@ -2320,7 +2386,8 @@
       "stone dust",
       "chipi",
       "ballast"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "agg-05",
@@ -2328,7 +2395,7 @@
     "category": "Aggregate (Gitti)",
     "categorySlug": "aggregate",
     "subcategory": "16mm Aggregate",
-    "brand": "Sahu Traders Verified",
+    "brand": "Standard Commercial",
     "description": "High hardness, angular machine-crushed 16mm Machine Crushed Concrete Aggregate providing interlocking matrix strength for RCC, foundations, and roads.",
     "specifications": {
       "Impact Value": "< 18%",
@@ -2354,7 +2421,8 @@
       "stone dust",
       "chipi",
       "ballast"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "agg-06",
@@ -2362,7 +2430,7 @@
     "category": "Aggregate (Gitti)",
     "categorySlug": "aggregate",
     "subcategory": "25mm Aggregate",
-    "brand": "Sahu Traders Verified",
+    "brand": "Standard Commercial",
     "description": "High hardness, angular machine-crushed 25mm Heavy Concrete & Foundation Aggregate providing interlocking matrix strength for RCC, foundations, and roads.",
     "specifications": {
       "Impact Value": "< 18%",
@@ -2388,7 +2456,8 @@
       "stone dust",
       "chipi",
       "ballast"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "agg-07",
@@ -2396,7 +2465,7 @@
     "category": "Aggregate (Gitti)",
     "categorySlug": "aggregate",
     "subcategory": "40mm Ballast",
-    "brand": "Sahu Traders Verified",
+    "brand": "Standard Commercial",
     "description": "High hardness, angular machine-crushed 40mm Railway & Foundation Sub-Grade Stone Ballast providing interlocking matrix strength for RCC, foundations, and roads.",
     "specifications": {
       "Impact Value": "< 18%",
@@ -2422,7 +2491,8 @@
       "stone dust",
       "chipi",
       "ballast"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "agg-08",
@@ -2430,7 +2500,7 @@
     "category": "Aggregate (Gitti)",
     "categorySlug": "aggregate",
     "subcategory": "Soling Stone",
-    "brand": "Sahu Traders Verified",
+    "brand": "Standard Commercial",
     "description": "High hardness, angular machine-crushed 60mm Hand-Broken Heavy Soling Stone for Foundation Trench providing interlocking matrix strength for RCC, foundations, and roads.",
     "specifications": {
       "Impact Value": "< 18%",
@@ -2456,7 +2526,8 @@
       "stone dust",
       "chipi",
       "ballast"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "agg-09",
@@ -2464,7 +2535,7 @@
     "category": "Aggregate (Gitti)",
     "categorySlug": "aggregate",
     "subcategory": "Stone Dust",
-    "brand": "Sahu Traders Verified",
+    "brand": "Standard Commercial",
     "description": "High hardness, angular machine-crushed Crusher Run Stone Dust for Block Making & Paver Laying providing interlocking matrix strength for RCC, foundations, and roads.",
     "specifications": {
       "Impact Value": "< 18%",
@@ -2490,7 +2561,8 @@
       "stone dust",
       "chipi",
       "ballast"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "agg-10",
@@ -2498,7 +2570,7 @@
     "category": "Aggregate (Gitti)",
     "categorySlug": "aggregate",
     "subcategory": "Road Base WMM",
-    "brand": "Sahu Traders Verified",
+    "brand": "Standard Commercial",
     "description": "High hardness, angular machine-crushed Wet Mix Macadam (WMM) Graded Road Base Sub-Grade Metal providing interlocking matrix strength for RCC, foundations, and roads.",
     "specifications": {
       "Impact Value": "< 18%",
@@ -2524,7 +2596,8 @@
       "stone dust",
       "chipi",
       "ballast"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "agg-11",
@@ -2532,7 +2605,7 @@
     "category": "Aggregate (Gitti)",
     "categorySlug": "aggregate",
     "subcategory": "Bulk Truck Load",
-    "brand": "Sahu Traders Verified",
+    "brand": "Standard Commercial",
     "description": "High hardness, angular machine-crushed Bulk Truck Tipper 20mm Stone Aggregate (400 CFT Full Tipper) providing interlocking matrix strength for RCC, foundations, and roads.",
     "specifications": {
       "Impact Value": "< 18%",
@@ -2558,7 +2631,8 @@
       "stone dust",
       "chipi",
       "ballast"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "brick-01",
@@ -2566,7 +2640,7 @@
     "category": "Bricks & Blocks",
     "categorySlug": "bricks",
     "subcategory": "Red Clay Bricks",
-    "brand": "Sahu Traders Verified",
+    "brand": "Standard Commercial",
     "description": "High compressive strength First Class Red Clay Kiln Bricks (No. 1 Lal Eent) with sharp edges, uniform burning, and high load-bearing capacity for construction.",
     "specifications": {
       "Compressive Strength": "> 10 MPa",
@@ -2592,7 +2666,8 @@
       "interlocking",
       "hollow block",
       "lal eent"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "brick-02",
@@ -2600,7 +2675,7 @@
     "category": "Bricks & Blocks",
     "categorySlug": "bricks",
     "subcategory": "Red Clay Bricks",
-    "brand": "Sahu Traders Verified",
+    "brand": "Standard Commercial",
     "description": "High compressive strength Second Class Foundation Red Bricks (Doem Eent) with sharp edges, uniform burning, and high load-bearing capacity for construction.",
     "specifications": {
       "Compressive Strength": "> 7.5 MPa",
@@ -2626,7 +2701,8 @@
       "interlocking",
       "hollow block",
       "lal eent"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "brick-03",
@@ -2634,7 +2710,7 @@
     "category": "Bricks & Blocks",
     "categorySlug": "bricks",
     "subcategory": "Fly Ash Bricks",
-    "brand": "Sahu Traders Verified",
+    "brand": "Standard Commercial",
     "description": "High compressive strength Machine-Molded Fly Ash Cement Bricks (High Uniformity) with sharp edges, uniform burning, and high load-bearing capacity for construction.",
     "specifications": {
       "Compressive Strength": "> 7.5 MPa",
@@ -2660,7 +2736,8 @@
       "interlocking",
       "hollow block",
       "lal eent"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "brick-04",
@@ -2668,7 +2745,7 @@
     "category": "Bricks & Blocks",
     "categorySlug": "bricks",
     "subcategory": "AAC Blocks",
-    "brand": "Sahu Traders Verified",
+    "brand": "Standard Commercial",
     "description": "High compressive strength Autoclaved Aerated Concrete (AAC) Lightweight Blocks (600x200x100mm) with sharp edges, uniform burning, and high load-bearing capacity for construction.",
     "specifications": {
       "Compressive Strength": "> 7.5 MPa",
@@ -2694,7 +2771,8 @@
       "interlocking",
       "hollow block",
       "lal eent"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "brick-05",
@@ -2702,7 +2780,7 @@
     "category": "Bricks & Blocks",
     "categorySlug": "bricks",
     "subcategory": "AAC Blocks",
-    "brand": "Sahu Traders Verified",
+    "brand": "Standard Commercial",
     "description": "High compressive strength AAC Lightweight Wall Blocks (600x200x150mm / 6-inch) with sharp edges, uniform burning, and high load-bearing capacity for construction.",
     "specifications": {
       "Compressive Strength": "> 7.5 MPa",
@@ -2728,7 +2806,8 @@
       "interlocking",
       "hollow block",
       "lal eent"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "brick-06",
@@ -2736,7 +2815,7 @@
     "category": "Bricks & Blocks",
     "categorySlug": "bricks",
     "subcategory": "AAC Blocks",
-    "brand": "Sahu Traders Verified",
+    "brand": "Standard Commercial",
     "description": "High compressive strength AAC Lightweight Load-Bearing Blocks (600x200x200mm / 8-inch) with sharp edges, uniform burning, and high load-bearing capacity for construction.",
     "specifications": {
       "Compressive Strength": "> 7.5 MPa",
@@ -2762,7 +2841,8 @@
       "interlocking",
       "hollow block",
       "lal eent"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "brick-07",
@@ -2770,7 +2850,7 @@
     "category": "Bricks & Blocks",
     "categorySlug": "bricks",
     "subcategory": "Concrete Blocks",
-    "brand": "Sahu Traders Verified",
+    "brand": "Standard Commercial",
     "description": "High compressive strength Solid Heavy Concrete Blocks (400x200x200mm / 8-inch) with sharp edges, uniform burning, and high load-bearing capacity for construction.",
     "specifications": {
       "Compressive Strength": "> 7.5 MPa",
@@ -2796,7 +2876,8 @@
       "interlocking",
       "hollow block",
       "lal eent"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "brick-08",
@@ -2804,7 +2885,7 @@
     "category": "Bricks & Blocks",
     "categorySlug": "bricks",
     "subcategory": "Concrete Blocks",
-    "brand": "Sahu Traders Verified",
+    "brand": "Standard Commercial",
     "description": "High compressive strength Hollow Acoustic Partition Concrete Blocks (400x200x150mm) with sharp edges, uniform burning, and high load-bearing capacity for construction.",
     "specifications": {
       "Compressive Strength": "> 7.5 MPa",
@@ -2830,7 +2911,8 @@
       "interlocking",
       "hollow block",
       "lal eent"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "brick-09",
@@ -2838,7 +2920,7 @@
     "category": "Bricks & Blocks",
     "categorySlug": "bricks",
     "subcategory": "CLC Blocks",
-    "brand": "Sahu Traders Verified",
+    "brand": "Standard Commercial",
     "description": "High compressive strength Cellular Lightweight Concrete (CLC) Eco Partition Blocks with sharp edges, uniform burning, and high load-bearing capacity for construction.",
     "specifications": {
       "Compressive Strength": "> 7.5 MPa",
@@ -2864,7 +2946,8 @@
       "interlocking",
       "hollow block",
       "lal eent"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "brick-10",
@@ -2872,7 +2955,7 @@
     "category": "Bricks & Blocks",
     "categorySlug": "bricks",
     "subcategory": "Facing Bricks",
-    "brand": "Sahu Traders Verified",
+    "brand": "Standard Commercial",
     "description": "High compressive strength Terracotta Exposed Wire-Cut Facing Bricks (Architectural) with sharp edges, uniform burning, and high load-bearing capacity for construction.",
     "specifications": {
       "Compressive Strength": "> 7.5 MPa",
@@ -2898,7 +2981,8 @@
       "interlocking",
       "hollow block",
       "lal eent"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "brick-11",
@@ -2906,7 +2990,7 @@
     "category": "Bricks & Blocks",
     "categorySlug": "bricks",
     "subcategory": "Specialty Bricks",
-    "brand": "Sahu Traders Verified",
+    "brand": "Standard Commercial",
     "description": "High compressive strength Perforated Multi-Hole Thermal Insulation Bricks with sharp edges, uniform burning, and high load-bearing capacity for construction.",
     "specifications": {
       "Compressive Strength": "> 7.5 MPa",
@@ -2932,7 +3016,8 @@
       "interlocking",
       "hollow block",
       "lal eent"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "brick-12",
@@ -2940,7 +3025,7 @@
     "category": "Bricks & Blocks",
     "categorySlug": "bricks",
     "subcategory": "Specialty Bricks",
-    "brand": "Sahu Traders Verified",
+    "brand": "Standard Commercial",
     "description": "High compressive strength Interlocking Soil Compressed Soil Blocks (Hydraulic Pressed) with sharp edges, uniform burning, and high load-bearing capacity for construction.",
     "specifications": {
       "Compressive Strength": "> 7.5 MPa",
@@ -2966,7 +3051,8 @@
       "interlocking",
       "hollow block",
       "lal eent"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "brick-13",
@@ -2974,7 +3060,7 @@
     "category": "Bricks & Blocks",
     "categorySlug": "bricks",
     "subcategory": "Paver Blocks",
-    "brand": "Sahu Traders Verified",
+    "brand": "Standard Commercial",
     "description": "High compressive strength Heavy Duty Zig-Zag Interlocking Paver Blocks (60mm Red/Yellow) with sharp edges, uniform burning, and high load-bearing capacity for construction.",
     "specifications": {
       "Compressive Strength": "> 7.5 MPa",
@@ -3000,7 +3086,8 @@
       "interlocking",
       "hollow block",
       "lal eent"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "brick-14",
@@ -3008,7 +3095,7 @@
     "category": "Bricks & Blocks",
     "categorySlug": "bricks",
     "subcategory": "Paver Blocks",
-    "brand": "Sahu Traders Verified",
+    "brand": "Standard Commercial",
     "description": "High compressive strength I-Shape Industrial Heavy Traffic Paver Blocks (80mm Concrete) with sharp edges, uniform burning, and high load-bearing capacity for construction.",
     "specifications": {
       "Compressive Strength": "> 7.5 MPa",
@@ -3034,7 +3121,8 @@
       "interlocking",
       "hollow block",
       "lal eent"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "brick-15",
@@ -3042,7 +3130,7 @@
     "category": "Bricks & Blocks",
     "categorySlug": "bricks",
     "subcategory": "Paver Blocks",
-    "brand": "Sahu Traders Verified",
+    "brand": "Standard Commercial",
     "description": "High compressive strength Rectangular Cobblestone Finish Driveway Pavers (60mm) with sharp edges, uniform burning, and high load-bearing capacity for construction.",
     "specifications": {
       "Compressive Strength": "> 7.5 MPa",
@@ -3068,7 +3156,8 @@
       "interlocking",
       "hollow block",
       "lal eent"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "brick-16",
@@ -3076,7 +3165,7 @@
     "category": "Bricks & Blocks",
     "categorySlug": "bricks",
     "subcategory": "Bulk Truck Load",
-    "brand": "Sahu Traders Verified",
+    "brand": "Standard Commercial",
     "description": "High compressive strength Bulk Red Clay Kiln Bricks Tractor Trolley (1,500 Bricks Load) with sharp edges, uniform burning, and high load-bearing capacity for construction.",
     "specifications": {
       "Compressive Strength": "> 7.5 MPa",
@@ -3102,7 +3191,8 @@
       "interlocking",
       "hollow block",
       "lal eent"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "steel-01",
@@ -3110,7 +3200,7 @@
     "category": "Steel & TMT Bar",
     "categorySlug": "steel",
     "subcategory": "TMT Rebar",
-    "brand": "Sahu Traders Verified",
+    "brand": "Standard Commercial",
     "description": "Certified primary quality 8mm Fe 500D High Ductility TMT Rebar (Slab Reinforcement) with consistent rib pattern, high elongation (>16%), and superior bendability for concrete bonding.",
     "specifications": {
       "Yield Strength": "> 500 N/mm²",
@@ -3138,7 +3228,8 @@
       "flat bar",
       "tata tiscon",
       "jindal"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "steel-02",
@@ -3146,7 +3237,7 @@
     "category": "Steel & TMT Bar",
     "categorySlug": "steel",
     "subcategory": "TMT Rebar",
-    "brand": "Sahu Traders Verified",
+    "brand": "Standard Commercial",
     "description": "Certified primary quality 10mm Fe 500D High Strength TMT Rebar (Slab & Beam) with consistent rib pattern, high elongation (>16%), and superior bendability for concrete bonding.",
     "specifications": {
       "Yield Strength": "> 500 N/mm²",
@@ -3174,7 +3265,8 @@
       "flat bar",
       "tata tiscon",
       "jindal"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "steel-03",
@@ -3182,7 +3274,7 @@
     "category": "Steel & TMT Bar",
     "categorySlug": "steel",
     "subcategory": "TMT Rebar",
-    "brand": "Sahu Traders Verified",
+    "brand": "Standard Commercial",
     "description": "Certified primary quality 12mm Fe 500D Heavy Column & Beam TMT Rebar with consistent rib pattern, high elongation (>16%), and superior bendability for concrete bonding.",
     "specifications": {
       "Yield Strength": "> 500 N/mm²",
@@ -3210,7 +3302,8 @@
       "flat bar",
       "tata tiscon",
       "jindal"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "steel-04",
@@ -3218,7 +3311,7 @@
     "category": "Steel & TMT Bar",
     "categorySlug": "steel",
     "subcategory": "TMT Rebar",
-    "brand": "Sahu Traders Verified",
+    "brand": "Standard Commercial",
     "description": "Certified primary quality 16mm Fe 500D Heavy Foundation & Column TMT Rebar with consistent rib pattern, high elongation (>16%), and superior bendability for concrete bonding.",
     "specifications": {
       "Yield Strength": "> 500 N/mm²",
@@ -3246,7 +3339,8 @@
       "flat bar",
       "tata tiscon",
       "jindal"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "steel-05",
@@ -3254,7 +3348,7 @@
     "category": "Steel & TMT Bar",
     "categorySlug": "steel",
     "subcategory": "TMT Rebar",
-    "brand": "Sahu Traders Verified",
+    "brand": "Standard Commercial",
     "description": "Certified primary quality 20mm Fe 550D Heavy Structural TMT Rebar (Multi-Story G+4) with consistent rib pattern, high elongation (>16%), and superior bendability for concrete bonding.",
     "specifications": {
       "Yield Strength": "> 500 N/mm²",
@@ -3282,7 +3376,8 @@
       "flat bar",
       "tata tiscon",
       "jindal"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "steel-06",
@@ -3290,7 +3385,7 @@
     "category": "Steel & TMT Bar",
     "categorySlug": "steel",
     "subcategory": "TMT Rebar",
-    "brand": "Sahu Traders Verified",
+    "brand": "Standard Commercial",
     "description": "Certified primary quality 25mm Fe 550D Industrial Heavy Rebar with consistent rib pattern, high elongation (>16%), and superior bendability for concrete bonding.",
     "specifications": {
       "Yield Strength": "> 500 N/mm²",
@@ -3318,7 +3413,8 @@
       "flat bar",
       "tata tiscon",
       "jindal"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "steel-07",
@@ -3326,7 +3422,7 @@
     "category": "Steel & TMT Bar",
     "categorySlug": "steel",
     "subcategory": "TMT Rebar",
-    "brand": "Sahu Traders Verified",
+    "brand": "Standard Commercial",
     "description": "Certified primary quality 6mm Fe 500D Ring & Stirrup Binding Rebar with consistent rib pattern, high elongation (>16%), and superior bendability for concrete bonding.",
     "specifications": {
       "Yield Strength": "> 500 N/mm²",
@@ -3354,7 +3450,8 @@
       "flat bar",
       "tata tiscon",
       "jindal"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "steel-08",
@@ -3362,7 +3459,7 @@
     "category": "Steel & TMT Bar",
     "categorySlug": "steel",
     "subcategory": "TMT Rebar",
-    "brand": "Sahu Traders Verified",
+    "brand": "Standard Commercial",
     "description": "Certified primary quality 32mm Industrial Heavy Construction Rebar with consistent rib pattern, high elongation (>16%), and superior bendability for concrete bonding.",
     "specifications": {
       "Yield Strength": "> 500 N/mm²",
@@ -3390,7 +3487,8 @@
       "flat bar",
       "tata tiscon",
       "jindal"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "steel-09",
@@ -3398,7 +3496,7 @@
     "category": "Steel & TMT Bar",
     "categorySlug": "steel",
     "subcategory": "TMT Rebar",
-    "brand": "Sahu Traders Verified",
+    "brand": "Standard Commercial",
     "description": "Certified primary quality Fe 415 Grade Earthquake Resistant Rebar (12mm) with consistent rib pattern, high elongation (>16%), and superior bendability for concrete bonding.",
     "specifications": {
       "Yield Strength": "> 500 N/mm²",
@@ -3426,7 +3524,8 @@
       "flat bar",
       "tata tiscon",
       "jindal"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "steel-10",
@@ -3434,7 +3533,7 @@
     "category": "Steel & TMT Bar",
     "categorySlug": "steel",
     "subcategory": "TMT Rebar",
-    "brand": "Sahu Traders Verified",
+    "brand": "Standard Commercial",
     "description": "Certified primary quality Fe 500 Corrosion Resistant Thermo-Mechanically Treated Steel (10mm) with consistent rib pattern, high elongation (>16%), and superior bendability for concrete bonding.",
     "specifications": {
       "Yield Strength": "> 500 N/mm²",
@@ -3462,7 +3561,8 @@
       "flat bar",
       "tata tiscon",
       "jindal"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "steel-11",
@@ -3470,7 +3570,7 @@
     "category": "Steel & TMT Bar",
     "categorySlug": "steel",
     "subcategory": "TMT Rebar",
-    "brand": "Sahu Traders Verified",
+    "brand": "Standard Commercial",
     "description": "Certified primary quality Fe 550 Super Ductile High-Rise Construction Steel (16mm) with consistent rib pattern, high elongation (>16%), and superior bendability for concrete bonding.",
     "specifications": {
       "Yield Strength": "> 500 N/mm²",
@@ -3498,7 +3598,8 @@
       "flat bar",
       "tata tiscon",
       "jindal"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "steel-12",
@@ -3506,7 +3607,7 @@
     "category": "Steel & TMT Bar",
     "categorySlug": "steel",
     "subcategory": "Binding Wire",
-    "brand": "Sahu Traders Verified",
+    "brand": "Standard Commercial",
     "description": "Certified primary quality GI Annealed Binding Wire (18 Gauge / 25kg Bundle) with consistent rib pattern, high elongation (>16%), and superior bendability for concrete bonding.",
     "specifications": {
       "Yield Strength": "> 500 N/mm²",
@@ -3534,7 +3635,8 @@
       "flat bar",
       "tata tiscon",
       "jindal"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "steel-13",
@@ -3542,7 +3644,7 @@
     "category": "Steel & TMT Bar",
     "categorySlug": "steel",
     "subcategory": "Structural Steel",
-    "brand": "Sahu Traders Verified",
+    "brand": "Standard Commercial",
     "description": "Certified primary quality Mild Steel (MS) Flat Bar (25x5mm for Window Grills & Gates) with consistent rib pattern, high elongation (>16%), and superior bendability for concrete bonding.",
     "specifications": {
       "Yield Strength": "> 500 N/mm²",
@@ -3570,7 +3672,8 @@
       "flat bar",
       "tata tiscon",
       "jindal"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "steel-14",
@@ -3578,7 +3681,7 @@
     "category": "Steel & TMT Bar",
     "categorySlug": "steel",
     "subcategory": "Structural Steel",
-    "brand": "Sahu Traders Verified",
+    "brand": "Standard Commercial",
     "description": "Certified primary quality Mild Steel (MS) Flat Bar (50x6mm Heavy Structural Strip) with consistent rib pattern, high elongation (>16%), and superior bendability for concrete bonding.",
     "specifications": {
       "Yield Strength": "> 500 N/mm²",
@@ -3606,7 +3709,8 @@
       "flat bar",
       "tata tiscon",
       "jindal"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "steel-15",
@@ -3614,7 +3718,7 @@
     "category": "Steel & TMT Bar",
     "categorySlug": "steel",
     "subcategory": "Structural Steel",
-    "brand": "Sahu Traders Verified",
+    "brand": "Standard Commercial",
     "description": "Certified primary quality Mild Steel (MS) Solid Square Bar (12x12mm for Railings) with consistent rib pattern, high elongation (>16%), and superior bendability for concrete bonding.",
     "specifications": {
       "Yield Strength": "> 500 N/mm²",
@@ -3642,7 +3746,8 @@
       "flat bar",
       "tata tiscon",
       "jindal"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "steel-16",
@@ -3650,7 +3755,7 @@
     "category": "Steel & TMT Bar",
     "categorySlug": "steel",
     "subcategory": "Structural Steel",
-    "brand": "Sahu Traders Verified",
+    "brand": "Standard Commercial",
     "description": "Certified primary quality Mild Steel (MS) Solid Round Bar (16mm Smooth Shaft) with consistent rib pattern, high elongation (>16%), and superior bendability for concrete bonding.",
     "specifications": {
       "Yield Strength": "> 500 N/mm²",
@@ -3678,7 +3783,8 @@
       "flat bar",
       "tata tiscon",
       "jindal"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "steel-17",
@@ -3686,7 +3792,7 @@
     "category": "Steel & TMT Bar",
     "categorySlug": "steel",
     "subcategory": "Structural Steel",
-    "brand": "Sahu Traders Verified",
+    "brand": "Standard Commercial",
     "description": "Certified primary quality Equal Angle Iron MS Angle (25x25x3mm Truss Section) with consistent rib pattern, high elongation (>16%), and superior bendability for concrete bonding.",
     "specifications": {
       "Yield Strength": "> 500 N/mm²",
@@ -3714,7 +3820,8 @@
       "flat bar",
       "tata tiscon",
       "jindal"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "steel-18",
@@ -3722,7 +3829,7 @@
     "category": "Steel & TMT Bar",
     "categorySlug": "steel",
     "subcategory": "Structural Steel",
-    "brand": "Sahu Traders Verified",
+    "brand": "Standard Commercial",
     "description": "Certified primary quality Heavy Structural Angle Iron (50x50x5mm) with consistent rib pattern, high elongation (>16%), and superior bendability for concrete bonding.",
     "specifications": {
       "Yield Strength": "> 500 N/mm²",
@@ -3750,7 +3857,8 @@
       "flat bar",
       "tata tiscon",
       "jindal"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "steel-19",
@@ -3758,7 +3866,7 @@
     "category": "Steel & TMT Bar",
     "categorySlug": "steel",
     "subcategory": "Structural Steel",
-    "brand": "Sahu Traders Verified",
+    "brand": "Standard Commercial",
     "description": "Certified primary quality Mild Steel C-Channel (75x40mm Shed Structure Section) with consistent rib pattern, high elongation (>16%), and superior bendability for concrete bonding.",
     "specifications": {
       "Yield Strength": "> 500 N/mm²",
@@ -3786,7 +3894,8 @@
       "flat bar",
       "tata tiscon",
       "jindal"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "steel-20",
@@ -3794,7 +3903,7 @@
     "category": "Steel & TMT Bar",
     "categorySlug": "steel",
     "subcategory": "Wire Mesh",
-    "brand": "Sahu Traders Verified",
+    "brand": "Standard Commercial",
     "description": "Certified primary quality Welded Wire Mesh Steel Fabric (BRC Mesh 8x8 Gauge for Slab) with consistent rib pattern, high elongation (>16%), and superior bendability for concrete bonding.",
     "specifications": {
       "Yield Strength": "> 500 N/mm²",
@@ -3822,7 +3931,8 @@
       "flat bar",
       "tata tiscon",
       "jindal"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "steel-21",
@@ -3830,7 +3940,7 @@
     "category": "Steel & TMT Bar",
     "categorySlug": "steel",
     "subcategory": "MS Pipe",
-    "brand": "Sahu Traders Verified",
+    "brand": "Standard Commercial",
     "description": "Certified primary quality Hollow Square Section ERW MS Steel Pipe (50x50x2mm) with consistent rib pattern, high elongation (>16%), and superior bendability for concrete bonding.",
     "specifications": {
       "Yield Strength": "> 500 N/mm²",
@@ -3858,7 +3968,8 @@
       "flat bar",
       "tata tiscon",
       "jindal"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "steel-22",
@@ -3866,7 +3977,7 @@
     "category": "Steel & TMT Bar",
     "categorySlug": "steel",
     "subcategory": "Bulk Truck Load",
-    "brand": "Sahu Traders Verified",
+    "brand": "Standard Commercial",
     "description": "Certified primary quality Bulk Truck Load Fe 500D Mixed Diameter TMT Steel (10 Ton Load) with consistent rib pattern, high elongation (>16%), and superior bendability for concrete bonding.",
     "specifications": {
       "Yield Strength": "> 500 N/mm²",
@@ -3894,7 +4005,8 @@
       "flat bar",
       "tata tiscon",
       "jindal"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "plumb-01",
@@ -3902,7 +4014,7 @@
     "category": "Plumbing & Sanitary",
     "categorySlug": "plumbing",
     "subcategory": "Bathroom Taps",
-    "brand": "Sahu Traders Verified",
+    "brand": "Standard Commercial",
     "description": "High performance Solid Brass Pillar Cock Chrome Tap (Quarter Turn) built for corrosion resistance, long operational life, and leak-proof residential and commercial plumbing installations.",
     "specifications": {
       "Category": "Bathroom Taps",
@@ -3934,7 +4046,8 @@
       "fitting",
       "elbow",
       "ball valve"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "plumb-02",
@@ -3942,7 +4055,7 @@
     "category": "Plumbing & Sanitary",
     "categorySlug": "plumbing",
     "subcategory": "Bathroom Taps",
-    "brand": "Sahu Traders Verified",
+    "brand": "Standard Commercial",
     "description": "High performance Long Body Brass Bib Cock with Wall Flange & Foam Flow built for corrosion resistance, long operational life, and leak-proof residential and commercial plumbing installations.",
     "specifications": {
       "Category": "Bathroom Taps",
@@ -3974,7 +4087,8 @@
       "fitting",
       "elbow",
       "ball valve"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "plumb-03",
@@ -3982,7 +4096,7 @@
     "category": "Plumbing & Sanitary",
     "categorySlug": "plumbing",
     "subcategory": "Bathroom Taps",
-    "brand": "Sahu Traders Verified",
+    "brand": "Standard Commercial",
     "description": "High performance Premium Single Lever Center-Hole Basin Mixer Tap built for corrosion resistance, long operational life, and leak-proof residential and commercial plumbing installations.",
     "specifications": {
       "Category": "Bathroom Taps",
@@ -4014,7 +4128,8 @@
       "fitting",
       "elbow",
       "ball valve"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "plumb-04",
@@ -4022,7 +4137,7 @@
     "category": "Plumbing & Sanitary",
     "categorySlug": "plumbing",
     "subcategory": "Bathroom Taps",
-    "brand": "Sahu Traders Verified",
+    "brand": "Standard Commercial",
     "description": "High performance Wall Mixer with Overhead Shower Bend Pipe (3-in-1) built for corrosion resistance, long operational life, and leak-proof residential and commercial plumbing installations.",
     "specifications": {
       "Category": "Bathroom Taps",
@@ -4054,7 +4169,8 @@
       "fitting",
       "elbow",
       "ball valve"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "plumb-05",
@@ -4062,7 +4178,7 @@
     "category": "Plumbing & Sanitary",
     "categorySlug": "plumbing",
     "subcategory": "Bathroom Taps",
-    "brand": "Sahu Traders Verified",
+    "brand": "Standard Commercial",
     "description": "High performance Quarter Turn Angle Cock Valve (Geyser & Cistern Connection) built for corrosion resistance, long operational life, and leak-proof residential and commercial plumbing installations.",
     "specifications": {
       "Category": "Bathroom Taps",
@@ -4094,7 +4210,8 @@
       "fitting",
       "elbow",
       "ball valve"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "plumb-06",
@@ -4102,7 +4219,7 @@
     "category": "Plumbing & Sanitary",
     "categorySlug": "plumbing",
     "subcategory": "Bathroom Taps",
-    "brand": "Sahu Traders Verified",
+    "brand": "Standard Commercial",
     "description": "High performance Two-Way Bib Cock with Health Faucet Adapter Dual Spout built for corrosion resistance, long operational life, and leak-proof residential and commercial plumbing installations.",
     "specifications": {
       "Category": "Bathroom Taps",
@@ -4134,7 +4251,8 @@
       "fitting",
       "elbow",
       "ball valve"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "plumb-07",
@@ -4142,7 +4260,7 @@
     "category": "Plumbing & Sanitary",
     "categorySlug": "plumbing",
     "subcategory": "Bathroom Taps",
-    "brand": "Sahu Traders Verified",
+    "brand": "Standard Commercial",
     "description": "High performance Heavy Duty Health Faucet Spray with 1.2m SS Braided Hose built for corrosion resistance, long operational life, and leak-proof residential and commercial plumbing installations.",
     "specifications": {
       "Category": "Bathroom Taps",
@@ -4174,7 +4292,8 @@
       "fitting",
       "elbow",
       "ball valve"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "plumb-08",
@@ -4182,7 +4301,7 @@
     "category": "Plumbing & Sanitary",
     "categorySlug": "plumbing",
     "subcategory": "Kitchen Plumbing",
-    "brand": "Sahu Traders Verified",
+    "brand": "Standard Commercial",
     "description": "High performance Table Mounted Swan Neck Kitchen Sink Cock Tap built for corrosion resistance, long operational life, and leak-proof residential and commercial plumbing installations.",
     "specifications": {
       "Category": "Kitchen Plumbing",
@@ -4214,7 +4333,8 @@
       "fitting",
       "elbow",
       "ball valve"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "plumb-09",
@@ -4222,7 +4342,7 @@
     "category": "Plumbing & Sanitary",
     "categorySlug": "plumbing",
     "subcategory": "Bathroom Taps",
-    "brand": "Sahu Traders Verified",
+    "brand": "Standard Commercial",
     "description": "High performance Wall Mounted Concealed Stop Cock Valve (15mm Heavy Brass) built for corrosion resistance, long operational life, and leak-proof residential and commercial plumbing installations.",
     "specifications": {
       "Category": "Bathroom Taps",
@@ -4254,7 +4374,8 @@
       "fitting",
       "elbow",
       "ball valve"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "plumb-10",
@@ -4262,7 +4383,7 @@
     "category": "Plumbing & Sanitary",
     "categorySlug": "plumbing",
     "subcategory": "Bathroom Taps",
-    "brand": "Sahu Traders Verified",
+    "brand": "Standard Commercial",
     "description": "High performance Short Body Bib Cock for Washing Machine & Garden Utility built for corrosion resistance, long operational life, and leak-proof residential and commercial plumbing installations.",
     "specifications": {
       "Category": "Bathroom Taps",
@@ -4294,7 +4415,8 @@
       "fitting",
       "elbow",
       "ball valve"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "plumb-11",
@@ -4302,7 +4424,7 @@
     "category": "Plumbing & Sanitary",
     "categorySlug": "plumbing",
     "subcategory": "Bathroom Taps",
-    "brand": "Sahu Traders Verified",
+    "brand": "Standard Commercial",
     "description": "High performance Automatic Infrared Sensor Contactless Basin Tap built for corrosion resistance, long operational life, and leak-proof residential and commercial plumbing installations.",
     "specifications": {
       "Category": "Bathroom Taps",
@@ -4334,7 +4456,8 @@
       "fitting",
       "elbow",
       "ball valve"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "plumb-12",
@@ -4342,7 +4465,7 @@
     "category": "Plumbing & Sanitary",
     "categorySlug": "plumbing",
     "subcategory": "Kitchen Plumbing",
-    "brand": "Sahu Traders Verified",
+    "brand": "Standard Commercial",
     "description": "High performance Sink Mixer with 360 Degree Swivel Spout (Table Mount) built for corrosion resistance, long operational life, and leak-proof residential and commercial plumbing installations.",
     "specifications": {
       "Category": "Kitchen Plumbing",
@@ -4374,7 +4497,8 @@
       "fitting",
       "elbow",
       "ball valve"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "plumb-13",
@@ -4382,7 +4506,7 @@
     "category": "Plumbing & Sanitary",
     "categorySlug": "plumbing",
     "subcategory": "Bathroom Taps",
-    "brand": "Sahu Traders Verified",
+    "brand": "Standard Commercial",
     "description": "High performance Double Handle Center-Set Basin Mixer Tap built for corrosion resistance, long operational life, and leak-proof residential and commercial plumbing installations.",
     "specifications": {
       "Category": "Bathroom Taps",
@@ -4414,7 +4538,8 @@
       "fitting",
       "elbow",
       "ball valve"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "plumb-14",
@@ -4422,7 +4547,7 @@
     "category": "Plumbing & Sanitary",
     "categorySlug": "plumbing",
     "subcategory": "Bathroom Taps",
-    "brand": "Sahu Traders Verified",
+    "brand": "Standard Commercial",
     "description": "High performance Foot-Operated Sanitary Basin Tap (Commercial / Hospital) built for corrosion resistance, long operational life, and leak-proof residential and commercial plumbing installations.",
     "specifications": {
       "Category": "Bathroom Taps",
@@ -4454,7 +4579,8 @@
       "fitting",
       "elbow",
       "ball valve"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "plumb-15",
@@ -4462,7 +4588,7 @@
     "category": "Plumbing & Sanitary",
     "categorySlug": "plumbing",
     "subcategory": "Wash Basins",
-    "brand": "Sahu Traders Verified",
+    "brand": "Standard Commercial",
     "description": "High performance Ceramic Wall Mounted Wash Basin (550x400mm Glazed White) built for corrosion resistance, long operational life, and leak-proof residential and commercial plumbing installations.",
     "specifications": {
       "Category": "Wash Basins",
@@ -4494,7 +4620,8 @@
       "fitting",
       "elbow",
       "ball valve"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "plumb-16",
@@ -4502,7 +4629,7 @@
     "category": "Plumbing & Sanitary",
     "categorySlug": "plumbing",
     "subcategory": "Wash Basins",
-    "brand": "Sahu Traders Verified",
+    "brand": "Standard Commercial",
     "description": "High performance Ceramic Pedestal Wash Basin Set (Full Floor-standing Pedestal) built for corrosion resistance, long operational life, and leak-proof residential and commercial plumbing installations.",
     "specifications": {
       "Category": "Wash Basins",
@@ -4534,7 +4661,8 @@
       "fitting",
       "elbow",
       "ball valve"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "plumb-17",
@@ -4542,7 +4670,7 @@
     "category": "Plumbing & Sanitary",
     "categorySlug": "plumbing",
     "subcategory": "Wash Basins",
-    "brand": "Sahu Traders Verified",
+    "brand": "Standard Commercial",
     "description": "High performance Designer Oval Countertop Vessel Basin (Glazed Vitreous China) built for corrosion resistance, long operational life, and leak-proof residential and commercial plumbing installations.",
     "specifications": {
       "Category": "Wash Basins",
@@ -4574,7 +4702,8 @@
       "fitting",
       "elbow",
       "ball valve"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "plumb-18",
@@ -4582,7 +4711,7 @@
     "category": "Plumbing & Sanitary",
     "categorySlug": "plumbing",
     "subcategory": "Wash Basins",
-    "brand": "Sahu Traders Verified",
+    "brand": "Standard Commercial",
     "description": "High performance Modern Rectangular Sleek Table-Top Basin (600x420mm) built for corrosion resistance, long operational life, and leak-proof residential and commercial plumbing installations.",
     "specifications": {
       "Category": "Wash Basins",
@@ -4614,7 +4743,8 @@
       "fitting",
       "elbow",
       "ball valve"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "plumb-19",
@@ -4622,7 +4752,7 @@
     "category": "Plumbing & Sanitary",
     "categorySlug": "plumbing",
     "subcategory": "Wash Basins",
-    "brand": "Sahu Traders Verified",
+    "brand": "Standard Commercial",
     "description": "High performance Compact Corner Wash Basin for Small Powder Rooms (400x400mm) built for corrosion resistance, long operational life, and leak-proof residential and commercial plumbing installations.",
     "specifications": {
       "Category": "Wash Basins",
@@ -4654,7 +4784,8 @@
       "fitting",
       "elbow",
       "ball valve"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "plumb-20",
@@ -4662,7 +4793,7 @@
     "category": "Plumbing & Sanitary",
     "categorySlug": "plumbing",
     "subcategory": "Wash Basins",
-    "brand": "Sahu Traders Verified",
+    "brand": "Standard Commercial",
     "description": "High performance Art Ceramic Matte Black Vanity Countertop Basin built for corrosion resistance, long operational life, and leak-proof residential and commercial plumbing installations.",
     "specifications": {
       "Category": "Wash Basins",
@@ -4694,7 +4825,8 @@
       "fitting",
       "elbow",
       "ball valve"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "plumb-21",
@@ -4702,7 +4834,7 @@
     "category": "Plumbing & Sanitary",
     "categorySlug": "plumbing",
     "subcategory": "Wash Basins",
-    "brand": "Sahu Traders Verified",
+    "brand": "Standard Commercial",
     "description": "High performance Under-Counter Seamless Undermount Ceramic Basin built for corrosion resistance, long operational life, and leak-proof residential and commercial plumbing installations.",
     "specifications": {
       "Category": "Wash Basins",
@@ -4734,7 +4866,8 @@
       "fitting",
       "elbow",
       "ball valve"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "plumb-22",
@@ -4742,7 +4875,7 @@
     "category": "Plumbing & Sanitary",
     "categorySlug": "plumbing",
     "subcategory": "Wash Basins",
-    "brand": "Sahu Traders Verified",
+    "brand": "Standard Commercial",
     "description": "High performance Half Pedestal Wall Hung Sanitary Basin with Shroud built for corrosion resistance, long operational life, and leak-proof residential and commercial plumbing installations.",
     "specifications": {
       "Category": "Wash Basins",
@@ -4774,7 +4907,8 @@
       "fitting",
       "elbow",
       "ball valve"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "plumb-23",
@@ -4782,7 +4916,7 @@
     "category": "Plumbing & Sanitary",
     "categorySlug": "plumbing",
     "subcategory": "Toilets & WC",
-    "brand": "Sahu Traders Verified",
+    "brand": "Standard Commercial",
     "description": "High performance One-Piece Ceramic Western Commode S-Trap Syphonic Flush built for corrosion resistance, long operational life, and leak-proof residential and commercial plumbing installations.",
     "specifications": {
       "Category": "Toilets & WC",
@@ -4814,7 +4948,8 @@
       "fitting",
       "elbow",
       "ball valve"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "plumb-24",
@@ -4822,7 +4957,7 @@
     "category": "Plumbing & Sanitary",
     "categorySlug": "plumbing",
     "subcategory": "Toilets & WC",
-    "brand": "Sahu Traders Verified",
+    "brand": "Standard Commercial",
     "description": "High performance Two-Piece European Water Closet (EWC with Ceramic Cistern) built for corrosion resistance, long operational life, and leak-proof residential and commercial plumbing installations.",
     "specifications": {
       "Category": "Toilets & WC",
@@ -4854,7 +4989,8 @@
       "fitting",
       "elbow",
       "ball valve"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "plumb-25",
@@ -4862,7 +4998,7 @@
     "category": "Plumbing & Sanitary",
     "categorySlug": "plumbing",
     "subcategory": "Toilets & WC",
-    "brand": "Sahu Traders Verified",
+    "brand": "Standard Commercial",
     "description": "High performance Rimless Wall Hung Western WC with Hydraulic Soft-Close Seat built for corrosion resistance, long operational life, and leak-proof residential and commercial plumbing installations.",
     "specifications": {
       "Category": "Toilets & WC",
@@ -4894,7 +5030,8 @@
       "fitting",
       "elbow",
       "ball valve"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "plumb-26",
@@ -4902,7 +5039,7 @@
     "category": "Plumbing & Sanitary",
     "categorySlug": "plumbing",
     "subcategory": "Toilets & WC",
-    "brand": "Sahu Traders Verified",
+    "brand": "Standard Commercial",
     "description": "High performance Ceramic Indian Squatting Orissa Pan (20-inch White) built for corrosion resistance, long operational life, and leak-proof residential and commercial plumbing installations.",
     "specifications": {
       "Category": "Toilets & WC",
@@ -4934,7 +5071,8 @@
       "fitting",
       "elbow",
       "ball valve"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "plumb-27",
@@ -4942,7 +5080,7 @@
     "category": "Plumbing & Sanitary",
     "categorySlug": "plumbing",
     "subcategory": "Toilets & WC",
-    "brand": "Sahu Traders Verified",
+    "brand": "Standard Commercial",
     "description": "High performance Heavy Duty 23-inch Orissa Pan with Integrated Footrests built for corrosion resistance, long operational life, and leak-proof residential and commercial plumbing installations.",
     "specifications": {
       "Category": "Toilets & WC",
@@ -4974,7 +5112,8 @@
       "fitting",
       "elbow",
       "ball valve"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "plumb-28",
@@ -4982,7 +5121,7 @@
     "category": "Plumbing & Sanitary",
     "categorySlug": "plumbing",
     "subcategory": "Toilets & WC",
-    "brand": "Sahu Traders Verified",
+    "brand": "Standard Commercial",
     "description": "High performance Dual Flush Water-Saving Plastic Cistern Tank (3L / 6L) built for corrosion resistance, long operational life, and leak-proof residential and commercial plumbing installations.",
     "specifications": {
       "Category": "Toilets & WC",
@@ -5014,7 +5153,8 @@
       "fitting",
       "elbow",
       "ball valve"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "plumb-29",
@@ -5022,7 +5162,7 @@
     "category": "Plumbing & Sanitary",
     "categorySlug": "plumbing",
     "subcategory": "Toilets & WC",
-    "brand": "Sahu Traders Verified",
+    "brand": "Standard Commercial",
     "description": "High performance Floor Mounted P-Trap Western Commode for Horizontal Outlets built for corrosion resistance, long operational life, and leak-proof residential and commercial plumbing installations.",
     "specifications": {
       "Category": "Toilets & WC",
@@ -5054,7 +5194,8 @@
       "fitting",
       "elbow",
       "ball valve"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "plumb-30",
@@ -5062,7 +5203,7 @@
     "category": "Plumbing & Sanitary",
     "categorySlug": "plumbing",
     "subcategory": "Toilets & WC",
-    "brand": "Sahu Traders Verified",
+    "brand": "Standard Commercial",
     "description": "High performance Flat Back Ceramic Urinal with Integrated Spreader built for corrosion resistance, long operational life, and leak-proof residential and commercial plumbing installations.",
     "specifications": {
       "Category": "Toilets & WC",
@@ -5094,7 +5235,8 @@
       "fitting",
       "elbow",
       "ball valve"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "plumb-31",
@@ -5102,7 +5244,7 @@
     "category": "Plumbing & Sanitary",
     "categorySlug": "plumbing",
     "subcategory": "Toilets & WC",
-    "brand": "Sahu Traders Verified",
+    "brand": "Standard Commercial",
     "description": "High performance Concealed In-Wall Toilet Flushing Tank with Dual Chrome Plate built for corrosion resistance, long operational life, and leak-proof residential and commercial plumbing installations.",
     "specifications": {
       "Category": "Toilets & WC",
@@ -5134,7 +5276,8 @@
       "fitting",
       "elbow",
       "ball valve"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "plumb-32",
@@ -5142,7 +5285,7 @@
     "category": "Plumbing & Sanitary",
     "categorySlug": "plumbing",
     "subcategory": "Toilets & WC",
-    "brand": "Sahu Traders Verified",
+    "brand": "Standard Commercial",
     "description": "High performance Antibacterial Heavy Polypropylene Soft-Close Toilet Seat Cover built for corrosion resistance, long operational life, and leak-proof residential and commercial plumbing installations.",
     "specifications": {
       "Category": "Toilets & WC",
@@ -5174,7 +5317,8 @@
       "fitting",
       "elbow",
       "ball valve"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "plumb-33",
@@ -5182,7 +5326,7 @@
     "category": "Plumbing & Sanitary",
     "categorySlug": "plumbing",
     "subcategory": "Showers",
-    "brand": "Sahu Traders Verified",
+    "brand": "Standard Commercial",
     "description": "High performance 8-inch Stainless Steel Ultra-Slim Overhead Rain Shower Head built for corrosion resistance, long operational life, and leak-proof residential and commercial plumbing installations.",
     "specifications": {
       "Category": "Showers",
@@ -5214,7 +5358,8 @@
       "fitting",
       "elbow",
       "ball valve"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "plumb-34",
@@ -5222,7 +5367,7 @@
     "category": "Plumbing & Sanitary",
     "categorySlug": "plumbing",
     "subcategory": "Showers",
-    "brand": "Sahu Traders Verified",
+    "brand": "Standard Commercial",
     "description": "High performance 12-inch Luxury Square Ceiling-Mounted Rain Shower Head built for corrosion resistance, long operational life, and leak-proof residential and commercial plumbing installations.",
     "specifications": {
       "Category": "Showers",
@@ -5254,7 +5399,8 @@
       "fitting",
       "elbow",
       "ball valve"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "plumb-35",
@@ -5262,7 +5408,7 @@
     "category": "Plumbing & Sanitary",
     "categorySlug": "plumbing",
     "subcategory": "Showers",
-    "brand": "Sahu Traders Verified",
+    "brand": "Standard Commercial",
     "description": "High performance Multi-Function Handheld Shower with 1.5m SS Interlock Hose built for corrosion resistance, long operational life, and leak-proof residential and commercial plumbing installations.",
     "specifications": {
       "Category": "Showers",
@@ -5294,7 +5440,8 @@
       "fitting",
       "elbow",
       "ball valve"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "plumb-36",
@@ -5302,7 +5449,7 @@
     "category": "Plumbing & Sanitary",
     "categorySlug": "plumbing",
     "subcategory": "Showers",
-    "brand": "Sahu Traders Verified",
+    "brand": "Standard Commercial",
     "description": "High performance 18-inch Heavy Brass Shower Arm with Wall Flange built for corrosion resistance, long operational life, and leak-proof residential and commercial plumbing installations.",
     "specifications": {
       "Category": "Showers",
@@ -5334,7 +5481,8 @@
       "fitting",
       "elbow",
       "ball valve"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "plumb-37",
@@ -5342,7 +5490,7 @@
     "category": "Plumbing & Sanitary",
     "categorySlug": "plumbing",
     "subcategory": "Showers",
-    "brand": "Sahu Traders Verified",
+    "brand": "Standard Commercial",
     "description": "High performance Concealed Single Lever Bath & Shower Diverter Body built for corrosion resistance, long operational life, and leak-proof residential and commercial plumbing installations.",
     "specifications": {
       "Category": "Showers",
@@ -5374,7 +5522,8 @@
       "fitting",
       "elbow",
       "ball valve"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "plumb-38",
@@ -5382,7 +5531,7 @@
     "category": "Plumbing & Sanitary",
     "categorySlug": "plumbing",
     "subcategory": "Showers",
-    "brand": "Sahu Traders Verified",
+    "brand": "Standard Commercial",
     "description": "High performance Thermostatic Temperature Balancing Shower Mixer Valve built for corrosion resistance, long operational life, and leak-proof residential and commercial plumbing installations.",
     "specifications": {
       "Category": "Showers",
@@ -5414,7 +5563,8 @@
       "fitting",
       "elbow",
       "ball valve"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "plumb-39",
@@ -5422,7 +5572,7 @@
     "category": "Plumbing & Sanitary",
     "categorySlug": "plumbing",
     "subcategory": "Showers",
-    "brand": "Sahu Traders Verified",
+    "brand": "Standard Commercial",
     "description": "High performance 4-inch Multi-Flow High Pressure Massage Overhead Shower built for corrosion resistance, long operational life, and leak-proof residential and commercial plumbing installations.",
     "specifications": {
       "Category": "Showers",
@@ -5454,7 +5604,8 @@
       "fitting",
       "elbow",
       "ball valve"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "plumb-40",
@@ -5462,7 +5613,7 @@
     "category": "Plumbing & Sanitary",
     "categorySlug": "plumbing",
     "subcategory": "Showers",
-    "brand": "Sahu Traders Verified",
+    "brand": "Standard Commercial",
     "description": "High performance Body Spray Hydro Massage Jet Nozzle Set (Chrome Brass) built for corrosion resistance, long operational life, and leak-proof residential and commercial plumbing installations.",
     "specifications": {
       "Category": "Showers",
@@ -5494,7 +5645,8 @@
       "fitting",
       "elbow",
       "ball valve"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "plumb-41",
@@ -5502,7 +5654,7 @@
     "category": "Plumbing & Sanitary",
     "categorySlug": "plumbing",
     "subcategory": "Pipes & Fittings",
-    "brand": "Sahu Traders Verified",
+    "brand": "Standard Commercial",
     "description": "High performance Rigid PVC Drainage & Rainwater Pipe (110mm / 4-inch, 10ft Length) built for corrosion resistance, long operational life, and leak-proof residential and commercial plumbing installations.",
     "specifications": {
       "Category": "Pipes & Fittings",
@@ -5534,7 +5686,8 @@
       "fitting",
       "elbow",
       "ball valve"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "plumb-42",
@@ -5542,7 +5695,7 @@
     "category": "Plumbing & Sanitary",
     "categorySlug": "plumbing",
     "subcategory": "Pipes & Fittings",
-    "brand": "Sahu Traders Verified",
+    "brand": "Standard Commercial",
     "description": "High performance CPVC Hot & Cold Water Distribution Pipe (25mm / 1-inch, SDR 11) built for corrosion resistance, long operational life, and leak-proof residential and commercial plumbing installations.",
     "specifications": {
       "Category": "Pipes & Fittings",
@@ -5574,7 +5727,8 @@
       "fitting",
       "elbow",
       "ball valve"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "plumb-43",
@@ -5582,7 +5736,7 @@
     "category": "Plumbing & Sanitary",
     "categorySlug": "plumbing",
     "subcategory": "Pipes & Fittings",
-    "brand": "Sahu Traders Verified",
+    "brand": "Standard Commercial",
     "description": "High performance Lead-Free UPVC Plumbing Pressure Pipe (20mm / 3/4-inch, Class 1) built for corrosion resistance, long operational life, and leak-proof residential and commercial plumbing installations.",
     "specifications": {
       "Category": "Pipes & Fittings",
@@ -5614,7 +5768,8 @@
       "fitting",
       "elbow",
       "ball valve"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "plumb-44",
@@ -5622,7 +5777,7 @@
     "category": "Plumbing & Sanitary",
     "categorySlug": "plumbing",
     "subcategory": "Pipes & Fittings",
-    "brand": "Sahu Traders Verified",
+    "brand": "Standard Commercial",
     "description": "High performance SWR Drainage Pipe with Integrated Ring (75mm / 3-inch, 10ft) built for corrosion resistance, long operational life, and leak-proof residential and commercial plumbing installations.",
     "specifications": {
       "Category": "Pipes & Fittings",
@@ -5654,7 +5809,8 @@
       "fitting",
       "elbow",
       "ball valve"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "plumb-45",
@@ -5662,7 +5818,7 @@
     "category": "Plumbing & Sanitary",
     "categorySlug": "plumbing",
     "subcategory": "Pipes & Fittings",
-    "brand": "Sahu Traders Verified",
+    "brand": "Standard Commercial",
     "description": "High performance Flexible Braided Connection Hose (450mm SS 304) built for corrosion resistance, long operational life, and leak-proof residential and commercial plumbing installations.",
     "specifications": {
       "Category": "Pipes & Fittings",
@@ -5694,7 +5850,8 @@
       "fitting",
       "elbow",
       "ball valve"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "plumb-46",
@@ -5702,7 +5859,7 @@
     "category": "Plumbing & Sanitary",
     "categorySlug": "plumbing",
     "subcategory": "Pipes & Fittings",
-    "brand": "Sahu Traders Verified",
+    "brand": "Standard Commercial",
     "description": "High performance Heavy Galvanized Iron (GI) Threaded Pipe (25mm / 1-inch, Class B) built for corrosion resistance, long operational life, and leak-proof residential and commercial plumbing installations.",
     "specifications": {
       "Category": "Pipes & Fittings",
@@ -5734,7 +5891,8 @@
       "fitting",
       "elbow",
       "ball valve"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "plumb-47",
@@ -5742,7 +5900,7 @@
     "category": "Plumbing & Sanitary",
     "categorySlug": "plumbing",
     "subcategory": "Pipes & Fittings",
-    "brand": "Sahu Traders Verified",
+    "brand": "Standard Commercial",
     "description": "High performance High-Density Polyethylene HDPE Water Pipe (32mm Coil) built for corrosion resistance, long operational life, and leak-proof residential and commercial plumbing installations.",
     "specifications": {
       "Category": "Pipes & Fittings",
@@ -5774,7 +5932,8 @@
       "fitting",
       "elbow",
       "ball valve"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "plumb-48",
@@ -5782,7 +5941,7 @@
     "category": "Plumbing & Sanitary",
     "categorySlug": "plumbing",
     "subcategory": "Pipes & Fittings",
-    "brand": "Sahu Traders Verified",
+    "brand": "Standard Commercial",
     "description": "High performance 90 Degree Heavy PVC Drainage Pipe Elbow (110mm) built for corrosion resistance, long operational life, and leak-proof residential and commercial plumbing installations.",
     "specifications": {
       "Category": "Pipes & Fittings",
@@ -5814,7 +5973,8 @@
       "fitting",
       "elbow",
       "ball valve"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "plumb-49",
@@ -5822,7 +5982,7 @@
     "category": "Plumbing & Sanitary",
     "categorySlug": "plumbing",
     "subcategory": "Pipes & Fittings",
-    "brand": "Sahu Traders Verified",
+    "brand": "Standard Commercial",
     "description": "High performance Equal PVC Pipe Tee Fitting (110mm / 4-inch) built for corrosion resistance, long operational life, and leak-proof residential and commercial plumbing installations.",
     "specifications": {
       "Category": "Pipes & Fittings",
@@ -5854,7 +6014,8 @@
       "fitting",
       "elbow",
       "ball valve"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "plumb-50",
@@ -5862,7 +6023,7 @@
     "category": "Plumbing & Sanitary",
     "categorySlug": "plumbing",
     "subcategory": "Pipes & Fittings",
-    "brand": "Sahu Traders Verified",
+    "brand": "Standard Commercial",
     "description": "High performance CPVC Straight Pipe Coupler Socket (25mm) built for corrosion resistance, long operational life, and leak-proof residential and commercial plumbing installations.",
     "specifications": {
       "Category": "Pipes & Fittings",
@@ -5894,7 +6055,8 @@
       "fitting",
       "elbow",
       "ball valve"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "plumb-51",
@@ -5902,7 +6064,7 @@
     "category": "Plumbing & Sanitary",
     "categorySlug": "plumbing",
     "subcategory": "Pipes & Fittings",
-    "brand": "Sahu Traders Verified",
+    "brand": "Standard Commercial",
     "description": "High performance Full Bore Brass Ball Valve (25mm / 1-inch Heavy) built for corrosion resistance, long operational life, and leak-proof residential and commercial plumbing installations.",
     "specifications": {
       "Category": "Pipes & Fittings",
@@ -5934,7 +6096,8 @@
       "fitting",
       "elbow",
       "ball valve"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "plumb-52",
@@ -5942,7 +6105,7 @@
     "category": "Plumbing & Sanitary",
     "categorySlug": "plumbing",
     "subcategory": "Pipes & Fittings",
-    "brand": "Sahu Traders Verified",
+    "brand": "Standard Commercial",
     "description": "High performance Heavy Gunmetal Gate Valve (32mm for Main Water Inflow) built for corrosion resistance, long operational life, and leak-proof residential and commercial plumbing installations.",
     "specifications": {
       "Category": "Pipes & Fittings",
@@ -5974,7 +6137,8 @@
       "fitting",
       "elbow",
       "ball valve"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "plumb-53",
@@ -5982,7 +6146,7 @@
     "category": "Plumbing & Sanitary",
     "categorySlug": "plumbing",
     "subcategory": "Pipes & Fittings",
-    "brand": "Sahu Traders Verified",
+    "brand": "Standard Commercial",
     "description": "High performance Horizontal Brass Non-Return Valve (NRV Check Valve, 25mm) built for corrosion resistance, long operational life, and leak-proof residential and commercial plumbing installations.",
     "specifications": {
       "Category": "Pipes & Fittings",
@@ -6014,7 +6178,8 @@
       "fitting",
       "elbow",
       "ball valve"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "plumb-54",
@@ -6022,7 +6187,7 @@
     "category": "Plumbing & Sanitary",
     "categorySlug": "plumbing",
     "subcategory": "Pipes & Fittings",
-    "brand": "Sahu Traders Verified",
+    "brand": "Standard Commercial",
     "description": "High performance CPVC 90 Degree Brass Threaded Female Elbow (25mm x 1/2-inch) built for corrosion resistance, long operational life, and leak-proof residential and commercial plumbing installations.",
     "specifications": {
       "Category": "Pipes & Fittings",
@@ -6054,7 +6219,8 @@
       "fitting",
       "elbow",
       "ball valve"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "plumb-55",
@@ -6062,7 +6228,7 @@
     "category": "Plumbing & Sanitary",
     "categorySlug": "plumbing",
     "subcategory": "Pipes & Fittings",
-    "brand": "Sahu Traders Verified",
+    "brand": "Standard Commercial",
     "description": "High performance Three-Piece Brass Threaded Pipe Union (25mm) built for corrosion resistance, long operational life, and leak-proof residential and commercial plumbing installations.",
     "specifications": {
       "Category": "Pipes & Fittings",
@@ -6094,7 +6260,8 @@
       "fitting",
       "elbow",
       "ball valve"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "plumb-56",
@@ -6102,7 +6269,7 @@
     "category": "Plumbing & Sanitary",
     "categorySlug": "plumbing",
     "subcategory": "Pipes & Fittings",
-    "brand": "Sahu Traders Verified",
+    "brand": "Standard Commercial",
     "description": "High performance PVC Solvent Welded End Cap (110mm) built for corrosion resistance, long operational life, and leak-proof residential and commercial plumbing installations.",
     "specifications": {
       "Category": "Pipes & Fittings",
@@ -6134,7 +6301,8 @@
       "fitting",
       "elbow",
       "ball valve"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "plumb-57",
@@ -6142,7 +6310,7 @@
     "category": "Plumbing & Sanitary",
     "categorySlug": "plumbing",
     "subcategory": "Pipes & Fittings",
-    "brand": "Sahu Traders Verified",
+    "brand": "Standard Commercial",
     "description": "High performance Long Radius 45 Degree PVC Pipe Bend (110mm) built for corrosion resistance, long operational life, and leak-proof residential and commercial plumbing installations.",
     "specifications": {
       "Category": "Pipes & Fittings",
@@ -6174,7 +6342,8 @@
       "fitting",
       "elbow",
       "ball valve"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "plumb-58",
@@ -6182,7 +6351,7 @@
     "category": "Plumbing & Sanitary",
     "categorySlug": "plumbing",
     "subcategory": "Pipes & Fittings",
-    "brand": "Sahu Traders Verified",
+    "brand": "Standard Commercial",
     "description": "High performance Reducing Tee Fitting (110mm x 75mm PVC) built for corrosion resistance, long operational life, and leak-proof residential and commercial plumbing installations.",
     "specifications": {
       "Category": "Pipes & Fittings",
@@ -6214,7 +6383,8 @@
       "fitting",
       "elbow",
       "ball valve"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "plumb-59",
@@ -6222,7 +6392,7 @@
     "category": "Plumbing & Sanitary",
     "categorySlug": "plumbing",
     "subcategory": "Water Tanks",
-    "brand": "Sahu Traders Verified",
+    "brand": "Standard Commercial",
     "description": "High performance 1000 Liter Triple Layer Antimicrobial Overhead Water Tank built for corrosion resistance, long operational life, and leak-proof residential and commercial plumbing installations.",
     "specifications": {
       "Category": "Water Tanks",
@@ -6254,7 +6424,8 @@
       "fitting",
       "elbow",
       "ball valve"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "plumb-60",
@@ -6262,7 +6433,7 @@
     "category": "Plumbing & Sanitary",
     "categorySlug": "plumbing",
     "subcategory": "Water Tanks",
-    "brand": "Sahu Traders Verified",
+    "brand": "Standard Commercial",
     "description": "High performance 500 Liter UV-Protected Foam Insulated Water Tank built for corrosion resistance, long operational life, and leak-proof residential and commercial plumbing installations.",
     "specifications": {
       "Category": "Water Tanks",
@@ -6294,7 +6465,8 @@
       "fitting",
       "elbow",
       "ball valve"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "plumb-61",
@@ -6302,7 +6474,7 @@
     "category": "Plumbing & Sanitary",
     "categorySlug": "plumbing",
     "subcategory": "Water Tanks",
-    "brand": "Sahu Traders Verified",
+    "brand": "Standard Commercial",
     "description": "High performance 750 Liter 4-Layer Heavy Duty Overhead Water Tank built for corrosion resistance, long operational life, and leak-proof residential and commercial plumbing installations.",
     "specifications": {
       "Category": "Water Tanks",
@@ -6334,7 +6506,8 @@
       "fitting",
       "elbow",
       "ball valve"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "plumb-62",
@@ -6342,7 +6515,7 @@
     "category": "Plumbing & Sanitary",
     "categorySlug": "plumbing",
     "subcategory": "Water Tanks",
-    "brand": "Sahu Traders Verified",
+    "brand": "Standard Commercial",
     "description": "High performance 1500 Liter Commercial Water Storage Tank built for corrosion resistance, long operational life, and leak-proof residential and commercial plumbing installations.",
     "specifications": {
       "Category": "Water Tanks",
@@ -6374,7 +6547,8 @@
       "fitting",
       "elbow",
       "ball valve"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "plumb-63",
@@ -6382,7 +6556,7 @@
     "category": "Plumbing & Sanitary",
     "categorySlug": "plumbing",
     "subcategory": "Water Tanks",
-    "brand": "Sahu Traders Verified",
+    "brand": "Standard Commercial",
     "description": "High performance 2000 Liter Heavy Industrial Grade Polyethylene Tank built for corrosion resistance, long operational life, and leak-proof residential and commercial plumbing installations.",
     "specifications": {
       "Category": "Water Tanks",
@@ -6414,7 +6588,8 @@
       "fitting",
       "elbow",
       "ball valve"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "plumb-64",
@@ -6422,7 +6597,7 @@
     "category": "Plumbing & Sanitary",
     "categorySlug": "plumbing",
     "subcategory": "Drainage",
-    "brand": "Sahu Traders Verified",
+    "brand": "Standard Commercial",
     "description": "High performance Stainless Steel Anti-Cockroach Floor Drain Jali (150x150mm) built for corrosion resistance, long operational life, and leak-proof residential and commercial plumbing installations.",
     "specifications": {
       "Category": "Drainage",
@@ -6454,7 +6629,8 @@
       "fitting",
       "elbow",
       "ball valve"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "plumb-65",
@@ -6462,7 +6638,7 @@
     "category": "Plumbing & Sanitary",
     "categorySlug": "plumbing",
     "subcategory": "Drainage",
-    "brand": "Sahu Traders Verified",
+    "brand": "Standard Commercial",
     "description": "High performance Heavy Brass Basin Waste Coupling with Pop-up Mechanism (32mm) built for corrosion resistance, long operational life, and leak-proof residential and commercial plumbing installations.",
     "specifications": {
       "Category": "Drainage",
@@ -6494,7 +6670,8 @@
       "fitting",
       "elbow",
       "ball valve"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "plumb-66",
@@ -6502,7 +6679,7 @@
     "category": "Plumbing & Sanitary",
     "categorySlug": "plumbing",
     "subcategory": "Drainage",
-    "brand": "Sahu Traders Verified",
+    "brand": "Standard Commercial",
     "description": "High performance Chrome Plated Brass Bottle Trap for Counter Basins built for corrosion resistance, long operational life, and leak-proof residential and commercial plumbing installations.",
     "specifications": {
       "Category": "Drainage",
@@ -6534,7 +6711,8 @@
       "fitting",
       "elbow",
       "ball valve"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "plumb-67",
@@ -6542,7 +6720,7 @@
     "category": "Plumbing & Sanitary",
     "categorySlug": "plumbing",
     "subcategory": "Bathroom Accessories",
-    "brand": "Sahu Traders Verified",
+    "brand": "Standard Commercial",
     "description": "High performance 24-inch Stainless Steel Double Towel Rod with Shelf built for corrosion resistance, long operational life, and leak-proof residential and commercial plumbing installations.",
     "specifications": {
       "Category": "Bathroom Accessories",
@@ -6574,7 +6752,8 @@
       "fitting",
       "elbow",
       "ball valve"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "plumb-68",
@@ -6582,7 +6761,7 @@
     "category": "Plumbing & Sanitary",
     "categorySlug": "plumbing",
     "subcategory": "Bathroom Accessories",
-    "brand": "Sahu Traders Verified",
+    "brand": "Standard Commercial",
     "description": "High performance Solid Brass Chrome Round Towel Ring built for corrosion resistance, long operational life, and leak-proof residential and commercial plumbing installations.",
     "specifications": {
       "Category": "Bathroom Accessories",
@@ -6614,7 +6793,8 @@
       "fitting",
       "elbow",
       "ball valve"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "plumb-69",
@@ -6622,7 +6802,7 @@
     "category": "Plumbing & Sanitary",
     "categorySlug": "plumbing",
     "subcategory": "Bathroom Accessories",
-    "brand": "Sahu Traders Verified",
+    "brand": "Standard Commercial",
     "description": "High performance Wall Mounted Soap Dish with Water Drainage Slots built for corrosion resistance, long operational life, and leak-proof residential and commercial plumbing installations.",
     "specifications": {
       "Category": "Bathroom Accessories",
@@ -6654,7 +6834,8 @@
       "fitting",
       "elbow",
       "ball valve"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "plumb-70",
@@ -6662,7 +6843,7 @@
     "category": "Plumbing & Sanitary",
     "categorySlug": "plumbing",
     "subcategory": "Bathroom Accessories",
-    "brand": "Sahu Traders Verified",
+    "brand": "Standard Commercial",
     "description": "High performance Liquid Hand Soap Dispenser with SS Pump Head built for corrosion resistance, long operational life, and leak-proof residential and commercial plumbing installations.",
     "specifications": {
       "Category": "Bathroom Accessories",
@@ -6694,7 +6875,8 @@
       "fitting",
       "elbow",
       "ball valve"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "plumb-71",
@@ -6702,7 +6884,7 @@
     "category": "Plumbing & Sanitary",
     "categorySlug": "plumbing",
     "subcategory": "Bathroom Accessories",
-    "brand": "Sahu Traders Verified",
+    "brand": "Standard Commercial",
     "description": "High performance Double Robe & Clothes Hook (Chrome Plated Brass) built for corrosion resistance, long operational life, and leak-proof residential and commercial plumbing installations.",
     "specifications": {
       "Category": "Bathroom Accessories",
@@ -6734,7 +6916,8 @@
       "fitting",
       "elbow",
       "ball valve"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "plumb-72",
@@ -6742,7 +6925,7 @@
     "category": "Plumbing & Sanitary",
     "categorySlug": "plumbing",
     "subcategory": "Bathroom Accessories",
-    "brand": "Sahu Traders Verified",
+    "brand": "Standard Commercial",
     "description": "High performance 18x24 inch Moisture Resistant Frameless Beveled Mirror built for corrosion resistance, long operational life, and leak-proof residential and commercial plumbing installations.",
     "specifications": {
       "Category": "Bathroom Accessories",
@@ -6774,7 +6957,8 @@
       "fitting",
       "elbow",
       "ball valve"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "plumb-73",
@@ -6782,7 +6966,7 @@
     "category": "Plumbing & Sanitary",
     "categorySlug": "plumbing",
     "subcategory": "Kitchen Plumbing",
-    "brand": "Sahu Traders Verified",
+    "brand": "Standard Commercial",
     "description": "High performance Handmade Single Bowl Stainless Steel Kitchen Sink (24x18 inch, 1.2mm) built for corrosion resistance, long operational life, and leak-proof residential and commercial plumbing installations.",
     "specifications": {
       "Category": "Kitchen Plumbing",
@@ -6814,7 +6998,8 @@
       "fitting",
       "elbow",
       "ball valve"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "plumb-74",
@@ -6822,7 +7007,7 @@
     "category": "Plumbing & Sanitary",
     "categorySlug": "plumbing",
     "subcategory": "Kitchen Plumbing",
-    "brand": "Sahu Traders Verified",
+    "brand": "Standard Commercial",
     "description": "High performance Double Bowl Stainless Steel Sink with Drainboard (45x20 inch) built for corrosion resistance, long operational life, and leak-proof residential and commercial plumbing installations.",
     "specifications": {
       "Category": "Kitchen Plumbing",
@@ -6854,7 +7039,8 @@
       "fitting",
       "elbow",
       "ball valve"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "plumb-75",
@@ -6862,7 +7048,7 @@
     "category": "Plumbing & Sanitary",
     "categorySlug": "plumbing",
     "subcategory": "Kitchen Plumbing",
-    "brand": "Sahu Traders Verified",
+    "brand": "Standard Commercial",
     "description": "High performance Heavy Duty Stainless Steel Anti-Clog Sink Waste Strainer built for corrosion resistance, long operational life, and leak-proof residential and commercial plumbing installations.",
     "specifications": {
       "Category": "Kitchen Plumbing",
@@ -6894,7 +7080,8 @@
       "fitting",
       "elbow",
       "ball valve"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "elec-01",
@@ -6902,11 +7089,11 @@
     "category": "Electrical Items",
     "categorySlug": "electrical",
     "subcategory": "Switches & Sockets",
-    "brand": "Sahu Traders Verified",
-    "description": "Safe, ISI certified 6A 1-Way Modular Rocker Switch (Fire Retardant White) with flame retardant construction, low power consumption, and long operational life for residential electrical circuits.",
+    "brand": "Standard Commercial",
+    "description": "Standard residential grade 6A 1-Way Modular Rocker Switch (Fire Retardant White) with flame retardant construction, low power consumption, and long operational life for residential electrical circuits.",
     "specifications": {
       "Category": "Switches & Sockets",
-      "Certification": "ISI Mark Compliant",
+      "Certification": "Standard Grade",
       "Voltage": "220V - 240V AC 50Hz",
       "Fire Rating": "FR / FR-LSH Grade"
     },
@@ -6934,7 +7121,8 @@
       "fan",
       "pankha",
       "conduit"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "elec-02",
@@ -6942,11 +7130,11 @@
     "category": "Electrical Items",
     "categorySlug": "electrical",
     "subcategory": "Switches & Sockets",
-    "brand": "Sahu Traders Verified",
-    "description": "Safe, ISI certified 6A 2-Way Modular Staircase Switch with flame retardant construction, low power consumption, and long operational life for residential electrical circuits.",
+    "brand": "Standard Commercial",
+    "description": "Standard residential grade 6A 2-Way Modular Staircase Switch with flame retardant construction, low power consumption, and long operational life for residential electrical circuits.",
     "specifications": {
       "Category": "Switches & Sockets",
-      "Certification": "ISI Mark Compliant",
+      "Certification": "Standard Grade",
       "Voltage": "220V - 240V AC 50Hz",
       "Fire Rating": "FR / FR-LSH Grade"
     },
@@ -6974,7 +7162,8 @@
       "fan",
       "pankha",
       "conduit"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "elec-03",
@@ -6982,11 +7171,11 @@
     "category": "Electrical Items",
     "categorySlug": "electrical",
     "subcategory": "Switches & Sockets",
-    "brand": "Sahu Traders Verified",
-    "description": "Safe, ISI certified 16A Heavy Duty Power Switch with Indicator (Geyser & AC) with flame retardant construction, low power consumption, and long operational life for residential electrical circuits.",
+    "brand": "Standard Commercial",
+    "description": "Standard residential grade 16A Heavy Duty Power Switch with Indicator (Geyser & AC) with flame retardant construction, low power consumption, and long operational life for residential electrical circuits.",
     "specifications": {
       "Category": "Switches & Sockets",
-      "Certification": "ISI Mark Compliant",
+      "Certification": "Standard Grade",
       "Voltage": "220V - 240V AC 50Hz",
       "Fire Rating": "FR / FR-LSH Grade"
     },
@@ -7014,7 +7203,8 @@
       "fan",
       "pankha",
       "conduit"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "elec-04",
@@ -7022,11 +7212,11 @@
     "category": "Electrical Items",
     "categorySlug": "electrical",
     "subcategory": "Switches & Sockets",
-    "brand": "Sahu Traders Verified",
-    "description": "Safe, ISI certified 25A DP Heavy Motor & AC Switch with Indicator with flame retardant construction, low power consumption, and long operational life for residential electrical circuits.",
+    "brand": "Standard Commercial",
+    "description": "Standard residential grade 25A DP Heavy Motor & AC Switch with Indicator with flame retardant construction, low power consumption, and long operational life for residential electrical circuits.",
     "specifications": {
       "Category": "Switches & Sockets",
-      "Certification": "ISI Mark Compliant",
+      "Certification": "Standard Grade",
       "Voltage": "220V - 240V AC 50Hz",
       "Fire Rating": "FR / FR-LSH Grade"
     },
@@ -7054,7 +7244,8 @@
       "fan",
       "pankha",
       "conduit"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "elec-05",
@@ -7062,11 +7253,11 @@
     "category": "Electrical Items",
     "categorySlug": "electrical",
     "subcategory": "Switches & Sockets",
-    "brand": "Sahu Traders Verified",
-    "description": "Safe, ISI certified Bell Push Modular Switch with Luminous Indicator with flame retardant construction, low power consumption, and long operational life for residential electrical circuits.",
+    "brand": "Standard Commercial",
+    "description": "Standard residential grade Bell Push Modular Switch with Luminous Indicator with flame retardant construction, low power consumption, and long operational life for residential electrical circuits.",
     "specifications": {
       "Category": "Switches & Sockets",
-      "Certification": "ISI Mark Compliant",
+      "Certification": "Standard Grade",
       "Voltage": "220V - 240V AC 50Hz",
       "Fire Rating": "FR / FR-LSH Grade"
     },
@@ -7094,7 +7285,8 @@
       "fan",
       "pankha",
       "conduit"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "elec-06",
@@ -7102,11 +7294,11 @@
     "category": "Electrical Items",
     "categorySlug": "electrical",
     "subcategory": "Switches & Sockets",
-    "brand": "Sahu Traders Verified",
-    "description": "Safe, ISI certified 3-Pin 6A Shuttered Safety Modular Socket with flame retardant construction, low power consumption, and long operational life for residential electrical circuits.",
+    "brand": "Standard Commercial",
+    "description": "Standard residential grade 3-Pin 6A Shuttered Safety Modular Socket with flame retardant construction, low power consumption, and long operational life for residential electrical circuits.",
     "specifications": {
       "Category": "Switches & Sockets",
-      "Certification": "ISI Mark Compliant",
+      "Certification": "Standard Grade",
       "Voltage": "220V - 240V AC 50Hz",
       "Fire Rating": "FR / FR-LSH Grade"
     },
@@ -7134,7 +7326,8 @@
       "fan",
       "pankha",
       "conduit"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "elec-07",
@@ -7142,11 +7335,11 @@
     "category": "Electrical Items",
     "categorySlug": "electrical",
     "subcategory": "Switches & Sockets",
-    "brand": "Sahu Traders Verified",
-    "description": "Safe, ISI certified Combined 6A / 16A Universal Power Socket with Shutter with flame retardant construction, low power consumption, and long operational life for residential electrical circuits.",
+    "brand": "Standard Commercial",
+    "description": "Standard residential grade Combined 6A / 16A Universal Power Socket with Shutter with flame retardant construction, low power consumption, and long operational life for residential electrical circuits.",
     "specifications": {
       "Category": "Switches & Sockets",
-      "Certification": "ISI Mark Compliant",
+      "Certification": "Standard Grade",
       "Voltage": "220V - 240V AC 50Hz",
       "Fire Rating": "FR / FR-LSH Grade"
     },
@@ -7174,7 +7367,8 @@
       "fan",
       "pankha",
       "conduit"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "elec-08",
@@ -7182,11 +7376,11 @@
     "category": "Electrical Items",
     "categorySlug": "electrical",
     "subcategory": "Switches & Sockets",
-    "brand": "Sahu Traders Verified",
-    "description": "Safe, ISI certified Dual USB 2.4A Fast Wall Charger Socket Module with flame retardant construction, low power consumption, and long operational life for residential electrical circuits.",
+    "brand": "Standard Commercial",
+    "description": "Standard residential grade Dual USB 2.4A Fast Wall Charger Socket Module with flame retardant construction, low power consumption, and long operational life for residential electrical circuits.",
     "specifications": {
       "Category": "Switches & Sockets",
-      "Certification": "ISI Mark Compliant",
+      "Certification": "Standard Grade",
       "Voltage": "220V - 240V AC 50Hz",
       "Fire Rating": "FR / FR-LSH Grade"
     },
@@ -7214,7 +7408,8 @@
       "fan",
       "pankha",
       "conduit"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "elec-09",
@@ -7222,11 +7417,11 @@
     "category": "Electrical Items",
     "categorySlug": "electrical",
     "subcategory": "Switches & Sockets",
-    "brand": "Sahu Traders Verified",
-    "description": "Safe, ISI certified 4-Step Stepped Hum-Free Ceiling Fan Regulator (1-Module) with flame retardant construction, low power consumption, and long operational life for residential electrical circuits.",
+    "brand": "Standard Commercial",
+    "description": "Standard residential grade 4-Step Stepped Hum-Free Ceiling Fan Regulator (1-Module) with flame retardant construction, low power consumption, and long operational life for residential electrical circuits.",
     "specifications": {
       "Category": "Switches & Sockets",
-      "Certification": "ISI Mark Compliant",
+      "Certification": "Standard Grade",
       "Voltage": "220V - 240V AC 50Hz",
       "Fire Rating": "FR / FR-LSH Grade"
     },
@@ -7254,7 +7449,8 @@
       "fan",
       "pankha",
       "conduit"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "elec-10",
@@ -7262,11 +7458,11 @@
     "category": "Electrical Items",
     "categorySlug": "electrical",
     "subcategory": "Switches & Sockets",
-    "brand": "Sahu Traders Verified",
-    "description": "Safe, ISI certified Rotary Electronic Dimmer Switch (400W) with flame retardant construction, low power consumption, and long operational life for residential electrical circuits.",
+    "brand": "Standard Commercial",
+    "description": "Standard residential grade Rotary Electronic Dimmer Switch (400W) with flame retardant construction, low power consumption, and long operational life for residential electrical circuits.",
     "specifications": {
       "Category": "Switches & Sockets",
-      "Certification": "ISI Mark Compliant",
+      "Certification": "Standard Grade",
       "Voltage": "220V - 240V AC 50Hz",
       "Fire Rating": "FR / FR-LSH Grade"
     },
@@ -7294,7 +7490,8 @@
       "fan",
       "pankha",
       "conduit"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "elec-11",
@@ -7302,11 +7499,11 @@
     "category": "Electrical Items",
     "categorySlug": "electrical",
     "subcategory": "Switches & Sockets",
-    "brand": "Sahu Traders Verified",
-    "description": "Safe, ISI certified 8-Module Modular Cover Plate with Sturdy Metal Grid with flame retardant construction, low power consumption, and long operational life for residential electrical circuits.",
+    "brand": "Standard Commercial",
+    "description": "Standard residential grade 8-Module Modular Cover Plate with Sturdy Metal Grid with flame retardant construction, low power consumption, and long operational life for residential electrical circuits.",
     "specifications": {
       "Category": "Switches & Sockets",
-      "Certification": "ISI Mark Compliant",
+      "Certification": "Standard Grade",
       "Voltage": "220V - 240V AC 50Hz",
       "Fire Rating": "FR / FR-LSH Grade"
     },
@@ -7334,7 +7531,8 @@
       "fan",
       "pankha",
       "conduit"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "elec-12",
@@ -7342,11 +7540,11 @@
     "category": "Electrical Items",
     "categorySlug": "electrical",
     "subcategory": "Switches & Sockets",
-    "brand": "Sahu Traders Verified",
-    "description": "Safe, ISI certified 4-Module Modular Wall Cover Plate (Glossy White) with flame retardant construction, low power consumption, and long operational life for residential electrical circuits.",
+    "brand": "Standard Commercial",
+    "description": "Standard residential grade 4-Module Modular Wall Cover Plate (Glossy White) with flame retardant construction, low power consumption, and long operational life for residential electrical circuits.",
     "specifications": {
       "Category": "Switches & Sockets",
-      "Certification": "ISI Mark Compliant",
+      "Certification": "Standard Grade",
       "Voltage": "220V - 240V AC 50Hz",
       "Fire Rating": "FR / FR-LSH Grade"
     },
@@ -7374,7 +7572,8 @@
       "fan",
       "pankha",
       "conduit"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "elec-13",
@@ -7382,11 +7581,11 @@
     "category": "Electrical Items",
     "categorySlug": "electrical",
     "subcategory": "Switches & Sockets",
-    "brand": "Sahu Traders Verified",
-    "description": "Safe, ISI certified Weatherproof Outdoor Socket Cover Guard (IP55) with flame retardant construction, low power consumption, and long operational life for residential electrical circuits.",
+    "brand": "Standard Commercial",
+    "description": "Standard residential grade Weatherproof Outdoor Socket Cover Guard (IP55) with flame retardant construction, low power consumption, and long operational life for residential electrical circuits.",
     "specifications": {
       "Category": "Switches & Sockets",
-      "Certification": "ISI Mark Compliant",
+      "Certification": "Standard Grade",
       "Voltage": "220V - 240V AC 50Hz",
       "Fire Rating": "FR / FR-LSH Grade"
     },
@@ -7414,7 +7613,8 @@
       "fan",
       "pankha",
       "conduit"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "elec-14",
@@ -7422,11 +7622,11 @@
     "category": "Electrical Items",
     "categorySlug": "electrical",
     "subcategory": "Switches & Sockets",
-    "brand": "Sahu Traders Verified",
-    "description": "Safe, ISI certified Night Guide LED Low-Wattage Step Light Module with flame retardant construction, low power consumption, and long operational life for residential electrical circuits.",
+    "brand": "Standard Commercial",
+    "description": "Standard residential grade Night Guide LED Low-Wattage Step Light Module with flame retardant construction, low power consumption, and long operational life for residential electrical circuits.",
     "specifications": {
       "Category": "Switches & Sockets",
-      "Certification": "ISI Mark Compliant",
+      "Certification": "Standard Grade",
       "Voltage": "220V - 240V AC 50Hz",
       "Fire Rating": "FR / FR-LSH Grade"
     },
@@ -7454,7 +7654,8 @@
       "fan",
       "pankha",
       "conduit"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "elec-15",
@@ -7462,11 +7663,11 @@
     "category": "Electrical Items",
     "categorySlug": "electrical",
     "subcategory": "Wires & Cables",
-    "brand": "Sahu Traders Verified",
-    "description": "Safe, ISI certified 0.75 Sq. mm Flame Retardant Copper House Wire (90m Box) with flame retardant construction, low power consumption, and long operational life for residential electrical circuits.",
+    "brand": "Standard Commercial",
+    "description": "Standard residential grade 0.75 Sq. mm Flame Retardant Copper House Wire (90m Box) with flame retardant construction, low power consumption, and long operational life for residential electrical circuits.",
     "specifications": {
       "Category": "Wires & Cables",
-      "Certification": "ISI Mark Compliant",
+      "Certification": "Standard Grade",
       "Voltage": "220V - 240V AC 50Hz",
       "Fire Rating": "FR / FR-LSH Grade"
     },
@@ -7494,7 +7695,8 @@
       "fan",
       "pankha",
       "conduit"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "elec-16",
@@ -7502,11 +7704,11 @@
     "category": "Electrical Items",
     "categorySlug": "electrical",
     "subcategory": "Wires & Cables",
-    "brand": "Sahu Traders Verified",
-    "description": "Safe, ISI certified 1.0 Sq. mm FR Copper Single Core Wire (90m Box, Lighting) with flame retardant construction, low power consumption, and long operational life for residential electrical circuits.",
+    "brand": "Standard Commercial",
+    "description": "Standard residential grade 1.0 Sq. mm FR Copper Single Core Wire (90m Box, Lighting) with flame retardant construction, low power consumption, and long operational life for residential electrical circuits.",
     "specifications": {
       "Category": "Wires & Cables",
-      "Certification": "ISI Mark Compliant",
+      "Certification": "Standard Grade",
       "Voltage": "220V - 240V AC 50Hz",
       "Fire Rating": "FR / FR-LSH Grade"
     },
@@ -7534,7 +7736,8 @@
       "fan",
       "pankha",
       "conduit"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "elec-17",
@@ -7542,11 +7745,11 @@
     "category": "Electrical Items",
     "categorySlug": "electrical",
     "subcategory": "Wires & Cables",
-    "brand": "Sahu Traders Verified",
-    "description": "Safe, ISI certified 1.5 Sq. mm FR-LSH Copper Electrical Wire (90m Box, Socket) with flame retardant construction, low power consumption, and long operational life for residential electrical circuits.",
+    "brand": "Standard Commercial",
+    "description": "Standard residential grade 1.5 Sq. mm FR-LSH Copper Electrical Wire (90m Box, Socket) with flame retardant construction, low power consumption, and long operational life for residential electrical circuits.",
     "specifications": {
       "Category": "Wires & Cables",
-      "Certification": "ISI Mark Compliant",
+      "Certification": "Standard Grade",
       "Voltage": "220V - 240V AC 50Hz",
       "Fire Rating": "FR / FR-LSH Grade"
     },
@@ -7574,7 +7777,8 @@
       "fan",
       "pankha",
       "conduit"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "elec-18",
@@ -7582,11 +7786,11 @@
     "category": "Electrical Items",
     "categorySlug": "electrical",
     "subcategory": "Wires & Cables",
-    "brand": "Sahu Traders Verified",
-    "description": "Safe, ISI certified 2.5 Sq. mm Heavy Duty Copper House Wire (90m Box, Power) with flame retardant construction, low power consumption, and long operational life for residential electrical circuits.",
+    "brand": "Standard Commercial",
+    "description": "Standard residential grade 2.5 Sq. mm Heavy Duty Copper House Wire (90m Box, Power) with flame retardant construction, low power consumption, and long operational life for residential electrical circuits.",
     "specifications": {
       "Category": "Wires & Cables",
-      "Certification": "ISI Mark Compliant",
+      "Certification": "Standard Grade",
       "Voltage": "220V - 240V AC 50Hz",
       "Fire Rating": "FR / FR-LSH Grade"
     },
@@ -7614,7 +7818,8 @@
       "fan",
       "pankha",
       "conduit"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "elec-19",
@@ -7622,11 +7827,11 @@
     "category": "Electrical Items",
     "categorySlug": "electrical",
     "subcategory": "Wires & Cables",
-    "brand": "Sahu Traders Verified",
-    "description": "Safe, ISI certified 4.0 Sq. mm Multi-Strand Copper Wire (90m Box, AC & Geyser) with flame retardant construction, low power consumption, and long operational life for residential electrical circuits.",
+    "brand": "Standard Commercial",
+    "description": "Standard residential grade 4.0 Sq. mm Multi-Strand Copper Wire (90m Box, AC & Geyser) with flame retardant construction, low power consumption, and long operational life for residential electrical circuits.",
     "specifications": {
       "Category": "Wires & Cables",
-      "Certification": "ISI Mark Compliant",
+      "Certification": "Standard Grade",
       "Voltage": "220V - 240V AC 50Hz",
       "Fire Rating": "FR / FR-LSH Grade"
     },
@@ -7654,7 +7859,8 @@
       "fan",
       "pankha",
       "conduit"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "elec-20",
@@ -7662,11 +7868,11 @@
     "category": "Electrical Items",
     "categorySlug": "electrical",
     "subcategory": "Wires & Cables",
-    "brand": "Sahu Traders Verified",
-    "description": "Safe, ISI certified 6.0 Sq. mm High Ampere Mains Inflow Cable (90m Box) with flame retardant construction, low power consumption, and long operational life for residential electrical circuits.",
+    "brand": "Standard Commercial",
+    "description": "Standard residential grade 6.0 Sq. mm High Ampere Mains Inflow Cable (90m Box) with flame retardant construction, low power consumption, and long operational life for residential electrical circuits.",
     "specifications": {
       "Category": "Wires & Cables",
-      "Certification": "ISI Mark Compliant",
+      "Certification": "Standard Grade",
       "Voltage": "220V - 240V AC 50Hz",
       "Fire Rating": "FR / FR-LSH Grade"
     },
@@ -7694,7 +7900,8 @@
       "fan",
       "pankha",
       "conduit"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "elec-21",
@@ -7702,11 +7909,11 @@
     "category": "Electrical Items",
     "categorySlug": "electrical",
     "subcategory": "Wires & Cables",
-    "brand": "Sahu Traders Verified",
-    "description": "Safe, ISI certified 10.0 Sq. mm Sub-Mains Heavy Copper Cable (90m Box) with flame retardant construction, low power consumption, and long operational life for residential electrical circuits.",
+    "brand": "Standard Commercial",
+    "description": "Standard residential grade 10.0 Sq. mm Sub-Mains Heavy Copper Cable (90m Box) with flame retardant construction, low power consumption, and long operational life for residential electrical circuits.",
     "specifications": {
       "Category": "Wires & Cables",
-      "Certification": "ISI Mark Compliant",
+      "Certification": "Standard Grade",
       "Voltage": "220V - 240V AC 50Hz",
       "Fire Rating": "FR / FR-LSH Grade"
     },
@@ -7734,7 +7941,8 @@
       "fan",
       "pankha",
       "conduit"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "elec-22",
@@ -7742,11 +7950,11 @@
     "category": "Electrical Items",
     "categorySlug": "electrical",
     "subcategory": "Wires & Cables",
-    "brand": "Sahu Traders Verified",
-    "description": "Safe, ISI certified Pure Electrolytic Copper Green Earthing Wire (1.5mm, 90m) with flame retardant construction, low power consumption, and long operational life for residential electrical circuits.",
+    "brand": "Standard Commercial",
+    "description": "Standard residential grade Pure Electrolytic Copper Green Earthing Wire (1.5mm, 90m) with flame retardant construction, low power consumption, and long operational life for residential electrical circuits.",
     "specifications": {
       "Category": "Wires & Cables",
-      "Certification": "ISI Mark Compliant",
+      "Certification": "Standard Grade",
       "Voltage": "220V - 240V AC 50Hz",
       "Fire Rating": "FR / FR-LSH Grade"
     },
@@ -7774,7 +7982,8 @@
       "fan",
       "pankha",
       "conduit"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "elec-23",
@@ -7782,11 +7991,11 @@
     "category": "Electrical Items",
     "categorySlug": "electrical",
     "subcategory": "Wires & Cables",
-    "brand": "Sahu Traders Verified",
-    "description": "Safe, ISI certified 3-Core Flat Submersible Pump Cable (2.5mm² per meter) with flame retardant construction, low power consumption, and long operational life for residential electrical circuits.",
+    "brand": "Standard Commercial",
+    "description": "Standard residential grade 3-Core Flat Submersible Pump Cable (2.5mm² per meter) with flame retardant construction, low power consumption, and long operational life for residential electrical circuits.",
     "specifications": {
       "Category": "Wires & Cables",
-      "Certification": "ISI Mark Compliant",
+      "Certification": "Standard Grade",
       "Voltage": "220V - 240V AC 50Hz",
       "Fire Rating": "FR / FR-LSH Grade"
     },
@@ -7814,7 +8023,8 @@
       "fan",
       "pankha",
       "conduit"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "elec-24",
@@ -7822,11 +8032,11 @@
     "category": "Electrical Items",
     "categorySlug": "electrical",
     "subcategory": "Wires & Cables",
-    "brand": "Sahu Traders Verified",
-    "description": "Safe, ISI certified 2-Core Flexible Twin Twisted Wire for Temporary Wiring (100m) with flame retardant construction, low power consumption, and long operational life for residential electrical circuits.",
+    "brand": "Standard Commercial",
+    "description": "Standard residential grade 2-Core Flexible Twin Twisted Wire for Temporary Wiring (100m) with flame retardant construction, low power consumption, and long operational life for residential electrical circuits.",
     "specifications": {
       "Category": "Wires & Cables",
-      "Certification": "ISI Mark Compliant",
+      "Certification": "Standard Grade",
       "Voltage": "220V - 240V AC 50Hz",
       "Fire Rating": "FR / FR-LSH Grade"
     },
@@ -7854,7 +8064,8 @@
       "fan",
       "pankha",
       "conduit"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "elec-25",
@@ -7862,11 +8073,11 @@
     "category": "Electrical Items",
     "categorySlug": "electrical",
     "subcategory": "Wires & Cables",
-    "brand": "Sahu Traders Verified",
-    "description": "Safe, ISI certified RG-6 Coaxial Satellite TV Dish Cable (100m Drum) with flame retardant construction, low power consumption, and long operational life for residential electrical circuits.",
+    "brand": "Standard Commercial",
+    "description": "Standard residential grade RG-6 Coaxial Satellite TV Dish Cable (100m Drum) with flame retardant construction, low power consumption, and long operational life for residential electrical circuits.",
     "specifications": {
       "Category": "Wires & Cables",
-      "Certification": "ISI Mark Compliant",
+      "Certification": "Standard Grade",
       "Voltage": "220V - 240V AC 50Hz",
       "Fire Rating": "FR / FR-LSH Grade"
     },
@@ -7894,7 +8105,8 @@
       "fan",
       "pankha",
       "conduit"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "elec-26",
@@ -7902,11 +8114,11 @@
     "category": "Electrical Items",
     "categorySlug": "electrical",
     "subcategory": "Wires & Cables",
-    "brand": "Sahu Traders Verified",
-    "description": "Safe, ISI certified Armoured 2-Core Aluminium Underground Cable (16mm² per meter) with flame retardant construction, low power consumption, and long operational life for residential electrical circuits.",
+    "brand": "Standard Commercial",
+    "description": "Standard residential grade Armoured 2-Core Aluminium Underground Cable (16mm² per meter) with flame retardant construction, low power consumption, and long operational life for residential electrical circuits.",
     "specifications": {
       "Category": "Wires & Cables",
-      "Certification": "ISI Mark Compliant",
+      "Certification": "Standard Grade",
       "Voltage": "220V - 240V AC 50Hz",
       "Fire Rating": "FR / FR-LSH Grade"
     },
@@ -7934,7 +8146,8 @@
       "fan",
       "pankha",
       "conduit"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "elec-27",
@@ -7942,11 +8155,11 @@
     "category": "Electrical Items",
     "categorySlug": "electrical",
     "subcategory": "Wires & Cables",
-    "brand": "Sahu Traders Verified",
-    "description": "Safe, ISI certified Armoured 4-Core Copper Heavy Duty LT Power Cable with flame retardant construction, low power consumption, and long operational life for residential electrical circuits.",
+    "brand": "Standard Commercial",
+    "description": "Standard residential grade Armoured 4-Core Copper Heavy Duty LT Power Cable with flame retardant construction, low power consumption, and long operational life for residential electrical circuits.",
     "specifications": {
       "Category": "Wires & Cables",
-      "Certification": "ISI Mark Compliant",
+      "Certification": "Standard Grade",
       "Voltage": "220V - 240V AC 50Hz",
       "Fire Rating": "FR / FR-LSH Grade"
     },
@@ -7974,7 +8187,8 @@
       "fan",
       "pankha",
       "conduit"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "elec-28",
@@ -7982,11 +8196,11 @@
     "category": "Electrical Items",
     "categorySlug": "electrical",
     "subcategory": "Lighting",
-    "brand": "Sahu Traders Verified",
-    "description": "Safe, ISI certified 9W High-Lumen B22 Base LED Bulb (Cool Daylight) with flame retardant construction, low power consumption, and long operational life for residential electrical circuits.",
+    "brand": "Standard Commercial",
+    "description": "Standard residential grade 9W High-Lumen B22 Base LED Bulb (Cool Daylight) with flame retardant construction, low power consumption, and long operational life for residential electrical circuits.",
     "specifications": {
       "Category": "Lighting",
-      "Certification": "ISI Mark Compliant",
+      "Certification": "Standard Grade",
       "Voltage": "220V - 240V AC 50Hz",
       "Fire Rating": "FR / FR-LSH Grade"
     },
@@ -8014,7 +8228,8 @@
       "fan",
       "pankha",
       "conduit"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "elec-29",
@@ -8022,11 +8237,11 @@
     "category": "Electrical Items",
     "categorySlug": "electrical",
     "subcategory": "Lighting",
-    "brand": "Sahu Traders Verified",
-    "description": "Safe, ISI certified 12W High-Efficiency LED Bulb (B22 Cap) with flame retardant construction, low power consumption, and long operational life for residential electrical circuits.",
+    "brand": "Standard Commercial",
+    "description": "Standard residential grade 12W High-Efficiency LED Bulb (B22 Cap) with flame retardant construction, low power consumption, and long operational life for residential electrical circuits.",
     "specifications": {
       "Category": "Lighting",
-      "Certification": "ISI Mark Compliant",
+      "Certification": "Standard Grade",
       "Voltage": "220V - 240V AC 50Hz",
       "Fire Rating": "FR / FR-LSH Grade"
     },
@@ -8054,7 +8269,8 @@
       "fan",
       "pankha",
       "conduit"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "elec-30",
@@ -8062,11 +8278,11 @@
     "category": "Electrical Items",
     "categorySlug": "electrical",
     "subcategory": "Lighting",
-    "brand": "Sahu Traders Verified",
-    "description": "Safe, ISI certified 5W Energy Saver LED Night/Lamp Bulb with flame retardant construction, low power consumption, and long operational life for residential electrical circuits.",
+    "brand": "Standard Commercial",
+    "description": "Standard residential grade 5W Energy Saver LED Night/Lamp Bulb with flame retardant construction, low power consumption, and long operational life for residential electrical circuits.",
     "specifications": {
       "Category": "Lighting",
-      "Certification": "ISI Mark Compliant",
+      "Certification": "Standard Grade",
       "Voltage": "220V - 240V AC 50Hz",
       "Fire Rating": "FR / FR-LSH Grade"
     },
@@ -8094,7 +8310,8 @@
       "fan",
       "pankha",
       "conduit"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "elec-31",
@@ -8102,11 +8319,11 @@
     "category": "Electrical Items",
     "categorySlug": "electrical",
     "subcategory": "Lighting",
-    "brand": "Sahu Traders Verified",
-    "description": "Safe, ISI certified 15W Bright Glow LED Bulb with flame retardant construction, low power consumption, and long operational life for residential electrical circuits.",
+    "brand": "Standard Commercial",
+    "description": "Standard residential grade 15W Bright Glow LED Bulb with flame retardant construction, low power consumption, and long operational life for residential electrical circuits.",
     "specifications": {
       "Category": "Lighting",
-      "Certification": "ISI Mark Compliant",
+      "Certification": "Standard Grade",
       "Voltage": "220V - 240V AC 50Hz",
       "Fire Rating": "FR / FR-LSH Grade"
     },
@@ -8134,7 +8351,8 @@
       "fan",
       "pankha",
       "conduit"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "elec-32",
@@ -8142,11 +8360,11 @@
     "category": "Electrical Items",
     "categorySlug": "electrical",
     "subcategory": "Lighting",
-    "brand": "Sahu Traders Verified",
-    "description": "Safe, ISI certified 20W Heavy Duty Room LED Bulb (High Output) with flame retardant construction, low power consumption, and long operational life for residential electrical circuits.",
+    "brand": "Standard Commercial",
+    "description": "Standard residential grade 20W Heavy Duty Room LED Bulb (High Output) with flame retardant construction, low power consumption, and long operational life for residential electrical circuits.",
     "specifications": {
       "Category": "Lighting",
-      "Certification": "ISI Mark Compliant",
+      "Certification": "Standard Grade",
       "Voltage": "220V - 240V AC 50Hz",
       "Fire Rating": "FR / FR-LSH Grade"
     },
@@ -8174,7 +8392,8 @@
       "fan",
       "pankha",
       "conduit"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "elec-33",
@@ -8182,11 +8401,11 @@
     "category": "Electrical Items",
     "categorySlug": "electrical",
     "subcategory": "Lighting",
-    "brand": "Sahu Traders Verified",
-    "description": "Safe, ISI certified 20W 4-Foot Slim Aluminium LED Batten Tube Light with flame retardant construction, low power consumption, and long operational life for residential electrical circuits.",
+    "brand": "Standard Commercial",
+    "description": "Standard residential grade 20W 4-Foot Slim Aluminium LED Batten Tube Light with flame retardant construction, low power consumption, and long operational life for residential electrical circuits.",
     "specifications": {
       "Category": "Lighting",
-      "Certification": "ISI Mark Compliant",
+      "Certification": "Standard Grade",
       "Voltage": "220V - 240V AC 50Hz",
       "Fire Rating": "FR / FR-LSH Grade"
     },
@@ -8214,7 +8433,8 @@
       "fan",
       "pankha",
       "conduit"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "elec-34",
@@ -8222,11 +8442,11 @@
     "category": "Electrical Items",
     "categorySlug": "electrical",
     "subcategory": "Lighting",
-    "brand": "Sahu Traders Verified",
-    "description": "Safe, ISI certified 12W Round Concealed Slim LED Ceiling Panel Light with flame retardant construction, low power consumption, and long operational life for residential electrical circuits.",
+    "brand": "Standard Commercial",
+    "description": "Standard residential grade 12W Round Concealed Slim LED Ceiling Panel Light with flame retardant construction, low power consumption, and long operational life for residential electrical circuits.",
     "specifications": {
       "Category": "Lighting",
-      "Certification": "ISI Mark Compliant",
+      "Certification": "Standard Grade",
       "Voltage": "220V - 240V AC 50Hz",
       "Fire Rating": "FR / FR-LSH Grade"
     },
@@ -8254,7 +8474,8 @@
       "fan",
       "pankha",
       "conduit"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "elec-35",
@@ -8262,11 +8483,11 @@
     "category": "Electrical Items",
     "categorySlug": "electrical",
     "subcategory": "Lighting",
-    "brand": "Sahu Traders Verified",
-    "description": "Safe, ISI certified 15W Square Surface Mounted LED Downlight Panel with flame retardant construction, low power consumption, and long operational life for residential electrical circuits.",
+    "brand": "Standard Commercial",
+    "description": "Standard residential grade 15W Square Surface Mounted LED Downlight Panel with flame retardant construction, low power consumption, and long operational life for residential electrical circuits.",
     "specifications": {
       "Category": "Lighting",
-      "Certification": "ISI Mark Compliant",
+      "Certification": "Standard Grade",
       "Voltage": "220V - 240V AC 50Hz",
       "Fire Rating": "FR / FR-LSH Grade"
     },
@@ -8294,7 +8515,8 @@
       "fan",
       "pankha",
       "conduit"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "elec-36",
@@ -8302,11 +8524,11 @@
     "category": "Electrical Items",
     "categorySlug": "electrical",
     "subcategory": "Lighting",
-    "brand": "Sahu Traders Verified",
-    "description": "Safe, ISI certified 7W Adjustable COB Focus Spotlight (Warm White / Daylight) with flame retardant construction, low power consumption, and long operational life for residential electrical circuits.",
+    "brand": "Standard Commercial",
+    "description": "Standard residential grade 7W Adjustable COB Focus Spotlight (Warm White / Daylight) with flame retardant construction, low power consumption, and long operational life for residential electrical circuits.",
     "specifications": {
       "Category": "Lighting",
-      "Certification": "ISI Mark Compliant",
+      "Certification": "Standard Grade",
       "Voltage": "220V - 240V AC 50Hz",
       "Fire Rating": "FR / FR-LSH Grade"
     },
@@ -8334,7 +8556,8 @@
       "fan",
       "pankha",
       "conduit"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "elec-37",
@@ -8342,11 +8565,11 @@
     "category": "Electrical Items",
     "categorySlug": "electrical",
     "subcategory": "Lighting",
-    "brand": "Sahu Traders Verified",
-    "description": "Safe, ISI certified 3W Deep Recessed Cabinet & False Ceiling Downlight with flame retardant construction, low power consumption, and long operational life for residential electrical circuits.",
+    "brand": "Standard Commercial",
+    "description": "Standard residential grade 3W Deep Recessed Cabinet & False Ceiling Downlight with flame retardant construction, low power consumption, and long operational life for residential electrical circuits.",
     "specifications": {
       "Category": "Lighting",
-      "Certification": "ISI Mark Compliant",
+      "Certification": "Standard Grade",
       "Voltage": "220V - 240V AC 50Hz",
       "Fire Rating": "FR / FR-LSH Grade"
     },
@@ -8374,7 +8597,8 @@
       "fan",
       "pankha",
       "conduit"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "elec-38",
@@ -8382,11 +8606,11 @@
     "category": "Electrical Items",
     "categorySlug": "electrical",
     "subcategory": "Lighting",
-    "brand": "Sahu Traders Verified",
-    "description": "Safe, ISI certified 50W Outdoor IP66 Waterproof LED Flood Light with flame retardant construction, low power consumption, and long operational life for residential electrical circuits.",
+    "brand": "Standard Commercial",
+    "description": "Standard residential grade 50W Outdoor IP66 Waterproof LED Flood Light with flame retardant construction, low power consumption, and long operational life for residential electrical circuits.",
     "specifications": {
       "Category": "Lighting",
-      "Certification": "ISI Mark Compliant",
+      "Certification": "Standard Grade",
       "Voltage": "220V - 240V AC 50Hz",
       "Fire Rating": "FR / FR-LSH Grade"
     },
@@ -8414,7 +8638,8 @@
       "fan",
       "pankha",
       "conduit"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "elec-39",
@@ -8422,11 +8647,11 @@
     "category": "Electrical Items",
     "categorySlug": "electrical",
     "subcategory": "Lighting",
-    "brand": "Sahu Traders Verified",
-    "description": "Safe, ISI certified 100W Industrial Stadium LED Flood Light with flame retardant construction, low power consumption, and long operational life for residential electrical circuits.",
+    "brand": "Standard Commercial",
+    "description": "Standard residential grade 100W Industrial Stadium LED Flood Light with flame retardant construction, low power consumption, and long operational life for residential electrical circuits.",
     "specifications": {
       "Category": "Lighting",
-      "Certification": "ISI Mark Compliant",
+      "Certification": "Standard Grade",
       "Voltage": "220V - 240V AC 50Hz",
       "Fire Rating": "FR / FR-LSH Grade"
     },
@@ -8454,7 +8679,8 @@
       "fan",
       "pankha",
       "conduit"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "elec-40",
@@ -8462,11 +8688,11 @@
     "category": "Electrical Items",
     "categorySlug": "electrical",
     "subcategory": "Lighting",
-    "brand": "Sahu Traders Verified",
-    "description": "Safe, ISI certified 5 Meter 12V High-Density Flexible LED Strip Light Roll with flame retardant construction, low power consumption, and long operational life for residential electrical circuits.",
+    "brand": "Standard Commercial",
+    "description": "Standard residential grade 5 Meter 12V High-Density Flexible LED Strip Light Roll with flame retardant construction, low power consumption, and long operational life for residential electrical circuits.",
     "specifications": {
       "Category": "Lighting",
-      "Certification": "ISI Mark Compliant",
+      "Certification": "Standard Grade",
       "Voltage": "220V - 240V AC 50Hz",
       "Fire Rating": "FR / FR-LSH Grade"
     },
@@ -8494,7 +8720,8 @@
       "fan",
       "pankha",
       "conduit"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "elec-41",
@@ -8502,11 +8729,11 @@
     "category": "Electrical Items",
     "categorySlug": "electrical",
     "subcategory": "Lighting",
-    "brand": "Sahu Traders Verified",
-    "description": "Safe, ISI certified Modern Up-and-Down Outdoor Architectural Wall Sconce Light with flame retardant construction, low power consumption, and long operational life for residential electrical circuits.",
+    "brand": "Standard Commercial",
+    "description": "Standard residential grade Modern Up-and-Down Outdoor Architectural Wall Sconce Light with flame retardant construction, low power consumption, and long operational life for residential electrical circuits.",
     "specifications": {
       "Category": "Lighting",
-      "Certification": "ISI Mark Compliant",
+      "Certification": "Standard Grade",
       "Voltage": "220V - 240V AC 50Hz",
       "Fire Rating": "FR / FR-LSH Grade"
     },
@@ -8534,7 +8761,8 @@
       "fan",
       "pankha",
       "conduit"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "elec-42",
@@ -8542,11 +8770,11 @@
     "category": "Electrical Items",
     "categorySlug": "electrical",
     "subcategory": "Electrical Protection",
-    "brand": "Sahu Traders Verified",
-    "description": "Safe, ISI certified Single Pole (SP) 16A C-Curve Miniature Circuit Breaker (MCB) with flame retardant construction, low power consumption, and long operational life for residential electrical circuits.",
+    "brand": "Standard Commercial",
+    "description": "Standard residential grade Single Pole (SP) 16A C-Curve Miniature Circuit Breaker (MCB) with flame retardant construction, low power consumption, and long operational life for residential electrical circuits.",
     "specifications": {
       "Category": "Electrical Protection",
-      "Certification": "ISI Mark Compliant",
+      "Certification": "Standard Grade",
       "Voltage": "220V - 240V AC 50Hz",
       "Fire Rating": "FR / FR-LSH Grade"
     },
@@ -8574,7 +8802,8 @@
       "fan",
       "pankha",
       "conduit"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "elec-43",
@@ -8582,11 +8811,11 @@
     "category": "Electrical Items",
     "categorySlug": "electrical",
     "subcategory": "Electrical Protection",
-    "brand": "Sahu Traders Verified",
-    "description": "Safe, ISI certified Single Pole (SP) 25A C-Curve Power MCB with flame retardant construction, low power consumption, and long operational life for residential electrical circuits.",
+    "brand": "Standard Commercial",
+    "description": "Standard residential grade Single Pole (SP) 25A C-Curve Power MCB with flame retardant construction, low power consumption, and long operational life for residential electrical circuits.",
     "specifications": {
       "Category": "Electrical Protection",
-      "Certification": "ISI Mark Compliant",
+      "Certification": "Standard Grade",
       "Voltage": "220V - 240V AC 50Hz",
       "Fire Rating": "FR / FR-LSH Grade"
     },
@@ -8614,7 +8843,8 @@
       "fan",
       "pankha",
       "conduit"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "elec-44",
@@ -8622,11 +8852,11 @@
     "category": "Electrical Items",
     "categorySlug": "electrical",
     "subcategory": "Electrical Protection",
-    "brand": "Sahu Traders Verified",
-    "description": "Safe, ISI certified Double Pole (DP) 32A Main Isolator MCB with flame retardant construction, low power consumption, and long operational life for residential electrical circuits.",
+    "brand": "Standard Commercial",
+    "description": "Standard residential grade Double Pole (DP) 32A Main Isolator MCB with flame retardant construction, low power consumption, and long operational life for residential electrical circuits.",
     "specifications": {
       "Category": "Electrical Protection",
-      "Certification": "ISI Mark Compliant",
+      "Certification": "Standard Grade",
       "Voltage": "220V - 240V AC 50Hz",
       "Fire Rating": "FR / FR-LSH Grade"
     },
@@ -8654,7 +8884,8 @@
       "fan",
       "pankha",
       "conduit"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "elec-45",
@@ -8662,11 +8893,11 @@
     "category": "Electrical Items",
     "categorySlug": "electrical",
     "subcategory": "Electrical Protection",
-    "brand": "Sahu Traders Verified",
-    "description": "Safe, ISI certified Double Pole (DP) 63A Heavy Main Line MCB with flame retardant construction, low power consumption, and long operational life for residential electrical circuits.",
+    "brand": "Standard Commercial",
+    "description": "Standard residential grade Double Pole (DP) 63A Heavy Main Line MCB with flame retardant construction, low power consumption, and long operational life for residential electrical circuits.",
     "specifications": {
       "Category": "Electrical Protection",
-      "Certification": "ISI Mark Compliant",
+      "Certification": "Standard Grade",
       "Voltage": "220V - 240V AC 50Hz",
       "Fire Rating": "FR / FR-LSH Grade"
     },
@@ -8694,7 +8925,8 @@
       "fan",
       "pankha",
       "conduit"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "elec-46",
@@ -8702,11 +8934,11 @@
     "category": "Electrical Items",
     "categorySlug": "electrical",
     "subcategory": "Electrical Protection",
-    "brand": "Sahu Traders Verified",
-    "description": "Safe, ISI certified Four Pole (FP) 63A 3-Phase Industrial MCB with flame retardant construction, low power consumption, and long operational life for residential electrical circuits.",
+    "brand": "Standard Commercial",
+    "description": "Standard residential grade Four Pole (FP) 63A 3-Phase Industrial MCB with flame retardant construction, low power consumption, and long operational life for residential electrical circuits.",
     "specifications": {
       "Category": "Electrical Protection",
-      "Certification": "ISI Mark Compliant",
+      "Certification": "Standard Grade",
       "Voltage": "220V - 240V AC 50Hz",
       "Fire Rating": "FR / FR-LSH Grade"
     },
@@ -8734,7 +8966,8 @@
       "fan",
       "pankha",
       "conduit"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "elec-47",
@@ -8742,11 +8975,11 @@
     "category": "Electrical Items",
     "categorySlug": "electrical",
     "subcategory": "Electrical Protection",
-    "brand": "Sahu Traders Verified",
-    "description": "Safe, ISI certified Residual Current Circuit Breaker (RCCB / ELCB 40A, 30mA) with flame retardant construction, low power consumption, and long operational life for residential electrical circuits.",
+    "brand": "Standard Commercial",
+    "description": "Standard residential grade Residual Current Circuit Breaker (RCCB / ELCB 40A, 30mA) with flame retardant construction, low power consumption, and long operational life for residential electrical circuits.",
     "specifications": {
       "Category": "Electrical Protection",
-      "Certification": "ISI Mark Compliant",
+      "Certification": "Standard Grade",
       "Voltage": "220V - 240V AC 50Hz",
       "Fire Rating": "FR / FR-LSH Grade"
     },
@@ -8774,7 +9007,8 @@
       "fan",
       "pankha",
       "conduit"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "elec-48",
@@ -8782,11 +9016,11 @@
     "category": "Electrical Items",
     "categorySlug": "electrical",
     "subcategory": "Electrical Protection",
-    "brand": "Sahu Traders Verified",
-    "description": "Safe, ISI certified 8-Way Double Door Metal Enclosure Distribution Box (MCB DB) with flame retardant construction, low power consumption, and long operational life for residential electrical circuits.",
+    "brand": "Standard Commercial",
+    "description": "Standard residential grade 8-Way Double Door Metal Enclosure Distribution Box (MCB DB) with flame retardant construction, low power consumption, and long operational life for residential electrical circuits.",
     "specifications": {
       "Category": "Electrical Protection",
-      "Certification": "ISI Mark Compliant",
+      "Certification": "Standard Grade",
       "Voltage": "220V - 240V AC 50Hz",
       "Fire Rating": "FR / FR-LSH Grade"
     },
@@ -8814,7 +9048,8 @@
       "fan",
       "pankha",
       "conduit"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "elec-49",
@@ -8822,11 +9057,11 @@
     "category": "Electrical Items",
     "categorySlug": "electrical",
     "subcategory": "Electrical Protection",
-    "brand": "Sahu Traders Verified",
-    "description": "Safe, ISI certified 63A Heavy Duty Manual Changeover Knife Switch (Main Supply) with flame retardant construction, low power consumption, and long operational life for residential electrical circuits.",
+    "brand": "Standard Commercial",
+    "description": "Standard residential grade 63A Heavy Duty Manual Changeover Knife Switch (Main Supply) with flame retardant construction, low power consumption, and long operational life for residential electrical circuits.",
     "specifications": {
       "Category": "Electrical Protection",
-      "Certification": "ISI Mark Compliant",
+      "Certification": "Standard Grade",
       "Voltage": "220V - 240V AC 50Hz",
       "Fire Rating": "FR / FR-LSH Grade"
     },
@@ -8854,7 +9089,8 @@
       "fan",
       "pankha",
       "conduit"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "elec-50",
@@ -8862,11 +9098,11 @@
     "category": "Electrical Items",
     "categorySlug": "electrical",
     "subcategory": "Electrical Accessories",
-    "brand": "Sahu Traders Verified",
-    "description": "Safe, ISI certified 20mm Heavy Duty Rigid PVC Electrical Conduit Pipe (10ft) with flame retardant construction, low power consumption, and long operational life for residential electrical circuits.",
+    "brand": "Standard Commercial",
+    "description": "Standard residential grade 20mm Heavy Duty Rigid PVC Electrical Conduit Pipe (10ft) with flame retardant construction, low power consumption, and long operational life for residential electrical circuits.",
     "specifications": {
       "Category": "Electrical Accessories",
-      "Certification": "ISI Mark Compliant",
+      "Certification": "Standard Grade",
       "Voltage": "220V - 240V AC 50Hz",
       "Fire Rating": "FR / FR-LSH Grade"
     },
@@ -8894,7 +9130,8 @@
       "fan",
       "pankha",
       "conduit"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "elec-51",
@@ -8902,11 +9139,11 @@
     "category": "Electrical Items",
     "categorySlug": "electrical",
     "subcategory": "Electrical Accessories",
-    "brand": "Sahu Traders Verified",
-    "description": "Safe, ISI certified 25mm Medium Duty PVC Electrical Conduit Pipe (10ft) with flame retardant construction, low power consumption, and long operational life for residential electrical circuits.",
+    "brand": "Standard Commercial",
+    "description": "Standard residential grade 25mm Medium Duty PVC Electrical Conduit Pipe (10ft) with flame retardant construction, low power consumption, and long operational life for residential electrical circuits.",
     "specifications": {
       "Category": "Electrical Accessories",
-      "Certification": "ISI Mark Compliant",
+      "Certification": "Standard Grade",
       "Voltage": "220V - 240V AC 50Hz",
       "Fire Rating": "FR / FR-LSH Grade"
     },
@@ -8934,7 +9171,8 @@
       "fan",
       "pankha",
       "conduit"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "elec-52",
@@ -8942,11 +9180,11 @@
     "category": "Electrical Items",
     "categorySlug": "electrical",
     "subcategory": "Electrical Accessories",
-    "brand": "Sahu Traders Verified",
-    "description": "Safe, ISI certified 20mm Flexible Corrugated PVC Pipe for False Ceilings (50m Coil) with flame retardant construction, low power consumption, and long operational life for residential electrical circuits.",
+    "brand": "Standard Commercial",
+    "description": "Standard residential grade 20mm Flexible Corrugated PVC Pipe for False Ceilings (50m Coil) with flame retardant construction, low power consumption, and long operational life for residential electrical circuits.",
     "specifications": {
       "Category": "Electrical Accessories",
-      "Certification": "ISI Mark Compliant",
+      "Certification": "Standard Grade",
       "Voltage": "220V - 240V AC 50Hz",
       "Fire Rating": "FR / FR-LSH Grade"
     },
@@ -8974,7 +9212,8 @@
       "fan",
       "pankha",
       "conduit"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "elec-53",
@@ -8982,11 +9221,11 @@
     "category": "Electrical Items",
     "categorySlug": "electrical",
     "subcategory": "Electrical Accessories",
-    "brand": "Sahu Traders Verified",
-    "description": "Safe, ISI certified Galvanized Iron GI Modular Concealed Gang Box (8-Module) with flame retardant construction, low power consumption, and long operational life for residential electrical circuits.",
+    "brand": "Standard Commercial",
+    "description": "Standard residential grade Galvanized Iron GI Modular Concealed Gang Box (8-Module) with flame retardant construction, low power consumption, and long operational life for residential electrical circuits.",
     "specifications": {
       "Category": "Electrical Accessories",
-      "Certification": "ISI Mark Compliant",
+      "Certification": "Standard Grade",
       "Voltage": "220V - 240V AC 50Hz",
       "Fire Rating": "FR / FR-LSH Grade"
     },
@@ -9014,7 +9253,8 @@
       "fan",
       "pankha",
       "conduit"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "elec-54",
@@ -9022,11 +9262,11 @@
     "category": "Electrical Items",
     "categorySlug": "electrical",
     "subcategory": "Electrical Accessories",
-    "brand": "Sahu Traders Verified",
-    "description": "Safe, ISI certified GI Modular Concealed Gang Box (4-Module) with flame retardant construction, low power consumption, and long operational life for residential electrical circuits.",
+    "brand": "Standard Commercial",
+    "description": "Standard residential grade GI Modular Concealed Gang Box (4-Module) with flame retardant construction, low power consumption, and long operational life for residential electrical circuits.",
     "specifications": {
       "Category": "Electrical Accessories",
-      "Certification": "ISI Mark Compliant",
+      "Certification": "Standard Grade",
       "Voltage": "220V - 240V AC 50Hz",
       "Fire Rating": "FR / FR-LSH Grade"
     },
@@ -9054,7 +9294,8 @@
       "fan",
       "pankha",
       "conduit"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "elec-55",
@@ -9062,11 +9303,11 @@
     "category": "Electrical Items",
     "categorySlug": "electrical",
     "subcategory": "Electrical Accessories",
-    "brand": "Sahu Traders Verified",
-    "description": "Safe, ISI certified Deep Metal Octagonal Ceiling Fan Junction Box with flame retardant construction, low power consumption, and long operational life for residential electrical circuits.",
+    "brand": "Standard Commercial",
+    "description": "Standard residential grade Deep Metal Octagonal Ceiling Fan Junction Box with flame retardant construction, low power consumption, and long operational life for residential electrical circuits.",
     "specifications": {
       "Category": "Electrical Accessories",
-      "Certification": "ISI Mark Compliant",
+      "Certification": "Standard Grade",
       "Voltage": "220V - 240V AC 50Hz",
       "Fire Rating": "FR / FR-LSH Grade"
     },
@@ -9094,7 +9335,8 @@
       "fan",
       "pankha",
       "conduit"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "elec-56",
@@ -9102,11 +9344,11 @@
     "category": "Electrical Items",
     "categorySlug": "electrical",
     "subcategory": "Electrical Accessories",
-    "brand": "Sahu Traders Verified",
-    "description": "Safe, ISI certified Fire Retardant PVC Electrical Insulation Tape (Pack of 5) with flame retardant construction, low power consumption, and long operational life for residential electrical circuits.",
+    "brand": "Standard Commercial",
+    "description": "Standard residential grade Fire Retardant PVC Electrical Insulation Tape (Pack of 5) with flame retardant construction, low power consumption, and long operational life for residential electrical circuits.",
     "specifications": {
       "Category": "Electrical Accessories",
-      "Certification": "ISI Mark Compliant",
+      "Certification": "Standard Grade",
       "Voltage": "220V - 240V AC 50Hz",
       "Fire Rating": "FR / FR-LSH Grade"
     },
@@ -9134,7 +9376,8 @@
       "fan",
       "pankha",
       "conduit"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "elec-57",
@@ -9142,11 +9385,11 @@
     "category": "Electrical Items",
     "categorySlug": "electrical",
     "subcategory": "Electrical Accessories",
-    "brand": "Sahu Traders Verified",
-    "description": "Safe, ISI certified Self-Locking Heavy Duty Nylon Cable Ties (Pack of 100) with flame retardant construction, low power consumption, and long operational life for residential electrical circuits.",
+    "brand": "Standard Commercial",
+    "description": "Standard residential grade Self-Locking Heavy Duty Nylon Cable Ties (Pack of 100) with flame retardant construction, low power consumption, and long operational life for residential electrical circuits.",
     "specifications": {
       "Category": "Electrical Accessories",
-      "Certification": "ISI Mark Compliant",
+      "Certification": "Standard Grade",
       "Voltage": "220V - 240V AC 50Hz",
       "Fire Rating": "FR / FR-LSH Grade"
     },
@@ -9174,7 +9417,8 @@
       "fan",
       "pankha",
       "conduit"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "elec-58",
@@ -9182,11 +9426,11 @@
     "category": "Electrical Items",
     "categorySlug": "electrical",
     "subcategory": "Electrical Accessories",
-    "brand": "Sahu Traders Verified",
-    "description": "Safe, ISI certified Hardened Steel Nail Plastic Cable Clips (Pack of 100) with flame retardant construction, low power consumption, and long operational life for residential electrical circuits.",
+    "brand": "Standard Commercial",
+    "description": "Standard residential grade Hardened Steel Nail Plastic Cable Clips (Pack of 100) with flame retardant construction, low power consumption, and long operational life for residential electrical circuits.",
     "specifications": {
       "Category": "Electrical Accessories",
-      "Certification": "ISI Mark Compliant",
+      "Certification": "Standard Grade",
       "Voltage": "220V - 240V AC 50Hz",
       "Fire Rating": "FR / FR-LSH Grade"
     },
@@ -9214,7 +9458,8 @@
       "fan",
       "pankha",
       "conduit"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "elec-59",
@@ -9222,11 +9467,11 @@
     "category": "Electrical Items",
     "categorySlug": "electrical",
     "subcategory": "Electrical Accessories",
-    "brand": "Sahu Traders Verified",
-    "description": "Safe, ISI certified 4-Socket Surge Protected Heavy Extension Spike Guard (2m) with flame retardant construction, low power consumption, and long operational life for residential electrical circuits.",
+    "brand": "Standard Commercial",
+    "description": "Standard residential grade 4-Socket Surge Protected Heavy Extension Spike Guard (2m) with flame retardant construction, low power consumption, and long operational life for residential electrical circuits.",
     "specifications": {
       "Category": "Electrical Accessories",
-      "Certification": "ISI Mark Compliant",
+      "Certification": "Standard Grade",
       "Voltage": "220V - 240V AC 50Hz",
       "Fire Rating": "FR / FR-LSH Grade"
     },
@@ -9254,7 +9499,8 @@
       "fan",
       "pankha",
       "conduit"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "elec-60",
@@ -9262,11 +9508,11 @@
     "category": "Electrical Items",
     "categorySlug": "electrical",
     "subcategory": "Electrical Accessories",
-    "brand": "Sahu Traders Verified",
-    "description": "Safe, ISI certified 16A 3-Pin Heavy Power Top Plug with Indicator with flame retardant construction, low power consumption, and long operational life for residential electrical circuits.",
+    "brand": "Standard Commercial",
+    "description": "Standard residential grade 16A 3-Pin Heavy Power Top Plug with Indicator with flame retardant construction, low power consumption, and long operational life for residential electrical circuits.",
     "specifications": {
       "Category": "Electrical Accessories",
-      "Certification": "ISI Mark Compliant",
+      "Certification": "Standard Grade",
       "Voltage": "220V - 240V AC 50Hz",
       "Fire Rating": "FR / FR-LSH Grade"
     },
@@ -9294,7 +9540,8 @@
       "fan",
       "pankha",
       "conduit"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "elec-61",
@@ -9302,11 +9549,11 @@
     "category": "Electrical Items",
     "categorySlug": "electrical",
     "subcategory": "Electrical Accessories",
-    "brand": "Sahu Traders Verified",
-    "description": "Safe, ISI certified Copper Clad Chemical Ground Earthing Rod (10ft with Clamp) with flame retardant construction, low power consumption, and long operational life for residential electrical circuits.",
+    "brand": "Standard Commercial",
+    "description": "Standard residential grade Copper Clad Chemical Ground Earthing Rod (10ft with Clamp) with flame retardant construction, low power consumption, and long operational life for residential electrical circuits.",
     "specifications": {
       "Category": "Electrical Accessories",
-      "Certification": "ISI Mark Compliant",
+      "Certification": "Standard Grade",
       "Voltage": "220V - 240V AC 50Hz",
       "Fire Rating": "FR / FR-LSH Grade"
     },
@@ -9334,7 +9581,8 @@
       "fan",
       "pankha",
       "conduit"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "elec-62",
@@ -9342,11 +9590,11 @@
     "category": "Electrical Items",
     "categorySlug": "electrical",
     "subcategory": "Fans",
-    "brand": "Sahu Traders Verified",
-    "description": "Safe, ISI certified 1200mm (48-inch) High-Speed 400 RPM Decorative Ceiling Fan with flame retardant construction, low power consumption, and long operational life for residential electrical circuits.",
+    "brand": "Standard Commercial",
+    "description": "Standard residential grade 1200mm (48-inch) High-Speed 400 RPM Decorative Ceiling Fan with flame retardant construction, low power consumption, and long operational life for residential electrical circuits.",
     "specifications": {
       "Category": "Fans",
-      "Certification": "ISI Mark Compliant",
+      "Certification": "Standard Grade",
       "Voltage": "220V - 240V AC 50Hz",
       "Fire Rating": "FR / FR-LSH Grade"
     },
@@ -9374,7 +9622,8 @@
       "fan",
       "pankha",
       "conduit"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "elec-63",
@@ -9382,11 +9631,11 @@
     "category": "Electrical Items",
     "categorySlug": "electrical",
     "subcategory": "Fans",
-    "brand": "Sahu Traders Verified",
-    "description": "Safe, ISI certified 150mm (6-inch) High-Suction Silent Bathroom Exhaust Fan with flame retardant construction, low power consumption, and long operational life for residential electrical circuits.",
+    "brand": "Standard Commercial",
+    "description": "Standard residential grade 150mm (6-inch) High-Suction Silent Bathroom Exhaust Fan with flame retardant construction, low power consumption, and long operational life for residential electrical circuits.",
     "specifications": {
       "Category": "Fans",
-      "Certification": "ISI Mark Compliant",
+      "Certification": "Standard Grade",
       "Voltage": "220V - 240V AC 50Hz",
       "Fire Rating": "FR / FR-LSH Grade"
     },
@@ -9414,7 +9663,8 @@
       "fan",
       "pankha",
       "conduit"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "elec-64",
@@ -9422,11 +9672,11 @@
     "category": "Electrical Items",
     "categorySlug": "electrical",
     "subcategory": "Fans",
-    "brand": "Sahu Traders Verified",
-    "description": "Safe, ISI certified 400mm Wall-Mounted Oscillating Fan with Dual Pull Cords with flame retardant construction, low power consumption, and long operational life for residential electrical circuits.",
+    "brand": "Standard Commercial",
+    "description": "Standard residential grade 400mm Wall-Mounted Oscillating Fan with Dual Pull Cords with flame retardant construction, low power consumption, and long operational life for residential electrical circuits.",
     "specifications": {
       "Category": "Fans",
-      "Certification": "ISI Mark Compliant",
+      "Certification": "Standard Grade",
       "Voltage": "220V - 240V AC 50Hz",
       "Fire Rating": "FR / FR-LSH Grade"
     },
@@ -9454,7 +9704,8 @@
       "fan",
       "pankha",
       "conduit"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "chem-01",
@@ -9462,7 +9713,7 @@
     "category": "Tiles & Wall Tiles",
     "categorySlug": "tiles",
     "subcategory": "Tile Adhesive",
-    "brand": "Sahu Traders Verified",
+    "brand": "Standard Commercial",
     "description": "High performance Polymer-Modified Heavy Tile Adhesive (Type 2, 20kg Bag) for construction joints, waterproofing, bonding and surface preparation.",
     "specifications": {
       "Product Type": "Tile Adhesive",
@@ -9487,7 +9738,8 @@
       "grout",
       "silicone",
       "solvent cement"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "chem-02",
@@ -9495,7 +9747,7 @@
     "category": "Tiles & Wall Tiles",
     "categorySlug": "tiles",
     "subcategory": "Tile Grout",
-    "brand": "Sahu Traders Verified",
+    "brand": "Standard Commercial",
     "description": "High performance Waterproof Epoxy Tile Grout with Resin Hardener (1kg Kit) for construction joints, waterproofing, bonding and surface preparation.",
     "specifications": {
       "Product Type": "Tile Grout",
@@ -9520,7 +9772,8 @@
       "grout",
       "silicone",
       "solvent cement"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "chem-03",
@@ -9528,7 +9781,7 @@
     "category": "Cement",
     "categorySlug": "cement",
     "subcategory": "Waterproofing",
-    "brand": "Sahu Traders Verified",
+    "brand": "Standard Commercial",
     "description": "High performance Integral Liquid Waterproofing Compound for Concrete (5 Liter) for construction joints, waterproofing, bonding and surface preparation.",
     "specifications": {
       "Product Type": "Waterproofing",
@@ -9553,7 +9806,8 @@
       "grout",
       "silicone",
       "solvent cement"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "chem-04",
@@ -9561,7 +9815,7 @@
     "category": "Cement",
     "categorySlug": "cement",
     "subcategory": "Wall Putty",
-    "brand": "Sahu Traders Verified",
+    "brand": "Standard Commercial",
     "description": "High performance Polymer Wall Care Putty for Exterior & Interior (40kg Bag) for construction joints, waterproofing, bonding and surface preparation.",
     "specifications": {
       "Product Type": "Wall Putty",
@@ -9586,7 +9840,8 @@
       "grout",
       "silicone",
       "solvent cement"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "chem-05",
@@ -9594,7 +9849,7 @@
     "category": "Plumbing & Sanitary",
     "categorySlug": "plumbing",
     "subcategory": "Pipes & Fittings",
-    "brand": "Sahu Traders Verified",
+    "brand": "Standard Commercial",
     "description": "High performance Fast Setting Clear PVC Solvent Cement (500ml Tin with Dauber) for construction joints, waterproofing, bonding and surface preparation.",
     "specifications": {
       "Product Type": "Pipes & Fittings",
@@ -9619,7 +9874,8 @@
       "grout",
       "silicone",
       "solvent cement"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "chem-06",
@@ -9627,7 +9883,7 @@
     "category": "Plumbing & Sanitary",
     "categorySlug": "plumbing",
     "subcategory": "Pipes & Fittings",
-    "brand": "Sahu Traders Verified",
+    "brand": "Standard Commercial",
     "description": "High performance Heavy Duty Medium Bodied CPVC Solvent Cement (250ml) for construction joints, waterproofing, bonding and surface preparation.",
     "specifications": {
       "Product Type": "Pipes & Fittings",
@@ -9652,7 +9908,8 @@
       "grout",
       "silicone",
       "solvent cement"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "chem-07",
@@ -9660,7 +9917,7 @@
     "category": "Plumbing & Sanitary",
     "categorySlug": "plumbing",
     "subcategory": "Pipes & Fittings",
-    "brand": "Sahu Traders Verified",
+    "brand": "Standard Commercial",
     "description": "High performance 100% Virgin PTFE Thread Seal Teflon Tape (12mm x 10m, Pack of 10) for construction joints, waterproofing, bonding and surface preparation.",
     "specifications": {
       "Product Type": "Pipes & Fittings",
@@ -9685,7 +9942,8 @@
       "grout",
       "silicone",
       "solvent cement"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "chem-08",
@@ -9693,7 +9951,7 @@
     "category": "Plumbing & Sanitary",
     "categorySlug": "plumbing",
     "subcategory": "Sealants",
-    "brand": "Sahu Traders Verified",
+    "brand": "Standard Commercial",
     "description": "High performance Multi-Purpose RTV Neutral Silicone Sealant Cartridge (Clear) for construction joints, waterproofing, bonding and surface preparation.",
     "specifications": {
       "Product Type": "Sealants",
@@ -9718,7 +9976,8 @@
       "grout",
       "silicone",
       "solvent cement"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "chem-09",
@@ -9726,7 +9985,7 @@
     "category": "Tiles & Wall Tiles",
     "categorySlug": "tiles",
     "subcategory": "Tile Tools",
-    "brand": "Sahu Traders Verified",
+    "brand": "Standard Commercial",
     "description": "High performance Reusable Tile Leveling System Clips & Wedges (100 Pcs Kit) for construction joints, waterproofing, bonding and surface preparation.",
     "specifications": {
       "Product Type": "Tile Tools",
@@ -9751,7 +10010,8 @@
       "grout",
       "silicone",
       "solvent cement"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   },
   {
     "id": "chem-10",
@@ -9759,7 +10019,7 @@
     "category": "Tiles & Wall Tiles",
     "categorySlug": "tiles",
     "subcategory": "Tile Tools",
-    "brand": "Sahu Traders Verified",
+    "brand": "Standard Commercial",
     "description": "High performance Cross Tile Spacers 3mm for Uniform Grouting (Pack of 200) for construction joints, waterproofing, bonding and surface preparation.",
     "specifications": {
       "Product Type": "Tile Tools",
@@ -9784,6 +10044,7 @@
       "grout",
       "silicone",
       "solvent cement"
-    ]
+    ],
+    "brandStatus": "unconfirmed"
   }
 ]

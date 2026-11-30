@@ -312,12 +312,19 @@ function initMobileMenu() {
     if (nav) nav.classList.add('mobile-active');
     if (backdrop) backdrop.classList.add('active');
     document.body.classList.add('nav-drawer-open');
+    if (openBtn) openBtn.setAttribute('aria-expanded', 'true');
+    const firstFocusable = nav ? nav.querySelector('button, a') : null;
+    if (firstFocusable) firstFocusable.focus();
   }
 
   function closeDrawer() {
     if (nav) nav.classList.remove('mobile-active');
     if (backdrop) backdrop.classList.remove('active');
     document.body.classList.remove('nav-drawer-open');
+    if (openBtn) {
+      openBtn.setAttribute('aria-expanded', 'false');
+      openBtn.focus();
+    }
   }
 
   if (openBtn && nav) {
@@ -555,11 +562,37 @@ function initFeaturedProducts() {
   });
 }
 
+function initLazyMap() {
+  const mapIframe = document.querySelector('.map-iframe-container iframe[data-src]');
+  if (!mapIframe) return;
+
+  const loadMap = () => {
+    if (mapIframe.dataset.src && mapIframe.src !== mapIframe.dataset.src) {
+      mapIframe.src = mapIframe.dataset.src;
+    }
+  };
+
+  if ('IntersectionObserver' in window) {
+    const observer = new IntersectionObserver((entries, obs) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          loadMap();
+          obs.disconnect();
+        }
+      });
+    }, { rootMargin: '300px' });
+    observer.observe(mapIframe);
+  } else {
+    loadMap();
+  }
+}
+
 // Initialize on DOMContentLoaded
 document.addEventListener('DOMContentLoaded', async () => {
   initLiveClock();
   initMobileMenu();
   initBusinessLocation();
+  initLazyMap();
   await loadGlobalCatalog();
   CartManager.updateBadge();
   initHeroSlider();

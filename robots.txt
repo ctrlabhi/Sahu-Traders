@@ -1,4 +1,7 @@
 User-agent: *
 Allow: /
+Disallow: /scripts/
+Disallow: /node_modules/
+Disallow: /data/*.json
 
-Sitemap: https://sahutraders.example.com/sitemap.xml
+Sitemap: sitemap.xml
