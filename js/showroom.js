@@ -2,7 +2,7 @@ function initShowroomViewer() {
   const dialog = document.querySelector('.showroom-viewer');
   if (!dialog || typeof dialog.showModal !== 'function') return;
 
-  const photoLinks = [...document.querySelectorAll('.showroom-gallery-grid .showroom-photo, .showroom-preview-list .showroom-photo')];
+  const photoLinks = [...document.querySelectorAll('.showroom-gallery-grid .showroom-photo, .showroom-preview-list .showroom-photo, .showroom-strip-grid .showroom-photo')];
   const stage = dialog.querySelector('.showroom-viewer-stage');
   const image = stage.querySelector('img');
   const caption = dialog.querySelector('[data-viewer-caption]');
@@ -32,7 +32,7 @@ function initShowroomViewer() {
     setZoom(false);
     image.alt = photo.querySelector('img').alt;
     image.src = photo.href;
-    caption.textContent = photo.querySelector('span').textContent;
+    caption.textContent = photo.querySelector('span') ? photo.querySelector('span').textContent : (photo.querySelector('img') ? photo.querySelector('img').alt : 'Showroom Photo');
     counter.textContent = `${current + 1} / ${photos.length}`;
   }
 
@@ -48,6 +48,16 @@ function initShowroomViewer() {
       document.body.classList.add('showroom-viewer-open');
     });
   });
+
+  const viewAllCard = document.querySelector('.showroom-view-all-card');
+  if (viewAllCard) {
+    viewAllCard.addEventListener('click', event => {
+      if (photoLinks.length > 0) {
+        event.preventDefault();
+        photoLinks[0].click();
+      }
+    });
+  }
 
   closeButton.addEventListener('click', () => dialog.close());
   // A tap immediately after a swipe can reach pointerup without a synthesized click.

@@ -453,7 +453,7 @@ function initLiveClock() {
     const fullDateStr = `${weekday}, ${day} ${month} ${year}`;
     const ampm = Number(hour) >= 12 ? 'PM' : 'AM';
     const displayHours = String(Number(hour) % 12 || 12).padStart(2, '0');
-    const timeStr = `${displayHours}:${minute}:${second} ${ampm}`;
+    const timeStr = `${displayHours}:${minute}:${second} ${ampm} (IST)`;
     const currentMinutes = toMinutes(`${hour}:${minute}`);
     const openingMinutes = toMinutes(opens);
     const isOpen = currentMinutes >= openingMinutes && currentMinutes < toMinutes(closes);
@@ -509,6 +509,52 @@ function escapeHtml(str) {
   );
 }
 
+function initFeaturedProducts() {
+  const track = document.getElementById('featuredCarouselTrack');
+  const prevBtn = document.getElementById('featuredPrevBtn');
+  const nextBtn = document.getElementById('featuredNextBtn');
+
+  if (track && prevBtn && nextBtn) {
+    prevBtn.addEventListener('click', () => {
+      track.scrollBy({ left: -320, behavior: 'smooth' });
+    });
+    nextBtn.addEventListener('click', () => {
+      track.scrollBy({ left: 320, behavior: 'smooth' });
+    });
+  }
+
+  document.querySelectorAll('.featured-product-card').forEach(card => {
+    const minusBtn = card.querySelector('.qty-btn.minus');
+    const plusBtn = card.querySelector('.qty-btn.plus');
+    const input = card.querySelector('.qty-input');
+    const addBtn = card.querySelector('.featured-add-cart-btn');
+    const productId = card.dataset.productId;
+
+    if (minusBtn && input) {
+      minusBtn.addEventListener('click', () => {
+        let val = parseInt(input.value, 10) || 1;
+        if (val > 1) {
+          input.value = val - 1;
+        }
+      });
+    }
+
+    if (plusBtn && input) {
+      plusBtn.addEventListener('click', () => {
+        let val = parseInt(input.value, 10) || 1;
+        input.value = val + 1;
+      });
+    }
+
+    if (addBtn && input && productId) {
+      addBtn.addEventListener('click', () => {
+        const qty = parseInt(input.value, 10) || 1;
+        CartManager.addItem(productId, qty);
+      });
+    }
+  });
+}
+
 // Initialize on DOMContentLoaded
 document.addEventListener('DOMContentLoaded', async () => {
   initLiveClock();
@@ -518,4 +564,5 @@ document.addEventListener('DOMContentLoaded', async () => {
   CartManager.updateBadge();
   initHeroSlider();
   initSearch();
+  initFeaturedProducts();
 });

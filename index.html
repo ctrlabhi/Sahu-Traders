@@ -77,19 +77,22 @@
   <header class="top-bar" aria-label="Business contact details">
     <div class="site-container top-bar-inner">
       <div class="top-info-group">
-        <a href="https://maps.app.goo.gl/UK6SfYcs5dU8xfAy8" data-business-map target="_blank" rel="noopener noreferrer" class="top-info-item top-location-item" aria-label="Open the Sahu Traders location in Google Maps">
+        <a href="https://maps.app.goo.gl/UK6SfYcs5dU8xfAy8" data-business-map target="_blank" rel="noopener noreferrer" class="top-info-item top-location-item" aria-label="Open Sahu Traders location in Google Maps">
           <svg class="info-icon" viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5a2.5 2.5 0 110-5 2.5 2.5 0 010 5z"/></svg>
           <span class="location-full">Kothia, Samastipur, Bihar - 848122</span>
           <span class="location-short">Kothia, Samastipur</span>
         </a>
         <span class="v-separator" aria-hidden="true"></span>
-        <div class="top-info-item top-timing-item">
+        <div class="top-info-item top-date-item">
           <svg class="info-icon" viewBox="0 0 24 24"><path d="M19 4h-1V2h-2v2H8V2H6v2H5c-1.11 0-1.99.9-1.99 2L3 20a2 2 0 002 2h14c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 16H5V10h14v10zm0-12H5V6h14v2z"/></svg>
           <span class="live-date-text" id="liveDateText">Monday, 30 Nov 2026</span>
-          <span class="hours-text">• Mon - Sun: 8:00 AM – 10:00 PM</span>
-          <span class="live-clock-badge" id="topLiveClockWrap" title="Real-time live clock and business status">
+        </div>
+        <span class="v-separator" aria-hidden="true"></span>
+        <div class="top-info-item top-timing-item">
+          <svg class="info-icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+          <span class="live-clock-time" id="liveClockTime">--:--:--</span>
+          <span class="live-clock-badge" id="topLiveClockWrap" title="Business open/closed status">
             <span class="live-pulse-dot" aria-hidden="true"></span>
-            <span class="live-clock-time" id="liveClockTime">--:--:--</span>
             <span class="live-clock-status" id="liveClockStatus">• Open Now</span>
           </span>
         </div>
@@ -100,7 +103,7 @@
         </div>
       </div>
       
-      <a href="tel:+919430047804" class="top-bar-phone" aria-label="Proprietors Manoj & Rahul - Call 94300 47804" title="Proprietors: Manoj & Rahul | Call: +91 94300 47804">
+      <a href="tel:+919430047804" class="top-bar-phone proprietor-badge" aria-label="Proprietors Manoj & Rahul - Call 94300 47804" title="Proprietors: Manoj & Rahul | Call: +91 94300 47804">
         <svg viewBox="0 0 24 24"><path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/></svg>
         <span>Prop: Manoj &amp; Rahul</span>
       </a>
@@ -120,7 +123,7 @@
       <!-- Center: Wide Search Bar -->
       <div class="header-search">
         <form class="search-box" action="products.html" method="GET" role="search">
-          <input type="text" name="search" class="search-input" placeholder="Search for Tiles, Cement, Sand, Bricks, etc..." aria-label="Search building materials">
+          <input type="text" name="search" class="search-input" placeholder="Search for Tiles, Cement, Sand, Bricks, Taps, Pipes..." aria-label="Search building materials">
           <button type="submit" class="search-btn" aria-label="Submit search">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/></svg>
           </button>
@@ -136,7 +139,7 @@
           </div>
           <div class="whatsapp-text-wrap">
             <span class="whatsapp-title">WhatsApp</span>
-            <span class="whatsapp-sub">Chat with Us</span>
+            <span class="whatsapp-sub">Chat with us</span>
           </div>
         </a>
 
@@ -144,7 +147,7 @@
 
         <!-- Enquiry Heart -->
         <a href="enquiry.html" class="action-enquiry" aria-label="Go to Enquiry Form">
-          <svg viewBox="0 0 24 24" fill="none" stroke="#FF7800" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg>
+          <svg viewBox="0 0 24 24" fill="none" stroke="#FF7900" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg>
           <span>Enquiry</span>
         </a>
 
@@ -152,7 +155,7 @@
 
         <!-- Shopping / Enquiry Cart -->
         <a href="cart.html" class="action-cart" aria-label="View Enquiry Cart">
-          <svg viewBox="0 0 24 24" fill="none" stroke="#03122E" stroke-width="2.2"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 002 1.61h9.72a2 2 0 002-1.61L23 6H6"/></svg>
+          <svg viewBox="0 0 24 24" fill="none" stroke="#03132C" stroke-width="2.2"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 002 1.61h9.72a2 2 0 002-1.61L23 6H6"/></svg>
           <span class="cart-badge" aria-label="Cart items count">0</span>
         </a>
 
@@ -167,7 +170,7 @@
   <!-- Mobile Search Bar -->
   <div class="mobile-search-bar">
     <form class="search-box" action="products.html" method="GET">
-      <input type="text" name="search" class="search-input" placeholder="Search Balu, Gitti, Sariya, Cement, Tiles...">
+      <input type="text" name="search" class="search-input" placeholder="Search for Tiles, Cement, Sand, Bricks, Taps, Pipes...">
       <button type="submit" class="search-btn" aria-label="Submit Search"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/></svg></button>
     </form>
   </div>
@@ -186,67 +189,60 @@
         </li>
         <li class="nav-item">
           <a href="products.html?category=tiles" class="nav-link">
+            <svg viewBox="0 0 24 24"><rect x="3" y="3" width="8" height="8" rx="1"/><rect x="13" y="3" width="8" height="8" rx="1"/><rect x="3" y="13" width="8" height="8" rx="1"/><rect x="13" y="13" width="8" height="8" rx="1"/></svg>
             <span>Tiles</span>
-            <svg class="arrow-down" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg>
           </a>
-          <ul class="dropdown-menu">
-            <li class="dropdown-item"><a href="products.html?category=tiles">All Tiles Collection</a></li>
-            <li class="dropdown-item"><a href="products.html?category=simpolo" style="color: var(--color-primary-orange); font-weight:700;">★ Simpolo Collection</a></li>
-            <li class="dropdown-item"><a href="products.html?category=tiles&sub=Floor+Tiles">Floor Vitrified Tiles</a></li>
-            <li class="dropdown-item"><a href="products.html?category=tiles&sub=Wall+Tiles">Designer Wall Tiles</a></li>
-            <li class="dropdown-item"><a href="products.html?category=tiles&sub=Bathroom+Tiles">Bathroom &amp; Anti-Skid</a></li>
-            <li class="dropdown-item"><a href="products.html?category=tiles&sub=Kitchen+Tiles">Kitchen Backsplashes</a></li>
-          </ul>
         </li>
         <li class="nav-item">
           <a href="products.html?category=cement" class="nav-link">
+            <svg viewBox="0 0 24 24"><path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-7 14c-2.76 0-5-2.24-5-5s2.24-5 5-5 5 2.24 5 5-2.24 5-5 5z"/></svg>
             <span>Cement</span>
           </a>
         </li>
         <li class="nav-item">
           <a href="products.html?category=sand" class="nav-link">
+            <svg viewBox="0 0 24 24"><path d="M12 3L2 19h20L12 3zm0 4.5l5.5 9h-11l5.5-9z"/></svg>
             <span>Sand &amp; Aggregate</span>
-            <svg class="arrow-down" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg>
           </a>
-          <ul class="dropdown-menu">
-            <li class="dropdown-item"><a href="products.html?category=sand&amp;sub=Fine+Sand">River Sand (Fine Balu)</a></li>
-            <li class="dropdown-item"><a href="products.html?category=sand&amp;sub=Coarse+Sand">Coarse Masonry Sand</a></li>
-            <li class="dropdown-item"><a href="products.html?category=aggregate&amp;sub=10mm+Aggregate">10mm Stone Aggregate</a></li>
-            <li class="dropdown-item"><a href="products.html?category=aggregate&amp;sub=20mm+Aggregate">20mm Stone Aggregate</a></li>
-          </ul>
         </li>
         <li class="nav-item">
           <a href="products.html?category=bricks" class="nav-link">
+            <svg viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="4" rx="1"/><rect x="2" y="10" width="9" height="4" rx="1"/><rect x="13" y="10" width="9" height="4" rx="1"/><rect x="2" y="16" width="20" height="4" rx="1"/></svg>
             <span>Bricks &amp; Blocks</span>
           </a>
         </li>
         <li class="nav-item">
           <a href="products.html?category=steel" class="nav-link">
+            <svg viewBox="0 0 24 24"><path d="M4 6h16v2H4zm0 5h16v2H4zm0 5h16v2H4z"/></svg>
             <span>Steel &amp; TMT</span>
           </a>
         </li>
         <li class="nav-item">
           <a href="products.html?category=plumbing" class="nav-link">
-            <span>Plumbing</span>
+            <svg viewBox="0 0 24 24"><path d="M18 10h-2V7a3 3 0 00-6 0v3H8a2 2 0 00-2 2v2a2 2 0 002 2h1v4h6v-4h1a2 2 0 002-2v-2a2 2 0 00-2-2zm-6-3a1 1 0 012 0v3h-2V7z"/></svg>
+            <span>Plumbing &amp; Sanitary</span>
           </a>
         </li>
         <li class="nav-item">
           <a href="products.html?category=electrical" class="nav-link">
+            <svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="2"/><circle cx="9" cy="12" r="1.5"/><circle cx="15" cy="12" r="1.5"/></svg>
             <span>Electrical</span>
           </a>
         </li>
         <li class="nav-item">
-          <a href="#showroom-gallery" class="nav-link">
-            <span>More</span>
-            <svg class="arrow-down" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg>
+          <a href="bulk-enquiry.html" class="nav-link">
+            <span>Bulk Order</span>
           </a>
-          <ul class="dropdown-menu">
-            <li class="dropdown-item"><a href="bulk-enquiry.html" style="font-weight:700; color:var(--color-primary-orange);">Bulk Site Supply</a></li>
-            <li class="dropdown-item"><a href="#showroom-gallery">Showroom Photos</a></li>
-            <li class="dropdown-item"><a href="#showroom-location">Contact &amp; Directions</a></li>
-            <li class="dropdown-item"><a href="enquiry.html">Custom Price Enquiry</a></li>
-            <li class="dropdown-item"><a href="cart.html">View Enquiry Cart</a></li>
-          </ul>
+        </li>
+        <li class="nav-item">
+          <a href="about.html" class="nav-link">
+            <span>About Us</span>
+          </a>
+        </li>
+        <li class="nav-item">
+          <a href="contact.html" class="nav-link">
+            <span>Contact Us</span>
+          </a>
         </li>
       </ul>
     </div>
@@ -263,11 +259,11 @@
         <div class="hero-inner site-container">
           <!-- Left: Navy Content Panel with Diagonal Edge -->
           <div class="hero-content-panel">
-            <div class="hero-tagline">Build Your Dream with</div>
+            <div class="hero-tagline">— Build Your Dream with</div>
             <h1 class="hero-heading">
               <span class="brand-white">Sahu</span> <span class="brand-orange">Traders</span>
             </h1>
-            <p class="hero-subtitle">Complete Building Material &amp; Tiles Solution</p>
+            <p class="hero-subtitle">Tiles, Bathware, Cement &amp; Building Materials for Your Home and Construction Needs</p>
             
             <div class="hero-features">
               <div class="hero-feature-item">
@@ -297,12 +293,22 @@
                 <svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
               </a>
               <a href="#showroom-visit" class="hero-cta-btn hero-cta-secondary">
+                <svg viewBox="0 0 24 24" style="width:16px;height:16px;fill:currentColor;"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5a2.5 2.5 0 110-5 2.5 2.5 0 010 5z"/></svg>
                 <span>Visit Our Showroom</span>
-                <svg viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
               </a>
             </div>
           </div>
 
+          <div class="hero-showcase-panel">
+            <a href="#showroom-gallery" class="hero-storefront-anchor" aria-label="Explore the Sahu Traders showroom gallery">
+              <img src="assets/images/shop/optimized/sahu-traders-storefront-768.webp"
+                   srcset="assets/images/shop/thumbnails/sahu-traders-storefront-360.webp 360w, assets/images/shop/optimized/sahu-traders-storefront-768.webp 768w, assets/images/shop/optimized/sahu-traders-storefront.webp 1200w"
+                   sizes="(max-width: 768px) 100vw, 58vw"
+                   alt="Sahu Traders Storefront - Simpolo Tiles &amp; Building Materials Showroom"
+                   class="hero-showcase-img"
+                   fetchpriority="high">
+            </a>
+          </div>
         </div>
       </div>
 
@@ -421,15 +427,6 @@
       </div>
     </div>
 
-    <div class="site-container hero-storefront">
-      <a class="hero-storefront-link" href="#showroom-gallery" aria-label="Explore the Sahu Traders showroom gallery">
-        <img src="assets/images/shop/optimized/sahu-traders-storefront-768.webp"
-             srcset="assets/images/shop/thumbnails/sahu-traders-storefront-360.webp 360w, assets/images/shop/optimized/sahu-traders-storefront-768.webp 768w"
-             sizes="(max-width: 767px) calc(100vw - 28px), (max-width: 1024px) 426px, 507px" width="1600" height="930" fetchpriority="high"
-             alt="Sahu Traders storefront with the Simpolo sign and decorated entrance">
-      </a>
-    </div>
-
     <!-- Slider Navigation Buttons -->
     <button type="button" class="slider-control-btn prev" aria-label="Previous Hero Slide">
       <svg viewBox="0 0 24 24"><path d="M15 18l-6-6 6-6"/></svg>
@@ -448,12 +445,17 @@
   </section>
 
   <!-- ========================================================================
-       5. PRODUCT CATEGORIES (8 CARDS)
+       5. SHOP BY CATEGORY (8 CARDS)
        ======================================================================== -->
-  <section class="categories-section" aria-label="Product categories">
+  <section class="categories-section" aria-label="Shop by category">
     <div class="site-container">
-      <div class="section-header">
-        <h2 class="section-title">Our Product Categories</h2>
+      <div class="section-heading-wrap">
+        <div class="section-title-row">
+          <span class="title-dash" aria-hidden="true"></span>
+          <h2 class="section-main-title">Shop by Category</h2>
+          <span class="title-dash" aria-hidden="true"></span>
+        </div>
+        <p class="section-subtitle">Explore our complete range of building materials, tiles and home solutions</p>
       </div>
 
       <div class="categories-grid">
@@ -462,7 +464,7 @@
           <div class="category-img-wrap">
             <img src="assets/images/categories/cat-tiles.webp" alt="Tiles &amp; Wall Tiles" class="category-img" width="300" height="240" loading="lazy">
           </div>
-          <span class="category-name">Tiles &amp; Wall Tiles</span>
+          <span class="category-name">Tiles &amp;<br>Wall Tiles</span>
         </a>
 
         <!-- 2. Cement -->
@@ -478,7 +480,7 @@
           <div class="category-img-wrap">
             <img src="assets/images/categories/cat-sand.webp" alt="Sand (Balu)" class="category-img" width="300" height="240" loading="lazy">
           </div>
-          <span class="category-name">Sand (Balu)</span>
+          <span class="category-name">Sand<br>(Balu)</span>
         </a>
 
         <!-- 4. Aggregate (Gitti) -->
@@ -486,7 +488,7 @@
           <div class="category-img-wrap">
             <img src="assets/images/categories/cat-aggregate.webp" alt="Aggregate (Gitti)" class="category-img" width="300" height="240" loading="lazy">
           </div>
-          <span class="category-name">Aggregate (Gitti)</span>
+          <span class="category-name">Aggregate<br>(Gitti)</span>
         </a>
 
         <!-- 5. Bricks & Blocks -->
@@ -494,7 +496,7 @@
           <div class="category-img-wrap">
             <img src="assets/images/categories/cat-bricks.webp" alt="Bricks &amp; Blocks" class="category-img" width="300" height="240" loading="lazy">
           </div>
-          <span class="category-name">Bricks &amp; Blocks</span>
+          <span class="category-name">Bricks &amp;<br>Blocks</span>
         </a>
 
         <!-- 6. Steel & TMT Bar -->
@@ -502,7 +504,7 @@
           <div class="category-img-wrap">
             <img src="assets/images/categories/cat-steel.webp" alt="Steel &amp; TMT Bar" class="category-img" width="300" height="240" loading="lazy">
           </div>
-          <span class="category-name">Steel &amp; TMT Bar</span>
+          <span class="category-name">Steel &amp;<br>TMT Bar</span>
         </a>
 
         <!-- 7. Plumbing & Sanitary -->
@@ -510,7 +512,7 @@
           <div class="category-img-wrap">
             <img src="assets/images/categories/cat-plumbing.webp" alt="Plumbing &amp; Sanitary" class="category-img" width="300" height="240" loading="lazy">
           </div>
-          <span class="category-name">Plumbing &amp; Sanitary</span>
+          <span class="category-name">Plumbing &amp;<br>Sanitary</span>
         </a>
 
         <!-- 8. Electrical Items -->
@@ -518,300 +520,431 @@
           <div class="category-img-wrap">
             <img src="assets/images/categories/cat-electrical.webp" alt="Electrical Items" class="category-img" width="300" height="240" loading="lazy">
           </div>
-          <span class="category-name">Electrical Items</span>
+          <span class="category-name">Electrical<br>Items</span>
         </a>
       </div>
     </div>
   </section>
 
   <!-- ========================================================================
-       6. PROMOTIONAL BANNERS (2 BANNERS SIDE BY SIDE)
+       6. FEATURED PRODUCTS (CAROUSEL)
        ======================================================================== -->
-  <section class="promo-banners-section" aria-label="Special offers and promotional banners">
+  <section class="featured-products-section" aria-label="Featured products">
     <div class="site-container">
-      <div class="promo-grid">
-        <!-- Left: Wide Range of Premium Tiles -->
-        <a href="products.html?category=tiles" class="promo-banner tiles-banner" aria-label="View Wide Range of Premium Tiles">
-          <div class="promo-banner-content">
-            <div class="promo-tagline">Wide Range of</div>
-            <div class="promo-title-gold">Premium Tiles</div>
-            <div class="promo-desc">For Home, Office &amp; Commercial Spaces</div>
+      <div class="section-heading-wrap">
+        <div class="section-title-row">
+          <span class="title-dash" aria-hidden="true"></span>
+          <h2 class="section-main-title">Featured Products</h2>
+          <span class="title-dash" aria-hidden="true"></span>
+        </div>
+        <p class="section-subtitle">Popular and high-demand materials from our catalogue</p>
+      </div>
+
+      <div class="featured-carousel-wrapper">
+        <button type="button" class="featured-scroll-btn prev" id="featuredPrevBtn" aria-label="Scroll featured products left">
+          <svg viewBox="0 0 24 24"><path d="M15 18l-6-6 6-6"/></svg>
+        </button>
+
+        <div class="featured-carousel-track" id="featuredCarouselTrack">
+          <!-- 1. Simpolo Carrara Tile -->
+          <div class="featured-product-card" data-product-id="tile-01">
+            <div class="featured-card-badge">Simpolo</div>
+            <a href="product-details.html?id=tile-01" class="featured-card-img-wrap">
+              <img src="assets/images/products/tiles/tile-carrara-white.webp" alt="Simpolo Carrara White Vitrified Tile" class="featured-card-img" loading="lazy">
+            </a>
+            <div class="featured-card-body">
+              <h3 class="featured-card-title">
+                <a href="product-details.html?id=tile-01">Simpolo Carrara White Vitrified Tile (600x600mm)</a>
+              </h3>
+              <div class="featured-card-price-row">
+                <span class="featured-card-price">&#8377; 110 <span class="featured-card-unit">/ Sq. Ft.</span></span>
+                <span class="featured-card-indicative">Indicative</span>
+              </div>
+              <div class="featured-card-qty-row">
+                <button type="button" class="qty-btn minus" aria-label="Decrease quantity">&minus;</button>
+                <input type="number" class="qty-input" value="10" min="1" aria-label="Quantity">
+                <button type="button" class="qty-btn plus" aria-label="Increase quantity">&plus;</button>
+              </div>
+              <button type="button" class="featured-add-cart-btn" data-product-id="tile-01">
+                <svg viewBox="0 0 24 24"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 002 1.61h9.72a2 2 0 002-1.61L23 6H6"/></svg>
+                <span>Add to Cart</span>
+              </button>
+            </div>
           </div>
-          <div class="promo-banner-media">
-            <img src="assets/images/banners/banner-tiles.webp" alt="Premium Tiles Collection" class="promo-banner-img" width="800" height="450" loading="lazy">
+
+          <!-- 2. UltraTech Cement -->
+          <div class="featured-product-card" data-product-id="cement-01">
+            <div class="featured-card-badge">UltraTech</div>
+            <a href="product-details.html?id=cement-01" class="featured-card-img-wrap">
+              <img src="assets/images/products/cement/cement-opc-53-bag.webp" alt="UltraTech Cement" class="featured-card-img" loading="lazy">
+            </a>
+            <div class="featured-card-body">
+              <h3 class="featured-card-title">
+                <a href="product-details.html?id=cement-01">UltraTech Cement (OPC 53 Grade)</a>
+              </h3>
+              <div class="featured-card-price-row">
+                <span class="featured-card-price">&#8377; 390 <span class="featured-card-unit">/ Bag</span></span>
+                <span class="featured-card-indicative">Indicative</span>
+              </div>
+              <div class="featured-card-qty-row">
+                <button type="button" class="qty-btn minus" aria-label="Decrease quantity">&minus;</button>
+                <input type="number" class="qty-input" value="20" min="1" aria-label="Quantity">
+                <button type="button" class="qty-btn plus" aria-label="Increase quantity">&plus;</button>
+              </div>
+              <button type="button" class="featured-add-cart-btn" data-product-id="cement-01">
+                <svg viewBox="0 0 24 24"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 002 1.61h9.72a2 2 0 002-1.61L23 6H6"/></svg>
+                <span>Add to Cart</span>
+              </button>
+            </div>
           </div>
+
+          <!-- 3. 20mm Crushed Stone Aggregate -->
+          <div class="featured-product-card" data-product-id="agg-01">
+            <div class="featured-card-badge" style="visibility: hidden;">Verified</div>
+            <a href="product-details.html?id=agg-01" class="featured-card-img-wrap">
+              <img src="assets/images/products/aggregate/aggregate-20mm-blue-metal.webp" alt="20mm Crushed Stone Aggregate" class="featured-card-img" loading="lazy">
+            </a>
+            <div class="featured-card-body">
+              <h3 class="featured-card-title">
+                <a href="product-details.html?id=agg-01">20mm Crushed Stone Aggregate</a>
+              </h3>
+              <div class="featured-card-price-row">
+                <span class="featured-card-price">&#8377; 58 <span class="featured-card-unit">/ CFT</span></span>
+                <span class="featured-card-indicative">Indicative</span>
+              </div>
+              <div class="featured-card-qty-row">
+                <button type="button" class="qty-btn minus" aria-label="Decrease quantity">&minus;</button>
+                <input type="number" class="qty-input" value="25" min="1" aria-label="Quantity">
+                <button type="button" class="qty-btn plus" aria-label="Increase quantity">&plus;</button>
+              </div>
+              <button type="button" class="featured-add-cart-btn" data-product-id="agg-01">
+                <svg viewBox="0 0 24 24"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 002 1.61h9.72a2 2 0 002-1.61L23 6H6"/></svg>
+                <span>Add to Cart</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- 4. CP Pillar Cock -->
+          <div class="featured-product-card" data-product-id="plumb-01">
+            <div class="featured-card-badge">Simpolo</div>
+            <a href="product-details.html?id=plumb-01" class="featured-card-img-wrap">
+              <img src="assets/images/products/plumbing/taps/pillar-cock-tap.webp" alt="CP Pillar Cock" class="featured-card-img" loading="lazy">
+            </a>
+            <div class="featured-card-body">
+              <h3 class="featured-card-title">
+                <a href="product-details.html?id=plumb-01">CP Pillar Cock (Brass, Chrome Finish)</a>
+              </h3>
+              <div class="featured-card-price-row">
+                <span class="featured-card-price">&#8377; 650 <span class="featured-card-unit">/ Piece</span></span>
+                <span class="featured-card-indicative">Indicative</span>
+              </div>
+              <div class="featured-card-qty-row">
+                <button type="button" class="qty-btn minus" aria-label="Decrease quantity">&minus;</button>
+                <input type="number" class="qty-input" value="1" min="1" aria-label="Quantity">
+                <button type="button" class="qty-btn plus" aria-label="Increase quantity">&plus;</button>
+              </div>
+              <button type="button" class="featured-add-cart-btn" data-product-id="plumb-01">
+                <svg viewBox="0 0 24 24"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 002 1.61h9.72a2 2 0 002-1.61L23 6H6"/></svg>
+                <span>Add to Cart</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- 5. Western Commode -->
+          <div class="featured-product-card" data-product-id="plumb-23">
+            <div class="featured-card-badge" style="visibility: hidden;">Verified</div>
+            <a href="product-details.html?id=plumb-23" class="featured-card-img-wrap">
+              <img src="assets/images/products/plumbing/toilets/western-commode-one-piece.webp" alt="Western Commode Single Piece" class="featured-card-img" loading="lazy">
+            </a>
+            <div class="featured-card-body">
+              <h3 class="featured-card-title">
+                <a href="product-details.html?id=plumb-23">Western Commode (Single Piece)</a>
+              </h3>
+              <div class="featured-card-price-row">
+                <span class="featured-card-price">&#8377; 5,499 <span class="featured-card-unit">/ Piece</span></span>
+                <span class="featured-card-indicative">Indicative</span>
+              </div>
+              <div class="featured-card-qty-row">
+                <button type="button" class="qty-btn minus" aria-label="Decrease quantity">&minus;</button>
+                <input type="number" class="qty-input" value="1" min="1" aria-label="Quantity">
+                <button type="button" class="qty-btn plus" aria-label="Increase quantity">&plus;</button>
+              </div>
+              <button type="button" class="featured-add-cart-btn" data-product-id="plumb-23">
+                <svg viewBox="0 0 24 24"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 002 1.61h9.72a2 2 0 002-1.61L23 6H6"/></svg>
+                <span>Add to Cart</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- 6. Copper Wire -->
+          <div class="featured-product-card" data-product-id="elec-17">
+            <div class="featured-card-badge">Simpolo</div>
+            <a href="product-details.html?id=elec-17" class="featured-card-img-wrap">
+              <img src="assets/images/products/electrical/wires/copper-wire-coil-red.webp" alt="1.5 Sq.mm Copper Wire" class="featured-card-img" loading="lazy">
+            </a>
+            <div class="featured-card-body">
+              <h3 class="featured-card-title">
+                <a href="product-details.html?id=elec-17">1.5 Sq.mm Copper Wire (FR, 90 Meter)</a>
+              </h3>
+              <div class="featured-card-price-row">
+                <span class="featured-card-price">&#8377; 1,349 <span class="featured-card-unit">/ Coil</span></span>
+                <span class="featured-card-indicative">Indicative</span>
+              </div>
+              <div class="featured-card-qty-row">
+                <button type="button" class="qty-btn minus" aria-label="Decrease quantity">&minus;</button>
+                <input type="number" class="qty-input" value="1" min="1" aria-label="Quantity">
+                <button type="button" class="qty-btn plus" aria-label="Increase quantity">&plus;</button>
+              </div>
+              <button type="button" class="featured-add-cart-btn" data-product-id="elec-17">
+                <svg viewBox="0 0 24 24"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 002 1.61h9.72a2 2 0 002-1.61L23 6H6"/></svg>
+                <span>Add to Cart</span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <button type="button" class="featured-scroll-btn next" id="featuredNextBtn" aria-label="Scroll featured products right">
+          <svg viewBox="0 0 24 24"><path d="M9 18l6-6-6-6"/></svg>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================================
+       7. DUAL PROMOTIONAL BANNERS
+       ======================================================================== -->
+  <section class="promo-banners-section" aria-label="Promotional banners">
+    <div class="site-container">
+      <div class="promo-grid-v2">
+        <!-- Left: UltraTech Cement Banner -->
+        <a href="products.html?category=cement" class="promo-banner-card ultratech-banner-card" aria-label="UltraTech Cement - The Engineer's Choice">
+          <img src="assets/images/banners/banner-ultratech-promo.webp" alt="UltraTech Cement - The Engineer's Choice, India's No. 1 Cement" class="promo-banner-full-img" loading="lazy">
         </a>
 
-        <!-- Right: Bulk Order Special Offer -->
-        <a href="bulk-enquiry.html" class="promo-banner bulk-banner" aria-label="Bulk Order Special Offer for Contractors">
-          <div class="promo-banner-content">
-            <div class="promo-title-bulk">Bulk Order</div>
-            <div class="promo-title-sub-bulk">Special Offer</div>
-            <div class="promo-desc-bulk">Best Price for Contractors &amp; Builders</div>
-          </div>
-          <div class="promo-banner-media">
-            <img src="assets/images/banners/banner-bulk.webp" alt="Bulk Order Construction Site Supply" class="promo-banner-img" width="800" height="450" loading="lazy">
-          </div>
+        <!-- Right: Simpolo Tiles Banner -->
+        <a href="products.html?category=simpolo" class="promo-banner-card simpolo-banner-card" aria-label="Simpolo Tiles &amp; Bathware - Premium Tiles Collection">
+          <img src="assets/images/banners/banner-simpolo-promo.webp" alt="Simpolo Tiles &amp; Bathware - Premium Tiles Collection" class="promo-banner-full-img" loading="lazy">
         </a>
       </div>
     </div>
   </section>
 
   <!-- ========================================================================
-       7. WHY CHOOSE SAHU TRADERS (5 FEATURE CARDS)
+       8. WHY CHOOSE SAHU TRADERS (4 BENEFIT CARDS)
        ======================================================================== -->
-  <section class="why-choose-section" aria-label="Why Choose Sahu Traders">
+  <section class="why-choose-section-v2" aria-label="Why Choose Sahu Traders">
     <div class="site-container">
-      <div class="section-header">
-        <h2 class="section-title">Why Choose Sahu Traders?</h2>
+      <div class="section-heading-wrap">
+        <div class="section-title-row">
+          <span class="title-dash" aria-hidden="true"></span>
+          <h2 class="section-main-title">Why Choose Sahu Traders?</h2>
+          <span class="title-dash" aria-hidden="true"></span>
+        </div>
       </div>
 
-      <div class="why-choose-grid">
-        <!-- 1. Genuine & Branded Products -->
-        <div class="why-card">
-          <div class="why-card-icon">
+      <div class="why-choose-grid-v2">
+        <div class="why-card-v2">
+          <div class="why-icon-wrap">
             <svg viewBox="0 0 24 24"><polygon points="6 3 18 3 22 9 12 21 2 9 6 3"/><line x1="2" y1="9" x2="22" y2="9"/><polyline points="10 3 12 9 14 3"/></svg>
           </div>
-          <div class="why-card-title">Genuine &amp; Branded Products</div>
-        </div>
-
-        <!-- 2. On-Time Delivery -->
-        <div class="why-card">
-          <div class="why-card-icon">
-            <svg viewBox="0 0 24 24"><rect x="1" y="4" width="14" height="12" rx="1"/><path d="M15 8h4l3 4v4h-7V8z"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/><path d="M4 8h5M4 11h3"/></svg>
+          <div class="why-content">
+            <h3 class="why-title">Premium Quality</h3>
+            <p class="why-subtitle">Genuine &amp; reliable products</p>
           </div>
-          <div class="why-card-title">On-Time Delivery</div>
         </div>
 
-        <!-- 3. Competitive Prices -->
-        <div class="why-card">
-          <div class="why-card-icon">
+        <div class="why-card-v2">
+          <div class="why-icon-wrap">
             <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M8 8h8M8 11h8M8 14h4a3 3 0 000-6"/><path d="M11 14l4 5"/></svg>
           </div>
-          <div class="why-card-title">Competitive Prices</div>
+          <div class="why-content">
+            <h3 class="why-title">Competitive Prices</h3>
+            <p class="why-subtitle">Best value for your money</p>
+          </div>
         </div>
 
-        <!-- 4. Expert Support -->
-        <div class="why-card">
-          <div class="why-card-icon">
+        <div class="why-card-v2">
+          <div class="why-icon-wrap">
+            <svg viewBox="0 0 24 24"><rect x="1" y="4" width="14" height="12" rx="1"/><path d="M15 8h4l3 4v4h-7V8z"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>
+          </div>
+          <div class="why-content">
+            <h3 class="why-title">Timely Delivery</h3>
+            <p class="why-subtitle">On-time at your doorstep</p>
+          </div>
+        </div>
+
+        <div class="why-card-v2">
+          <div class="why-icon-wrap">
             <svg viewBox="0 0 24 24"><path d="M3 18v-6a9 9 0 0118 0v6"/><path d="M21 19a2 2 0 01-2 2h-1a2 2 0 01-2-2v-3a2 2 0 012-2h3zM3 19a2 2 0 002 2h1a2 2 0 002-2v-3a2 2 0 00-2-2H3z"/></svg>
           </div>
-          <div class="why-card-title">Expert Support</div>
-        </div>
-
-        <!-- 5. Bulk & Project Supply -->
-        <div class="why-card">
-          <div class="why-card-icon">
-            <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 00.33 1.82l.06.06a2 2 0 010 2.83 2 2 0 01-2.83 0l-.06-.06a1.65 1.65 0 00-1.82-.33 1.65 1.65 0 00-1 1.51V21a2 2 0 01-2 2 2 2 0 01-2-2v-.09A1.65 1.65 0 009 19.4a1.65 1.65 0 00-1.82.33l-.06.06a2 2 0 01-2.83 0 2 2 0 010-2.83l.06-.06a1.65 1.65 0 00.33-1.82 1.65 1.65 0 00-1.51-1H3a2 2 0 01-2-2 2 2 0 012-2h.09A1.65 1.65 0 004.6 9a1.65 1.65 0 00-.33-1.82l-.06-.06a2 2 0 010-2.83 2 2 0 012.83 0l.06.06a1.65 1.65 0 001.82.33H9a1.65 1.65 0 001-1.51V3a2 2 0 012-2 2 2 0 012 2v.09a1.65 1.65 0 001 1.51 1.65 1.65 0 001.82-.33l.06-.06a2 2 0 012.83 0 2 2 0 010 2.83l-.06.06a1.65 1.65 0 00-.33 1.82V9a1.65 1.65 0 001.51 1H21a2 2 0 012 2 2 2 0 01-2 2h-.09a1.65 1.65 0 00-1.51 1z"/></svg>
+          <div class="why-content">
+            <h3 class="why-title">Expert Support</h3>
+            <p class="why-subtitle">Guidance for the right choice</p>
           </div>
-          <div class="why-card-title">Bulk &amp; Project Supply</div>
         </div>
       </div>
     </div>
   </section>
 
-    <div class="showroom-page showroom-home">
-      <div class="site-container">
-        <section id="showroom-gallery" aria-labelledby="showroom-gallery-title">
-          <h2 id="showroom-gallery-title">Explore Our Showroom</h2>
-          <p>See our tile and sanitaryware displays in Kothia, Samastipur.</p>
+  <!-- ========================================================================
+       9. EXPLORE OUR SHOWROOM
+       ======================================================================== -->
+  <section class="showroom-strip-section" id="showroom-gallery" aria-label="Explore our showroom">
+    <div class="site-container">
+      <div class="section-heading-wrap">
+        <div class="section-title-row">
+          <span class="title-dash" aria-hidden="true"></span>
+          <h2 class="section-main-title">Explore Our Showroom</h2>
+          <span class="title-dash" aria-hidden="true"></span>
+        </div>
+        <p class="section-subtitle">A glimpse of our tiles, bathware and building materials showroom</p>
+      </div>
 
-          <section class="showroom-card showroom-gallery-section" id="showroom-tiles" aria-labelledby="showroom-tiles-title">
-            <header class="showroom-section-heading">
-              <h3 id="showroom-tiles-title">Tiles &amp; Wall Tiles</h3>
-              <a class="showroom-section-link" href="products.html?category=tiles">Browse tiles &rarr;</a>
-            </header>
-            <ul class="showroom-gallery-grid showroom-tiles-grid">
-              <li id="designer-wall-tiles-display" class="showroom-gallery-wide">
-                <a class="showroom-photo" href="assets/images/shop/optimized/designer-wall-tiles-display.webp" aria-label="View Designer Wall Tiles Collection">
-                  <img src="assets/images/shop/optimized/designer-wall-tiles-display-768.webp"
-                    srcset="assets/images/shop/thumbnails/designer-wall-tiles-display-360.webp 360w, assets/images/shop/optimized/designer-wall-tiles-display-768.webp 768w"
-                    sizes="(max-width: 800px) calc(100vw - 64px), 480px" width="1600" height="1200"
-                    alt="Simpolo wall tile displays with floral patterns, kitchen motifs and decorative tiles" loading="lazy" decoding="async">
-                  <span>Designer Wall Tiles Collection</span>
-                </a>
-              </li>
-              <li id="simpolo-tiles-showroom">
-                <a class="showroom-photo" href="assets/images/shop/optimized/simpolo-tiles-showroom.webp" aria-label="View Simpolo Tiles Collection">
-                  <img src="assets/images/shop/optimized/simpolo-tiles-showroom-768.webp"
-                    srcset="assets/images/shop/thumbnails/simpolo-tiles-showroom-360.webp 360w, assets/images/shop/optimized/simpolo-tiles-showroom-768.webp 768w"
-                    sizes="(max-width: 359px) calc(100vw - 64px), (max-width: 800px) 42vw, 240px" width="1200" height="1600"
-                    alt="Simpolo tile displays with large marble-look panels and patterned tiles" loading="lazy" decoding="async">
-                  <span>Simpolo Tiles Collection</span>
-                </a>
-              </li>
-              <li id="kitchen-tiles-display">
-                <a class="showroom-photo" href="assets/images/shop/optimized/kitchen-tiles-display.webp" aria-label="View Premium Kitchen Tiles Display">
-                  <img src="assets/images/shop/optimized/kitchen-tiles-display-768.webp"
-                    srcset="assets/images/shop/thumbnails/kitchen-tiles-display-360.webp 360w, assets/images/shop/optimized/kitchen-tiles-display-768.webp 768w"
-                    sizes="(max-width: 359px) calc(100vw - 64px), (max-width: 800px) 42vw, 240px" width="1200" height="1600"
-                    alt="Kitchen tile display with a countertop, gray drawers and a pendant light" loading="lazy" decoding="async">
-                  <span>Premium Kitchen Tiles Display</span>
-                </a>
-              </li>
-              <li id="premium-bathroom-display">
-                <a class="showroom-photo" href="assets/images/shop/optimized/premium-bathroom-display.webp" aria-label="View Bathroom Tile Display">
-                  <img src="assets/images/shop/optimized/premium-bathroom-display-768.webp"
-                    srcset="assets/images/shop/thumbnails/premium-bathroom-display-360.webp 360w, assets/images/shop/optimized/premium-bathroom-display-768.webp 768w"
-                    sizes="(max-width: 359px) calc(100vw - 64px), (max-width: 800px) 42vw, 240px" width="1200" height="1600"
-                    alt="Bathroom tile display with a white basin, a toilet and a black tiled floor" loading="lazy" decoding="async">
-                  <span>Bathroom Tile Display</span>
-                </a>
-              </li>
-              <li id="luxury-bathroom-display">
-                <a class="showroom-photo" href="assets/images/shop/optimized/luxury-bathroom-display.webp" aria-label="View Premium Bathroom Display">
-                  <img src="assets/images/shop/optimized/luxury-bathroom-display-768.webp"
-                    srcset="assets/images/shop/thumbnails/luxury-bathroom-display-360.webp 360w, assets/images/shop/optimized/luxury-bathroom-display-768.webp 768w"
-                    sizes="(max-width: 359px) calc(100vw - 64px), (max-width: 800px) 42vw, 240px" width="1200" height="1600"
-                    alt="Close view of a bathroom display with marble-look tiles, a basin and pendant lights" loading="lazy" decoding="async">
-                  <span>Premium Bathroom Display</span>
-                </a>
-              </li>
-            </ul>
-          </section>
-
-          <div class="showroom-gallery-row">
-            <section class="showroom-card showroom-gallery-section" aria-labelledby="showroom-store-title">
-              <h3 id="showroom-store-title">Storefront &amp; Interior</h3>
-              <ul class="showroom-gallery-grid showroom-shop-grid">
-                <li id="sahu-traders-storefront" class="showroom-gallery-wide">
-                  <a class="showroom-photo" href="assets/images/shop/optimized/sahu-traders-storefront.webp" aria-label="View Sahu Traders Storefront">
-                    <img src="assets/images/shop/optimized/sahu-traders-storefront-768.webp"
-                      srcset="assets/images/shop/thumbnails/sahu-traders-storefront-360.webp 360w, assets/images/shop/optimized/sahu-traders-storefront-768.webp 768w"
-                      sizes="(max-width: 800px) calc(100vw - 64px), 480px" width="1600" height="1200"
-                      alt="Sahu Traders storefront with the Simpolo sign and decorated entrance" loading="lazy" decoding="async">
-                    <span>Sahu Traders Storefront</span>
-                  </a>
-                </li>
-                <li id="showroom-interior">
-                  <a class="showroom-photo" href="assets/images/shop/optimized/showroom-interior.webp" aria-label="View Inside Our Showroom">
-                    <img src="assets/images/shop/optimized/showroom-interior-768.webp"
-                      srcset="assets/images/shop/thumbnails/showroom-interior-360.webp 360w, assets/images/shop/optimized/showroom-interior-768.webp 768w"
-                      sizes="(max-width: 359px) calc(100vw - 64px), (max-width: 800px) 42vw, 240px" width="960" height="1280"
-                      alt="Showroom interior with floor tiles and bathroom fixtures on display" loading="lazy" decoding="async">
-                    <span>Inside Our Showroom</span>
-                  </a>
-                </li>
-              </ul>
-            </section>
-            <section class="showroom-card showroom-gallery-section" id="showroom-sanitaryware" aria-labelledby="showroom-sanitaryware-title">
-              <header class="showroom-section-heading">
-                <h3 id="showroom-sanitaryware-title">Plumbing &amp; Sanitaryware</h3>
-                <a class="showroom-section-link" href="products.html?category=plumbing">Browse fittings &rarr;</a>
-              </header>
-              <ul class="showroom-gallery-grid showroom-sanitary-grid">
-                <li id="sanitaryware-collection">
-                  <a class="showroom-photo" href="assets/images/shop/optimized/sanitaryware-collection.webp" aria-label="View Wash Basins &amp; Bathroom Fittings">
-                    <img src="assets/images/shop/optimized/sanitaryware-collection-768.webp"
-                      srcset="assets/images/shop/thumbnails/sanitaryware-collection-360.webp 360w, assets/images/shop/optimized/sanitaryware-collection-768.webp 768w"
-                      sizes="(max-width: 359px) calc(100vw - 64px), (max-width: 800px) 42vw, 240px" width="1200" height="1600"
-                      alt="Showroom wall displaying wash basins, faucets, showers and toilets" loading="lazy" decoding="async">
-                    <span>Wash Basins &amp; Bathroom Fittings</span>
-                  </a>
-                </li>
-              </ul>
-            </section>
+      <div class="showroom-strip-grid">
+        <a href="assets/images/shop/optimized/sahu-traders-storefront.webp" class="showroom-strip-card showroom-photo" aria-label="View Sahu Traders Storefront">
+          <img src="assets/images/shop/thumbnails/sahu-traders-storefront-360.webp" alt="Sahu Traders Storefront" class="showroom-strip-img" loading="lazy">
+        </a>
+        <a href="assets/images/shop/optimized/kitchen-tiles-display.webp" class="showroom-strip-card showroom-photo" aria-label="View Kitchen Tiles Display">
+          <img src="assets/images/shop/thumbnails/kitchen-tiles-display-360.webp" alt="Kitchen Tiles Display" class="showroom-strip-img" loading="lazy">
+        </a>
+        <a href="assets/images/shop/optimized/luxury-bathroom-display.webp" class="showroom-strip-card showroom-photo" aria-label="View Luxury Bathroom Display">
+          <img src="assets/images/shop/thumbnails/luxury-bathroom-display-360.webp" alt="Luxury Bathroom Display" class="showroom-strip-img" loading="lazy">
+        </a>
+        <a href="assets/images/shop/optimized/simpolo-tiles-showroom.webp" class="showroom-strip-card showroom-photo" aria-label="View Simpolo Tiles Showroom">
+          <img src="assets/images/shop/thumbnails/simpolo-tiles-showroom-360.webp" alt="Simpolo Tiles Showroom" class="showroom-strip-img" loading="lazy">
+        </a>
+        <a href="assets/images/shop/optimized/showroom-interior.webp" class="showroom-strip-card showroom-photo" aria-label="View Showroom Interior">
+          <img src="assets/images/shop/thumbnails/showroom-interior-360.webp" alt="Showroom Interior" class="showroom-strip-img" loading="lazy">
+        </a>
+        <a href="assets/images/shop/optimized/designer-wall-tiles-display.webp" class="showroom-strip-card showroom-photo" aria-label="View Designer Wall Tiles Display">
+          <img src="assets/images/shop/thumbnails/designer-wall-tiles-display-360.webp" alt="Designer Wall Tiles Display" class="showroom-strip-img" loading="lazy">
+        </a>
+        <a href="about.html#showroom-gallery" class="showroom-strip-card showroom-view-all-card" aria-label="View All 8 Photos">
+          <div class="showroom-view-all-inner">
+            <svg viewBox="0 0 24 24"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></svg>
+            <span class="view-all-title">View<br>All 8 Photos</span>
+            <span class="view-all-arrow">&rarr;</span>
           </div>
-        </section>
+        </a>
       </div>
     </div>
+  </section>
 
-    <!-- ========================================================================
-         7. HOMEPAGE SHOWROOM VISIT & GOOGLE MAPS SECTION
-         ======================================================================== -->
-    <section class="showroom-visit-section" id="showroom-visit" aria-labelledby="showroom-visit-heading">
-      <div class="site-container">
-        <div class="showroom-visit-header" id="showroom-location">
-          <h2 class="section-title" id="showroom-visit-heading">Visit Our Showroom</h2>
-          <p class="section-subtitle">Find Sahu Traders in Kothia, Samastipur and explore our tiles, sanitaryware and building material collections.</p>
+  <!-- ========================================================================
+       10. OUR FEATURED BRANDS
+       ======================================================================== -->
+  <section class="featured-brands-section" aria-label="Our featured brands">
+    <div class="site-container">
+      <div class="section-heading-wrap">
+        <div class="section-title-row">
+          <span class="title-dash" aria-hidden="true"></span>
+          <h2 class="section-main-title">Our Featured Brands</h2>
+          <span class="title-dash" aria-hidden="true"></span>
         </div>
+        <p class="section-subtitle">Leading and trusted brands available at Sahu Traders</p>
+      </div>
 
-        <div class="showroom-visit-grid">
-          <!-- Left: Business Information & Google Rating -->
-          <div class="showroom-info-card">
-            <div class="showroom-biz-heading">
-              <h3 class="showroom-biz-title">Sahu Traders</h3>
-              <div class="showroom-biz-subtitle">Building Materials &amp; Tiles</div>
-            </div>
-
-            <div class="showroom-biz-details">
-              <div class="showroom-detail-row">
-                <span class="showroom-detail-label">Proprietor:</span>
-                <span class="showroom-detail-value">Manoj &amp; Rahul</span>
-              </div>
-              <div class="showroom-detail-row">
-                <span class="showroom-detail-label">Address:</span>
-                <span class="showroom-detail-value">Kothia, Samastipur, Bihar &ndash; 848122</span>
-              </div>
-              <div class="showroom-detail-row">
-                <span class="showroom-detail-label">Business Hours:</span>
-                <span class="showroom-detail-value">
-                  Monday to Sunday: 8:00 AM &ndash; 10:00 PM
-                  <span class="live-clock-badge" role="status" style="margin-left: 6px; display: inline-flex;">
-                    <span class="live-pulse-dot" aria-hidden="true"></span>
-                    <span data-business-status>Open Now</span>
-                  </span>
-                </span>
-              </div>
-              <div class="showroom-detail-row">
-                <span class="showroom-detail-label">Delivery:</span>
-                <span class="showroom-detail-value">Direct site delivery across all 38 districts of Bihar</span>
-              </div>
-              <div class="showroom-detail-row">
-                <span class="showroom-detail-label">Contact:</span>
-                <span class="showroom-detail-value">
-                  <a href="tel:+919430047804" style="color: var(--color-primary-navy); font-weight: 700; text-decoration: none;">+91 94300 47804</a>
-                </span>
-              </div>
-            </div>
-
-            <!-- Genuine Google Business Rating Card -->
-            <a href="https://maps.app.goo.gl/UK6SfYcs5dU8xfAy8" data-business-map target="_blank" rel="noopener noreferrer" class="google-reviews-badge" aria-label="View Sahu Traders reviews on Google Maps">
-              <div class="google-badge-left">
-                <svg width="22" height="22" viewBox="0 0 24 24"><path fill="#4285F4" d="M23.745 12.27c0-.7-.06-1.4-.19-2.07H12v4.51h6.6c-.29 1.52-1.14 2.8-2.4 3.65v3.03h3.88c2.27-2.09 3.665-5.17 3.665-9.12z"/><path fill="#34A853" d="M12 24c3.24 0 5.95-1.08 7.93-2.91l-3.88-3.03c-1.08.72-2.45 1.16-4.05 1.16-3.12 0-5.77-2.1-6.72-4.93H1.25v3.13C3.27 21.36 7.35 24 12 24z"/><path fill="#FBBC05" d="M5.28 14.29c-.25-.72-.38-1.49-.38-2.29s.14-1.57.38-2.29V6.57H1.25C.45 8.16 0 9.98 0 12s.45 3.84 1.25 5.43l4.03-3.14z"/><path fill="#EA4335" d="M12 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42C17.95 1.19 15.24 0 12 0 7.35 0 3.27 2.64 1.25 6.57l4.03 3.14c.95-2.83 3.6-4.96 6.72-4.96z"/></svg>
-                <div>
-                  <div class="google-badge-text">Google Business Listing &bull; <strong class="showroom-verified-rating" data-google-rating hidden></strong></div>
-                  <div style="font-size: 0.75rem; color: #64748B;">Verified Listing &bull; Kothia, Samastipur</div>
-                </div>
-              </div>
-              <span class="google-badge-link">View Reviews &rarr;</span>
-            </a>
-
-            <!-- Action Buttons -->
-            <div class="showroom-actions-group">
-              <a href="https://maps.app.goo.gl/UK6SfYcs5dU8xfAy8" data-business-map target="_blank" rel="noopener noreferrer" class="showroom-btn-primary">
-                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5"><polygon points="3 11 22 2 13 21 11 13 3 11"/></svg>
-                <span>Get Directions</span>
-              </a>
-              <a href="tel:+919430047804" class="showroom-btn-secondary">
-                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-                <span>Call Now</span>
-              </a>
-              <a href="https://wa.me/919430047804?text=Hello%20Sahu%20Traders%2C%20I%20would%20like%20to%20visit%20your%20showroom%20in%20Kothia%20and%20enquire%20about%20building%20materials." target="_blank" rel="noopener noreferrer" class="showroom-btn-whatsapp">
-                <svg viewBox="0 0 24 24" width="16" height="16" fill="#fff"><path d="M17.5 14.4c-.2-.1-1.4-.7-1.6-.8-.2-.1-.4-.1-.5.1-.2.2-.6.8-.8.9-.1.2-.3.2-.5.1-.2-.1-.9-.3-1.8-1.1-.7-.6-1.1-1.3-1.3-1.6-.1-.2 0-.4.1-.5.1-.1.2-.2.3-.4.1-.1.1-.2.2-.4.1-.1 0-.3 0-.4-.1-.1-.5-1.3-.7-1.8-.2-.5-.4-.4-.5-.4h-.5c-.2 0-.5.1-.7.3-.3.3-1 1-1 2.4s1 2.8 1.2 3c.2.2 2 3.1 4.9 4.3.7.3 1.2.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.3-.7.3-1.3.2-1.4-.1-.1-.3-.2-.5-.3z"/></svg>
-                <span>Chat on WhatsApp</span>
-              </a>
-              <a href="https://maps.app.goo.gl/UK6SfYcs5dU8xfAy8" data-business-map target="_blank" rel="noopener noreferrer" class="showroom-btn-secondary">
-                <span>Read Google Reviews</span>
-              </a>
-            </div>
+      <div class="brands-strip-card">
+        <div class="brands-strip-inner">
+          <div class="brand-item" title="Simpolo Tiles &amp; Bathware">
+            <img src="assets/images/brands/simpolo.svg" alt="Simpolo" class="brand-logo-img">
           </div>
-
-          <!-- Right: Interactive Google Maps Embed -->
-          <div class="showroom-map-card">
-            <div class="showroom-map-frame-wrap">
-              <iframe src="https://maps.google.com/maps?q=25.8500502%2C85.6126489&amp;z=17&amp;output=embed"
-                      title="Google Maps Location of Sahu Traders in Kothia, Samastipur"
-                      width="100%" height="380" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
-            </div>
-            <div class="showroom-map-bar">
-              <span><strong>Location:</strong> Kothia, Samastipur, Bihar 848122</span>
-              <a href="https://maps.app.goo.gl/UK6SfYcs5dU8xfAy8" data-business-map target="_blank" rel="noopener noreferrer">View on Google Maps &rarr;</a>
-            </div>
+          <div class="brand-item" title="UltraTech Cement">
+            <img src="assets/images/brands/ultratech.svg" alt="UltraTech" class="brand-logo-img">
+          </div>
+          <div class="brand-item" title="Varmora Tiles • Bathware">
+            <img src="assets/images/brands/varmora.svg" alt="Varmora" class="brand-logo-img">
+          </div>
+          <div class="brand-item" title="Kajaria">
+            <img src="assets/images/brands/kajaria.svg" alt="Kajaria" class="brand-logo-img">
+          </div>
+          <div class="brand-item" title="CERA">
+            <img src="assets/images/brands/cera.svg" alt="CERA" class="brand-logo-img">
+          </div>
+          <div class="brand-item" title="hindware">
+            <img src="assets/images/brands/hindware.svg" alt="Hindware" class="brand-logo-img">
           </div>
         </div>
       </div>
-    </section>
+    </div>
+  </section>
+
+  <!-- ========================================================================
+       11. BOTTOM BUSINESS LOCATION, GOOGLE MAPS & RATING SECTION
+       ======================================================================== -->
+  <section class="showroom-visit-section-v2" id="showroom-visit" aria-label="Showroom Location and Rating">
+    <div class="site-container">
+      <div class="location-three-col-grid">
+        <!-- Col 1: Visit Our Showroom Info Card -->
+        <div class="location-col-card location-info-col">
+          <div class="location-card-header">
+            <svg class="location-pin-icon" viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5a2.5 2.5 0 110-5 2.5 2.5 0 010 5z"/></svg>
+            <span class="location-card-tag">Visit Our Showroom</span>
+          </div>
+          <h3 class="location-brand-name">Sahu Traders</h3>
+          
+          <div class="location-details-list">
+            <div class="location-detail-item">
+              <svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5a2.5 2.5 0 110-5 2.5 2.5 0 010 5z"/></svg>
+              <span>Kothia, Samastipur, Bihar &ndash; 848122</span>
+            </div>
+            <div class="location-detail-item">
+              <svg viewBox="0 0 24 24"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+              <a href="tel:+919430047804">+91 94300 47804</a>
+            </div>
+            <div class="location-detail-item">
+              <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+              <span>Mon &ndash; Sun: 8:00 AM &ndash; 10:00 PM</span>
+            </div>
+            <div class="location-detail-item">
+              <svg viewBox="0 0 24 24"><path d="M20 8h-3V4H1v13h2c0 1.66 1.34 3 3 3s3-1.34 3-3h6c0 1.66 1.34 3 3 3s3-1.34 3-3h2v-5l-3-4zM6 18.5c-.83 0-1.5-.67-1.5-1.5s.67-1.5 1.5-1.5 1.5.67 1.5 1.5-.67 1.5-1.5 1.5zm13.5-9l1.96 2.5H17V9.5h2.5zm-1.5 9c-.83 0-1.5-.67-1.5-1.5s.67-1.5 1.5-1.5 1.5.67 1.5 1.5-.67 1.5-1.5 1.5z"/></svg>
+              <span>Delivery: Across Bihar</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Col 2: Interactive Google Map -->
+        <div class="location-col-card location-map-col">
+          <div class="map-iframe-container">
+            <iframe src="https://maps.google.com/maps?q=25.8500502%2C85.6126489&amp;z=17&amp;output=embed"
+                    title="Google Maps Location of Sahu Traders in Kothia, Samastipur"
+                    width="100%" height="240" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+          </div>
+        </div>
+
+        <!-- Col 3: Google Rating Card & Quick Action Buttons -->
+        <div class="location-col-card location-rating-col">
+          <div class="google-rating-box">
+            <div class="google-logo-row">
+              <svg width="22" height="22" viewBox="0 0 24 24"><path fill="#4285F4" d="M23.745 12.27c0-.7-.06-1.4-.19-2.07H12v4.51h6.6c-.29 1.52-1.14 2.8-2.4 3.65v3.03h3.88c2.27-2.09 3.665-5.17 3.665-9.12z"/><path fill="#34A853" d="M12 24c3.24 0 5.95-1.08 7.93-2.91l-3.88-3.03c-1.08.72-2.45 1.16-4.05 1.16-3.12 0-5.77-2.1-6.72-4.93H1.25v3.13C3.27 21.36 7.35 24 12 24z"/><path fill="#FBBC05" d="M5.28 14.29c-.25-.72-.38-1.49-.38-2.29s.14-1.57.38-2.29V6.57H1.25C.45 8.16 0 9.98 0 12s.45 3.84 1.25 5.43l4.03-3.14z"/><path fill="#EA4335" d="M12 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42C17.95 1.19 15.24 0 12 0 7.35 0 3.27 2.64 1.25 6.57l4.03 3.14c.95-2.83 3.6-4.96 6.72-4.96z"/></svg>
+              <span class="google-text-title">Google</span>
+            </div>
+            <div class="google-business-title">Sahu Traders</div>
+            <div class="google-stars-row">
+              <span class="google-numeric-score">5.0</span>
+              <span class="google-stars-icons">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+              <a href="https://maps.app.goo.gl/UK6SfYcs5dU8xfAy8" target="_blank" rel="noopener noreferrer" class="google-reviews-link" aria-label="View Google Reviews">
+                <span>View Reviews</span>
+                <svg viewBox="0 0 24 24"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14L21 3"/></svg>
+              </a>
+            </div>
+          </div>
+
+          <div class="location-action-stack">
+            <a href="https://maps.app.goo.gl/UK6SfYcs5dU8xfAy8" data-business-map target="_blank" rel="noopener noreferrer" class="loc-btn loc-btn-orange">
+              <span>Get Directions</span>
+            </a>
+            <a href="https://wa.me/919430047804?text=Hello%20Sahu%20Traders%2C%20I%20would%20like%20to%20visit%20your%20showroom%20in%20Kothia%20and%20enquire%20about%20building%20materials." target="_blank" rel="noopener noreferrer" class="loc-btn loc-btn-green">
+              <span>Chat on WhatsApp</span>
+            </a>
+            <a href="tel:+919430047804" class="loc-btn loc-btn-navy">
+              <span>Call Now</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
   </main>
 
   <dialog class="showroom-viewer" aria-label="Showroom photo viewer">
@@ -833,31 +966,110 @@
   </dialog>
 
   <!-- ========================================================================
-       8. BOTTOM CONTACT BAR
+       12. PREMIUM 5-COLUMN DARK NAVY FOOTER
        ======================================================================== -->
-  <footer class="bottom-contact-bar" aria-label="Footer quick contact">
-    <div class="site-container bottom-contact-inner">
-      <!-- Location -->
-      <a href="https://maps.app.goo.gl/UK6SfYcs5dU8xfAy8" data-business-map target="_blank" rel="noopener noreferrer" class="bottom-contact-item" aria-label="Open the Sahu Traders location in Google Maps">
-        <svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5a2.5 2.5 0 110-5 2.5 2.5 0 010 5z"/></svg>
-        <span>Kothia, Samastipur, Bihar - 848122</span>
-      </a>
+  <footer class="main-footer-v2" aria-label="Main footer">
+    <div class="site-container">
+      <div class="footer-columns-grid">
+        <!-- Col 1: Brand & Intro -->
+        <div class="footer-col footer-col-brand">
+          <a href="index.html" class="footer-brand-logo" aria-label="Sahu Traders Home">
+            <img src="assets/images/branding/logo.svg" alt="Sahu Traders" width="200" height="42">
+          </a>
+          <p class="footer-intro-text">
+            Your trusted partner for Tiles, Cement, Sand, Bricks, Steel, Plumbing, Electrical and more in Kothia, Samastipur (Bihar).
+          </p>
+          <div class="footer-social-row">
+            <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" aria-label="Facebook" class="social-icon-circle">
+              <svg viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+            </a>
+            <a href="https://wa.me/919430047804" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp" class="social-icon-circle">
+              <svg viewBox="0 0 24 24"><path d="M17.5 14.4c-.2-.1-1.4-.7-1.6-.8-.2-.1-.4-.1-.5.1-.2.2-.6.8-.8.9-.1.2-.3.2-.5.1-.2-.1-.9-.3-1.8-1.1-.7-.6-1.1-1.3-1.3-1.6-.1-.2 0-.4.1-.5.1-.1.2-.2.3-.4.1-.1.1-.2.2-.4.1-.1 0-.3 0-.4-.1-.1-.5-1.3-.7-1.8-.2-.5-.4-.4-.5-.4h-.5c-.2 0-.5.1-.7.3-.3.3-1 1-1 2.4s1 2.8 1.2 3c.2.2 2 3.1 4.9 4.3.7.3 1.2.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.3-.7.3-1.3.2-1.4-.1-.1-.3-.2-.5-.3z"/></svg>
+            </a>
+            <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Instagram" class="social-icon-circle">
+              <svg viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+            </a>
+            <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" class="social-icon-circle">
+              <svg viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+            </a>
+            <a href="https://youtube.com" target="_blank" rel="noopener noreferrer" aria-label="YouTube" class="social-icon-circle">
+              <svg viewBox="0 0 24 24"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"/><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"/></svg>
+            </a>
+          </div>
+        </div>
 
-      <span class="v-separator" aria-hidden="true"></span>
+        <!-- Col 2: Quick Links -->
+        <div class="footer-col">
+          <h4 class="footer-col-title">Quick Links</h4>
+          <ul class="footer-links-list">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="products.html">All Products</a></li>
+            <li><a href="bulk-enquiry.html">Bulk Enquiry</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </div>
 
-      <!-- Phone Pill Button -->
-      <a href="tel:+919430047804" class="bottom-call-btn" aria-label="Call 94300 47804">
-        <svg viewBox="0 0 24 24"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
-        <span class="bottom-desktop-label">94300 47804</span><span class="bottom-mobile-label">Call</span>
-      </a>
+        <!-- Col 3: Our Products -->
+        <div class="footer-col">
+          <h4 class="footer-col-title">Our Products</h4>
+          <ul class="footer-links-list">
+            <li><a href="products.html?category=tiles">Tiles &amp; Wall Tiles</a></li>
+            <li><a href="products.html?category=cement">Cement</a></li>
+            <li><a href="products.html?category=sand">Sand &amp; Aggregate</a></li>
+            <li><a href="products.html?category=bricks">Bricks &amp; Blocks</a></li>
+            <li><a href="products.html?category=steel">Steel &amp; TMT</a></li>
+            <li><a href="products.html?category=plumbing">Plumbing &amp; Sanitary</a></li>
+            <li><a href="products.html?category=electrical">Electrical Items</a></li>
+          </ul>
+        </div>
 
-      <span class="v-separator" aria-hidden="true"></span>
+        <!-- Col 4: Contact Info -->
+        <div class="footer-col">
+          <h4 class="footer-col-title">Contact Info</h4>
+          <ul class="footer-contact-list">
+            <li>
+              <svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5a2.5 2.5 0 110-5 2.5 2.5 0 010 5z"/></svg>
+              <span>Kothia, Samastipur, Bihar &ndash; 848122</span>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+              <a href="tel:+919430047804">+91 94300 47804</a>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              <a href="mailto:info@sahutraders.com">info@sahutraders.com</a>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+              <span>Mon &ndash; Sun: 8:00 AM &ndash; 10:00 PM</span>
+            </li>
+          </ul>
+        </div>
 
-      <!-- WhatsApp Button -->
-      <a href="https://wa.me/919430047804?text=Hello%20Sahu%20Traders,%20I%20would%20like%20to%20enquire%20about%20building%20materials%20and%20tiles." target="_blank" rel="noopener noreferrer" class="bottom-whatsapp-btn" aria-label="Chat on WhatsApp">
-        <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="12" fill="#25D366"/><path fill="#FFFFFF" d="M17.5 14.4c-.2-.1-1.4-.7-1.6-.8-.2-.1-.4-.1-.5.1-.2.2-.6.8-.8.9-.1.2-.3.2-.5.1-.2-.1-.9-.3-1.8-1.1-.7-.6-1.1-1.3-1.3-1.6-.1-.2 0-.4.1-.5.1-.1.2-.2.3-.4.1-.1.1-.2.2-.4.1-.1 0-.3 0-.4-.1-.1-.5-1.3-.7-1.8-.2-.5-.4-.4-.5-.4h-.5c-.2 0-.5.1-.7.3-.3.3-1 1-1 2.4s1 2.8 1.2 3c.2.2 2 3.1 4.9 4.3.7.3 1.2.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.3-.7.3-1.3.2-1.4-.1-.1-.3-.2-.5-.3z"/></svg>
-        <span class="bottom-desktop-label">Chat on WhatsApp</span><span class="bottom-mobile-label">WhatsApp</span>
-      </a>
+        <!-- Col 5: Delivery Card -->
+        <div class="footer-col footer-col-delivery">
+          <div class="footer-delivery-card">
+            <svg class="footer-truck-icon" viewBox="0 0 24 24">
+              <path d="M20 8h-3V4H1v13h2c0 1.66 1.34 3 3 3s3-1.34 3-3h6c0 1.66 1.34 3 3 3s3-1.34 3-3h2v-5l-3-4zM6 18.5c-.83 0-1.5-.67-1.5-1.5s.67-1.5 1.5-1.5 1.5.67 1.5 1.5-.67 1.5-1.5 1.5zm13.5-9l1.96 2.5H17V9.5h2.5zm-1.5 9c-.83 0-1.5-.67-1.5-1.5s.67-1.5 1.5-1.5 1.5.67 1.5 1.5-.67 1.5-1.5 1.5z"/>
+            </svg>
+            <span class="footer-delivery-title">Delivery<br>Across Bihar</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom-bar">
+        <div class="footer-bottom-inner">
+          <p class="copyright-text">&copy; 2026 Sahu Traders. All Rights Reserved.</p>
+          <div class="footer-legal-links">
+            <a href="contact.html">Privacy Policy</a>
+            <span class="legal-sep">&bull;</span>
+            <a href="contact.html">Terms &amp; Conditions</a>
+            <span class="legal-sep">&bull;</span>
+            <a href="sitemap.xml">Sitemap</a>
+          </div>
+        </div>
+      </div>
     </div>
   </footer>
 
