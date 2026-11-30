@@ -84,7 +84,7 @@
   <header class="top-bar">
     <div class="site-container top-bar-inner">
       <div class="top-info-group">
-        <a href="contact.html" class="top-info-item top-location-item" title="Sahu Traders Store Location">
+        <a href="https://maps.app.goo.gl/UK6SfYcs5dU8xfAy8" data-business-map target="_blank" rel="noopener noreferrer" class="top-info-item top-location-item" aria-label="Open the Sahu Traders location in Google Maps">
           <svg class="info-icon" viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5a2.5 2.5 0 110-5 2.5 2.5 0 010 5z"/></svg>
           <span class="location-full">Kothia, Samastipur, Bihar - 848122</span>
           <span class="location-short">Kothia, Samastipur</span>
@@ -140,6 +140,14 @@
     </div>
   </header>
 
+  <!-- Mobile Search Bar -->
+  <div class="mobile-search-bar">
+    <form class="search-box" action="products.html" method="GET">
+      <input type="text" name="search" class="search-input" placeholder="Search Balu, Gitti, Sariya, Cement, Tiles...">
+      <button type="submit" class="search-btn" aria-label="Submit Search"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/></svg></button>
+    </form>
+  </div>
+
   <!-- Navigation Bar -->
   <nav class="main-nav">
     <div class="site-container">
@@ -153,7 +161,7 @@
         <li class="nav-item"><a href="products.html?category=plumbing" class="nav-link"><span>Plumbing</span></a></li>
         <li class="nav-item"><a href="products.html?category=electrical" class="nav-link"><span>Electrical</span></a></li>
         <li class="nav-item"><a href="bulk-enquiry.html" class="nav-link"><span>Bulk Order</span></a></li>
-        <li class="nav-item"><a href="about.html" class="nav-link"><span>About Us</span></a></li>
+        <li class="nav-item"><a href="index.html#showroom-gallery" class="nav-link"><span>Showroom</span></a></li>
         <li class="nav-item"><a href="contact.html" class="nav-link"><span>Contact</span></a></li>
       </ul>
     </div>
@@ -175,28 +183,32 @@
   <!-- Bottom Contact Bar -->
   <footer class="bottom-contact-bar">
     <div class="site-container bottom-contact-inner">
-      <div class="bottom-contact-item">
+      <a href="https://maps.app.goo.gl/UK6SfYcs5dU8xfAy8" data-business-map target="_blank" rel="noopener noreferrer" class="bottom-contact-item" aria-label="Open the Sahu Traders location in Google Maps">
         <svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5a2.5 2.5 0 110-5 2.5 2.5 0 010 5z"/></svg>
         <span>Kothia, Samastipur, Bihar - 848122</span>
-      </div>
+      </a>
       <span class="v-separator"></span>
       <a href="tel:+919430047804" class="bottom-call-btn">
         <svg viewBox="0 0 24 24"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
-        <span>94300 47804</span>
+        <span class="bottom-desktop-label">94300 47804</span><span class="bottom-mobile-label">Call</span>
       </a>
       <span class="v-separator"></span>
       <a href="https://wa.me/919430047804" target="_blank" rel="noopener noreferrer" class="bottom-whatsapp-btn">
         <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="12" fill="#25D366"/><path fill="#FFFFFF" d="M17.5 14.4c-.2-.1-1.4-.7-1.6-.8-.2-.1-.4-.1-.5.1-.2.2-.6.8-.8.9-.1.2-.3.2-.5.1-.2-.1-.9-.3-1.8-1.1-.7-.6-1.1-1.3-1.3-1.6-.1-.2 0-.4.1-.5.1-.1.2-.2.3-.4.1-.1.1-.2.2-.4.1-.1 0-.3 0-.4-.1-.1-.5-1.3-.7-1.8-.2-.5-.4-.4-.5-.4h-.5c-.2 0-.5.1-.7.3-.3.3-1 1-1 2.4s1 2.8 1.2 3c.2.2 2 3.1 4.9 4.3.7.3 1.2.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.3-.7.3-1.3.2-1.4-.1-.1-.3-.2-.5-.3z"/></svg>
-        <span>Chat on WhatsApp</span>
+        <span class="bottom-desktop-label">Chat on WhatsApp</span><span class="bottom-mobile-label">WhatsApp</span>
       </a>
     </div>
   </footer>
 
   <script src="js/main.js"></script>
+  <script src="js/enquiry.js"></script>
   <script>
-    async function renderCartPage() {
+    function renderCartPage() {
       const area = document.getElementById('cartContentArea');
       const cart = CartManager.getCart();
+      const previousForm = document.getElementById('cartEnquiryForm');
+      const draft = previousForm ? new FormData(previousForm) : null;
+      const deliveryOpen = previousForm?.querySelector('.enquiry-delivery-options').open;
 
       if (!cart.length) {
         area.innerHTML = `
@@ -239,7 +251,7 @@
                 const itemSubtotal = item.price ? item.price * item.quantity : null;
                 return `
                   <tr class="cart-item-row" data-id="${item.id}">
-                    <td>
+                    <td data-label="Material">
                       <div class="cart-product-cell">
                         <img src="${item.image || 'assets/images/categories/cat-tiles.webp'}" alt="${escapeHtml(item.name)}" class="cart-thumb-img">
                         <div>
@@ -247,22 +259,22 @@
                         </div>
                       </div>
                     </td>
-                    <td style="color: #64748B; font-size: 0.85rem;">${escapeHtml(item.category)}</td>
-                    <td style="font-weight: 700; color: #03122E; font-size: 0.88rem;">
+                    <td data-label="Category" style="color: #64748B; font-size: 0.85rem;">${escapeHtml(item.category)}</td>
+                    <td data-label="Unit Price" style="font-weight: 700; color: #03122E; font-size: 0.88rem;">
                       ${item.price ? `Rs. ${item.price} <span style="font-size:0.72rem; color:#64748B;">/${escapeHtml(item.unit || 'Unit')}</span>` : 'Contact for Price'}
                     </td>
-                    <td>
+                    <td data-label="Quantity">
                       <div class="qty-control">
                         <button type="button" class="qty-btn minus" onclick="updateItemQty('${item.id}', ${item.quantity - 1})">-</button>
                         <input type="number" class="qty-input" value="${item.quantity}" min="1" onchange="updateItemQty('${item.id}', this.value)">
                         <button type="button" class="qty-btn plus" onclick="updateItemQty('${item.id}', ${item.quantity + 1})">+</button>
                       </div>
                     </td>
-                    <td style="font-weight: 800; color: var(--color-primary-orange); font-size: 0.95rem;">
+                    <td data-label="Estimated Subtotal" style="font-weight: 800; color: var(--color-primary-orange); font-size: 0.95rem;">
                       ${itemSubtotal ? `Rs. ${itemSubtotal.toLocaleString('en-IN')}` : 'To be quoted'}
                     </td>
-                    <td>
-                      <button type="button" class="cart-remove-btn" onclick="removeItem('${item.id}')">Remove</button>
+                    <td data-label="Action">
+                      <button type="button" class="cart-remove-btn" onclick="removeItem('${item.id}')">Remove Item</button>
                     </td>
                   </tr>
                 `;
@@ -284,109 +296,42 @@
           </div>
         </div>
 
-        <!-- Form for Delivery & Bihar Districts -->
         <div class="enquiry-card">
-          <h3 style="font-size: 1.15rem; font-weight: 800; color: #03122E; margin-bottom: 8px;">Delivery Details for Bihar Site Supply</h3>
-          <p style="font-size: 0.85rem; color: #64748B; margin-bottom: 20px;">
-            Provide your site address to generate your complete bill-of-materials quotation on WhatsApp.
-          </p>
+          <h3 class="quick-enquiry-heading">Ask for Today's Price</h3>
+          <p class="quick-enquiry-intro">Your selected materials and quantities are already included. Add your area to open the enquiry on WhatsApp.</p>
 
-          <form id="cartEnquiryForm" onsubmit="event.preventDefault(); submitCartWhatsApp();">
-            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-bottom: 14px;">
-              <div class="form-group" style="margin-bottom:0;">
-                <label for="cartCustName" class="form-label">Customer Name *</label>
-                <input type="text" id="cartCustName" class="form-control" placeholder="Enter your full name" required>
-              </div>
-              <div class="form-group" style="margin-bottom:0;">
-                <label for="cartCustPhone" class="form-label">Mobile Number *</label>
-                <input type="tel" id="cartCustPhone" class="form-control" placeholder="10-digit mobile number" pattern="[0-9]{10}" required>
-              </div>
+          <form id="cartEnquiryForm" class="quick-enquiry-form" onsubmit="event.preventDefault(); submitCartWhatsApp(event);">
+            <div class="form-group">
+              <label for="cartArea" class="form-label">Village, town or area</label>
+              <input type="text" name="area" id="cartArea" class="form-control" maxlength="100" autocomplete="address-level2" placeholder="e.g. Kothia, Samastipur" required>
             </div>
-
-            <div style="display: grid; grid-template-columns: 2fr 1fr; gap: 16px; margin-bottom: 14px;">
-              <div class="form-group" style="margin-bottom:0;">
-                <label for="cartCustLocation" class="form-label">Village / City &amp; Full Delivery Address *</label>
-                <input type="text" id="cartCustLocation" class="form-control" placeholder="Street, Village, Landmark" required>
+            <div class="quick-enquiry-actions">
+              <button type="submit" value="price" class="btn-submit-enquiry">Ask for Today's Price on WhatsApp</button>
+              <button type="button" onclick="clearCartConfirm()" class="quick-enquiry-clear">Clear Enquiry Cart</button>
+            </div>
+            <details class="enquiry-delivery-options">
+              <summary>Request a delivery quote</summary>
+              <div class="form-group">
+                <label for="cartAddress" class="form-label">Full delivery address</label>
+                <input type="text" name="address" id="cartAddress" class="form-control" autocomplete="street-address" maxlength="240" placeholder="Street, village and landmark">
               </div>
-              <div class="form-group" style="margin-bottom:0;">
-                <label for="cartDistrict" class="form-label">District (Bihar) *</label>
-                <select id="cartDistrict" class="form-control" required>
-                  <option value="">Select District</option>
-                  <option value="Samastipur" selected>Samastipur</option>
-                  <option value="Araria">Araria</option>
-                  <option value="Arwal">Arwal</option>
-                  <option value="Aurangabad">Aurangabad</option>
-                  <option value="Banka">Banka</option>
-                  <option value="Begusarai">Begusarai</option>
-                  <option value="Bhagalpur">Bhagalpur</option>
-                  <option value="Bhojpur">Bhojpur</option>
-                  <option value="Buxar">Buxar</option>
-                  <option value="Darbhanga">Darbhanga</option>
-                  <option value="East Champaran">East Champaran</option>
-                  <option value="Gaya">Gaya</option>
-                  <option value="Gopalganj">Gopalganj</option>
-                  <option value="Jamui">Jamui</option>
-                  <option value="Jehanabad">Jehanabad</option>
-                  <option value="Kaimur">Kaimur</option>
-                  <option value="Katihar">Katihar</option>
-                  <option value="Khagaria">Khagaria</option>
-                  <option value="Kishanganj">Kishanganj</option>
-                  <option value="Lakhisarai">Lakhisarai</option>
-                  <option value="Madhepura">Madhepura</option>
-                  <option value="Madhubani">Madhubani</option>
-                  <option value="Munger">Munger</option>
-                  <option value="Muzaffarpur">Muzaffarpur</option>
-                  <option value="Nalanda">Nalanda</option>
-                  <option value="Nawada">Nawada</option>
-                  <option value="Patna">Patna</option>
-                  <option value="Purnia">Purnia</option>
-                  <option value="Rohtas">Rohtas</option>
-                  <option value="Saharsa">Saharsa</option>
-                  <option value="Saran">Saran</option>
-                  <option value="Sheikhpura">Sheikhpura</option>
-                  <option value="Sheohar">Sheohar</option>
-                  <option value="Sitamarhi">Sitamarhi</option>
-                  <option value="Siwan">Siwan</option>
-                  <option value="Supaul">Supaul</option>
-                  <option value="Vaishali">Vaishali</option>
-                  <option value="West Champaran">West Champaran</option>
-                </select>
+              <div class="form-group">
+                <label for="cartPin" class="form-label">PIN code</label>
+                <input type="text" name="pincode" id="cartPin" class="form-control" inputmode="numeric" autocomplete="postal-code" maxlength="6" placeholder="6-digit PIN code">
               </div>
-            </div>
-
-            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-bottom: 14px;">
-              <div class="form-group" style="margin-bottom:0;">
-                <label for="cartPinCode" class="form-label">PIN Code *</label>
-                <input type="text" id="cartPinCode" class="form-control" placeholder="6-digit PIN code (e.g. 848122)" pattern="[0-9]{6}" required>
-              </div>
-              <div class="form-group" style="margin-bottom:0;">
-                <label for="cartDeliveryDate" class="form-label">Required Delivery Date</label>
-                <input type="date" id="cartDeliveryDate" class="form-control">
-              </div>
-            </div>
-
-            <div class="form-group" style="margin-bottom: 16px;">
-              <label for="cartCustNotes" class="form-label">Additional Instructions / Site Access</label>
-              <input type="text" id="cartCustNotes" class="form-control" placeholder="Truck access details, unloading crane requirements...">
-            </div>
-
-            <!-- Mandatory Business Note -->
-            <div style="background: #FFFBEB; border-left: 4px solid #F59E0B; padding: 10px 14px; margin-bottom: 20px; font-size: 0.82rem; color: #92400E;">
-              <strong>Note:</strong> Final pricing, product availability and delivery charges will be confirmed by Sahu Traders.
-            </div>
-
-            <div style="display: flex; gap: 14px; flex-wrap: wrap;">
-              <button type="submit" class="btn-submit-enquiry" style="flex: 2; min-width: 260px;">
-                <svg viewBox="0 0 24 24" style="width: 20px; height: 20px; fill: currentColor;"><path d="M17.5 14.4c-.2-.1-1.4-.7-1.6-.8-.2-.1-.4-.1-.5.1-.2.2-.6.8-.8.9-.1.2-.3.2-.5.1-.2-.1-.9-.3-1.8-1.1-.7-.6-1.1-1.3-1.3-1.6-.1-.2 0-.4.1-.5.1-.1.2-.2.3-.4.1-.1.1-.2.2-.4.1-.1 0-.3 0-.4-.1-.1-.5-1.3-.7-1.8-.2-.5-.4-.4-.5-.4h-.5c-.2 0-.5.1-.7.3-.3.3-1 1-1 2.4s1 2.8 1.2 3c.2.2 2 3.1 4.9 4.3.7.3 1.2.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.3-.7.3-1.3.2-1.4-.1-.1-.3-.2-.5-.3z"/></svg>
-                <span>Send Enquiry on WhatsApp</span>
-              </button>
-              <button type="button" onclick="clearCartConfirm()" style="flex: 1; min-width: 130px; background: #F1F5F9; color: #475569; font-weight: 700; border-radius: 8px; border: 1px solid #CBD5E1; padding: 10px;">
-                Clear Enquiry Cart
-              </button>
-            </div>
+              <p class="enquiry-delivery-error" role="alert" data-delivery-error hidden></p>
+              <button type="submit" value="delivery" class="btn-submit-enquiry">Ask for Delivery Quote on WhatsApp</button>
+            </details>
           </form>
         </div>
       `;
+      if (draft) {
+        const form = document.getElementById('cartEnquiryForm');
+        for (const [name, value] of draft) {
+          form.elements.namedItem(name).value = value;
+        }
+        form.querySelector('.enquiry-delivery-options').open = deliveryOpen;
+      }
     }
 
     function updateItemQty(id, qty) {
@@ -407,62 +352,17 @@
       }
     }
 
-    function submitCartWhatsApp() {
-      const name = document.getElementById('cartCustName').value.trim();
-      const phone = document.getElementById('cartCustPhone').value.trim();
-      const location = document.getElementById('cartCustLocation').value.trim();
-      const district = document.getElementById('cartDistrict').value;
-      const pincode = document.getElementById('cartPinCode').value.trim();
-      const date = document.getElementById('cartDeliveryDate').value;
-      const notes = document.getElementById('cartCustNotes').value.trim();
+    function submitCartWhatsApp(event) {
+      const form = event.currentTarget;
       const cart = CartManager.getCart();
+      const area = readEnquiryArea(form);
+      if (!cart.length || !area) return;
 
-      if (!name || !phone || !location || !district || !pincode) {
-        alert('Please fill in all required fields including district and PIN code.');
-        return;
-      }
+      const wantsDelivery = event.submitter?.value === 'delivery';
+      const delivery = wantsDelivery ? readEnquiryDelivery(form) : null;
+      if (wantsDelivery && !delivery) return;
 
-      let msg = `Hello Sahu Traders,\n\n`;
-      msg += `I would like to enquire about the following materials:\n\n`;
-
-      let totalEst = 0;
-      let hasEstimatedPrices = false;
-
-      cart.forEach((item, idx) => {
-        const itemSubtotal = item.price ? item.price * item.quantity : null;
-        if (itemSubtotal) {
-          totalEst += itemSubtotal;
-          hasEstimatedPrices = true;
-        }
-
-        msg += `Product: ${item.name}\n`;
-        msg += `Quantity: ${item.quantity} ${item.unit || 'Units'}\n`;
-        if (item.price) {
-          msg += `Price: Rs. ${item.price} / ${item.unit || 'Unit'} (Indicative)\n`;
-          msg += `Estimated Subtotal: Rs. ${itemSubtotal.toLocaleString('en-IN')}\n`;
-        } else {
-          msg += `Price: Contact for Price\n`;
-        }
-        msg += `\n`;
-      });
-
-      if (hasEstimatedPrices) {
-        msg += `*Total Estimated Material Cost:* Rs. ${totalEst.toLocaleString('en-IN')}\n\n`;
-      }
-
-      msg += `*Customer Details:*\n`;
-      msg += `Customer Name: ${name}\n`;
-      msg += `Mobile Number: ${phone}\n`;
-      msg += `Delivery Location: ${location}\n`;
-      msg += `District: ${district} (Bihar)\n`;
-      msg += `PIN Code: ${pincode}\n`;
-      if (date) msg += `Required Delivery Date: ${date}\n`;
-      if (notes) msg += `Additional Requirements: ${notes}\n`;
-
-      msg += `\nPlease confirm availability, final pricing and delivery charges.\n\nThank you.`;
-
-      const url = `https://wa.me/919430047804?text=${encodeURIComponent(msg)}`;
-      window.open(url, '_blank');
+      openMaterialEnquiry(cart, area, delivery);
     }
 
     document.addEventListener('DOMContentLoaded', renderCartPage);

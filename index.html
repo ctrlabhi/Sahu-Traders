@@ -6,24 +6,27 @@
   <title>Sahu Traders | Building Materials &amp; Tiles | Kothia, Samastipur, Bihar</title>
   <meta name="description" content="Sahu Traders in Kothia, Samastipur, Bihar offers tiles, cement, sand, aggregate, bricks, steel, plumbing, electrical products and bulk construction material supply. Contact 9430047804.">
   <meta name="keywords" content="Sahu Traders, Building Materials, Tiles, Simpolo, Cement, Sand, Balu, Aggregate, Gitti, Bricks, TMT Steel, Kothia, Samastipur, Bihar">
-  <meta name="author" content="Sahu Traders (Rahul Kumar)">
+  <meta name="author" content="Sahu Traders">
   
   <!-- Open Graph Meta Tags -->
   <meta property="og:title" content="Sahu Traders | Building Materials &amp; Tiles">
   <meta property="og:description" content="Complete Building Material &amp; Tiles Solution in Kothia, Samastipur, Bihar. Genuine branded products with on-time delivery across Bihar.">
   <meta property="og:type" content="website">
-  <meta property="og:image" content="assets/images/banners/hero-showcase.webp">
+  <meta property="og:image" content="assets/images/shop/optimized/sahu-traders-storefront.webp">
   <meta property="og:locale" content="en_IN">
 
   <!-- Favicon -->
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
   
   <!-- Preload Critical Hero Asset -->
-  <link rel="preload" as="image" href="assets/images/banners/hero-showcase.webp" fetchpriority="high">
+  <link rel="preload" as="image" href="assets/images/shop/optimized/sahu-traders-storefront-768.webp"
+        imagesrcset="assets/images/shop/thumbnails/sahu-traders-storefront-360.webp 360w, assets/images/shop/optimized/sahu-traders-storefront-768.webp 768w"
+        imagesizes="(max-width: 767px) calc(100vw - 28px), (max-width: 1024px) 426px, 507px" fetchpriority="high">
   
   <!-- Stylesheets -->
   <link rel="stylesheet" href="css/style.css">
   <link rel="stylesheet" href="css/responsive.css">
+  <link rel="stylesheet" href="css/showroom.css">
 
   <!-- LocalBusiness Structured Data -->
   <script type="application/ld+json">
@@ -31,8 +34,15 @@
     "@context": "https://schema.org",
     "@type": "HomeGoodsStore",
     "name": "Sahu Traders",
-    "founder": "Rahul Kumar",
-    "image": "assets/images/banners/hero-showcase.webp",
+    "description": "Building materials and tiles supplier in Kothia, Samastipur with showroom displays for tiles, bathroom fittings and sanitaryware.",
+    "image": "assets/images/shop/optimized/sahu-traders-storefront.webp",
+    "hasMap": "https://maps.app.goo.gl/UK6SfYcs5dU8xfAy8",
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 25.8500502,
+      "longitude": 85.6126489
+    },
+    "areaServed": { "@type": "AdministrativeArea", "name": "Bihar" },
     "telephone": "+919430047804",
     "address": {
       "@type": "PostalAddress",
@@ -55,8 +65,7 @@
       ],
       "opens": "08:00",
       "closes": "22:00"
-    },
-    "priceRange": "$$"
+    }
   }
   </script>
 </head>
@@ -68,7 +77,7 @@
   <header class="top-bar" aria-label="Business contact details">
     <div class="site-container top-bar-inner">
       <div class="top-info-group">
-        <a href="contact.html" class="top-info-item top-location-item" title="Sahu Traders Store Location">
+        <a href="https://maps.app.goo.gl/UK6SfYcs5dU8xfAy8" data-business-map target="_blank" rel="noopener noreferrer" class="top-info-item top-location-item" aria-label="Open the Sahu Traders location in Google Maps">
           <svg class="info-icon" viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5a2.5 2.5 0 110-5 2.5 2.5 0 010 5z"/></svg>
           <span class="location-full">Kothia, Samastipur, Bihar - 848122</span>
           <span class="location-short">Kothia, Samastipur</span>
@@ -155,6 +164,14 @@
     </div>
   </header>
 
+  <!-- Mobile Search Bar -->
+  <div class="mobile-search-bar">
+    <form class="search-box" action="products.html" method="GET">
+      <input type="text" name="search" class="search-input" placeholder="Search Balu, Gitti, Sariya, Cement, Tiles...">
+      <button type="submit" class="search-btn" aria-label="Submit Search"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/></svg></button>
+    </form>
+  </div>
+
   <!-- ========================================================================
        3. NAVIGATION BAR
        ======================================================================== -->
@@ -192,10 +209,10 @@
             <svg class="arrow-down" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg>
           </a>
           <ul class="dropdown-menu">
-            <li class="dropdown-item"><a href="products.html?category=sand">River Sand (Fine Balu)</a></li>
-            <li class="dropdown-item"><a href="products.html?category=sand">Coarse Masonry Sand</a></li>
-            <li class="dropdown-item"><a href="products.html?category=aggregate">10mm Stone Aggregate</a></li>
-            <li class="dropdown-item"><a href="products.html?category=aggregate">20mm Stone Aggregate</a></li>
+            <li class="dropdown-item"><a href="products.html?category=sand&amp;sub=Fine+Sand">River Sand (Fine Balu)</a></li>
+            <li class="dropdown-item"><a href="products.html?category=sand&amp;sub=Coarse+Sand">Coarse Masonry Sand</a></li>
+            <li class="dropdown-item"><a href="products.html?category=aggregate&amp;sub=10mm+Aggregate">10mm Stone Aggregate</a></li>
+            <li class="dropdown-item"><a href="products.html?category=aggregate&amp;sub=20mm+Aggregate">20mm Stone Aggregate</a></li>
           </ul>
         </li>
         <li class="nav-item">
@@ -219,14 +236,14 @@
           </a>
         </li>
         <li class="nav-item">
-          <a href="about.html" class="nav-link">
+          <a href="#showroom-gallery" class="nav-link">
             <span>More</span>
             <svg class="arrow-down" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg>
           </a>
           <ul class="dropdown-menu">
             <li class="dropdown-item"><a href="bulk-enquiry.html" style="font-weight:700; color:var(--color-primary-orange);">Bulk Site Supply</a></li>
-            <li class="dropdown-item"><a href="about.html">About Sahu Traders</a></li>
-            <li class="dropdown-item"><a href="contact.html">Contact &amp; Directions</a></li>
+            <li class="dropdown-item"><a href="#showroom-gallery">Showroom Photos</a></li>
+            <li class="dropdown-item"><a href="#showroom-location">Contact &amp; Directions</a></li>
             <li class="dropdown-item"><a href="enquiry.html">Custom Price Enquiry</a></li>
             <li class="dropdown-item"><a href="cart.html">View Enquiry Cart</a></li>
           </ul>
@@ -238,9 +255,10 @@
   <!-- ========================================================================
        4. HERO BANNER SECTION (SLIDER)
        ======================================================================== -->
+  <main>
   <section class="hero-slider-section" aria-label="Hero slider">
     <div class="hero-slider-track">
-      <!-- Slide 1: Exact Reference Match -->
+      <!-- Slide 1: Sahu Traders Storefront -->
       <div class="hero-slide active">
         <div class="hero-inner site-container">
           <!-- Left: Navy Content Panel with Diagonal Edge -->
@@ -273,16 +291,18 @@
               </div>
             </div>
 
-            <a href="enquiry.html" class="hero-cta-btn">
-              <span>Enquire Now</span>
-              <svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-            </a>
+            <div class="hero-actions-row">
+              <a href="enquiry.html" class="hero-cta-btn">
+                <span>Enquire Now</span>
+                <svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+              </a>
+              <a href="#showroom-visit" class="hero-cta-btn hero-cta-secondary">
+                <span>Visit Our Showroom</span>
+                <svg viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+              </a>
+            </div>
           </div>
 
-          <!-- Right: Construction Materials Product Showcase -->
-          <div class="hero-showcase-panel">
-            <img src="assets/images/banners/hero-showcase.webp" alt="Sahu Traders Building Materials and Tiles Showcase" class="hero-showcase-img" width="1400" height="781">
-          </div>
         </div>
       </div>
 
@@ -311,10 +331,12 @@
                 <span>Direct Showroom Rates</span>
               </div>
             </div>
-            <a href="products.html?category=tiles" class="hero-cta-btn">
-              <span>Explore Tiles</span>
-              <svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-            </a>
+            <div class="hero-actions-row">
+              <a href="products.html?category=tiles" class="hero-cta-btn">
+                <span>Explore Tiles</span>
+                <svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+              </a>
+            </div>
           </div>
           <div class="hero-showcase-panel">
             <img src="assets/images/banners/hero-slide-2.webp" alt="Premium Tiles Showcase" class="hero-showcase-img" loading="lazy">
@@ -347,10 +369,12 @@
                 <span>Transparent Measurement</span>
               </div>
             </div>
-            <a href="bulk-enquiry.html" class="hero-cta-btn">
-              <span>Order Bulk Site Supply</span>
-              <svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-            </a>
+            <div class="hero-actions-row">
+              <a href="bulk-enquiry.html" class="hero-cta-btn">
+                <span>Order Bulk Site Supply</span>
+                <svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+              </a>
+            </div>
           </div>
           <div class="hero-showcase-panel">
             <img src="assets/images/banners/hero-slide-3.webp" alt="Cement Sand Supply" class="hero-showcase-img" loading="lazy">
@@ -358,36 +382,52 @@
         </div>
       </div>
 
-      <!-- Slide 4: Bulk Construction Supply -->
+      <!-- Slide 4: Bathroom Tiles & Sanitaryware -->
       <div class="hero-slide">
         <div class="hero-inner site-container">
           <div class="hero-content-panel">
-            <div class="hero-tagline">Contractors &amp; Builders</div>
+            <div class="hero-tagline">Modern Bath Spaces</div>
             <h2 class="hero-heading">
-              <span class="brand-white">Steel TMT &amp;</span> <span class="brand-orange">Bricks</span>
+              <span class="brand-white">Bathroom &amp;</span> <span class="brand-orange">Sanitary</span>
             </h2>
-            <p class="hero-subtitle">Wholesale Steel Rebars and Red Clay Bricks for Projects</p>
+            <p class="hero-subtitle">Luxury Wash Basins, Faucets, Commodes &amp; Designer Bath Tiles</p>
             <div class="hero-features">
               <div class="hero-feature-item">
                 <svg viewBox="0 0 24 24"><polygon points="6 2 18 2 22 8 12 22 2 8 6 2"/></svg>
-                <span>Tata Tiscon &amp; Jindal</span>
+                <span>Simpolo &amp; Branded Fittings</span>
               </div>
               <span class="hero-feature-divider"></span>
               <div class="hero-feature-item">
                 <svg viewBox="0 0 24 24"><path d="M21 16V8a2 2 0 00-1-1.73l-7-4a2 2 0 00-2 0l-7 4A2 2 0 003 8v8a2 2 0 001 1.73l7 4a2 2 0 002 0l7-4A2 2 0 0021 16z"/></svg>
-                <span>Bulk Truck Loads</span>
+                <span>Complete Bath Sets</span>
               </div>
             </div>
-            <a href="bulk-enquiry.html" class="hero-cta-btn">
-              <span>Get Wholesale Rates</span>
-              <svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-            </a>
+            <div class="hero-actions-row">
+              <a href="products.html?category=plumbing" class="hero-cta-btn">
+                <span>Explore Sanitaryware</span>
+                <svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+              </a>
+            </div>
           </div>
           <div class="hero-showcase-panel">
-            <img src="assets/images/banners/hero-slide-4.webp" alt="Steel and Bricks Supply" class="hero-showcase-img" loading="lazy">
+            <img src="assets/images/shop/optimized/premium-bathroom-display.webp"
+                 srcset="assets/images/shop/thumbnails/premium-bathroom-display-360.webp 360w, assets/images/shop/optimized/premium-bathroom-display-768.webp 768w, assets/images/shop/optimized/premium-bathroom-display.webp 1200w"
+                 sizes="(max-width: 768px) 100vw, 58vw"
+                 alt="Bathroom Tiles and Sanitaryware Showroom Display"
+                 class="hero-showcase-img"
+                 loading="lazy">
           </div>
         </div>
       </div>
+    </div>
+
+    <div class="site-container hero-storefront">
+      <a class="hero-storefront-link" href="#showroom-gallery" aria-label="Explore the Sahu Traders showroom gallery">
+        <img src="assets/images/shop/optimized/sahu-traders-storefront-768.webp"
+             srcset="assets/images/shop/thumbnails/sahu-traders-storefront-360.webp 360w, assets/images/shop/optimized/sahu-traders-storefront-768.webp 768w"
+             sizes="(max-width: 767px) calc(100vw - 28px), (max-width: 1024px) 426px, 507px" width="1600" height="930" fetchpriority="high"
+             alt="Sahu Traders storefront with the Simpolo sign and decorated entrance">
+      </a>
     </div>
 
     <!-- Slider Navigation Buttons -->
@@ -570,13 +610,235 @@
     </div>
   </section>
 
+    <div class="showroom-page showroom-home">
+      <div class="site-container">
+        <section id="showroom-gallery" aria-labelledby="showroom-gallery-title">
+          <h2 id="showroom-gallery-title">Explore Our Showroom</h2>
+          <p>See our tile and sanitaryware displays in Kothia, Samastipur.</p>
+
+          <section class="showroom-card showroom-gallery-section" id="showroom-tiles" aria-labelledby="showroom-tiles-title">
+            <header class="showroom-section-heading">
+              <h3 id="showroom-tiles-title">Tiles &amp; Wall Tiles</h3>
+              <a class="showroom-section-link" href="products.html?category=tiles">Browse tiles &rarr;</a>
+            </header>
+            <ul class="showroom-gallery-grid showroom-tiles-grid">
+              <li id="designer-wall-tiles-display" class="showroom-gallery-wide">
+                <a class="showroom-photo" href="assets/images/shop/optimized/designer-wall-tiles-display.webp" aria-label="View Designer Wall Tiles Collection">
+                  <img src="assets/images/shop/optimized/designer-wall-tiles-display-768.webp"
+                    srcset="assets/images/shop/thumbnails/designer-wall-tiles-display-360.webp 360w, assets/images/shop/optimized/designer-wall-tiles-display-768.webp 768w"
+                    sizes="(max-width: 800px) calc(100vw - 64px), 480px" width="1600" height="1200"
+                    alt="Simpolo wall tile displays with floral patterns, kitchen motifs and decorative tiles" loading="lazy" decoding="async">
+                  <span>Designer Wall Tiles Collection</span>
+                </a>
+              </li>
+              <li id="simpolo-tiles-showroom">
+                <a class="showroom-photo" href="assets/images/shop/optimized/simpolo-tiles-showroom.webp" aria-label="View Simpolo Tiles Collection">
+                  <img src="assets/images/shop/optimized/simpolo-tiles-showroom-768.webp"
+                    srcset="assets/images/shop/thumbnails/simpolo-tiles-showroom-360.webp 360w, assets/images/shop/optimized/simpolo-tiles-showroom-768.webp 768w"
+                    sizes="(max-width: 359px) calc(100vw - 64px), (max-width: 800px) 42vw, 240px" width="1200" height="1600"
+                    alt="Simpolo tile displays with large marble-look panels and patterned tiles" loading="lazy" decoding="async">
+                  <span>Simpolo Tiles Collection</span>
+                </a>
+              </li>
+              <li id="kitchen-tiles-display">
+                <a class="showroom-photo" href="assets/images/shop/optimized/kitchen-tiles-display.webp" aria-label="View Premium Kitchen Tiles Display">
+                  <img src="assets/images/shop/optimized/kitchen-tiles-display-768.webp"
+                    srcset="assets/images/shop/thumbnails/kitchen-tiles-display-360.webp 360w, assets/images/shop/optimized/kitchen-tiles-display-768.webp 768w"
+                    sizes="(max-width: 359px) calc(100vw - 64px), (max-width: 800px) 42vw, 240px" width="1200" height="1600"
+                    alt="Kitchen tile display with a countertop, gray drawers and a pendant light" loading="lazy" decoding="async">
+                  <span>Premium Kitchen Tiles Display</span>
+                </a>
+              </li>
+              <li id="premium-bathroom-display">
+                <a class="showroom-photo" href="assets/images/shop/optimized/premium-bathroom-display.webp" aria-label="View Bathroom Tile Display">
+                  <img src="assets/images/shop/optimized/premium-bathroom-display-768.webp"
+                    srcset="assets/images/shop/thumbnails/premium-bathroom-display-360.webp 360w, assets/images/shop/optimized/premium-bathroom-display-768.webp 768w"
+                    sizes="(max-width: 359px) calc(100vw - 64px), (max-width: 800px) 42vw, 240px" width="1200" height="1600"
+                    alt="Bathroom tile display with a white basin, a toilet and a black tiled floor" loading="lazy" decoding="async">
+                  <span>Bathroom Tile Display</span>
+                </a>
+              </li>
+              <li id="luxury-bathroom-display">
+                <a class="showroom-photo" href="assets/images/shop/optimized/luxury-bathroom-display.webp" aria-label="View Premium Bathroom Display">
+                  <img src="assets/images/shop/optimized/luxury-bathroom-display-768.webp"
+                    srcset="assets/images/shop/thumbnails/luxury-bathroom-display-360.webp 360w, assets/images/shop/optimized/luxury-bathroom-display-768.webp 768w"
+                    sizes="(max-width: 359px) calc(100vw - 64px), (max-width: 800px) 42vw, 240px" width="1200" height="1600"
+                    alt="Close view of a bathroom display with marble-look tiles, a basin and pendant lights" loading="lazy" decoding="async">
+                  <span>Premium Bathroom Display</span>
+                </a>
+              </li>
+            </ul>
+          </section>
+
+          <div class="showroom-gallery-row">
+            <section class="showroom-card showroom-gallery-section" aria-labelledby="showroom-store-title">
+              <h3 id="showroom-store-title">Storefront &amp; Interior</h3>
+              <ul class="showroom-gallery-grid showroom-shop-grid">
+                <li id="sahu-traders-storefront" class="showroom-gallery-wide">
+                  <a class="showroom-photo" href="assets/images/shop/optimized/sahu-traders-storefront.webp" aria-label="View Sahu Traders Storefront">
+                    <img src="assets/images/shop/optimized/sahu-traders-storefront-768.webp"
+                      srcset="assets/images/shop/thumbnails/sahu-traders-storefront-360.webp 360w, assets/images/shop/optimized/sahu-traders-storefront-768.webp 768w"
+                      sizes="(max-width: 800px) calc(100vw - 64px), 480px" width="1600" height="1200"
+                      alt="Sahu Traders storefront with the Simpolo sign and decorated entrance" loading="lazy" decoding="async">
+                    <span>Sahu Traders Storefront</span>
+                  </a>
+                </li>
+                <li id="showroom-interior">
+                  <a class="showroom-photo" href="assets/images/shop/optimized/showroom-interior.webp" aria-label="View Inside Our Showroom">
+                    <img src="assets/images/shop/optimized/showroom-interior-768.webp"
+                      srcset="assets/images/shop/thumbnails/showroom-interior-360.webp 360w, assets/images/shop/optimized/showroom-interior-768.webp 768w"
+                      sizes="(max-width: 359px) calc(100vw - 64px), (max-width: 800px) 42vw, 240px" width="960" height="1280"
+                      alt="Showroom interior with floor tiles and bathroom fixtures on display" loading="lazy" decoding="async">
+                    <span>Inside Our Showroom</span>
+                  </a>
+                </li>
+              </ul>
+            </section>
+            <section class="showroom-card showroom-gallery-section" id="showroom-sanitaryware" aria-labelledby="showroom-sanitaryware-title">
+              <header class="showroom-section-heading">
+                <h3 id="showroom-sanitaryware-title">Plumbing &amp; Sanitaryware</h3>
+                <a class="showroom-section-link" href="products.html?category=plumbing">Browse fittings &rarr;</a>
+              </header>
+              <ul class="showroom-gallery-grid showroom-sanitary-grid">
+                <li id="sanitaryware-collection">
+                  <a class="showroom-photo" href="assets/images/shop/optimized/sanitaryware-collection.webp" aria-label="View Wash Basins &amp; Bathroom Fittings">
+                    <img src="assets/images/shop/optimized/sanitaryware-collection-768.webp"
+                      srcset="assets/images/shop/thumbnails/sanitaryware-collection-360.webp 360w, assets/images/shop/optimized/sanitaryware-collection-768.webp 768w"
+                      sizes="(max-width: 359px) calc(100vw - 64px), (max-width: 800px) 42vw, 240px" width="1200" height="1600"
+                      alt="Showroom wall displaying wash basins, faucets, showers and toilets" loading="lazy" decoding="async">
+                    <span>Wash Basins &amp; Bathroom Fittings</span>
+                  </a>
+                </li>
+              </ul>
+            </section>
+          </div>
+        </section>
+      </div>
+    </div>
+
+    <!-- ========================================================================
+         7. HOMEPAGE SHOWROOM VISIT & GOOGLE MAPS SECTION
+         ======================================================================== -->
+    <section class="showroom-visit-section" id="showroom-visit" aria-labelledby="showroom-visit-heading">
+      <div class="site-container">
+        <div class="showroom-visit-header" id="showroom-location">
+          <h2 class="section-title" id="showroom-visit-heading">Visit Our Showroom</h2>
+          <p class="section-subtitle">Find Sahu Traders in Kothia, Samastipur and explore our tiles, sanitaryware and building material collections.</p>
+        </div>
+
+        <div class="showroom-visit-grid">
+          <!-- Left: Business Information & Google Rating -->
+          <div class="showroom-info-card">
+            <div class="showroom-biz-heading">
+              <h3 class="showroom-biz-title">Sahu Traders</h3>
+              <div class="showroom-biz-subtitle">Building Materials &amp; Tiles</div>
+            </div>
+
+            <div class="showroom-biz-details">
+              <div class="showroom-detail-row">
+                <span class="showroom-detail-label">Proprietor:</span>
+                <span class="showroom-detail-value">Manoj &amp; Rahul</span>
+              </div>
+              <div class="showroom-detail-row">
+                <span class="showroom-detail-label">Address:</span>
+                <span class="showroom-detail-value">Kothia, Samastipur, Bihar &ndash; 848122</span>
+              </div>
+              <div class="showroom-detail-row">
+                <span class="showroom-detail-label">Business Hours:</span>
+                <span class="showroom-detail-value">
+                  Monday to Sunday: 8:00 AM &ndash; 10:00 PM
+                  <span class="live-clock-badge" role="status" style="margin-left: 6px; display: inline-flex;">
+                    <span class="live-pulse-dot" aria-hidden="true"></span>
+                    <span data-business-status>Open Now</span>
+                  </span>
+                </span>
+              </div>
+              <div class="showroom-detail-row">
+                <span class="showroom-detail-label">Delivery:</span>
+                <span class="showroom-detail-value">Direct site delivery across all 38 districts of Bihar</span>
+              </div>
+              <div class="showroom-detail-row">
+                <span class="showroom-detail-label">Contact:</span>
+                <span class="showroom-detail-value">
+                  <a href="tel:+919430047804" style="color: var(--color-primary-navy); font-weight: 700; text-decoration: none;">+91 94300 47804</a>
+                </span>
+              </div>
+            </div>
+
+            <!-- Genuine Google Business Rating Card -->
+            <a href="https://maps.app.goo.gl/UK6SfYcs5dU8xfAy8" data-business-map target="_blank" rel="noopener noreferrer" class="google-reviews-badge" aria-label="View Sahu Traders reviews on Google Maps">
+              <div class="google-badge-left">
+                <svg width="22" height="22" viewBox="0 0 24 24"><path fill="#4285F4" d="M23.745 12.27c0-.7-.06-1.4-.19-2.07H12v4.51h6.6c-.29 1.52-1.14 2.8-2.4 3.65v3.03h3.88c2.27-2.09 3.665-5.17 3.665-9.12z"/><path fill="#34A853" d="M12 24c3.24 0 5.95-1.08 7.93-2.91l-3.88-3.03c-1.08.72-2.45 1.16-4.05 1.16-3.12 0-5.77-2.1-6.72-4.93H1.25v3.13C3.27 21.36 7.35 24 12 24z"/><path fill="#FBBC05" d="M5.28 14.29c-.25-.72-.38-1.49-.38-2.29s.14-1.57.38-2.29V6.57H1.25C.45 8.16 0 9.98 0 12s.45 3.84 1.25 5.43l4.03-3.14z"/><path fill="#EA4335" d="M12 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42C17.95 1.19 15.24 0 12 0 7.35 0 3.27 2.64 1.25 6.57l4.03 3.14c.95-2.83 3.6-4.96 6.72-4.96z"/></svg>
+                <div>
+                  <div class="google-badge-text">Google Business Listing &bull; <strong class="showroom-verified-rating" data-google-rating hidden></strong></div>
+                  <div style="font-size: 0.75rem; color: #64748B;">Verified Listing &bull; Kothia, Samastipur</div>
+                </div>
+              </div>
+              <span class="google-badge-link">View Reviews &rarr;</span>
+            </a>
+
+            <!-- Action Buttons -->
+            <div class="showroom-actions-group">
+              <a href="https://maps.app.goo.gl/UK6SfYcs5dU8xfAy8" data-business-map target="_blank" rel="noopener noreferrer" class="showroom-btn-primary">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5"><polygon points="3 11 22 2 13 21 11 13 3 11"/></svg>
+                <span>Get Directions</span>
+              </a>
+              <a href="tel:+919430047804" class="showroom-btn-secondary">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                <span>Call Now</span>
+              </a>
+              <a href="https://wa.me/919430047804?text=Hello%20Sahu%20Traders%2C%20I%20would%20like%20to%20visit%20your%20showroom%20in%20Kothia%20and%20enquire%20about%20building%20materials." target="_blank" rel="noopener noreferrer" class="showroom-btn-whatsapp">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="#fff"><path d="M17.5 14.4c-.2-.1-1.4-.7-1.6-.8-.2-.1-.4-.1-.5.1-.2.2-.6.8-.8.9-.1.2-.3.2-.5.1-.2-.1-.9-.3-1.8-1.1-.7-.6-1.1-1.3-1.3-1.6-.1-.2 0-.4.1-.5.1-.1.2-.2.3-.4.1-.1.1-.2.2-.4.1-.1 0-.3 0-.4-.1-.1-.5-1.3-.7-1.8-.2-.5-.4-.4-.5-.4h-.5c-.2 0-.5.1-.7.3-.3.3-1 1-1 2.4s1 2.8 1.2 3c.2.2 2 3.1 4.9 4.3.7.3 1.2.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.3-.7.3-1.3.2-1.4-.1-.1-.3-.2-.5-.3z"/></svg>
+                <span>Chat on WhatsApp</span>
+              </a>
+              <a href="https://maps.app.goo.gl/UK6SfYcs5dU8xfAy8" data-business-map target="_blank" rel="noopener noreferrer" class="showroom-btn-secondary">
+                <span>Read Google Reviews</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Right: Interactive Google Maps Embed -->
+          <div class="showroom-map-card">
+            <div class="showroom-map-frame-wrap">
+              <iframe src="https://maps.google.com/maps?q=25.8500502%2C85.6126489&amp;z=17&amp;output=embed"
+                      title="Google Maps Location of Sahu Traders in Kothia, Samastipur"
+                      width="100%" height="380" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+            </div>
+            <div class="showroom-map-bar">
+              <span><strong>Location:</strong> Kothia, Samastipur, Bihar 848122</span>
+              <a href="https://maps.app.goo.gl/UK6SfYcs5dU8xfAy8" data-business-map target="_blank" rel="noopener noreferrer">View on Google Maps &rarr;</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <dialog class="showroom-viewer" aria-label="Showroom photo viewer">
+    <div class="showroom-viewer-frame">
+      <div class="showroom-viewer-toolbar">
+        <button type="button" data-viewer-zoom aria-pressed="false">Zoom in</button>
+        <button type="button" data-viewer-close autofocus>Close <span aria-hidden="true">&times;</span></button>
+      </div>
+      <div class="showroom-viewer-stage"><img alt=""></div>
+      <div class="showroom-viewer-footer">
+        <button type="button" data-viewer-previous aria-label="Previous photo">&larr;</button>
+        <div class="showroom-viewer-caption" aria-live="polite">
+          <span data-viewer-caption></span>
+          <span class="showroom-viewer-counter" data-viewer-counter></span>
+        </div>
+        <button type="button" data-viewer-next aria-label="Next photo">&rarr;</button>
+      </div>
+    </div>
+  </dialog>
+
   <!-- ========================================================================
        8. BOTTOM CONTACT BAR
        ======================================================================== -->
   <footer class="bottom-contact-bar" aria-label="Footer quick contact">
     <div class="site-container bottom-contact-inner">
       <!-- Location -->
-      <a href="contact.html" class="bottom-contact-item">
+      <a href="https://maps.app.goo.gl/UK6SfYcs5dU8xfAy8" data-business-map target="_blank" rel="noopener noreferrer" class="bottom-contact-item" aria-label="Open the Sahu Traders location in Google Maps">
         <svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5a2.5 2.5 0 110-5 2.5 2.5 0 010 5z"/></svg>
         <span>Kothia, Samastipur, Bihar - 848122</span>
       </a>
@@ -586,7 +848,7 @@
       <!-- Phone Pill Button -->
       <a href="tel:+919430047804" class="bottom-call-btn" aria-label="Call 94300 47804">
         <svg viewBox="0 0 24 24"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
-        <span>94300 47804</span>
+        <span class="bottom-desktop-label">94300 47804</span><span class="bottom-mobile-label">Call</span>
       </a>
 
       <span class="v-separator" aria-hidden="true"></span>
@@ -594,12 +856,13 @@
       <!-- WhatsApp Button -->
       <a href="https://wa.me/919430047804?text=Hello%20Sahu%20Traders,%20I%20would%20like%20to%20enquire%20about%20building%20materials%20and%20tiles." target="_blank" rel="noopener noreferrer" class="bottom-whatsapp-btn" aria-label="Chat on WhatsApp">
         <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="12" fill="#25D366"/><path fill="#FFFFFF" d="M17.5 14.4c-.2-.1-1.4-.7-1.6-.8-.2-.1-.4-.1-.5.1-.2.2-.6.8-.8.9-.1.2-.3.2-.5.1-.2-.1-.9-.3-1.8-1.1-.7-.6-1.1-1.3-1.3-1.6-.1-.2 0-.4.1-.5.1-.1.2-.2.3-.4.1-.1.1-.2.2-.4.1-.1 0-.3 0-.4-.1-.1-.5-1.3-.7-1.8-.2-.5-.4-.4-.5-.4h-.5c-.2 0-.5.1-.7.3-.3.3-1 1-1 2.4s1 2.8 1.2 3c.2.2 2 3.1 4.9 4.3.7.3 1.2.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.3-.7.3-1.3.2-1.4-.1-.1-.3-.2-.5-.3z"/></svg>
-        <span>Chat on WhatsApp</span>
+        <span class="bottom-desktop-label">Chat on WhatsApp</span><span class="bottom-mobile-label">WhatsApp</span>
       </a>
     </div>
   </footer>
 
   <!-- Scripts -->
   <script src="js/main.js"></script>
+  <script src="js/showroom.js"></script>
 </body>
 </html>

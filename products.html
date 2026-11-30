@@ -8,17 +8,26 @@
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
   <link rel="stylesheet" href="css/style.css">
   <link rel="stylesheet" href="css/responsive.css">
+  <link rel="stylesheet" href="css/showroom.css">
   <style>
-    .tile-subfilters {
+    .dynamic-subfilters {
       display: none;
       background: #F8FAFC;
       border: 1px solid #E2E8F0;
       border-radius: var(--radius-sm);
-      padding: 12px 16px;
+      padding: 14px 16px;
       margin-bottom: 20px;
     }
-    .tile-subfilters.active {
+    .dynamic-subfilters.active {
       display: block;
+    }
+    .subfilter-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 8px;
     }
     .subfilter-pill-group {
       display: flex;
@@ -28,7 +37,7 @@
     }
     .subfilter-pill {
       font-size: 0.8rem;
-      padding: 5px 12px;
+      padding: 6px 14px;
       border-radius: var(--radius-full);
       border: 1px solid #CBD5E1;
       background: #FFF;
@@ -36,24 +45,36 @@
       cursor: pointer;
       font-weight: 600;
       transition: all var(--transition-fast);
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
     }
     .subfilter-pill:hover, .subfilter-pill.active {
       background: var(--color-primary-orange);
       color: #FFF;
       border-color: var(--color-primary-orange);
     }
-    .simpolo-banner-badge {
+    .subfilter-pill .pill-count {
+      font-size: 0.72rem;
+      opacity: 0.85;
+      background: rgba(0,0,0,0.08);
+      padding: 1px 6px;
+      border-radius: 10px;
+    }
+    .subfilter-pill.active .pill-count {
+      background: rgba(255,255,255,0.25);
+    }
+    .category-badge-chip {
       display: inline-flex;
       align-items: center;
       gap: 6px;
       background: #FFF7ED;
       border: 1.5px solid var(--color-primary-orange);
-      padding: 6px 14px;
+      padding: 4px 12px;
       border-radius: var(--radius-full);
-      font-size: 0.82rem;
+      font-size: 0.8rem;
       font-weight: 800;
       color: var(--color-primary-orange);
-      margin-bottom: 14px;
     }
     .product-price-row {
       display: flex;
@@ -75,6 +96,73 @@
       color: #1E293B;
       margin-bottom: 10px;
     }
+    .catalog-toolbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 16px;
+      flex-wrap: wrap;
+      gap: 12px;
+      background: #FFFFFF;
+      padding: 12px 16px;
+      border-radius: var(--radius-sm);
+      border: 1px solid #E2E8F0;
+    }
+    .catalog-sort-wrap {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.85rem;
+      color: #475569;
+    }
+    .catalog-sort-select {
+      font-size: 0.82rem;
+      padding: 6px 12px;
+      border: 1px solid #CBD5E1;
+      border-radius: 6px;
+      background: #FFF;
+      color: #1E293B;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .catalog-sort-select:focus {
+      outline: none;
+      border-color: var(--color-primary-orange);
+    }
+    .load-more-container {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      margin-top: 32px;
+      padding: 20px;
+      gap: 10px;
+    }
+    .btn-load-more {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--color-primary-orange);
+      color: #FFF;
+      padding: 12px 28px;
+      font-size: 0.95rem;
+      font-weight: 700;
+      border: none;
+      border-radius: var(--radius-full);
+      cursor: pointer;
+      box-shadow: 0 4px 12px rgba(255, 120, 0, 0.25);
+      transition: all var(--transition-fast);
+    }
+    .btn-load-more:hover {
+      background: #E06900;
+      transform: translateY(-2px);
+      box-shadow: 0 6px 16px rgba(255, 120, 0, 0.35);
+    }
+    .load-more-counter {
+      font-size: 0.82rem;
+      color: #64748B;
+      font-weight: 600;
+    }
   </style>
 </head>
 <body>
@@ -83,7 +171,7 @@
   <header class="top-bar">
     <div class="site-container top-bar-inner">
       <div class="top-info-group">
-        <a href="contact.html" class="top-info-item top-location-item" title="Sahu Traders Store Location">
+        <a href="https://maps.app.goo.gl/UK6SfYcs5dU8xfAy8" data-business-map target="_blank" rel="noopener noreferrer" class="top-info-item top-location-item" aria-label="Open the Sahu Traders location in Google Maps">
           <svg class="info-icon" viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5a2.5 2.5 0 110-5 2.5 2.5 0 010 5z"/></svg>
           <span class="location-full">Kothia, Samastipur, Bihar - 848122</span>
           <span class="location-short">Kothia, Samastipur</span>
@@ -144,6 +232,14 @@
     </div>
   </header>
 
+  <!-- Mobile Search Bar -->
+  <div class="mobile-search-bar">
+    <form class="search-box" action="products.html" method="GET">
+      <input type="text" name="search" class="search-input" placeholder="Search Balu, Gitti, Sariya, Cement, Tiles...">
+      <button type="submit" class="search-btn" aria-label="Submit Search"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/></svg></button>
+    </form>
+  </div>
+
   <!-- Navigation Bar -->
   <nav class="main-nav">
     <div class="site-container">
@@ -157,7 +253,7 @@
         <li class="nav-item"><a href="products.html?category=plumbing" class="nav-link"><span>Plumbing</span></a></li>
         <li class="nav-item"><a href="products.html?category=electrical" class="nav-link"><span>Electrical</span></a></li>
         <li class="nav-item"><a href="bulk-enquiry.html" class="nav-link"><span>Bulk Order</span></a></li>
-        <li class="nav-item"><a href="about.html" class="nav-link"><span>About Us</span></a></li>
+        <li class="nav-item"><a href="index.html#showroom-gallery" class="nav-link"><span>Showroom</span></a></li>
         <li class="nav-item"><a href="contact.html" class="nav-link"><span>Contact</span></a></li>
       </ul>
     </div>
@@ -171,62 +267,81 @@
       </div>
 
       <div class="catalog-layout">
-        <!-- Sidebar Filter -->
-        <aside class="filter-sidebar">
-          <h3 class="filter-title">Material Categories</h3>
+        <!-- Sidebar Filter (Desktop Sidebar / Mobile Slide-out Drawer) -->
+        <aside class="filter-sidebar" id="catalogFilterSidebar">
+          <div class="filter-drawer-header">
+            <h3>Material Categories</h3>
+            <button type="button" class="filter-drawer-close" id="btnCloseFilterDrawer" aria-label="Close filter drawer">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+            </button>
+          </div>
           <ul class="category-filter-list" id="categoryFilterList">
             <li class="category-filter-item">
               <button class="category-filter-btn active" data-category="all">
                 <span>All Materials</span>
-                <span class="count-badge" id="countAll">50</span>
+                <span class="count-badge" id="countAll">261</span>
               </button>
             </li>
             <li class="category-filter-item">
               <button class="category-filter-btn" data-category="simpolo" style="color: var(--color-primary-orange); font-weight: 800;">
                 <span>★ Simpolo Tiles</span>
+                <span class="count-badge" id="countSimpolo">46</span>
               </button>
             </li>
             <li class="category-filter-item">
               <button class="category-filter-btn" data-category="tiles">
                 <span>Tiles &amp; Wall Tiles</span>
+                <span class="count-badge" id="countTiles">46</span>
               </button>
             </li>
             <li class="category-filter-item">
               <button class="category-filter-btn" data-category="cement">
                 <span>Cement</span>
+                <span class="count-badge" id="countCement">14</span>
               </button>
             </li>
             <li class="category-filter-item">
               <button class="category-filter-btn" data-category="sand">
                 <span>Sand (Balu)</span>
+                <span class="count-badge" id="countSand">9</span>
               </button>
             </li>
             <li class="category-filter-item">
               <button class="category-filter-btn" data-category="aggregate">
                 <span>Aggregate (Gitti)</span>
+                <span class="count-badge" id="countAggregate">11</span>
               </button>
             </li>
             <li class="category-filter-item">
               <button class="category-filter-btn" data-category="bricks">
                 <span>Bricks &amp; Blocks</span>
+                <span class="count-badge" id="countBricks">16</span>
               </button>
             </li>
             <li class="category-filter-item">
               <button class="category-filter-btn" data-category="steel">
                 <span>Steel &amp; TMT Bar</span>
+                <span class="count-badge" id="countSteel">22</span>
               </button>
             </li>
             <li class="category-filter-item">
               <button class="category-filter-btn" data-category="plumbing">
                 <span>Plumbing &amp; Sanitary</span>
+                <span class="count-badge" id="countPlumbing">79</span>
               </button>
             </li>
             <li class="category-filter-item">
               <button class="category-filter-btn" data-category="electrical">
                 <span>Electrical Items</span>
+                <span class="count-badge" id="countElectrical">64</span>
               </button>
             </li>
           </ul>
+
+          <div class="filter-drawer-footer">
+            <button type="button" class="btn-filter-reset" id="btnFilterReset">Reset All</button>
+            <button type="button" class="btn-filter-apply" id="btnFilterApply">Apply Filters</button>
+          </div>
 
           <div style="margin-top: 24px; padding-top: 16px; border-top: 1px solid var(--color-border); font-size: 0.8rem; color: #64748B;">
             <strong>Need Bulk Delivery?</strong><br>
@@ -235,62 +350,197 @@
           </div>
         </aside>
 
-        <!-- Product Grid Area -->
+        <!-- Product Grid Area (Occupies remaining width) -->
         <div class="products-container">
-          <!-- Dedicated Simpolo Subfilters Bar -->
-          <div class="tile-subfilters" id="simpoloSubfilters">
-            <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap;">
-              <span class="simpolo-banner-badge">Featured Brand: Simpolo Ceramics</span>
-              <span style="font-size: 0.78rem; color: #64748B;">Tile types &amp; applications</span>
+          <!-- Dynamic Category Subfilters Bar -->
+          <div class="dynamic-subfilters" id="dynamicSubfilters">
+            <div class="subfilter-header">
+              <span class="category-badge-chip" id="subfilterTitle">Material Filter</span>
+              <span style="font-size: 0.78rem; color: #64748B;" id="subfilterHint">Select subcategory to filter</span>
             </div>
-            <div class="subfilter-pill-group">
-              <button type="button" class="subfilter-pill active" data-sub="all">All Simpolo</button>
-              <button type="button" class="subfilter-pill" data-sub="Floor Tiles">Floor Tiles</button>
-              <button type="button" class="subfilter-pill" data-sub="Wall Tiles">Wall Tiles</button>
-              <button type="button" class="subfilter-pill" data-sub="Bathroom Tiles">Bathroom Tiles</button>
-              <button type="button" class="subfilter-pill" data-sub="Kitchen Tiles">Kitchen Tiles</button>
-              <button type="button" class="subfilter-pill" data-sub="Living Room Tiles">Living Room Tiles</button>
-              <button type="button" class="subfilter-pill" data-sub="Outdoor Tiles">Outdoor Tiles</button>
-              <button type="button" class="subfilter-pill" data-sub="Vitrified Tiles">Vitrified Slabs</button>
+            <div class="subfilter-pill-group" id="subfilterPillsContainer">
+              <!-- Rendered dynamically -->
             </div>
           </div>
 
-          <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 16px; flex-wrap: wrap; gap: 10px;">
-            <p id="catalogStatus" style="font-weight: 600; color: #475569; font-size: 0.9rem;">Loading catalogue materials...</p>
-            <div style="font-size: 0.78rem; color: #64748B; background: #F1F5F9; padding: 4px 10px; border-radius: 4px;">
-              Delivery Coverage: <strong>All Over Bihar</strong>
+          <!-- Catalog Toolbar (Filters button + Status + Sorting) -->
+          <div class="catalog-toolbar">
+            <div style="display: flex; align-items: center; gap: 10px;">
+              <button type="button" class="btn-filter-drawer-toggle" id="btnFilterDrawerToggle" style="display: none;">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2"><line x1="4" y1="21" x2="4" y2="14"/><line x1="4" y1="10" x2="4" y2="3"/><line x1="12" y1="21" x2="12" y2="12"/><line x1="12" y1="8" x2="12" y2="3"/><line x1="20" y1="21" x2="20" y2="16"/><line x1="20" y1="12" x2="20" y2="3"/></svg>
+                <span>Filters</span>
+              </button>
+              <p id="catalogStatus" style="font-weight: 600; color: #475569; font-size: 0.88rem; margin: 0;">Loading catalogue materials...</p>
+            </div>
+            <div style="display: flex; align-items: center; gap: 14px; flex-wrap: wrap;">
+              <div class="catalog-sort-wrap">
+                <label for="catalogSortSelect"><strong>Sort By:</strong></label>
+                <select id="catalogSortSelect" class="catalog-sort-select">
+                  <option value="featured">Featured / Default</option>
+                  <option value="price-asc">Price: Low to High</option>
+                  <option value="price-desc">Price: High to Low</option>
+                  <option value="name-asc">Name: A to Z</option>
+                </select>
+              </div>
+              <div style="font-size: 0.76rem; color: #64748B; background: #F1F5F9; padding: 4px 10px; border-radius: 4px;">
+                Bihar Delivery
+              </div>
             </div>
           </div>
           
-          <div class="products-grid" id="productsGrid">
-            <!-- Rendered dynamically by js/products.js from data/products.json -->
+          <div class="catalog-view-tabs" id="catalogViewTabs" role="tablist" aria-label="Catalogue views" hidden>
+            <button type="button" id="catalogProductsTab" role="tab" aria-selected="true" aria-controls="catalogProductsPanel">Products</button>
+            <button type="button" id="catalogPhotosTab" role="tab" aria-selected="false" aria-controls="showroom-previews" tabindex="-1">Showroom Photos</button>
+          </div>
+          <div id="catalogProductsPanel" role="tabpanel" aria-labelledby="catalogProductsTab">
+            <div class="products-grid" id="productsGrid">
+              <!-- Rendered dynamically by js/products.js from data/products.json -->
+            </div>
+
+            <!-- Load More Materials -->
+            <div class="load-more-container" id="loadMoreContainer" style="display: none;">
+              <button type="button" class="btn-load-more" id="btnLoadMore">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="12" cy="12" r="10"/><path d="M12 8v8m-4-4h8"/></svg>
+                <span>Load More Materials</span>
+              </button>
+              <span class="load-more-counter" id="loadMoreCounter">Showing 24 of 261 materials</span>
+            </div>
+          </div>
+
+          <div class="showroom-preview" id="showroom-previews" role="tabpanel" aria-labelledby="catalogPhotosTab" hidden>
+            <section data-showroom-category="tiles" aria-labelledby="tiles-showroom-title" hidden>
+              <div class="showroom-compact-bar">
+                <img src="assets/images/shop/thumbnails/simpolo-tiles-showroom-360.webp" alt="Simpolo Tiles Showroom Display" class="showroom-compact-thumb" width="120" height="80" loading="lazy">
+                <div class="showroom-compact-text">
+                  <h3 id="tiles-showroom-title">Tiles Showroom</h3>
+                  <p>See floor, wall, kitchen and bathroom tile displays at our Kothia showroom.</p>
+                </div>
+                <a href="index.html#showroom-tiles" class="btn-showroom-explore">
+                  <span>Explore Our Showroom</span>
+                  <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="9 18 15 12 9 6"/></svg>
+                </a>
+              </div>
+              <ul class="showroom-preview-list">
+                <li data-showroom-subfilters="Floor Tiles|Vitrified Tiles|Marble Finish Tiles" data-showroom-simpolo>
+                  <a class="showroom-photo" href="assets/images/shop/optimized/simpolo-tiles-showroom.webp" aria-label="View Simpolo Tiles Collection">
+                    <img src="assets/images/shop/optimized/simpolo-tiles-showroom-768.webp"
+                      srcset="assets/images/shop/thumbnails/simpolo-tiles-showroom-360.webp 360w, assets/images/shop/optimized/simpolo-tiles-showroom-768.webp 768w"
+                      sizes="(max-width: 359px) calc(100vw - 32px), (max-width: 1024px) calc(50vw - 24px), 224px" width="1200" height="1600"
+                      alt="Simpolo tile displays with large marble-look panels and patterned tiles" loading="lazy" decoding="async">
+                    <span>Simpolo Tiles Collection</span>
+                  </a>
+                </li>
+                <li data-showroom-subfilters="Wall Tiles|Kitchen Tiles" data-showroom-simpolo>
+                  <a class="showroom-photo" href="assets/images/shop/optimized/designer-wall-tiles-display.webp" aria-label="View Designer Wall Tiles Collection">
+                    <img src="assets/images/shop/optimized/designer-wall-tiles-display-768.webp"
+                      srcset="assets/images/shop/thumbnails/designer-wall-tiles-display-360.webp 360w, assets/images/shop/optimized/designer-wall-tiles-display-768.webp 768w"
+                      sizes="(max-width: 1024px) calc(100vw - 32px), 460px" width="1600" height="1200"
+                      alt="Simpolo wall tile displays with floral patterns, kitchen motifs and decorative tiles" loading="lazy" decoding="async">
+                    <span>Designer Wall Tiles Collection</span>
+                  </a>
+                </li>
+                <li data-showroom-subfilters="Kitchen Tiles">
+                  <a class="showroom-photo" href="assets/images/shop/optimized/kitchen-tiles-display.webp" aria-label="View Premium Kitchen Tiles Display">
+                    <img src="assets/images/shop/optimized/kitchen-tiles-display-768.webp"
+                      srcset="assets/images/shop/thumbnails/kitchen-tiles-display-360.webp 360w, assets/images/shop/optimized/kitchen-tiles-display-768.webp 768w"
+                      sizes="(max-width: 359px) calc(100vw - 32px), (max-width: 1024px) calc(50vw - 24px), 224px" width="1200" height="1600"
+                      alt="Kitchen tile display with a countertop, gray drawers and a pendant light" loading="lazy" decoding="async">
+                    <span>Premium Kitchen Tiles Display</span>
+                  </a>
+                </li>
+                <li data-showroom-subfilters="Bathroom Tiles">
+                  <a class="showroom-photo" href="assets/images/shop/optimized/premium-bathroom-display.webp" aria-label="View Bathroom Tile Display">
+                    <img src="assets/images/shop/optimized/premium-bathroom-display-768.webp"
+                      srcset="assets/images/shop/thumbnails/premium-bathroom-display-360.webp 360w, assets/images/shop/optimized/premium-bathroom-display-768.webp 768w"
+                      sizes="(max-width: 359px) calc(100vw - 32px), (max-width: 1024px) calc(50vw - 24px), 224px" width="1200" height="1600"
+                      alt="Bathroom tile display with a white basin, a toilet and a black tiled floor" loading="lazy" decoding="async">
+                    <span>Bathroom Tile Display</span>
+                  </a>
+                </li>
+                <li data-showroom-subfilters="Bathroom Tiles">
+                  <a class="showroom-photo" href="assets/images/shop/optimized/luxury-bathroom-display.webp" aria-label="View Premium Bathroom Display">
+                    <img src="assets/images/shop/optimized/luxury-bathroom-display-768.webp"
+                      srcset="assets/images/shop/thumbnails/luxury-bathroom-display-360.webp 360w, assets/images/shop/optimized/luxury-bathroom-display-768.webp 768w"
+                      sizes="(max-width: 359px) calc(100vw - 32px), (max-width: 1024px) calc(50vw - 24px), 224px" width="1200" height="1600"
+                      alt="Close view of a bathroom display with marble-look tiles, a basin and pendant lights" loading="lazy" decoding="async">
+                    <span>Premium Bathroom Display</span>
+                  </a>
+                </li>
+              </ul>
+            </section>
+            <section data-showroom-category="plumbing" aria-labelledby="plumbing-showroom-title" hidden>
+              <div class="showroom-compact-bar">
+                <img src="assets/images/shop/thumbnails/sanitaryware-collection-360.webp" alt="Sanitaryware Showroom Display" class="showroom-compact-thumb" width="120" height="80" loading="lazy">
+                <div class="showroom-compact-text">
+                  <h3 id="plumbing-showroom-title">Plumbing &amp; Sanitaryware Showroom</h3>
+                  <p>See wash basins, toilets, taps and showers on display at our Kothia showroom.</p>
+                </div>
+                <a href="index.html#showroom-sanitaryware" class="btn-showroom-explore">
+                  <span>Explore Our Showroom</span>
+                  <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="9 18 15 12 9 6"/></svg>
+                </a>
+              </div>
+              <ul class="showroom-preview-list">
+                <li data-showroom-subfilters="Wash Basins|Toilets &amp; WC|Showers|Bathroom Taps|Bathroom Accessories">
+                  <a class="showroom-photo" href="assets/images/shop/optimized/sanitaryware-collection.webp" aria-label="View Wash Basins &amp; Bathroom Fittings">
+                    <img src="assets/images/shop/optimized/sanitaryware-collection-768.webp"
+                      srcset="assets/images/shop/thumbnails/sanitaryware-collection-360.webp 360w, assets/images/shop/optimized/sanitaryware-collection-768.webp 768w"
+                      sizes="(max-width: 359px) calc(100vw - 32px), (max-width: 1024px) calc(50vw - 24px), 224px" width="1200" height="1600"
+                      alt="Showroom wall displaying wash basins, faucets, showers and toilets" loading="lazy" decoding="async">
+                    <span>Wash Basins &amp; Bathroom Fittings</span>
+                  </a>
+                </li>
+              </ul>
+            </section>
           </div>
         </div>
       </div>
     </div>
+
+    <!-- Backdrop for Mobile Filter Drawer (Outside catalog-layout grid) -->
+    <div class="filter-backdrop" id="filterBackdrop"></div>
   </main>
+
+  <dialog class="showroom-viewer" aria-label="Showroom photo viewer">
+    <div class="showroom-viewer-frame">
+      <div class="showroom-viewer-toolbar">
+        <button type="button" data-viewer-zoom aria-pressed="false">Zoom in</button>
+        <button type="button" data-viewer-close autofocus>Close <span aria-hidden="true">&times;</span></button>
+      </div>
+      <div class="showroom-viewer-stage"><img alt=""></div>
+      <div class="showroom-viewer-footer">
+        <button type="button" data-viewer-previous aria-label="Previous photo">&larr;</button>
+        <div class="showroom-viewer-caption" aria-live="polite">
+          <span data-viewer-caption></span>
+          <span class="showroom-viewer-counter" data-viewer-counter></span>
+        </div>
+        <button type="button" data-viewer-next aria-label="Next photo">&rarr;</button>
+      </div>
+    </div>
+  </dialog>
 
   <!-- Bottom Contact Bar -->
   <footer class="bottom-contact-bar">
     <div class="site-container bottom-contact-inner">
-      <div class="bottom-contact-item">
+      <a href="https://maps.app.goo.gl/UK6SfYcs5dU8xfAy8" data-business-map target="_blank" rel="noopener noreferrer" class="bottom-contact-item" aria-label="Open the Sahu Traders location in Google Maps">
         <svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5a2.5 2.5 0 110-5 2.5 2.5 0 010 5z"/></svg>
         <span>Kothia, Samastipur, Bihar - 848122</span>
-      </div>
+      </a>
       <span class="v-separator"></span>
       <a href="tel:+919430047804" class="bottom-call-btn">
         <svg viewBox="0 0 24 24"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
-        <span>94300 47804</span>
+        <span class="bottom-desktop-label">94300 47804</span><span class="bottom-mobile-label">Call</span>
       </a>
       <span class="v-separator"></span>
       <a href="https://wa.me/919430047804" target="_blank" rel="noopener noreferrer" class="bottom-whatsapp-btn">
         <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="12" fill="#25D366"/><path fill="#FFFFFF" d="M17.5 14.4c-.2-.1-1.4-.7-1.6-.8-.2-.1-.4-.1-.5.1-.2.2-.6.8-.8.9-.1.2-.3.2-.5.1-.2-.1-.9-.3-1.8-1.1-.7-.6-1.1-1.3-1.3-1.6-.1-.2 0-.4.1-.5.1-.1.2-.2.3-.4.1-.1.1-.2.2-.4.1-.1 0-.3 0-.4-.1-.1-.5-1.3-.7-1.8-.2-.5-.4-.4-.5-.4h-.5c-.2 0-.5.1-.7.3-.3.3-1 1-1 2.4s1 2.8 1.2 3c.2.2 2 3.1 4.9 4.3.7.3 1.2.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.3-.7.3-1.3.2-1.4-.1-.1-.3-.2-.5-.3z"/></svg>
-        <span>Chat on WhatsApp</span>
+        <span class="bottom-desktop-label">Chat on WhatsApp</span><span class="bottom-mobile-label">WhatsApp</span>
       </a>
     </div>
   </footer>
 
   <script src="js/main.js"></script>
   <script src="js/products.js"></script>
+  <script src="js/showroom.js"></script>
 </body>
 </html>

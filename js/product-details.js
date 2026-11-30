@@ -57,7 +57,11 @@ document.addEventListener('DOMContentLoaded', async () => {
 
       <!-- Right: Product Information -->
       <div class="info-column">
-        <span class="product-brand-tag">${escapeHtml(product.brand || 'Sahu Traders Verified')}</span>
+        <span class="product-brand-tag">${escapeHtml(
+          (product.brand && product.brand.toLowerCase() === 'simpolo') ? 'Simpolo Ceramics' :
+          (product.brand && !product.brand.toLowerCase().includes('sahu') && !product.brand.toLowerCase().includes('verified')) ? product.brand :
+          (product.subcategory || product.category)
+        )}</span>
         <h1 class="product-main-heading">${escapeHtml(product.name)}</h1>
         <p style="font-size: 0.88rem; color: #475569; margin-bottom: 16px;">Category: <strong>${escapeHtml(product.category)}</strong> ${product.subcategory ? `• <em>${escapeHtml(product.subcategory)}</em>` : ''}</p>
 
@@ -97,14 +101,19 @@ document.addEventListener('DOMContentLoaded', async () => {
           </div>
         </div>
 
-        <!-- Action Buttons -->
-        <div class="btn-action-group">
+        <!-- Enquiry actions -->
+        <form id="detailsEnquiryForm">
+          <div class="form-group">
+            <label for="detailsEnquiryArea" class="form-label">Village, town or area for WhatsApp</label>
+            <input type="text" name="area" id="detailsEnquiryArea" class="form-control" maxlength="100" autocomplete="address-level2" placeholder="e.g. Kothia, Samastipur" required>
+          </div>
+          <div class="btn-action-group">
           <button type="button" id="detailsAddToCartBtn" class="hero-cta-btn" style="background: var(--color-primary-navy); box-shadow: 0 4px 12px rgba(3,18,46,0.3);">
             <svg viewBox="0 0 24 24" style="width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 2;"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 002 1.61h9.72a2 2 0 002-1.61L23 6H6"/></svg>
             <span>Add to Enquiry Cart</span>
           </button>
           
-          <button type="button" id="detailsWhatsAppBtn" class="hero-cta-btn" style="background: #25D366; box-shadow: 0 4px 12px rgba(37,211,102,0.35);">
+          <button type="submit" id="detailsWhatsAppBtn" class="hero-cta-btn" style="background: #25D366; box-shadow: 0 4px 12px rgba(37,211,102,0.35);">
             <svg viewBox="0 0 24 24" style="width: 18px; height: 18px; fill: currentColor;"><path d="M17.5 14.4c-.2-.1-1.4-.7-1.6-.8-.2-.1-.4-.1-.5.1-.2.2-.6.8-.8.9-.1.2-.3.2-.5.1-.2-.1-.9-.3-1.8-1.1-.7-.6-1.1-1.3-1.3-1.6-.1-.2 0-.4.1-.5.1-.1.2-.2.3-.4.1-.1.1-.2.2-.4.1-.1 0-.3 0-.4-.1-.1-.5-1.3-.7-1.8-.2-.5-.4-.4-.5-.4h-.5c-.2 0-.5.1-.7.3-.3.3-1 1-1 2.4s1 2.8 1.2 3c.2.2 2 3.1 4.9 4.3.7.3 1.2.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.3-.7.3-1.3.2-1.4-.1-.1-.3-.2-.5-.3z"/></svg>
             <span>Enquire on WhatsApp</span>
           </button>
@@ -113,7 +122,8 @@ document.addEventListener('DOMContentLoaded', async () => {
             <svg viewBox="0 0 24 24" style="width: 16px; height: 16px; fill: #FFF;"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
             <span>Call Now</span>
           </a>
-        </div>
+          </div>
+        </form>
 
         <!-- Description -->
         <div style="margin-top: 24px; padding-top: 18px; border-top: 1px solid var(--color-border-light);">
@@ -190,24 +200,12 @@ document.addEventListener('DOMContentLoaded', async () => {
     CartManager.addItem(product.id, qty);
   });
 
-  // WhatsApp Enquiry button
-  document.getElementById('detailsWhatsAppBtn').addEventListener('click', () => {
-    const qty = parseInt(qtyInput.value || 1, 10);
-    const sub = hasPrice ? `Rs. ${(product.price * qty).toLocaleString('en-IN')}` : 'Contact for Price';
-    
-    let msg = `Hello Sahu Traders,\n\n`;
-    msg += `I would like to enquire about the following material:\n\n`;
-    msg += `*Product:* ${product.name}\n`;
-    msg += `*Brand:* ${product.brand || 'Standard'}\n`;
-    msg += `*Quantity:* ${qty} ${product.unit}\n`;
-    if (hasPrice) {
-      msg += `*Indicative Price:* Rs. ${product.price} / ${product.unit}\n`;
-      msg += `*Estimated Subtotal:* ${sub}\n`;
-    }
-    msg += `\nPlease confirm availability, final pricing, and delivery charges for my site in Bihar.\n\nThank you.`;
-
-    const url = `https://wa.me/919430047804?text=${encodeURIComponent(msg)}`;
-    window.open(url, '_blank');
+  document.getElementById('detailsEnquiryForm').addEventListener('submit', event => {
+    event.preventDefault();
+    const area = readEnquiryArea(event.currentTarget);
+    if (!area || !qtyInput.reportValidity()) return;
+    const quantity = Number(qtyInput.value) || Number(qtyInput.min);
+    openMaterialEnquiry([{ name: product.name, quantity, unit: product.unit }], area);
   });
 
   // Render Related Products (same category, excluding current product)
@@ -232,7 +230,7 @@ document.addEventListener('DOMContentLoaded', async () => {
               View Details
             </a>
             <button type="button" class="btn-whatsapp-quote" onclick="CartManager.addItem('${rel.id}', ${rel.minimumQuantity || 1})">
-              + Cart
+              + Enquiry
             </button>
           </div>
         </div>

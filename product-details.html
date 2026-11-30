@@ -137,7 +137,7 @@
   <header class="top-bar">
     <div class="site-container top-bar-inner">
       <div class="top-info-group">
-        <a href="contact.html" class="top-info-item top-location-item" title="Sahu Traders Store Location">
+        <a href="https://maps.app.goo.gl/UK6SfYcs5dU8xfAy8" data-business-map target="_blank" rel="noopener noreferrer" class="top-info-item top-location-item" aria-label="Open the Sahu Traders location in Google Maps">
           <svg class="info-icon" viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5a2.5 2.5 0 110-5 2.5 2.5 0 010 5z"/></svg>
           <span class="location-full">Kothia, Samastipur, Bihar - 848122</span>
           <span class="location-short">Kothia, Samastipur</span>
@@ -198,6 +198,14 @@
     </div>
   </header>
 
+  <!-- Mobile Search Bar -->
+  <div class="mobile-search-bar">
+    <form class="search-box" action="products.html" method="GET">
+      <input type="text" name="search" class="search-input" placeholder="Search Balu, Gitti, Sariya, Cement, Tiles...">
+      <button type="submit" class="search-btn" aria-label="Submit Search"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/></svg></button>
+    </form>
+  </div>
+
   <!-- Navigation Bar -->
   <nav class="main-nav">
     <div class="site-container">
@@ -211,7 +219,7 @@
         <li class="nav-item"><a href="products.html?category=plumbing" class="nav-link"><span>Plumbing</span></a></li>
         <li class="nav-item"><a href="products.html?category=electrical" class="nav-link"><span>Electrical</span></a></li>
         <li class="nav-item"><a href="bulk-enquiry.html" class="nav-link"><span>Bulk Order</span></a></li>
-        <li class="nav-item"><a href="about.html" class="nav-link"><span>About Us</span></a></li>
+        <li class="nav-item"><a href="index.html#showroom-gallery" class="nav-link"><span>Showroom</span></a></li>
         <li class="nav-item"><a href="contact.html" class="nav-link"><span>Contact</span></a></li>
       </ul>
     </div>
@@ -240,24 +248,25 @@
   <!-- Bottom Contact Bar -->
   <footer class="bottom-contact-bar">
     <div class="site-container bottom-contact-inner">
-      <div class="bottom-contact-item">
+      <a href="https://maps.app.goo.gl/UK6SfYcs5dU8xfAy8" data-business-map target="_blank" rel="noopener noreferrer" class="bottom-contact-item" aria-label="Open the Sahu Traders location in Google Maps">
         <svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5a2.5 2.5 0 110-5 2.5 2.5 0 010 5z"/></svg>
         <span>Kothia, Samastipur, Bihar - 848122</span>
-      </div>
+      </a>
       <span class="v-separator"></span>
       <a href="tel:+919430047804" class="bottom-call-btn">
         <svg viewBox="0 0 24 24"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
-        <span>94300 47804</span>
+        <span class="bottom-desktop-label">94300 47804</span><span class="bottom-mobile-label">Call</span>
       </a>
       <span class="v-separator"></span>
       <a href="https://wa.me/919430047804" target="_blank" rel="noopener noreferrer" class="bottom-whatsapp-btn">
         <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="12" fill="#25D366"/><path fill="#FFFFFF" d="M17.5 14.4c-.2-.1-1.4-.7-1.6-.8-.2-.1-.4-.1-.5.1-.2.2-.6.8-.8.9-.1.2-.3.2-.5.1-.2-.1-.9-.3-1.8-1.1-.7-.6-1.1-1.3-1.3-1.6-.1-.2 0-.4.1-.5.1-.1.2-.2.3-.4.1-.1.1-.2.2-.4.1-.1 0-.3 0-.4-.1-.1-.5-1.3-.7-1.8-.2-.5-.4-.4-.5-.4h-.5c-.2 0-.5.1-.7.3-.3.3-1 1-1 2.4s1 2.8 1.2 3c.2.2 2 3.1 4.9 4.3.7.3 1.2.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.3-.7.3-1.3.2-1.4-.1-.1-.3-.2-.5-.3z"/></svg>
-        <span>Chat on WhatsApp</span>
+        <span class="bottom-desktop-label">Chat on WhatsApp</span><span class="bottom-mobile-label">WhatsApp</span>
       </a>
     </div>
   </footer>
 
   <script src="js/main.js"></script>
+  <script src="js/enquiry.js"></script>
   <script src="js/product-details.js"></script>
 </body>
 </html>

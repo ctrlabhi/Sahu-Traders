@@ -77,7 +77,7 @@ sahu-traders/
 ├── cart.html                   # Enquiry cart with 38 Bihar districts & WhatsApp checkout
 ├── enquiry.html                # General material price quotation enquiry
 ├── bulk-enquiry.html           # Dedicated contractor & builder bulk site quotation
-├── about.html                  # About Sahu Traders, Rahul Kumar & shop facilities
+├── about.html                  # Redirect for old bookmarks to the homepage showroom
 ├── contact.html                # Official contact, working hours, maps & directions
 ├── css/
 │   ├── style.css               # Design system, navy/orange theme, desktop layout
@@ -108,9 +108,7 @@ sahu-traders/
 
 ## 📷 Adding Original Shop Photographs
 
-The `assets/shop/` directory is prepared for original shop and yard photographs provided by Rahul Kumar:
-1. Place photograph files into `assets/shop/` (e.g., `shop-front.webp`, `tiles-display.webp`, `materials-yard.webp`).
-2. In `about.html`, replace the placeholder in `#shopPhotosContainer` with the image elements. The layout will adapt automatically without shifting existing components.
+Original showroom photographs are in `assets/images/shop/originals/`. The homepage uses the WebP copies from `optimized/` and `thumbnails/` in its `#showroom-gallery` section. Add catalogue previews to the matching category and subcategory in `products.html`. Update the verified Google Maps rating and its date in `data/business.json`.
 
 ---
 

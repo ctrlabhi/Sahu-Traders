@@ -273,8 +273,24 @@ function initSearch() {
     });
   });
 
+  // Mobile search toggle button listener
+  const searchToggles = document.querySelectorAll('.mobile-search-toggle');
+  searchToggles.forEach(btn => {
+    btn.addEventListener('click', () => {
+      const mobileBar = document.querySelector('.mobile-search-bar');
+      if (mobileBar) {
+        const isHidden = window.getComputedStyle(mobileBar).display === 'none';
+        mobileBar.style.display = isHidden ? 'block' : 'none';
+        if (isHidden) {
+          const inp = mobileBar.querySelector('.search-input');
+          if (inp) inp.focus();
+        }
+      }
+    });
+  });
+
   document.addEventListener('click', (e) => {
-    if (!e.target.closest('.header-search') && !e.target.closest('.mobile-search-bar')) {
+    if (!e.target.closest('.header-search') && !e.target.closest('.mobile-search-bar') && !e.target.closest('.mobile-search-toggle')) {
       document.querySelectorAll('.search-results-dropdown').forEach(d => d.classList.remove('active'));
     }
   });
@@ -292,15 +308,36 @@ function initMobileMenu() {
     document.body.appendChild(backdrop);
   }
 
+  function openDrawer() {
+    if (nav) nav.classList.add('mobile-active');
+    if (backdrop) backdrop.classList.add('active');
+    document.body.classList.add('nav-drawer-open');
+  }
+
+  function closeDrawer() {
+    if (nav) nav.classList.remove('mobile-active');
+    if (backdrop) backdrop.classList.remove('active');
+    document.body.classList.remove('nav-drawer-open');
+  }
+
   if (openBtn && nav) {
-    openBtn.addEventListener('click', () => {
-      nav.classList.add('mobile-active');
-      backdrop.classList.add('active');
+    openBtn.addEventListener('click', openDrawer);
+    backdrop.addEventListener('click', closeDrawer);
+
+    // Escape key closes drawer
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && nav.classList.contains('mobile-active')) {
+        closeDrawer();
+      }
     });
 
-    backdrop.addEventListener('click', () => {
-      nav.classList.remove('mobile-active');
-      backdrop.classList.remove('active');
+    // Close when tapping any link inside
+    nav.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => {
+        if (window.innerWidth <= 1024) {
+          closeDrawer();
+        }
+      });
     });
 
     let closeBtn = nav.querySelector('.mobile-close-btn');
@@ -308,16 +345,48 @@ function initMobileMenu() {
       closeBtn = document.createElement('div');
       closeBtn.className = 'mobile-close-btn';
       closeBtn.innerHTML = `
-        <span>Sahu Traders Menu</span>
-        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+        <div style="display: flex; align-items: center; gap: 8px;">
+          <img src="assets/images/branding/logo.svg" alt="Sahu Traders" style="height: 28px; width: auto;">
+        </div>
+        <button type="button" aria-label="Close mobile navigation menu" id="btnCloseNavDrawer">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+        </button>
       `;
       nav.insertBefore(closeBtn, nav.firstChild);
+
+      // Add Quick Action Call/WhatsApp buttons at bottom of drawer if not present
+      if (!nav.querySelector('.mobile-drawer-actions')) {
+        const actionsDiv = document.createElement('div');
+        actionsDiv.className = 'mobile-drawer-actions';
+        actionsDiv.innerHTML = `
+          <div style="font-size: 0.76rem; color: #94A3B8; margin-bottom: 2px;">
+            Proprietors: <strong>Manoj &amp; Rahul</strong>
+          </div>
+          <a href="tel:+919430047804" class="mobile-drawer-btn call">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            <span>Call: 94300 47804</span>
+          </a>
+          <a href="https://wa.me/919430047804" target="_blank" rel="noopener noreferrer" class="mobile-drawer-btn whatsapp">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M17.5 14.4c-.2-.1-1.4-.7-1.6-.8-.2-.1-.4-.1-.5.1-.2.2-.6.8-.8.9-.1.2-.3.2-.5.1-.2-.1-.9-.3-1.8-1.1-.7-.6-1.1-1.3-1.3-1.6-.1-.2 0-.4.1-.5.1-.1.2-.2.3-.4.1-.1.1-.2.2-.4.1-.1 0-.3 0-.4-.1-.1-.5-1.3-.7-1.8-.2-.5-.4-.4-.5-.4h-.5c-.2 0-.5.1-.7.3-.3.3-1 1-1 2.4s1 2.8 1.2 3c.2.2 2 3.1 4.9 4.3.7.3 1.2.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.3-.7.3-1.3.2-1.4-.1-.1-.3-.2-.5-.3z"/></svg>
+            <span>Chat on WhatsApp</span>
+          </a>
+        `;
+        const locationLink = document.querySelector('.top-location-item[data-business-map]');
+        if (locationLink) {
+          const directions = locationLink.cloneNode(true);
+          directions.className = 'mobile-drawer-btn directions';
+          directions.querySelector('.location-full').textContent = 'Get Directions';
+          directions.querySelector('.location-short').remove();
+          directions.querySelector('svg').setAttribute('aria-hidden', 'true');
+          directions.addEventListener('click', closeDrawer);
+          actionsDiv.appendChild(directions);
+        }
+        nav.appendChild(actionsDiv);
+      }
     }
 
-    closeBtn.addEventListener('click', () => {
-      nav.classList.remove('mobile-active');
-      backdrop.classList.remove('active');
-    });
+    const btnClose = nav.querySelector('#btnCloseNavDrawer') || closeBtn;
+    btnClose.addEventListener('click', closeDrawer);
   }
 
   const navItems = document.querySelectorAll('.nav-item');
@@ -335,31 +404,61 @@ function initMobileMenu() {
   });
 }
 
+let businessConfigRequest;
+
+function loadBusinessConfig() {
+  businessConfigRequest ??= fetch('data/business.json')
+    .then(response => response.ok ? response.json() : null)
+    .catch(() => null);
+  return businessConfigRequest;
+}
+
+async function initBusinessLocation() {
+  const business = await loadBusinessConfig();
+  if (!business?.googleMapsUrl) return;
+  document.querySelectorAll('[data-business-map]').forEach(link => {
+    link.href = business.googleMapsUrl;
+  });
+  const rating = document.querySelector('[data-google-rating]');
+  const value = business.googleMapsRating;
+  if (rating && Number.isFinite(value) && value >= 1 && value <= 5) {
+    rating.textContent = `${value.toFixed(1)} / 5`;
+    if (business.googleMapsRatingVerifiedOn) rating.title = `Checked ${business.googleMapsRatingVerifiedOn}`;
+    rating.hidden = false;
+  }
+}
+
 function initLiveClock() {
+  const dateFormat = new Intl.DateTimeFormat('en-GB', {
+    timeZone: 'Asia/Kolkata', weekday: 'long', day: 'numeric', month: 'short', year: 'numeric',
+    hour: '2-digit', minute: '2-digit', second: '2-digit', hourCycle: 'h23'
+  });
+  const toMinutes = time => {
+    const [hours, minutes] = time.split(':').map(Number);
+    return hours * 60 + minutes;
+  };
+  let opens = '08:00';
+  let closes = '22:00';
+  loadBusinessConfig().then(business => {
+    if (!business) return;
+    opens = business.openingTime || opens;
+    closes = business.closingTime || closes;
+    updateClock();
+  });
+
   function updateClock() {
-    const now = new Date();
-    
-    // Live Date formatting: e.g. "Monday, 30 Nov 2026"
-    const dayNames = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'];
-    const monthNames = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
-    const dayOfWeek = dayNames[now.getDay()];
-    const dateNum = now.getDate();
-    const month = monthNames[now.getMonth()];
-    const year = now.getFullYear();
-    const fullDateStr = `${dayOfWeek}, ${dateNum} ${month} ${year}`;
-    const shortDateStr = `${dayOfWeek.slice(0,3)}, ${dateNum} ${month}`;
-
-    // Format 12-hour time with padded hours, minutes, seconds and AM/PM
-    let hours = now.getHours();
-    const minutes = String(now.getMinutes()).padStart(2, '0');
-    const seconds = String(now.getSeconds()).padStart(2, '0');
-    const ampm = hours >= 12 ? 'PM' : 'AM';
-    const displayHours = String(hours % 12 || 12).padStart(2, '0');
-    const timeStr = `${displayHours}:${minutes}:${seconds} ${ampm}`;
-
-    // Sahu Traders Operating Hours: 8:00 AM to 10:00 PM (08:00 - 22:00) every day (Mon-Sun)
-    const currentDecimalHour = hours + (now.getMinutes() / 60);
-    const isOpen = (currentDecimalHour >= 8.0 && currentDecimalHour < 22.0);
+    const { weekday, day, month, year, hour, minute, second } = Object.fromEntries(
+      dateFormat.formatToParts(new Date()).map(({ type, value }) => [type, value])
+    );
+    const fullDateStr = `${weekday}, ${day} ${month} ${year}`;
+    const ampm = Number(hour) >= 12 ? 'PM' : 'AM';
+    const displayHours = String(Number(hour) % 12 || 12).padStart(2, '0');
+    const timeStr = `${displayHours}:${minute}:${second} ${ampm}`;
+    const currentMinutes = toMinutes(`${hour}:${minute}`);
+    const openingMinutes = toMinutes(opens);
+    const isOpen = currentMinutes >= openingMinutes && currentMinutes < toMinutes(closes);
+    const openingHour = Math.floor(openingMinutes / 60);
+    const opensLabel = `${openingHour % 12 || 12}:${opens.slice(3)} ${openingHour >= 12 ? 'PM' : 'AM'}`;
 
     // Update Date elements
     const dateEls = document.querySelectorAll('.live-date-text, #liveDateText');
@@ -378,11 +477,16 @@ function initLiveClock() {
     clockStatusEls.forEach(el => {
       if (isOpen) {
         el.textContent = '• Open Now';
-      } else if (currentDecimalHour < 8.0) {
-        el.textContent = '• Opens 8:00 AM';
+      } else if (currentMinutes < openingMinutes) {
+        el.textContent = `• Opens ${opensLabel}`;
       } else {
-        el.textContent = '• Closed (Opens 8:00 AM)';
+        el.textContent = `• Closed (Opens ${opensLabel})`;
       }
+    });
+
+    document.querySelectorAll('[data-business-status]').forEach(el => {
+      const status = isOpen ? 'Open Now' : 'Closed';
+      if (el.textContent !== status) el.textContent = status;
     });
 
     badgeWraps.forEach(wrap => {
@@ -408,9 +512,10 @@ function escapeHtml(str) {
 // Initialize on DOMContentLoaded
 document.addEventListener('DOMContentLoaded', async () => {
   initLiveClock();
+  initMobileMenu();
+  initBusinessLocation();
   await loadGlobalCatalog();
   CartManager.updateBadge();
   initHeroSlider();
   initSearch();
-  initMobileMenu();
 });

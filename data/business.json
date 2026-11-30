@@ -12,7 +12,12 @@
   "workingDays": "Monday to Sunday",
   "deliveryCoverage": "All Over Bihar",
   "deliveryChargeMode": "manual",
-  "googleMapsUrl": "",
+  "googleMapsUrl": "https://maps.app.goo.gl/UK6SfYcs5dU8xfAy8",
+  "googleMapsRating": 5,
+  "googleMapsRatingVerifiedOn": "2026-11-30",
+  "latitude": 25.8500502,
+  "longitude": 85.6126489,
+  "googleMapsEmbedUrl": "https://maps.google.com/maps?q=25.8500502%2C85.6126489&z=17&output=embed",
   "websiteDomain": "",
   "language": "en",
   "pricingMode": "demo"

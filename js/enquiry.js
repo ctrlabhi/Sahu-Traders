@@ -1,6 +1,44 @@
-/**
- * SAHU TRADERS - ENQUIRY FORM LOGIC
- */
+function readEnquiryArea(form) {
+  const input = form.elements.namedItem('area');
+  const area = input.value.trim();
+  if (area) return area;
+  input.value = '';
+  input.reportValidity();
+  return null;
+}
+
+function readEnquiryDelivery(form) {
+  const addressInput = form.elements.namedItem('address');
+  const pinInput = form.elements.namedItem('pincode');
+  const address = addressInput.value.trim();
+  const pincode = pinInput.value.trim();
+  const error = form.querySelector('[data-delivery-error]');
+
+  if (!address || !/^[0-9]{6}$/.test(pincode)) {
+    error.textContent = !address ? 'Enter your full delivery address.' : 'Enter a 6-digit PIN code.';
+    error.hidden = false;
+    (address ? pinInput : addressInput).focus();
+    return null;
+  }
+
+  error.hidden = true;
+  return { address, pincode };
+}
+
+function openMaterialEnquiry(items, area, delivery = null) {
+  const materials = items.map(({ name, quantity, unit }) =>
+    `Product: ${name}\nQuantity: ${quantity}${unit ? ' ' + unit : ''}`
+  );
+  const message = [
+    'Hello Sahu Traders,',
+    materials.join('\n\n'),
+    `Area: ${area}`,
+    delivery
+      ? `Delivery address: ${delivery.address}\nPIN code: ${delivery.pincode}\n\nPlease confirm availability, current prices and delivery charges.`
+      : "Please confirm availability and today's prices."
+  ].join('\n\n');
+  window.open(`https://wa.me/919430047804?text=${encodeURIComponent(message)}`, '_blank', 'noopener,noreferrer');
+}
 
 document.addEventListener('DOMContentLoaded', () => {
   const form = document.getElementById('enquiryForm');
@@ -23,40 +61,21 @@ document.addEventListener('DOMContentLoaded', () => {
     }
   }
 
-  form.addEventListener('submit', (e) => {
-    e.preventDefault();
+  form.addEventListener('submit', event => {
+    event.preventDefault();
+    const area = readEnquiryArea(form);
+    if (!area) return;
 
-    const name = document.getElementById('custName').value.trim();
-    const phone = document.getElementById('custPhone').value.trim();
-    const material = document.getElementById('prodMaterial').value;
-    const qty = document.getElementById('prodQty').value.trim();
-    const location = document.getElementById('deliveryLocation').value.trim();
-    const district = document.getElementById('deliveryDistrict').value;
-    const pin = document.getElementById('deliveryPin').value.trim();
-    const date = document.getElementById('deliveryDate').value;
-    const notes = document.getElementById('additionalNotes').value.trim();
-
-    if (!name || !phone || !material || !qty || !location || !district || !pin) {
-      alert('Please fill in all required fields marked with *');
+    const quantity = form.elements.namedItem('quantity');
+    if (!quantity.value.trim()) {
+      quantity.value = '';
+      quantity.reportValidity();
       return;
     }
+    const wantsDelivery = event.submitter?.value === 'delivery';
+    const delivery = wantsDelivery ? readEnquiryDelivery(form) : null;
+    if (wantsDelivery && !delivery) return;
 
-    // Build formatted WhatsApp message matching Section 11 format
-    let msg = `Hello Sahu Traders,\n\n`;
-    msg += `I would like to enquire about the following materials:\n\n`;
-    msg += `Product: ${material}\n`;
-    msg += `Quantity: ${qty}\n`;
-    msg += `Price: Contact for Price\n\n`;
-    msg += `Customer Name: ${name}\n`;
-    msg += `Mobile Number: ${phone}\n`;
-    msg += `Delivery Location: ${location}\n`;
-    msg += `District: ${district} (Bihar)\n`;
-    msg += `PIN Code: ${pin}\n`;
-    if (date) msg += `Required Delivery Date: ${date}\n`;
-    if (notes) msg += `Additional Requirements: ${notes}\n`;
-    msg += `\nPlease confirm availability, final pricing and delivery charges.\n\nThank you.`;
-
-    const waUrl = `https://wa.me/919430047804?text=${encodeURIComponent(msg)}`;
-    window.open(waUrl, '_blank');
+    openMaterialEnquiry([{ name: materialSelect.value, quantity: quantity.value.trim() }], area, delivery);
   });
 });

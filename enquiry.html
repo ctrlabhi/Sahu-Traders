@@ -15,7 +15,7 @@
   <header class="top-bar">
     <div class="site-container top-bar-inner">
       <div class="top-info-group">
-        <a href="contact.html" class="top-info-item top-location-item" title="Sahu Traders Store Location">
+        <a href="https://maps.app.goo.gl/UK6SfYcs5dU8xfAy8" data-business-map target="_blank" rel="noopener noreferrer" class="top-info-item top-location-item" aria-label="Open the Sahu Traders location in Google Maps">
           <svg class="info-icon" viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5a2.5 2.5 0 110-5 2.5 2.5 0 010 5z"/></svg>
           <span class="location-full">Kothia, Samastipur, Bihar - 848122</span>
           <span class="location-short">Kothia, Samastipur</span>
@@ -76,6 +76,14 @@
     </div>
   </header>
 
+  <!-- Mobile Search Bar -->
+  <div class="mobile-search-bar">
+    <form class="search-box" action="products.html" method="GET">
+      <input type="text" name="search" class="search-input" placeholder="Search Balu, Gitti, Sariya, Cement, Tiles...">
+      <button type="submit" class="search-btn" aria-label="Submit Search"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/></svg></button>
+    </form>
+  </div>
+
   <!-- Navigation Bar -->
   <nav class="main-nav">
     <div class="site-container">
@@ -89,7 +97,7 @@
         <li class="nav-item"><a href="products.html?category=plumbing" class="nav-link"><span>Plumbing</span></a></li>
         <li class="nav-item"><a href="products.html?category=electrical" class="nav-link"><span>Electrical</span></a></li>
         <li class="nav-item"><a href="bulk-enquiry.html" class="nav-link"><span>Bulk Order</span></a></li>
-        <li class="nav-item"><a href="about.html" class="nav-link"><span>About Us</span></a></li>
+        <li class="nav-item"><a href="index.html#showroom-gallery" class="nav-link"><span>Showroom</span></a></li>
         <li class="nav-item active"><a href="enquiry.html" class="nav-link home-active"><span>Enquiry</span></a></li>
       </ul>
     </div>
@@ -103,26 +111,12 @@
       </div>
 
       <div class="enquiry-card">
-        <p style="color: #475569; font-size: 0.92rem; margin-bottom: 22px; line-height: 1.55;">
-          Fill out your requirements below to receive a direct price quotation and delivery schedule. Submitting this form will prepare a formatted enquiry ready to send directly to Sahu Traders on WhatsApp.
-        </p>
-
-        <form id="enquiryForm" novalidate>
-          <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 16px;">
+        <p class="quick-enquiry-intro">Add the material, quantity and your area to ask for today's price on WhatsApp.</p>
+        <form id="enquiryForm" class="quick-enquiry-form">
+          <div class="form-row-grid-2">
             <div class="form-group">
-              <label for="custName" class="form-label">Customer Name *</label>
-              <input type="text" id="custName" class="form-control" placeholder="Enter your full name" required>
-            </div>
-            <div class="form-group">
-              <label for="custPhone" class="form-label">Mobile Number *</label>
-              <input type="tel" id="custPhone" class="form-control" placeholder="10-digit mobile number" pattern="[0-9]{10}" required>
-            </div>
-          </div>
-
-          <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 16px;">
-            <div class="form-group">
-              <label for="prodMaterial" class="form-label">Product or Material *</label>
-              <select id="prodMaterial" class="form-control" required>
+              <label for="prodMaterial" class="form-label">Product or material</label>
+              <select id="prodMaterial" name="material" class="form-control" required>
                 <option value="">Select Material / Category</option>
                 <option value="Simpolo Vitrified Floor Tiles">Simpolo Vitrified Floor Tiles</option>
                 <option value="Tiles & Wall Tiles">Tiles &amp; Wall Tiles</option>
@@ -140,86 +134,28 @@
               </select>
             </div>
             <div class="form-group">
-              <label for="prodQty" class="form-label">Required Quantity &amp; Unit *</label>
-              <input type="text" id="prodQty" class="form-control" placeholder="e.g. 250 Bags / 1 Tipper / 1200 Sq.Ft" required>
+              <label for="prodQty" class="form-label">Quantity and unit</label>
+              <input type="text" name="quantity" id="prodQty" class="form-control" maxlength="70" placeholder="e.g. 25 bags or 200 sq. ft." required>
             </div>
           </div>
-
-          <div style="display: grid; grid-template-columns: 2fr 1fr; gap: 16px;">
-            <div class="form-group">
-              <label for="deliveryLocation" class="form-label">Village / City &amp; Full Delivery Address *</label>
-              <input type="text" id="deliveryLocation" class="form-control" placeholder="Village / Plot address, Landmark" required>
-            </div>
-            <div class="form-group">
-              <label for="deliveryDistrict" class="form-label">District (Bihar) *</label>
-              <select id="deliveryDistrict" class="form-control" required>
-                <option value="">Select District</option>
-                <option value="Samastipur" selected>Samastipur</option>
-                <option value="Araria">Araria</option>
-                <option value="Arwal">Arwal</option>
-                <option value="Aurangabad">Aurangabad</option>
-                <option value="Banka">Banka</option>
-                <option value="Begusarai">Begusarai</option>
-                <option value="Bhagalpur">Bhagalpur</option>
-                <option value="Bhojpur">Bhojpur</option>
-                <option value="Buxar">Buxar</option>
-                <option value="Darbhanga">Darbhanga</option>
-                <option value="East Champaran">East Champaran</option>
-                <option value="Gaya">Gaya</option>
-                <option value="Gopalganj">Gopalganj</option>
-                <option value="Jamui">Jamui</option>
-                <option value="Jehanabad">Jehanabad</option>
-                <option value="Kaimur">Kaimur</option>
-                <option value="Katihar">Katihar</option>
-                <option value="Khagaria">Khagaria</option>
-                <option value="Kishanganj">Kishanganj</option>
-                <option value="Lakhisarai">Lakhisarai</option>
-                <option value="Madhepura">Madhepura</option>
-                <option value="Madhubani">Madhubani</option>
-                <option value="Munger">Munger</option>
-                <option value="Muzaffarpur">Muzaffarpur</option>
-                <option value="Nalanda">Nalanda</option>
-                <option value="Nawada">Nawada</option>
-                <option value="Patna">Patna</option>
-                <option value="Purnia">Purnia</option>
-                <option value="Rohtas">Rohtas</option>
-                <option value="Saharsa">Saharsa</option>
-                <option value="Saran">Saran</option>
-                <option value="Sheikhpura">Sheikhpura</option>
-                <option value="Sheohar">Sheohar</option>
-                <option value="Sitamarhi">Sitamarhi</option>
-                <option value="Siwan">Siwan</option>
-                <option value="Supaul">Supaul</option>
-                <option value="Vaishali">Vaishali</option>
-                <option value="West Champaran">West Champaran</option>
-              </select>
-            </div>
-          </div>
-
-          <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 16px;">
-            <div class="form-group">
-              <label for="deliveryPin" class="form-label">PIN Code *</label>
-              <input type="text" id="deliveryPin" class="form-control" placeholder="6-digit PIN code (e.g. 848122)" pattern="[0-9]{6}" required>
-            </div>
-            <div class="form-group">
-              <label for="deliveryDate" class="form-label">Required Delivery Date</label>
-              <input type="date" id="deliveryDate" class="form-control">
-            </div>
-          </div>
-
           <div class="form-group">
-            <label for="additionalNotes" class="form-label">Additional Requirements / Notes</label>
-            <textarea id="additionalNotes" class="form-control" rows="3" placeholder="Brand preferences, site accessibility, floor level..."></textarea>
+            <label for="enquiryArea" class="form-label">Village, town or area</label>
+            <input type="text" name="area" id="enquiryArea" class="form-control" maxlength="100" autocomplete="address-level2" placeholder="e.g. Kothia, Samastipur" required>
           </div>
-
-          <div style="background: #FFFBEB; border-left: 4px solid #F59E0B; padding: 10px 14px; margin-bottom: 20px; font-size: 0.82rem; color: #92400E;">
-            <strong>Note:</strong> Delivery Available Across Bihar. Delivery charges will be confirmed based on your order quantity and delivery location. Final pricing and product availability will be confirmed by Sahu Traders.
-          </div>
-
-          <button type="submit" class="btn-submit-enquiry">
-            <svg viewBox="0 0 24 24" style="width: 20px; height: 20px; fill: currentColor;"><path d="M17.5 14.4c-.2-.1-1.4-.7-1.6-.8-.2-.1-.4-.1-.5.1-.2.2-.6.8-.8.9-.1.2-.3.2-.5.1-.2-.1-.9-.3-1.8-1.1-.7-.6-1.1-1.3-1.3-1.6-.1-.2 0-.4.1-.5.1-.1.2-.2.3-.4.1-.1.1-.2.2-.4.1-.1 0-.3 0-.4-.1-.1-.5-1.3-.7-1.8-.2-.5-.4-.4-.5-.4h-.5c-.2 0-.5.1-.7.3-.3.3-1 1-1 2.4s1 2.8 1.2 3c.2.2 2 3.1 4.9 4.3.7.3 1.2.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.3-.7.3-1.3.2-1.4-.1-.1-.3-.2-.5-.3z"/></svg>
-            <span>Send Enquiry on WhatsApp</span>
-          </button>
+          <button type="submit" value="price" class="btn-submit-enquiry">Ask for Today's Price on WhatsApp</button>
+          <details class="enquiry-delivery-options">
+            <summary>Request a delivery quote</summary>
+            <div class="form-group">
+              <label for="enquiryAddress" class="form-label">Full delivery address</label>
+              <input type="text" name="address" id="enquiryAddress" class="form-control" autocomplete="street-address" maxlength="240" placeholder="Street, village and landmark">
+            </div>
+            <div class="form-group">
+              <label for="enquiryPin" class="form-label">PIN code</label>
+              <input type="text" name="pincode" id="enquiryPin" class="form-control" inputmode="numeric" autocomplete="postal-code" maxlength="6" placeholder="6-digit PIN code">
+            </div>
+            <p class="enquiry-delivery-error" role="alert" data-delivery-error hidden></p>
+            <button type="submit" value="delivery" class="btn-submit-enquiry">Ask for Delivery Quote on WhatsApp</button>
+          </details>
         </form>
       </div>
     </div>
@@ -228,19 +164,19 @@
   <!-- Bottom Contact Bar -->
   <footer class="bottom-contact-bar">
     <div class="site-container bottom-contact-inner">
-      <div class="bottom-contact-item">
+      <a href="https://maps.app.goo.gl/UK6SfYcs5dU8xfAy8" data-business-map target="_blank" rel="noopener noreferrer" class="bottom-contact-item" aria-label="Open the Sahu Traders location in Google Maps">
         <svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5a2.5 2.5 0 110-5 2.5 2.5 0 010 5z"/></svg>
         <span>Kothia, Samastipur, Bihar - 848122</span>
-      </div>
+      </a>
       <span class="v-separator"></span>
       <a href="tel:+919430047804" class="bottom-call-btn">
         <svg viewBox="0 0 24 24"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
-        <span>94300 47804</span>
+        <span class="bottom-desktop-label">94300 47804</span><span class="bottom-mobile-label">Call</span>
       </a>
       <span class="v-separator"></span>
       <a href="https://wa.me/919430047804" target="_blank" rel="noopener noreferrer" class="bottom-whatsapp-btn">
         <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="12" fill="#25D366"/><path fill="#FFFFFF" d="M17.5 14.4c-.2-.1-1.4-.7-1.6-.8-.2-.1-.4-.1-.5.1-.2.2-.6.8-.8.9-.1.2-.3.2-.5.1-.2-.1-.9-.3-1.8-1.1-.7-.6-1.1-1.3-1.3-1.6-.1-.2 0-.4.1-.5.1-.1.2-.2.3-.4.1-.1.1-.2.2-.4.1-.1 0-.3 0-.4-.1-.1-.5-1.3-.7-1.8-.2-.5-.4-.4-.5-.4h-.5c-.2 0-.5.1-.7.3-.3.3-1 1-1 2.4s1 2.8 1.2 3c.2.2 2 3.1 4.9 4.3.7.3 1.2.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.3-.7.3-1.3.2-1.4-.1-.1-.3-.2-.5-.3z"/></svg>
-        <span>Chat on WhatsApp</span>
+        <span class="bottom-desktop-label">Chat on WhatsApp</span><span class="bottom-mobile-label">WhatsApp</span>
       </a>
     </div>
   </footer>
