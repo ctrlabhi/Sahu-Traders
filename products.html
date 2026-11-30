@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Product Catalogue &amp; Materials | Sahu Traders</title>
+  <meta name="description" content="Explore building materials, Simpolo tiles collection, cement, river sand, aggregate, bricks, steel and plumbing products in Samastipur, Bihar.">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <style>
+    .tile-subfilters {
+      display: none;
+      background: #F8FAFC;
+      border: 1px solid #E2E8F0;
+      border-radius: var(--radius-sm);
+      padding: 12px 16px;
+      margin-bottom: 20px;
+    }
+    .tile-subfilters.active {
+      display: block;
+    }
+    .subfilter-pill-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 8px;
+    }
+    .subfilter-pill {
+      font-size: 0.8rem;
+      padding: 5px 12px;
+      border-radius: var(--radius-full);
+      border: 1px solid #CBD5E1;
+      background: #FFF;
+      color: #334155;
+      cursor: pointer;
+      font-weight: 600;
+      transition: all var(--transition-fast);
+    }
+    .subfilter-pill:hover, .subfilter-pill.active {
+      background: var(--color-primary-orange);
+      color: #FFF;
+      border-color: var(--color-primary-orange);
+    }
+    .simpolo-banner-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: #FFF7ED;
+      border: 1.5px solid var(--color-primary-orange);
+      padding: 6px 14px;
+      border-radius: var(--radius-full);
+      font-size: 0.82rem;
+      font-weight: 800;
+      color: var(--color-primary-orange);
+      margin-bottom: 14px;
+    }
+    .product-price-row {
+      display: flex;
+      align-items: baseline;
+      gap: 6px;
+      margin-bottom: 6px;
+    }
+    .indicative-badge {
+      font-size: 0.68rem;
+      font-weight: 700;
+      background: #FEF3C7;
+      color: #92400E;
+      padding: 1px 6px;
+      border-radius: 3px;
+    }
+    .card-subtotal-text {
+      font-size: 0.76rem;
+      font-weight: 700;
+      color: #1E293B;
+      margin-bottom: 10px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Top Bar -->
+  <header class="top-bar">
+    <div class="site-container top-bar-inner">
+      <div class="top-info-group">
+        <a href="contact.html" class="top-info-item top-location-item" title="Sahu Traders Store Location">
+          <svg class="info-icon" viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5a2.5 2.5 0 110-5 2.5 2.5 0 010 5z"/></svg>
+          <span class="location-full">Kothia, Samastipur, Bihar - 848122</span>
+          <span class="location-short">Kothia, Samastipur</span>
+        </a>
+        <span class="v-separator" aria-hidden="true"></span>
+        <div class="top-info-item top-timing-item">
+          <svg class="info-icon" viewBox="0 0 24 24"><path d="M19 4h-1V2h-2v2H8V2H6v2H5c-1.11 0-1.99.9-1.99 2L3 20a2 2 0 002 2h14c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 16H5V10h14v10zm0-12H5V6h14v2z"/></svg>
+          <span class="live-date-text" id="liveDateText">Monday, 30 Nov 2026</span>
+          <span class="hours-text">• Mon - Sun: 8:00 AM – 10:00 PM</span>
+          <span class="live-clock-badge" id="topLiveClockWrap" title="Real-time live clock and business status">
+            <span class="live-pulse-dot" aria-hidden="true"></span>
+            <span class="live-clock-time" id="liveClockTime">--:--:--</span>
+            <span class="live-clock-status" id="liveClockStatus">• Open Now</span>
+          </span>
+        </div>
+        <span class="v-separator top-delivery-sep" aria-hidden="true"></span>
+        <div class="top-info-item top-delivery-item">
+          <svg class="info-icon" viewBox="0 0 24 24"><path d="M20 8h-3V4H1v13h2c0 1.66 1.34 3 3 3s3-1.34 3-3h6c0 1.66 1.34 3 3 3s3-1.34 3-3h2v-5l-3-4zM6 18.5c-.83 0-1.5-.67-1.5-1.5s.67-1.5 1.5-1.5 1.5.67 1.5 1.5-.67 1.5-1.5 1.5zm13.5-9l1.96 2.5H17V9.5h2.5zm-1.5 9c-.83 0-1.5-.67-1.5-1.5s.67-1.5 1.5-1.5 1.5.67 1.5 1.5-.67 1.5-1.5 1.5z"/></svg>
+          <span>Delivery Across Bihar</span>
+        </div>
+      </div>
+      <a href="tel:+919430047804" class="top-bar-phone" aria-label="Proprietors Manoj & Rahul - Call 94300 47804" title="Proprietors: Manoj & Rahul | Call: +91 94300 47804">
+        <svg viewBox="0 0 24 24"><path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/></svg>
+        <span>Prop: Manoj &amp; Rahul</span>
+      </a>
+    </div>
+  </header>
+
+  <!-- Main Header -->
+  <header class="main-header">
+    <div class="site-container header-inner">
+      <a href="index.html" class="brand-logo">
+        <img src="assets/images/branding/logo.svg" alt="Sahu Traders" width="240" height="48">
+      </a>
+      <div class="header-search">
+        <form class="search-box" action="products.html" method="GET">
+          <input type="text" name="search" id="catalogSearchInput" class="search-input" placeholder="Search for Tiles, Cement, Sand, Bricks, etc...">
+          <button type="submit" class="search-btn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/></svg></button>
+        </form>
+      </div>
+      <div class="header-actions">
+        <a href="https://wa.me/919430047804" target="_blank" rel="noopener noreferrer" class="action-whatsapp">
+          <div class="whatsapp-icon-wrap"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="12" fill="#25D366"/><path fill="#FFFFFF" d="M17.5 14.4c-.2-.1-1.4-.7-1.6-.8-.2-.1-.4-.1-.5.1-.2.2-.6.8-.8.9-.1.2-.3.2-.5.1-.2-.1-.9-.3-1.8-1.1-.7-.6-1.1-1.3-1.3-1.6-.1-.2 0-.4.1-.5.1-.1.2-.2.3-.4.1-.1.1-.2.2-.4.1-.1 0-.3 0-.4-.1-.1-.5-1.3-.7-1.8-.2-.5-.4-.4-.5-.4h-.5c-.2 0-.5.1-.7.3-.3.3-1 1-1 2.4s1 2.8 1.2 3c.2.2 2 3.1 4.9 4.3.7.3 1.2.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.3-.7.3-1.3.2-1.4-.1-.1-.3-.2-.5-.3z"/></svg></div>
+          <div class="whatsapp-text-wrap"><span class="whatsapp-title">WhatsApp</span><span class="whatsapp-sub">Chat with Us</span></div>
+        </a>
+        <span class="v-separator-dark"></span>
+        <a href="enquiry.html" class="action-enquiry">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#FF7800" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg>
+          <span>Enquiry</span>
+        </a>
+        <span class="v-separator-dark"></span>
+        <a href="cart.html" class="action-cart">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#03122E" stroke-width="2.2"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 002 1.61h9.72a2 2 0 002-1.61L23 6H6"/></svg>
+          <span class="cart-badge">0</span>
+        </a>
+        <button type="button" class="mobile-menu-btn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="18" x2="21" y2="18"/></svg></button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Navigation Bar -->
+  <nav class="main-nav">
+    <div class="site-container">
+      <ul class="nav-list">
+        <li class="nav-item"><a href="index.html" class="nav-link"><svg viewBox="0 0 24 24" style="width:14px;height:14px;fill:currentColor;"><path d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z"/></svg><span>Home</span></a></li>
+        <li class="nav-item active"><a href="products.html?category=tiles" class="nav-link home-active"><span>Tiles</span></a></li>
+        <li class="nav-item"><a href="products.html?category=cement" class="nav-link"><span>Cement</span></a></li>
+        <li class="nav-item"><a href="products.html?category=sand" class="nav-link"><span>Sand &amp; Aggregate</span></a></li>
+        <li class="nav-item"><a href="products.html?category=bricks" class="nav-link"><span>Bricks &amp; Blocks</span></a></li>
+        <li class="nav-item"><a href="products.html?category=steel" class="nav-link"><span>Steel &amp; TMT</span></a></li>
+        <li class="nav-item"><a href="products.html?category=plumbing" class="nav-link"><span>Plumbing</span></a></li>
+        <li class="nav-item"><a href="products.html?category=electrical" class="nav-link"><span>Electrical</span></a></li>
+        <li class="nav-item"><a href="bulk-enquiry.html" class="nav-link"><span>Bulk Order</span></a></li>
+        <li class="nav-item"><a href="about.html" class="nav-link"><span>About Us</span></a></li>
+        <li class="nav-item"><a href="contact.html" class="nav-link"><span>Contact</span></a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Catalog Section -->
+  <main class="catalog-section">
+    <div class="site-container">
+      <div class="section-header" style="margin-top: 0;">
+        <h1 class="section-title">Product Catalogue &amp; Materials</h1>
+      </div>
+
+      <div class="catalog-layout">
+        <!-- Sidebar Filter -->
+        <aside class="filter-sidebar">
+          <h3 class="filter-title">Material Categories</h3>
+          <ul class="category-filter-list" id="categoryFilterList">
+            <li class="category-filter-item">
+              <button class="category-filter-btn active" data-category="all">
+                <span>All Materials</span>
+                <span class="count-badge" id="countAll">50</span>
+              </button>
+            </li>
+            <li class="category-filter-item">
+              <button class="category-filter-btn" data-category="simpolo" style="color: var(--color-primary-orange); font-weight: 800;">
+                <span>★ Simpolo Tiles</span>
+              </button>
+            </li>
+            <li class="category-filter-item">
+              <button class="category-filter-btn" data-category="tiles">
+                <span>Tiles &amp; Wall Tiles</span>
+              </button>
+            </li>
+            <li class="category-filter-item">
+              <button class="category-filter-btn" data-category="cement">
+                <span>Cement</span>
+              </button>
+            </li>
+            <li class="category-filter-item">
+              <button class="category-filter-btn" data-category="sand">
+                <span>Sand (Balu)</span>
+              </button>
+            </li>
+            <li class="category-filter-item">
+              <button class="category-filter-btn" data-category="aggregate">
+                <span>Aggregate (Gitti)</span>
+              </button>
+            </li>
+            <li class="category-filter-item">
+              <button class="category-filter-btn" data-category="bricks">
+                <span>Bricks &amp; Blocks</span>
+              </button>
+            </li>
+            <li class="category-filter-item">
+              <button class="category-filter-btn" data-category="steel">
+                <span>Steel &amp; TMT Bar</span>
+              </button>
+            </li>
+            <li class="category-filter-item">
+              <button class="category-filter-btn" data-category="plumbing">
+                <span>Plumbing &amp; Sanitary</span>
+              </button>
+            </li>
+            <li class="category-filter-item">
+              <button class="category-filter-btn" data-category="electrical">
+                <span>Electrical Items</span>
+              </button>
+            </li>
+          </ul>
+
+          <div style="margin-top: 24px; padding-top: 16px; border-top: 1px solid var(--color-border); font-size: 0.8rem; color: #64748B;">
+            <strong>Need Bulk Delivery?</strong><br>
+            Direct site dispatch across all 38 districts of Bihar.<br>
+            <a href="bulk-enquiry.html" style="color: var(--color-primary-orange); font-weight: 700; display: inline-block; margin-top: 6px;">Submit Bulk Order &rarr;</a>
+          </div>
+        </aside>
+
+        <!-- Product Grid Area -->
+        <div class="products-container">
+          <!-- Dedicated Simpolo Subfilters Bar -->
+          <div class="tile-subfilters" id="simpoloSubfilters">
+            <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap;">
+              <span class="simpolo-banner-badge">Featured Brand: Simpolo Ceramics</span>
+              <span style="font-size: 0.78rem; color: #64748B;">Tile types &amp; applications</span>
+            </div>
+            <div class="subfilter-pill-group">
+              <button type="button" class="subfilter-pill active" data-sub="all">All Simpolo</button>
+              <button type="button" class="subfilter-pill" data-sub="Floor Tiles">Floor Tiles</button>
+              <button type="button" class="subfilter-pill" data-sub="Wall Tiles">Wall Tiles</button>
+              <button type="button" class="subfilter-pill" data-sub="Bathroom Tiles">Bathroom Tiles</button>
+              <button type="button" class="subfilter-pill" data-sub="Kitchen Tiles">Kitchen Tiles</button>
+              <button type="button" class="subfilter-pill" data-sub="Living Room Tiles">Living Room Tiles</button>
+              <button type="button" class="subfilter-pill" data-sub="Outdoor Tiles">Outdoor Tiles</button>
+              <button type="button" class="subfilter-pill" data-sub="Vitrified Tiles">Vitrified Slabs</button>
+            </div>
+          </div>
+
+          <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 16px; flex-wrap: wrap; gap: 10px;">
+            <p id="catalogStatus" style="font-weight: 600; color: #475569; font-size: 0.9rem;">Loading catalogue materials...</p>
+            <div style="font-size: 0.78rem; color: #64748B; background: #F1F5F9; padding: 4px 10px; border-radius: 4px;">
+              Delivery Coverage: <strong>All Over Bihar</strong>
+            </div>
+          </div>
+          
+          <div class="products-grid" id="productsGrid">
+            <!-- Rendered dynamically by js/products.js from data/products.json -->
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Bottom Contact Bar -->
+  <footer class="bottom-contact-bar">
+    <div class="site-container bottom-contact-inner">
+      <div class="bottom-contact-item">
+        <svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5a2.5 2.5 0 110-5 2.5 2.5 0 010 5z"/></svg>
+        <span>Kothia, Samastipur, Bihar - 848122</span>
+      </div>
+      <span class="v-separator"></span>
+      <a href="tel:+919430047804" class="bottom-call-btn">
+        <svg viewBox="0 0 24 24"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+        <span>94300 47804</span>
+      </a>
+      <span class="v-separator"></span>
+      <a href="https://wa.me/919430047804" target="_blank" rel="noopener noreferrer" class="bottom-whatsapp-btn">
+        <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="12" fill="#25D366"/><path fill="#FFFFFF" d="M17.5 14.4c-.2-.1-1.4-.7-1.6-.8-.2-.1-.4-.1-.5.1-.2.2-.6.8-.8.9-.1.2-.3.2-.5.1-.2-.1-.9-.3-1.8-1.1-.7-.6-1.1-1.3-1.3-1.6-.1-.2 0-.4.1-.5.1-.1.2-.2.3-.4.1-.1.1-.2.2-.4.1-.1 0-.3 0-.4-.1-.1-.5-1.3-.7-1.8-.2-.5-.4-.4-.5-.4h-.5c-.2 0-.5.1-.7.3-.3.3-1 1-1 2.4s1 2.8 1.2 3c.2.2 2 3.1 4.9 4.3.7.3 1.2.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.3-.7.3-1.3.2-1.4-.1-.1-.3-.2-.5-.3z"/></svg>
+        <span>Chat on WhatsApp</span>
+      </a>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/products.js"></script>
+</body>
+</html>

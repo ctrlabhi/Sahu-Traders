@@ -1,0 +1,19 @@
+{
+  "businessName": "Sahu Traders",
+  "ownerName": "Manoj Kumar & Rahul Kumar",
+  "proprietor": "Manoj & Rahul",
+  "phone": "+919430047804",
+  "whatsapp": "919430047804",
+  "address": "Kothia, Samastipur, Bihar, India",
+  "pinCode": "848122",
+  "openingTime": "08:00",
+  "closingTime": "22:00",
+  "hours": "08:00 - 22:00",
+  "workingDays": "Monday to Sunday",
+  "deliveryCoverage": "All Over Bihar",
+  "deliveryChargeMode": "manual",
+  "googleMapsUrl": "",
+  "websiteDomain": "",
+  "language": "en",
+  "pricingMode": "demo"
+}

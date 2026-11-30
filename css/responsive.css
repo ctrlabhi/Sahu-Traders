@@ -1,0 +1,576 @@
+/* ==========================================================================
+   SAHU TRADERS - RESPONSIVE STYLESHEET
+   Accurately implements Desktop, Tablet, and Mobile from Reference Image
+   ========================================================================== */
+
+/* --------------------------------------------------------------------------
+   TABLET ADAPTATION (max-width: 1024px)
+   Matches the Tablet in Reference Image
+   -------------------------------------------------------------------------- */
+@media (max-width: 1024px) {
+  /* Top Bar Tablet / Split-Screen Preview: Keep Location, Live Date & Live Time cleanly visible */
+  .top-delivery-item,
+  .top-delivery-sep {
+    display: none !important;
+  }
+  
+  .location-full {
+    display: none !important;
+  }
+  .location-short {
+    display: inline !important;
+  }
+
+  .top-timing-item {
+    display: inline-flex !important;
+  }
+
+  .top-timing-item .hours-text {
+    display: none !important;
+  }
+
+  .top-bar-inner {
+    height: 36px;
+  }
+  
+  /* Header Tablet */
+  .brand-logo img {
+    height: 42px;
+  }
+  
+  .header-search {
+    max-width: 380px;
+  }
+  
+  .whatsapp-text-wrap {
+    display: none;
+  }
+  
+  .mobile-menu-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+  }
+
+  /* Hero Tablet */
+  .hero-inner {
+    grid-template-columns: 50% 50%;
+    min-height: 320px;
+  }
+  
+  .hero-content-panel {
+    padding: 30px 24px 30px 16px;
+    clip-path: polygon(0 0, 100% 0, 94% 100%, 0 100%);
+  }
+  
+  .hero-heading {
+    font-size: 2.2rem;
+  }
+  
+  .hero-subtitle {
+    font-size: 0.92rem;
+    margin-bottom: 16px;
+  }
+  
+  .hero-features {
+    gap: 6px;
+    margin-bottom: 18px;
+  }
+  
+  .hero-feature-item {
+    font-size: 0.72rem;
+    gap: 4px;
+  }
+  
+  .hero-feature-item svg {
+    width: 13px;
+    height: 13px;
+  }
+  
+  .hero-cta-btn {
+    padding: 8px 20px;
+    font-size: 0.88rem;
+  }
+
+  /* Product Categories Tablet: Exactly 4 cards per row */
+  .categories-grid {
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+  }
+  
+  .category-name {
+    font-size: 0.8rem;
+  }
+
+  /* Promotional Banners Tablet */
+  .promo-grid {
+    gap: 12px;
+  }
+  
+  .promo-title-gold {
+    font-size: 1.35rem;
+  }
+  
+  .promo-title-bulk {
+    font-size: 1.25rem;
+  }
+
+  /* Why Choose Us Tablet */
+  .why-choose-grid {
+    grid-template-columns: repeat(5, 1fr);
+    gap: 10px;
+  }
+  
+  .why-card {
+    padding: 10px 8px;
+    gap: 8px;
+  }
+  
+  .why-card-icon svg {
+    width: 26px;
+    height: 26px;
+  }
+  
+  .why-card-title {
+    font-size: 0.76rem;
+  }
+  
+  .catalog-layout {
+    grid-template-columns: 200px 1fr;
+  }
+  
+  .products-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* --------------------------------------------------------------------------
+   SMARTPHONE / MOBILE ADAPTATION (max-width: 767px)
+   Matches the Smartphone in Reference Image
+   -------------------------------------------------------------------------- */
+@media (max-width: 767px) {
+  /* Top Bar Mobile: Clean Location + Call Button */
+  .top-bar-inner {
+    height: 32px;
+    padding: 0 4px;
+  }
+  
+  .top-info-item:not(:first-child),
+  .v-separator {
+    display: none;
+  }
+  
+  .top-info-item {
+    font-size: 0.72rem;
+  }
+  
+  .top-bar-phone {
+    padding: 3px 10px;
+    font-size: 0.76rem;
+    gap: 4px;
+  }
+  
+  .top-bar-phone svg {
+    width: 10px;
+    height: 10px;
+  }
+
+  /* Main Header Mobile */
+  .main-header {
+    padding: 8px 0;
+  }
+  
+  .brand-logo img {
+    height: 36px;
+  }
+  
+  .header-search {
+    display: none; /* In mobile reference, search bar is either hidden on home or accessible via modal/compact bar */
+  }
+  
+  .mobile-search-bar {
+    display: block;
+    padding: 8px 16px;
+    background: var(--color-white);
+    border-bottom: 1px solid var(--color-border);
+  }
+  
+  .v-separator-dark {
+    display: none;
+  }
+  
+  .action-enquiry {
+    display: none;
+  }
+  
+  .header-actions {
+    gap: 14px;
+  }
+  
+  .whatsapp-icon-wrap {
+    width: 26px;
+    height: 26px;
+  }
+  
+  .action-cart svg {
+    width: 22px;
+    height: 22px;
+  }
+  
+  .cart-badge {
+    width: 16px;
+    height: 16px;
+    font-size: 0.62rem;
+  }
+
+  /* Navigation Mobile: Drawer Menu */
+  .main-nav {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 280px;
+    height: 100vh;
+    background-color: var(--color-deep-navy);
+    padding: 24px 16px;
+    z-index: 10000;
+    box-shadow: var(--shadow-dropdown);
+    overflow-y: auto;
+  }
+  
+  .main-nav.mobile-active {
+    display: block;
+  }
+  
+  .nav-backdrop {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(0, 0, 0, 0.6);
+    z-index: 9999;
+  }
+  
+  .nav-backdrop.active {
+    display: block;
+  }
+  
+  .nav-list {
+    flex-direction: column;
+    align-items: flex-start;
+    overflow-x: visible;
+  }
+  
+  .nav-item {
+    width: 100%;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  }
+  
+  .nav-link {
+    width: 100%;
+    padding: 12px 0;
+    font-size: 0.95rem;
+    justify-content: space-between;
+  }
+  
+  .nav-item.active .nav-link,
+  .nav-link.home-active {
+    margin: 6px 0;
+    border-radius: var(--radius-xs);
+    justify-content: flex-start;
+  }
+  
+  .dropdown-menu {
+    position: static;
+    opacity: 1;
+    visibility: visible;
+    transform: none;
+    background-color: rgba(255, 255, 255, 0.05);
+    border: none;
+    box-shadow: none;
+    display: none;
+    padding: 4px 0 8px 12px;
+  }
+  
+  .nav-item.open .dropdown-menu {
+    display: block;
+  }
+  
+  .dropdown-item a {
+    color: #CBD5E1;
+    padding: 6px 0;
+  }
+  
+  .mobile-close-btn {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    color: var(--color-white);
+    font-weight: 800;
+    font-size: 1.1rem;
+    margin-bottom: 18px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+  }
+  
+  .mobile-close-btn svg {
+    width: 22px;
+    height: 22px;
+    stroke: var(--color-primary-orange);
+  }
+
+  /* Hero Section Mobile (Matches Phone Screen in Reference) */
+  .hero-inner {
+    grid-template-columns: 1fr;
+    min-height: auto;
+  }
+  
+  .hero-content-panel {
+    clip-path: none;
+    padding: 24px 16px 20px;
+    text-align: center;
+    align-items: center;
+    background: linear-gradient(180deg, #020C1F 0%, #031433 100%);
+  }
+  
+  .hero-tagline {
+    font-size: 0.88rem;
+    justify-content: center;
+  }
+  
+  .hero-tagline::before,
+  .hero-tagline::after {
+    width: 14px;
+  }
+  
+  .hero-heading {
+    font-size: 1.85rem;
+    margin-bottom: 6px;
+  }
+  
+  .hero-subtitle {
+    font-size: 0.85rem;
+    margin-bottom: 16px;
+  }
+  
+  .hero-features {
+    display: none; /* In reference phone, the 4 pill list is omitted or compact for clean UI */
+  }
+  
+  .hero-cta-btn {
+    align-self: center;
+    padding: 9px 26px;
+    font-size: 0.92rem;
+    margin-bottom: 10px;
+  }
+  
+  .hero-showcase-panel {
+    display: none; /* On phone reference, clean navy hero with centered copy and orange CTA */
+  }
+  
+  .slider-control-btn {
+    display: none; /* Phone displays pagination dots */
+  }
+  
+  .slider-dots {
+    position: static;
+    transform: none;
+    justify-content: center;
+    padding: 8px 0;
+  }
+
+  /* Section Title Mobile */
+  .section-header {
+    margin: 18px 0 12px;
+  }
+  
+  .section-title {
+    font-size: 1.15rem;
+    gap: 10px;
+  }
+  
+  .section-title::before,
+  .section-title::after {
+    width: 20px;
+    height: 2.5px;
+  }
+
+  /* Product Categories Mobile: Exactly 3 cards per row */
+  .categories-grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 8px;
+  }
+  
+  .category-card {
+    padding: 8px 4px 10px;
+    border-radius: var(--radius-sm);
+  }
+  
+  .category-img-wrap {
+    margin-bottom: 6px;
+  }
+  
+  .category-name {
+    font-size: 0.72rem;
+    line-height: 1.2;
+  }
+
+  /* Promotional Banners Mobile: Stacked or compact */
+  .promo-grid {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+  
+  .promo-banner {
+    min-height: 130px;
+  }
+  
+  .promo-banner-content {
+    padding: 16px;
+  }
+  
+  .promo-tagline {
+    font-size: 0.88rem;
+  }
+  
+  .promo-title-gold {
+    font-size: 1.3rem;
+  }
+  
+  .promo-title-bulk {
+    font-size: 1.25rem;
+  }
+  
+  .promo-title-sub-bulk {
+    font-size: 1.1rem;
+  }
+
+  /* Why Choose Us Mobile (Icon-based compact horizontal row) */
+  .why-choose-grid {
+    grid-template-columns: repeat(4, 1fr);
+    gap: 6px;
+  }
+  
+  .why-card:nth-child(5) {
+    display: none; /* Matches reference mobile 4-col compact icon bar */
+  }
+  
+  .why-card {
+    flex-direction: column;
+    text-align: center;
+    padding: 10px 4px;
+    gap: 4px;
+  }
+  
+  .why-card-icon {
+    width: 28px;
+    height: 28px;
+  }
+  
+  .why-card-icon svg {
+    width: 24px;
+    height: 24px;
+  }
+  
+  .why-card-title {
+    font-size: 0.68rem;
+    line-height: 1.15;
+  }
+
+  /* Bottom Contact Bar Mobile: Compact Navy Bar with Full-Width Orange Call Button */
+  .bottom-contact-bar {
+    padding: 10px 0;
+    position: sticky;
+    bottom: 0;
+    z-index: 1000;
+  }
+  
+  .bottom-contact-bar::before,
+  .bottom-contact-bar::after {
+    display: none;
+  }
+  
+  .bottom-contact-inner {
+    flex-direction: column;
+    gap: 8px;
+    width: 100%;
+  }
+  
+  .bottom-contact-item {
+    font-size: 0.8rem;
+  }
+  
+  .bottom-call-btn {
+    width: 100%;
+    justify-content: center;
+    padding: 9px 16px;
+    font-size: 0.95rem;
+    border-radius: var(--radius-sm);
+  }
+  
+  .bottom-whatsapp-btn {
+    display: none; /* Main call button takes prominence on mobile sticky bar */
+  }
+
+  /* Catalogue & Filter Mobile */
+  .catalog-layout {
+    grid-template-columns: 1fr;
+  }
+  
+  .filter-sidebar {
+    margin-bottom: 16px;
+  }
+  
+  .category-filter-list {
+    display: flex;
+    overflow-x: auto;
+    gap: 8px;
+    padding-bottom: 6px;
+    scrollbar-width: none;
+  }
+  
+  .category-filter-list::-webkit-scrollbar {
+    display: none;
+  }
+  
+  .category-filter-item {
+    flex-shrink: 0;
+    margin-bottom: 0;
+  }
+  
+  .products-grid {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   EXTRA SMALL SCREENS (max-width: 380px)
+   -------------------------------------------------------------------------- */
+@media (max-width: 380px) {
+  .hero-heading {
+    font-size: 1.6rem;
+  }
+  
+  .category-name {
+    font-size: 0.68rem;
+  }
+  
+  .why-card-title {
+    font-size: 0.62rem;
+  }
+}
+
+/* Accessible Reduced Motion Support */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

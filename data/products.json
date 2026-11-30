@@ -1,0 +1,1617 @@
+[
+  {
+    "id": "tile-01",
+    "name": "Simpolo Carrara White Glazed Vitrified Tiles (600x1200mm)",
+    "category": "Tiles & Wall Tiles",
+    "categorySlug": "tiles",
+    "subcategory": "Floor Tiles",
+    "brand": "Simpolo",
+    "description": "Premium large format Italian Carrara marble finish glazed vitrified floor tiles with high gloss reflection and stain resistant glaze.",
+    "specifications": {
+      "Size": "600 x 1200 mm (2x4 ft)",
+      "Finish": "High Gloss / Polished",
+      "Material": "Glazed Vitrified (GVT)",
+      "Thickness": "9 mm",
+      "Coverage per Box": "15.5 Sq. Ft. (2 Pcs)",
+      "Application": "Living Room, Bedroom, Hallway"
+    },
+    "images": [
+      "assets/images/products/prod-tile-carrara.webp",
+      "assets/images/categories/cat-tiles.webp"
+    ],
+    "price": 85,
+    "unit": "Sq. Ft.",
+    "minimumQuantity": 100,
+    "featured": true,
+    "priceVerificationStatus": "indicative",
+    "searchKeywords": [
+      "tiles",
+      "simpolo",
+      "carrara",
+      "vitrified",
+      "floor",
+      "white marble",
+      "gvt",
+      "living room"
+    ]
+  },
+  {
+    "id": "tile-02",
+    "name": "Simpolo Calacatta Gold Luxury Floor Tiles (800x1600mm)",
+    "category": "Tiles & Wall Tiles",
+    "categorySlug": "tiles",
+    "subcategory": "Living Room Tiles",
+    "brand": "Simpolo",
+    "description": "Opulent Calacatta Gold veined vitrified slabs providing seamless majestic flooring for modern living rooms and master suites.",
+    "specifications": {
+      "Size": "800 x 1600 mm (2.6x5.2 ft)",
+      "Finish": "Polished Vitrified",
+      "Material": "PGVT (Polished Glazed Vitrified)",
+      "Thickness": "9.5 mm",
+      "Coverage per Box": "27.5 Sq. Ft. (2 Pcs)",
+      "Application": "Living Room, Villa, Commercial Lounge"
+    },
+    "images": [
+      "assets/images/products/prod-tile-gold.webp",
+      "assets/images/categories/cat-tiles.webp"
+    ],
+    "price": 125,
+    "unit": "Sq. Ft.",
+    "minimumQuantity": 150,
+    "featured": true,
+    "priceVerificationStatus": "indicative",
+    "searchKeywords": [
+      "tiles",
+      "simpolo",
+      "calacatta",
+      "gold",
+      "premium",
+      "luxury",
+      "floor",
+      "living room",
+      "pgvt"
+    ]
+  },
+  {
+    "id": "tile-03",
+    "name": "Simpolo Natural Teak Wooden Finish Floor Planks (200x1200mm)",
+    "category": "Tiles & Wall Tiles",
+    "categorySlug": "tiles",
+    "subcategory": "Floor Tiles",
+    "brand": "Simpolo",
+    "description": "Authentic wood grain texture porcelain floor tile strips replicating natural Burma teak wood with zero moisture vulnerability.",
+    "specifications": {
+      "Size": "200 x 1200 mm",
+      "Finish": "Matt / Wood Grain Texture",
+      "Material": "Vitrified Plank",
+      "Thickness": "9 mm",
+      "Coverage per Box": "10.3 Sq. Ft. (4 Pcs)",
+      "Application": "Bedroom, Balcony, Dining, Lounge"
+    },
+    "images": [
+      "assets/images/products/prod-tile-wood.webp",
+      "assets/images/categories/cat-tiles.webp"
+    ],
+    "price": 85,
+    "unit": "Sq. Ft.",
+    "minimumQuantity": 80,
+    "featured": false,
+    "priceVerificationStatus": "indicative",
+    "searchKeywords": [
+      "tiles",
+      "simpolo",
+      "wooden",
+      "wood",
+      "plank",
+      "teak",
+      "matt",
+      "bedroom"
+    ]
+  },
+  {
+    "id": "tile-04",
+    "name": "Simpolo Royal Moroccan Ceramic Wall Tiles (300x600mm)",
+    "category": "Tiles & Wall Tiles",
+    "categorySlug": "tiles",
+    "subcategory": "Wall Tiles",
+    "brand": "Simpolo",
+    "description": "Geometric Moroccan artisan ceramic wall tiles with glossy glaze suitable for kitchen backsplashes and luxury bathroom feature walls.",
+    "specifications": {
+      "Size": "300 x 600 mm",
+      "Finish": "Glossy Ceramic",
+      "Material": "Digital Ceramic",
+      "Thickness": "8.5 mm",
+      "Coverage per Box": "9.68 Sq. Ft. (5 Pcs)",
+      "Application": "Kitchen Wall, Bathroom Wall, Feature Wall"
+    },
+    "images": [
+      "assets/images/products/prod-tile-wall.webp",
+      "assets/images/categories/cat-tiles.webp"
+    ],
+    "price": 65,
+    "unit": "Sq. Ft.",
+    "minimumQuantity": 50,
+    "featured": false,
+    "priceVerificationStatus": "indicative",
+    "searchKeywords": [
+      "tiles",
+      "simpolo",
+      "wall",
+      "moroccan",
+      "kitchen",
+      "bathroom",
+      "ceramic"
+    ]
+  },
+  {
+    "id": "tile-05",
+    "name": "Simpolo Nero Slate Matt Bathroom Wall & Floor Tiles (600x600mm)",
+    "category": "Tiles & Wall Tiles",
+    "categorySlug": "tiles",
+    "subcategory": "Bathroom Tiles",
+    "brand": "Simpolo",
+    "description": "Anti-skid charcoal black slate finish vitrified tiles engineered for wet bathroom areas and shower surrounds.",
+    "specifications": {
+      "Size": "600 x 600 mm (2x2 ft)",
+      "Finish": "Anti-Skid Matt",
+      "Material": "Glazed Vitrified",
+      "Thickness": "9 mm",
+      "Coverage per Box": "15.5 Sq. Ft. (4 Pcs)",
+      "Application": "Bathroom Floor, Shower Area, Washroom"
+    },
+    "images": [
+      "assets/images/products/prod-tile-carrara.webp",
+      "assets/images/categories/cat-tiles.webp"
+    ],
+    "price": 85,
+    "unit": "Sq. Ft.",
+    "minimumQuantity": 50,
+    "featured": false,
+    "priceVerificationStatus": "indicative",
+    "searchKeywords": [
+      "tiles",
+      "simpolo",
+      "bathroom",
+      "anti-skid",
+      "matt",
+      "slate",
+      "black"
+    ]
+  },
+  {
+    "id": "tile-06",
+    "name": "Simpolo Gloss Subway Kitchen Wall Tiles (100x300mm)",
+    "category": "Tiles & Wall Tiles",
+    "categorySlug": "tiles",
+    "subcategory": "Kitchen Tiles",
+    "brand": "Simpolo",
+    "description": "Classic beveled-edge white subway tiles for modern modular kitchen splashbacks, easy to wipe oil and grease.",
+    "specifications": {
+      "Size": "100 x 300 mm",
+      "Finish": "Beveled Gloss",
+      "Material": "Ceramic Wall Tile",
+      "Thickness": "7 mm",
+      "Coverage per Box": "10 Sq. Ft.",
+      "Application": "Kitchen Wall, Pantry"
+    },
+    "images": [
+      "assets/images/products/prod-tile-wall.webp",
+      "assets/images/categories/cat-tiles.webp"
+    ],
+    "price": 65,
+    "unit": "Sq. Ft.",
+    "minimumQuantity": 50,
+    "featured": false,
+    "priceVerificationStatus": "indicative",
+    "searchKeywords": [
+      "tiles",
+      "simpolo",
+      "kitchen",
+      "subway",
+      "white",
+      "wall",
+      "glossy"
+    ]
+  },
+  {
+    "id": "tile-07",
+    "name": "Simpolo Heavy-Duty Rustic Outdoor Paver Tiles (600x600x12mm)",
+    "category": "Tiles & Wall Tiles",
+    "categorySlug": "tiles",
+    "subcategory": "Outdoor Tiles",
+    "brand": "Simpolo",
+    "description": "12mm thick heavy-duty vitrified parking and terrace tiles resistant to heavy vehicular loads and outdoor weathering.",
+    "specifications": {
+      "Size": "600 x 600 mm",
+      "Thickness": "12 mm Heavy Duty",
+      "Finish": "Punch Texture Anti-Skid",
+      "Material": "Full Body Vitrified",
+      "Coverage per Box": "11.6 Sq. Ft. (3 Pcs)",
+      "Application": "Parking, Porch, Garden Walkway, Terrace"
+    },
+    "images": [
+      "assets/images/products/prod-tile-wood.webp",
+      "assets/images/categories/cat-tiles.webp"
+    ],
+    "price": 85,
+    "unit": "Sq. Ft.",
+    "minimumQuantity": 100,
+    "featured": false,
+    "priceVerificationStatus": "indicative",
+    "searchKeywords": [
+      "tiles",
+      "simpolo",
+      "outdoor",
+      "parking",
+      "heavy duty",
+      "paver",
+      "terrace"
+    ]
+  },
+  {
+    "id": "tile-08",
+    "name": "Simpolo Onyx Ice Double Charge Vitrified Tiles (800x800mm)",
+    "category": "Tiles & Wall Tiles",
+    "categorySlug": "tiles",
+    "subcategory": "Vitrified Tiles",
+    "brand": "Simpolo",
+    "description": "Long-lasting double layer pigment vitrified tiles with nano polish protection for high-traffic halls and showrooms.",
+    "specifications": {
+      "Size": "800 x 800 mm",
+      "Finish": "Nano Polished Gloss",
+      "Material": "Double Charge Vitrified",
+      "Thickness": "9.8 mm",
+      "Coverage per Box": "20.66 Sq. Ft. (3 Pcs)",
+      "Application": "Commercial, Hall, Living Room"
+    },
+    "images": [
+      "assets/images/products/prod-tile-gold.webp",
+      "assets/images/categories/cat-tiles.webp"
+    ],
+    "price": 85,
+    "unit": "Sq. Ft.",
+    "minimumQuantity": 120,
+    "featured": false,
+    "priceVerificationStatus": "indicative",
+    "searchKeywords": [
+      "tiles",
+      "simpolo",
+      "double charge",
+      "vitrified",
+      "onyx",
+      "gloss",
+      "floor"
+    ]
+  },
+  {
+    "id": "cem-01",
+    "name": "UltraTech Super Weather Plus Cement (50kg Bag)",
+    "category": "Cement",
+    "categorySlug": "cement",
+    "subcategory": "PPC Cement",
+    "brand": "UltraTech",
+    "description": "India's No. 1 cement with engineered water-repellent particles providing protection against dampness and efflorescence in RCC slabs.",
+    "specifications": {
+      "Packaging": "50 kg HDPE Bag",
+      "Grade / Type": "Portland Pozzolana Cement (PPC)",
+      "Setting Time": "Initial > 30 min, Final < 600 min",
+      "Key Feature": "Hydrophobic Water Repellent Formula",
+      "Usage": "RCC Roof Slab, Columns, Foundation, Beams"
+    },
+    "images": [
+      "assets/images/products/prod-cement-ultratech.webp",
+      "assets/images/categories/cat-cement.webp"
+    ],
+    "price": 390,
+    "unit": "Bag",
+    "minimumQuantity": 20,
+    "featured": true,
+    "priceVerificationStatus": "indicative",
+    "searchKeywords": [
+      "cement",
+      "ultratech",
+      "super",
+      "weather plus",
+      "50kg",
+      "bag",
+      "ppc",
+      "slab",
+      "concrete"
+    ]
+  },
+  {
+    "id": "cem-02",
+    "name": "ACC Gold Water Shield Cement (50kg Bag)",
+    "category": "Cement",
+    "categorySlug": "cement",
+    "subcategory": "Waterproof Cement",
+    "brand": "ACC",
+    "description": "Premium water-shield formula cement ensuring denser concrete matrices and superior leak-free foundation and roof construction.",
+    "specifications": {
+      "Packaging": "50 kg Tamper-proof Bag",
+      "Type": "Engineered Water Shield Cement",
+      "Key Feature": "Shields against water ingress and seepage",
+      "Usage": "Underground Basements, Water Tanks, Roof Slabs"
+    },
+    "images": [
+      "assets/images/products/prod-cement-acc.webp",
+      "assets/images/categories/cat-cement.webp"
+    ],
+    "price": 390,
+    "unit": "Bag",
+    "minimumQuantity": 20,
+    "featured": true,
+    "priceVerificationStatus": "indicative",
+    "searchKeywords": [
+      "cement",
+      "acc",
+      "gold",
+      "water shield",
+      "50kg",
+      "bag",
+      "waterproof",
+      "slab"
+    ]
+  },
+  {
+    "id": "cem-03",
+    "name": "Dalmia DSP High Grade Foundation Cement (50kg Bag)",
+    "category": "Cement",
+    "categorySlug": "cement",
+    "subcategory": "High Strength Cement",
+    "brand": "Dalmia",
+    "description": "Specialized high-slag performance cement designed for heavy-load structures, bridges, pillars, and damp soil conditions.",
+    "specifications": {
+      "Packaging": "50 kg Laminated Bag",
+      "Type": "Dhalai Special Performance (DSP)",
+      "Key Feature": "Extreme Early & Ultimate Compressive Strength",
+      "Usage": "Pillars, Foundation Footings, Bridge Girders"
+    },
+    "images": [
+      "assets/images/products/prod-cement-dalmia.webp",
+      "assets/images/categories/cat-cement.webp"
+    ],
+    "price": 390,
+    "unit": "Bag",
+    "minimumQuantity": 25,
+    "featured": false,
+    "priceVerificationStatus": "indicative",
+    "searchKeywords": [
+      "cement",
+      "dalmia",
+      "dsp",
+      "dhalai",
+      "50kg",
+      "foundation",
+      "high strength"
+    ]
+  },
+  {
+    "id": "cem-04",
+    "name": "UltraTech Weather Pro Masonry Cement (50kg Bag)",
+    "category": "Cement",
+    "categorySlug": "cement",
+    "subcategory": "Masonry Cement",
+    "brand": "UltraTech",
+    "description": "Fine blended cement specially developed for smooth masonry brickwork and crack-resistant internal and external plastering.",
+    "specifications": {
+      "Packaging": "50 kg Bag",
+      "Application": "Brick Jointing, Wall Plaster, Flooring Mortar",
+      "Key Feature": "High Workability and Low Heat of Hydration"
+    },
+    "images": [
+      "assets/images/products/prod-cement-ultratech.webp",
+      "assets/images/categories/cat-cement.webp"
+    ],
+    "price": 390,
+    "unit": "Bag",
+    "minimumQuantity": 20,
+    "featured": false,
+    "priceVerificationStatus": "indicative",
+    "searchKeywords": [
+      "cement",
+      "ultratech",
+      "plaster",
+      "masonry",
+      "mortar",
+      "50kg"
+    ]
+  },
+  {
+    "id": "cem-05",
+    "name": "ACC Suraksha Power Cement (50kg Bag)",
+    "category": "Cement",
+    "categorySlug": "cement",
+    "subcategory": "PPC Cement",
+    "brand": "ACC",
+    "description": "Trusted all-purpose Portland Pozzolana Cement offering balanced setting time and long-term durability for residential homes.",
+    "specifications": {
+      "Packaging": "50 kg Bag",
+      "Standard": "IS 1489 Part 1 Certified",
+      "Usage": "General Residential Construction"
+    },
+    "images": [
+      "assets/images/products/prod-cement-acc.webp",
+      "assets/images/categories/cat-cement.webp"
+    ],
+    "price": 390,
+    "unit": "Bag",
+    "minimumQuantity": 25,
+    "featured": false,
+    "priceVerificationStatus": "indicative",
+    "searchKeywords": [
+      "cement",
+      "acc",
+      "suraksha",
+      "power",
+      "50kg",
+      "general construction"
+    ]
+  },
+  {
+    "id": "cem-06",
+    "name": "Birla White WallCare Putty (40kg Bag)",
+    "category": "Cement",
+    "categorySlug": "cement",
+    "subcategory": "White Cement & Putty",
+    "brand": "Birla White",
+    "description": "White cement based polymer modified wall putty providing an ultra-smooth water-resistant base coat before painting.",
+    "specifications": {
+      "Packaging": "40 kg Bag",
+      "Coverage": "14-16 Sq. Ft. per Kg (2 coats)",
+      "Base": "Pure White Portland Cement"
+    },
+    "images": [
+      "assets/images/products/prod-cement-dalmia.webp",
+      "assets/images/categories/cat-cement.webp"
+    ],
+    "price": 390,
+    "unit": "Bag",
+    "minimumQuantity": 5,
+    "featured": false,
+    "priceVerificationStatus": "indicative",
+    "searchKeywords": [
+      "cement",
+      "birla white",
+      "putty",
+      "wall putty",
+      "white cement",
+      "paint base"
+    ]
+  },
+  {
+    "id": "sand-01",
+    "name": "Premium River Sand (Fine Yellow Balu for Slab)",
+    "category": "Sand (Balu)",
+    "categorySlug": "sand",
+    "subcategory": "Fine River Sand",
+    "brand": "Sahu Traders Sourced",
+    "description": "Clean golden river sand sourced from premium riverbeds, screened and free from silt, clay lumps and organic impurities for RCC dhalai.",
+    "specifications": {
+      "Grain Size": "Zone II / Zone III Screened",
+      "Silt Content": "< 3% (Lab Checked)",
+      "Color": "Natural Golden Yellow",
+      "Application": "RCC Roof Dhalai, Beams, Concrete Slabs",
+      "Supply Unit": "Per CFT or Truck Tipper Load"
+    },
+    "images": [
+      "assets/images/products/prod-sand-river.webp",
+      "assets/images/categories/cat-sand.webp"
+    ],
+    "price": 45,
+    "unit": "CFT",
+    "minimumQuantity": 100,
+    "featured": true,
+    "priceVerificationStatus": "indicative",
+    "searchKeywords": [
+      "sand",
+      "balu",
+      "fine sand",
+      "river sand",
+      "yellow balu",
+      "dhalai",
+      "slab",
+      "cft",
+      "truck"
+    ]
+  },
+  {
+    "id": "sand-02",
+    "name": "Coarse River Sand for Masonry & Plastering (Mota Balu)",
+    "category": "Sand (Balu)",
+    "categorySlug": "sand",
+    "subcategory": "Coarse River Sand",
+    "brand": "Sahu Traders Sourced",
+    "description": "Sharp angular river sand ideal for brickwork masonry mortar and exterior plaster providing maximum mechanical interlock and bonding.",
+    "specifications": {
+      "Grain Size": "Medium to Coarse (Zone II)",
+      "Texture": "Sharp & Gritty",
+      "Application": "Brick Jointing, External Plastering, Floor Base",
+      "Supply Unit": "Per CFT, Tractor or Tipper"
+    },
+    "images": [
+      "assets/images/products/prod-sand-plaster.webp",
+      "assets/images/categories/cat-sand.webp"
+    ],
+    "price": 55,
+    "unit": "CFT",
+    "minimumQuantity": 100,
+    "featured": false,
+    "priceVerificationStatus": "indicative",
+    "searchKeywords": [
+      "sand",
+      "balu",
+      "coarse sand",
+      "mota balu",
+      "plaster",
+      "masonry",
+      "cft"
+    ]
+  },
+  {
+    "id": "sand-03",
+    "name": "Screened Silica Plaster Sand (Fine Sifted Balu)",
+    "category": "Sand (Balu)",
+    "categorySlug": "sand",
+    "subcategory": "Plaster Sand",
+    "brand": "Sahu Traders Sourced",
+    "description": "Triple-sifted fine sand designed for hairline smooth internal wall plastering without pebble scratches or cracking.",
+    "specifications": {
+      "Sieve Size": "Passes 1.18 mm fine mesh",
+      "Application": "Interior Wall Plastering, Tile Mortar Bed",
+      "Supply Unit": "Per CFT or Bags"
+    },
+    "images": [
+      "assets/images/products/prod-sand-river.webp",
+      "assets/images/categories/cat-sand.webp"
+    ],
+    "price": 45,
+    "unit": "CFT",
+    "minimumQuantity": 100,
+    "featured": false,
+    "priceVerificationStatus": "indicative",
+    "searchKeywords": [
+      "sand",
+      "balu",
+      "fine plaster",
+      "screened sand",
+      "silica",
+      "cft"
+    ]
+  },
+  {
+    "id": "sand-04",
+    "name": "Bulk Truck Load River Sand (1000 CFT Tipper Supply)",
+    "category": "Sand (Balu)",
+    "categorySlug": "sand",
+    "subcategory": "Bulk Supply",
+    "brand": "Sahu Traders Site Supply",
+    "description": "Full commercial 10-wheeler or 12-wheeler tipper truck direct site delivery across Samastipur and neighboring Bihar districts.",
+    "specifications": {
+      "Load Volume": "Approx 800 - 1000 CFT",
+      "Delivery Mode": "Hydraulic Tipper Site Unloading",
+      "Payment Terms": "Manual confirmation based on site distance"
+    },
+    "images": [
+      "assets/images/products/prod-sand-river.webp",
+      "assets/images/categories/cat-sand.webp"
+    ],
+    "price": 45,
+    "unit": "CFT",
+    "minimumQuantity": 800,
+    "featured": true,
+    "priceVerificationStatus": "indicative",
+    "searchKeywords": [
+      "sand",
+      "balu",
+      "bulk sand",
+      "tipper",
+      "truck load",
+      "construction site"
+    ]
+  },
+  {
+    "id": "gitti-01",
+    "name": "Black Crushed Stone Aggregate (10mm Gitti)",
+    "category": "Aggregate (Gitti)",
+    "categorySlug": "aggregate",
+    "subcategory": "10mm Aggregate",
+    "brand": "Sahu Traders Sourced",
+    "description": "Hard angular blue/black basalt crushed stone aggregate 10mm size, ideal for dense RCC roof slabs, lintels, and precast products.",
+    "specifications": {
+      "Stone Type": "Black Basalt / Hard Granite",
+      "Grading Size": "10 mm Nominal Angular",
+      "Flakiness Index": "< 15% (Cubical Shapes)",
+      "Application": "RCC Roof Dhalai, Thin Sections, Columns"
+    },
+    "images": [
+      "assets/images/products/prod-gitti-10mm.webp",
+      "assets/images/categories/cat-aggregate.webp"
+    ],
+    "price": 55,
+    "unit": "CFT",
+    "minimumQuantity": 100,
+    "featured": true,
+    "priceVerificationStatus": "indicative",
+    "searchKeywords": [
+      "gitti",
+      "aggregate",
+      "10mm",
+      "black stone",
+      "crushed stone",
+      "dhalai",
+      "cft",
+      "truck"
+    ]
+  },
+  {
+    "id": "gitti-02",
+    "name": "Heavy Duty Crushed Granite Aggregate (20mm Gitti)",
+    "category": "Aggregate (Gitti)",
+    "categorySlug": "aggregate",
+    "subcategory": "20mm Aggregate",
+    "brand": "Sahu Traders Sourced",
+    "description": "Standard 20mm graded crushed stone aggregate ensuring optimum compressive strength and low void ratio in foundational concrete.",
+    "specifications": {
+      "Stone Type": "High Density Granite",
+      "Grading Size": "20 mm Angular",
+      "Crushing Value": "< 25%",
+      "Application": "Heavy Foundation, Beams, Columns, Slabs"
+    },
+    "images": [
+      "assets/images/products/prod-gitti-20mm.webp",
+      "assets/images/categories/cat-aggregate.webp"
+    ],
+    "price": 65,
+    "unit": "CFT",
+    "minimumQuantity": 100,
+    "featured": true,
+    "priceVerificationStatus": "indicative",
+    "searchKeywords": [
+      "gitti",
+      "aggregate",
+      "20mm",
+      "granite",
+      "foundation",
+      "concrete",
+      "cft"
+    ]
+  },
+  {
+    "id": "gitti-03",
+    "name": "Mixed Combined Concrete Aggregate (10mm + 20mm Mix)",
+    "category": "Aggregate (Gitti)",
+    "categorySlug": "aggregate",
+    "subcategory": "Graded Mix",
+    "brand": "Sahu Traders Sourced",
+    "description": "Ready proportioned 60:40 mix of 20mm and 10mm aggregate for standard M20 & M25 site concrete mixing with minimal voids.",
+    "specifications": {
+      "Ratio": "60% 20mm + 40% 10mm",
+      "Quality": "Machine Crushed & Washed",
+      "Application": "General RCC Dhalai Works"
+    },
+    "images": [
+      "assets/images/products/prod-gitti-10mm.webp",
+      "assets/images/categories/cat-aggregate.webp"
+    ],
+    "price": 60,
+    "unit": "CFT",
+    "minimumQuantity": 150,
+    "featured": false,
+    "priceVerificationStatus": "indicative",
+    "searchKeywords": [
+      "gitti",
+      "aggregate",
+      "mixed gitti",
+      "combined aggregate",
+      "concrete",
+      "cft"
+    ]
+  },
+  {
+    "id": "gitti-04",
+    "name": "Crushed Stone Dust (Stone Grit / Surkhi Base)",
+    "category": "Aggregate (Gitti)",
+    "categorySlug": "aggregate",
+    "subcategory": "Stone Grit",
+    "brand": "Sahu Traders Sourced",
+    "description": "Manufactured blue stone quarry grit used for paver base, flooring screeds, and precast concrete block manufacturing.",
+    "specifications": {
+      "Particle Size": "0 to 4.75 mm",
+      "Application": "Paver Block Base, Road sub-base, Levelling"
+    },
+    "images": [
+      "assets/images/products/prod-gitti-20mm.webp",
+      "assets/images/categories/cat-aggregate.webp"
+    ],
+    "price": 55,
+    "unit": "CFT",
+    "minimumQuantity": 100,
+    "featured": false,
+    "priceVerificationStatus": "indicative",
+    "searchKeywords": [
+      "stone dust",
+      "gitti",
+      "grit",
+      "quarry dust",
+      "cft"
+    ]
+  },
+  {
+    "id": "brick-01",
+    "name": "First-Class Red Clay Kiln Bricks (Lal Inta 1-Number)",
+    "category": "Bricks & Blocks",
+    "categorySlug": "bricks",
+    "subcategory": "Red Clay Bricks",
+    "brand": "Local Kiln First-Class",
+    "description": "Traditional kiln-fired solid red clay bricks with sharp rectangular edges, deep ringing sound upon strike, and high compressive strength.",
+    "specifications": {
+      "Standard Size": "9\" x 4.25\" x 2.75\" (approx 230 x 115 x 75 mm)",
+      "Classification": "Class-1 (A-Grade)",
+      "Water Absorption": "< 15%",
+      "Compressive Strength": "> 10.5 N/mm²",
+      "Supply Unit": "Per 1000 Pieces or Truck Load"
+    },
+    "images": [
+      "assets/images/products/prod-bricks-red.webp",
+      "assets/images/categories/cat-bricks.webp"
+    ],
+    "price": 9,
+    "unit": "Piece",
+    "minimumQuantity": 1000,
+    "featured": true,
+    "priceVerificationStatus": "indicative",
+    "searchKeywords": [
+      "bricks",
+      "inta",
+      "red bricks",
+      "lal inta",
+      "clay bricks",
+      "1 number",
+      "piece"
+    ]
+  },
+  {
+    "id": "brick-02",
+    "name": "High-Strength Autoclaved Aerated Concrete (AAC) Lightweight Blocks",
+    "category": "Bricks & Blocks",
+    "categorySlug": "bricks",
+    "subcategory": "AAC Blocks",
+    "brand": "Certified AAC",
+    "description": "Precision engineered thermal-insulating fly ash lightweight blocks that reduce structural foundation dead-load by up to 50%.",
+    "specifications": {
+      "Standard Dimensions": "600 x 200 x 150 mm / 600 x 200 x 100 mm",
+      "Density": "550 - 650 Kg/m³",
+      "Compressive Strength": "> 4 N/mm²",
+      "Key Advantage": "Termite proof, Fire resistant (4 hours), Fast laying"
+    },
+    "images": [
+      "assets/images/products/prod-blocks-aac.webp",
+      "assets/images/categories/cat-bricks.webp"
+    ],
+    "price": 45,
+    "unit": "Piece",
+    "minimumQuantity": 200,
+    "featured": true,
+    "priceVerificationStatus": "indicative",
+    "searchKeywords": [
+      "blocks",
+      "aac blocks",
+      "concrete blocks",
+      "lightweight",
+      "bricks",
+      "piece"
+    ]
+  },
+  {
+    "id": "brick-03",
+    "name": "Heavy Duty Solid Concrete Foundation Blocks (8-Inch)",
+    "category": "Bricks & Blocks",
+    "categorySlug": "bricks",
+    "subcategory": "Concrete Blocks",
+    "brand": "Sahu Traders Sourced",
+    "description": "Pre-cast dense cement concrete solid blocks for boundary walls, foundation footings, and water retaining plinths.",
+    "specifications": {
+      "Dimensions": "400 x 200 x 200 mm (16\" x 8\" x 8\")",
+      "Compressive Strength": "> 7.5 N/mm²",
+      "Usage": "Boundary Walls, Heavy Plinth Wall"
+    },
+    "images": [
+      "assets/images/products/prod-blocks-aac.webp",
+      "assets/images/categories/cat-bricks.webp"
+    ],
+    "price": 45,
+    "unit": "Piece",
+    "minimumQuantity": 150,
+    "featured": false,
+    "priceVerificationStatus": "indicative",
+    "searchKeywords": [
+      "blocks",
+      "concrete",
+      "solid blocks",
+      "foundation",
+      "piece"
+    ]
+  },
+  {
+    "id": "brick-04",
+    "name": "Cement Fly Ash Bricks (Machine Pressed)",
+    "category": "Bricks & Blocks",
+    "categorySlug": "bricks",
+    "subcategory": "Fly Ash Bricks",
+    "brand": "Standard Fly Ash",
+    "description": "Uniform machine pressed eco-friendly fly ash cement bricks requiring less cement plaster mortar due to sharp right-angle edges.",
+    "specifications": {
+      "Size": "230 x 110 x 75 mm",
+      "Color": "Uniform Cement Grey",
+      "Usage": "Partition Walls, Residential Complexes"
+    },
+    "images": [
+      "assets/images/products/prod-bricks-red.webp",
+      "assets/images/categories/cat-bricks.webp"
+    ],
+    "price": 9,
+    "unit": "Piece",
+    "minimumQuantity": 1000,
+    "featured": false,
+    "priceVerificationStatus": "indicative",
+    "searchKeywords": [
+      "bricks",
+      "fly ash",
+      "cement bricks",
+      "grey bricks",
+      "piece"
+    ]
+  },
+  {
+    "id": "steel-01",
+    "name": "Tata Tiscon 550D High Ductility Earthquake Resistant TMT Rebars",
+    "category": "Steel & TMT Bar",
+    "categorySlug": "steel",
+    "subcategory": "TMT Rebars",
+    "brand": "Tata Tiscon",
+    "description": "Super-ductile Fe 550D primary steel reinforcement bars with prominent ribs ensuring unmatched grip with concrete and seismic resilience.",
+    "specifications": {
+      "Grade": "Fe 550D (Super Ductile)",
+      "Available Diameters": "8mm, 10mm, 12mm, 16mm, 20mm, 25mm",
+      "Standard Length": "12 Meters per Bar",
+      "Certification": "IS 1786 Certified Genuine Primary Steel"
+    },
+    "images": [
+      "assets/images/products/prod-steel-tata.webp",
+      "assets/images/categories/cat-steel.webp"
+    ],
+    "price": 65,
+    "unit": "Kg",
+    "minimumQuantity": 500,
+    "featured": true,
+    "priceVerificationStatus": "indicative",
+    "searchKeywords": [
+      "steel",
+      "tmt",
+      "tata tiscon",
+      "550d",
+      "saria",
+      "iron rod",
+      "rebar",
+      "kg",
+      "ton"
+    ]
+  },
+  {
+    "id": "steel-02",
+    "name": "Jindal Panther Fe 550D TMT Reinforcement Steel Bars",
+    "category": "Steel & TMT Bar",
+    "categorySlug": "steel",
+    "subcategory": "TMT Rebars",
+    "brand": "Jindal Panther",
+    "description": "Manufactured through virgin iron ore route using advanced HYQST technology for high yield strength and superior bendability.",
+    "specifications": {
+      "Grade": "Fe 550D",
+      "Diameters": "8mm, 10mm, 12mm, 16mm, 20mm",
+      "Corrosion Resistance": "High Resistance to Sulphur & Phosphorus"
+    },
+    "images": [
+      "assets/images/products/prod-steel-jindal.webp",
+      "assets/images/categories/cat-steel.webp"
+    ],
+    "price": 65,
+    "unit": "Kg",
+    "minimumQuantity": 500,
+    "featured": true,
+    "priceVerificationStatus": "indicative",
+    "searchKeywords": [
+      "steel",
+      "tmt",
+      "jindal panther",
+      "fe 550d",
+      "saria",
+      "rebar",
+      "kg",
+      "ton"
+    ]
+  },
+  {
+    "id": "steel-03",
+    "name": "Binding Wire for TMT Saria Mesh (18 Gauge Galvanized)",
+    "category": "Steel & TMT Bar",
+    "categorySlug": "steel",
+    "subcategory": "Binding Wire",
+    "brand": "Standard Annealed",
+    "description": "Soft annealed ductile GI binding wire for securing reinforcement rebars during roof slab shuttering and column fabrication.",
+    "specifications": {
+      "Wire Gauge": "18 Gauge (1.2 mm)",
+      "Packaging": "Rolls of 10 Kg / 25 Kg",
+      "Material": "Annealed Low Carbon Steel"
+    },
+    "images": [
+      "assets/images/products/prod-steel-tata.webp",
+      "assets/images/categories/cat-steel.webp"
+    ],
+    "price": 65,
+    "unit": "Kg",
+    "minimumQuantity": 10,
+    "featured": false,
+    "priceVerificationStatus": "indicative",
+    "searchKeywords": [
+      "binding wire",
+      "saria tar",
+      "steel",
+      "18 gauge",
+      "kg"
+    ]
+  },
+  {
+    "id": "steel-04",
+    "name": "Structural Mild Steel MS Square Pipes & Angles",
+    "category": "Steel & TMT Bar",
+    "categorySlug": "steel",
+    "subcategory": "Structural Steel",
+    "brand": "Certified MS",
+    "description": "Cold rolled square hollow section (SHS) pipes and angle iron for building main gates, roof sheds, trusses and window grills.",
+    "specifications": {
+      "Thickness": "1.6mm to 3.2mm",
+      "Sizes": "1\"x1\", 1.5\"x1.5\", 2\"x2\"",
+      "Length": "20 Feet per Pipe"
+    },
+    "images": [
+      "assets/images/products/prod-steel-jindal.webp",
+      "assets/images/categories/cat-steel.webp"
+    ],
+    "price": 65,
+    "unit": "Kg",
+    "minimumQuantity": 100,
+    "featured": false,
+    "priceVerificationStatus": "indicative",
+    "searchKeywords": [
+      "ms pipe",
+      "steel",
+      "angle",
+      "iron pipe",
+      "gate pipe",
+      "kg"
+    ]
+  },
+  {
+    "id": "plumb-01",
+    "name": "Jaquar Style Premium Single Lever Basin Mixer Tap (Chrome)",
+    "category": "Plumbing & Sanitary",
+    "categorySlug": "plumbing",
+    "subcategory": "CP Fittings",
+    "brand": "Premium Brass",
+    "description": "Solid forged virgin brass body with multi-layer mirror chrome finish and high durability ceramic disc cartridge for hot/cold water control.",
+    "specifications": {
+      "Material": "Solid Brass Body + Chrome Plating",
+      "Cartridge": "35 mm Ceramic Disc",
+      "Aerator": "Water Saving Honeycomb Neoperl Aerator",
+      "Warranty": "7 Years Manufacturer Standard"
+    },
+    "images": [
+      "assets/images/products/prod-plumb-faucet.webp",
+      "assets/images/categories/cat-plumbing.webp"
+    ],
+    "price": 1850,
+    "unit": "Piece",
+    "minimumQuantity": 1,
+    "featured": true,
+    "priceVerificationStatus": "indicative",
+    "searchKeywords": [
+      "plumbing",
+      "tap",
+      "mixer",
+      "faucet",
+      "basin tap",
+      "chrome",
+      "brass",
+      "piece"
+    ]
+  },
+  {
+    "id": "plumb-02",
+    "name": "Designer Oval Countertop Ceramic Wash Basin (Gloss White)",
+    "category": "Plumbing & Sanitary",
+    "categorySlug": "plumbing",
+    "subcategory": "Sanitaryware",
+    "brand": "Ceramic Ware",
+    "description": "Vitreous china glazed table-top wash basin with nano antibacterial stain-free glaze and overflow protection for modern bathrooms.",
+    "specifications": {
+      "Dimensions": "480 x 370 x 135 mm",
+      "Installation": "Countertop / Table Mount",
+      "Finish": "Pure Alpine White Glaze"
+    },
+    "images": [
+      "assets/images/products/prod-plumb-basin.webp",
+      "assets/images/categories/cat-plumbing.webp"
+    ],
+    "price": 1850,
+    "unit": "Piece",
+    "minimumQuantity": 1,
+    "featured": true,
+    "priceVerificationStatus": "indicative",
+    "searchKeywords": [
+      "wash basin",
+      "sanitary",
+      "countertop",
+      "sink",
+      "bathroom",
+      "piece"
+    ]
+  },
+  {
+    "id": "plumb-03",
+    "name": "Supreme Heavy Duty PVC Drainage & Sewerage Pipe (4-Inch / 110mm)",
+    "category": "Plumbing & Sanitary",
+    "categorySlug": "plumbing",
+    "subcategory": "Pipes & Fittings",
+    "brand": "Supreme / Finolex Standard",
+    "description": "Rigid PVC SWR drainage pipe for rainwater collection, toilet waste soil drainage, and septic tank plumbing systems.",
+    "specifications": {
+      "Diameter": "110 mm (4 Inch)",
+      "Standard Length": "10 Feet / 3 Meters",
+      "Joint Type": "Selfit / Ring-Fit Leak Proof Socket"
+    },
+    "images": [
+      "assets/images/products/prod-plumb-faucet.webp",
+      "assets/images/categories/cat-plumbing.webp"
+    ],
+    "price": 250,
+    "unit": "Piece",
+    "minimumQuantity": 5,
+    "featured": false,
+    "priceVerificationStatus": "indicative",
+    "searchKeywords": [
+      "pvc pipe",
+      "plumbing",
+      "swr pipe",
+      "drainage",
+      "supreme",
+      "110mm",
+      "piece"
+    ]
+  },
+  {
+    "id": "plumb-04",
+    "name": "CPVC Hot & Cold Concealed Water Supply Pipe (3/4-Inch SDR 11)",
+    "category": "Plumbing & Sanitary",
+    "categorySlug": "plumbing",
+    "subcategory": "CPVC Pipes",
+    "brand": "Standard CPVC",
+    "description": "Chlorinated polyvinyl chloride pipe resistant to temperatures up to 93°C, engineered for concealed bathroom wall water piping.",
+    "specifications": {
+      "Diameter": "3/4 Inch (20 mm)",
+      "Class": "SDR 11 (High Pressure)",
+      "Length": "10 Feet"
+    },
+    "images": [
+      "assets/images/products/prod-plumb-basin.webp",
+      "assets/images/categories/cat-plumbing.webp"
+    ],
+    "price": 250,
+    "unit": "Piece",
+    "minimumQuantity": 10,
+    "featured": false,
+    "priceVerificationStatus": "indicative",
+    "searchKeywords": [
+      "cpvc",
+      "water pipe",
+      "plumbing",
+      "hot water",
+      "piece"
+    ]
+  },
+  {
+    "id": "plumb-05",
+    "name": "One-Piece Western Ceramic Water Closet Toilet Commode",
+    "category": "Plumbing & Sanitary",
+    "categorySlug": "plumbing",
+    "subcategory": "Sanitaryware",
+    "brand": "Ceramic Ware",
+    "description": "Ergonomic rimless dual-flush one-piece floor mount western commode with soft-close seat cover and high pressure siphon jet flush.",
+    "specifications": {
+      "Roughing In": "S-Trap 300 mm (12 Inch)",
+      "Flush Mechanism": "Dual Flush (3L / 6L Eco Saver)",
+      "Seat Cover": "Hydraulic Soft-Close"
+    },
+    "images": [
+      "assets/images/products/prod-plumb-basin.webp",
+      "assets/images/categories/cat-plumbing.webp"
+    ],
+    "price": 1850,
+    "unit": "Piece",
+    "minimumQuantity": 1,
+    "featured": false,
+    "priceVerificationStatus": "indicative",
+    "searchKeywords": [
+      "toilet",
+      "commode",
+      "western",
+      "sanitary",
+      "one piece",
+      "piece"
+    ]
+  },
+  {
+    "id": "elec-01",
+    "name": "Havells Modular 8-Module Switch Board Plate & Switches Set",
+    "category": "Electrical Items",
+    "categorySlug": "electrical",
+    "subcategory": "Switches & Sockets",
+    "brand": "Havells Standard",
+    "description": "Flame retardant polycarbonate modular white switch plate fitted with smooth click 6A rocker switches and child safety shutter sockets.",
+    "specifications": {
+      "Module Capacity": "8 Module Horizontal Plate",
+      "Configuration": "4 Switches (6A) + 1 Master Switch + 1 Power Socket (6/16A)",
+      "Material": "UV Stabilized Fire-Resistant Polycarbonate"
+    },
+    "images": [
+      "assets/images/products/prod-elec-switchboard.webp",
+      "assets/images/categories/cat-electrical.webp"
+    ],
+    "price": 250,
+    "unit": "Piece",
+    "minimumQuantity": 5,
+    "featured": true,
+    "priceVerificationStatus": "indicative",
+    "searchKeywords": [
+      "switch board",
+      "havells",
+      "modular",
+      "switches",
+      "socket",
+      "electrical",
+      "piece"
+    ]
+  },
+  {
+    "id": "elec-02",
+    "name": "Polycab 2.5 sq.mm Flame Retardant (FR) Copper Building Wire (90m)",
+    "category": "Electrical Items",
+    "categorySlug": "electrical",
+    "subcategory": "Wires & Cables",
+    "brand": "Polycab",
+    "description": "100% pure electrolytic grade multi-strand annealed copper wire with high oxygen index flame retardant PVC insulation.",
+    "specifications": {
+      "Conductor Size": "2.5 Sq. mm",
+      "Coil Length": "90 Meters (Standard Roll)",
+      "Voltage Rating": "1100 Volts",
+      "Colors Available": "Red, Blue, Green, Black, Yellow"
+    },
+    "images": [
+      "assets/images/products/prod-elec-wire.webp",
+      "assets/images/categories/cat-electrical.webp"
+    ],
+    "price": 25,
+    "unit": "Meter",
+    "minimumQuantity": 90,
+    "featured": true,
+    "priceVerificationStatus": "indicative",
+    "searchKeywords": [
+      "wire",
+      "polycab",
+      "copper wire",
+      "fr wire",
+      "2.5 mm",
+      "electrical",
+      "meter"
+    ]
+  },
+  {
+    "id": "elec-03",
+    "name": "Polycab 1.5 sq.mm House Wiring Copper Wire (90m Coil)",
+    "category": "Electrical Items",
+    "categorySlug": "electrical",
+    "subcategory": "Wires & Cables",
+    "brand": "Polycab",
+    "description": "Standard lighting and fan circuit multi-strand copper cable with thermal insulation and energy efficiency.",
+    "specifications": {
+      "Conductor Size": "1.5 Sq. mm",
+      "Coil Length": "90 Meters",
+      "Application": "General Lighting & Ceiling Fans"
+    },
+    "images": [
+      "assets/images/products/prod-elec-wire.webp",
+      "assets/images/categories/cat-electrical.webp"
+    ],
+    "price": 25,
+    "unit": "Meter",
+    "minimumQuantity": 90,
+    "featured": false,
+    "priceVerificationStatus": "indicative",
+    "searchKeywords": [
+      "wire",
+      "1.5 mm",
+      "polycab",
+      "copper",
+      "lighting wire",
+      "meter"
+    ]
+  },
+  {
+    "id": "elec-04",
+    "name": "Philips 9W Cool Daylight Energy Saving B22 LED Bulb",
+    "category": "Electrical Items",
+    "categorySlug": "electrical",
+    "subcategory": "Lighting",
+    "brand": "Philips",
+    "description": "High lumen output 6500K cool daylight LED lamp with wide beam angle, eye-comfort technology, and surge protection up to 3.5kV.",
+    "specifications": {
+      "Wattage": "9 Watts",
+      "Cap Type": "B22 (Pin Type)",
+      "Lumen Output": "825 Lumens",
+      "Color Temperature": "6500K (Cool Daylight)",
+      "Lifespan": "15,000 Hours"
+    },
+    "images": [
+      "assets/images/products/prod-elec-bulb.webp",
+      "assets/images/categories/cat-electrical.webp"
+    ],
+    "price": 120,
+    "unit": "Piece",
+    "minimumQuantity": 4,
+    "featured": true,
+    "priceVerificationStatus": "indicative",
+    "searchKeywords": [
+      "led bulb",
+      "philips",
+      "9w",
+      "lighting",
+      "b22",
+      "bulb",
+      "piece"
+    ]
+  },
+  {
+    "id": "elec-05",
+    "name": "Philips 20W LED Slim Batten Tube Light (4 Feet)",
+    "category": "Electrical Items",
+    "categorySlug": "electrical",
+    "subcategory": "Lighting",
+    "brand": "Philips",
+    "description": "Modern energy-efficient 4ft slim polycarbonate LED tube light with uniform glare-free room illumination.",
+    "specifications": {
+      "Length": "4 Feet (1200 mm)",
+      "Wattage": "20 Watts",
+      "Color Temperature": "6500K White Light"
+    },
+    "images": [
+      "assets/images/products/prod-elec-bulb.webp",
+      "assets/images/categories/cat-electrical.webp"
+    ],
+    "price": 120,
+    "unit": "Piece",
+    "minimumQuantity": 2,
+    "featured": false,
+    "priceVerificationStatus": "indicative",
+    "searchKeywords": [
+      "tube light",
+      "batten",
+      "philips",
+      "20w",
+      "led",
+      "piece"
+    ]
+  },
+  {
+    "id": "elec-06",
+    "name": "Schneider / L&T 32A Double Pole (DP) MCB Isolator",
+    "category": "Electrical Items",
+    "categorySlug": "electrical",
+    "subcategory": "Circuit Protection",
+    "brand": "Standard MCB",
+    "description": "High breaking capacity miniature circuit breaker offering short-circuit and overload protection for domestic main boards.",
+    "specifications": {
+      "Poles": "Double Pole (DP)",
+      "Current Rating": "32 Amps",
+      "Breaking Capacity": "10kA"
+    },
+    "images": [
+      "assets/images/products/prod-elec-switchboard.webp",
+      "assets/images/categories/cat-electrical.webp"
+    ],
+    "price": 250,
+    "unit": "Piece",
+    "minimumQuantity": 1,
+    "featured": false,
+    "priceVerificationStatus": "indicative",
+    "searchKeywords": [
+      "mcb",
+      "isolator",
+      "dp mcb",
+      "circuit breaker",
+      "electrical",
+      "piece"
+    ]
+  },
+  {
+    "id": "tile-09",
+    "name": "Simpolo Travertine Beige Vitrified Floor Tiles (600x1200mm)",
+    "category": "Tiles & Wall Tiles",
+    "categorySlug": "tiles",
+    "subcategory": "Floor Tiles",
+    "brand": "Simpolo",
+    "description": "Earthy Italian travertine stone aesthetic vitrified floor tiles with matt finish and anti-stain nano seal.",
+    "specifications": {
+      "Size": "600x1200mm",
+      "Finish": "Matt Satin",
+      "Material": "Glazed Vitrified"
+    },
+    "images": [
+      "assets/images/products/prod-tile-carrara.webp",
+      "assets/images/categories/cat-tiles.webp"
+    ],
+    "price": 85,
+    "unit": "Sq. Ft.",
+    "minimumQuantity": 100,
+    "featured": false,
+    "priceVerificationStatus": "indicative",
+    "searchKeywords": [
+      "tiles",
+      "simpolo",
+      "travertine",
+      "beige",
+      "floor",
+      "vitrified"
+    ]
+  },
+  {
+    "id": "tile-10",
+    "name": "Simpolo Moroccan Blue Highlighter Wall Tiles (300x450mm)",
+    "category": "Tiles & Wall Tiles",
+    "categorySlug": "tiles",
+    "subcategory": "Wall Tiles",
+    "brand": "Simpolo",
+    "description": "Vibrant Mediterranean pattern wall tiles ideal for bathroom accent panels and dining wash areas.",
+    "specifications": {
+      "Size": "300x450mm",
+      "Finish": "Gloss",
+      "Material": "Digital Ceramic"
+    },
+    "images": [
+      "assets/images/products/prod-tile-wall.webp",
+      "assets/images/categories/cat-tiles.webp"
+    ],
+    "price": 65,
+    "unit": "Sq. Ft.",
+    "minimumQuantity": 40,
+    "featured": false,
+    "priceVerificationStatus": "indicative",
+    "searchKeywords": [
+      "tiles",
+      "simpolo",
+      "highlighter",
+      "blue",
+      "moroccan",
+      "wall"
+    ]
+  },
+  {
+    "id": "cem-07",
+    "name": "JK Super Strong OPC 53 Grade Cement (50kg Bag)",
+    "category": "Cement",
+    "categorySlug": "cement",
+    "subcategory": "OPC Cement",
+    "brand": "JK Cement",
+    "description": "Ordinary Portland Cement 53 Grade formulated for high-strength prestressed concrete and heavy duty commercial pillars.",
+    "specifications": {
+      "Grade": "OPC 53",
+      "Packaging": "50 kg Bag",
+      "Strength": "53 MPa at 28 days"
+    },
+    "images": [
+      "assets/images/products/prod-cement-ultratech.webp",
+      "assets/images/categories/cat-cement.webp"
+    ],
+    "price": 390,
+    "unit": "Bag",
+    "minimumQuantity": 20,
+    "featured": false,
+    "priceVerificationStatus": "indicative",
+    "searchKeywords": [
+      "cement",
+      "opc 53",
+      "jk cement",
+      "high strength",
+      "bag"
+    ]
+  },
+  {
+    "id": "sand-05",
+    "name": "Washed Riverbed Masonry Sand (Tractor Trolley Supply)",
+    "category": "Sand (Balu)",
+    "categorySlug": "sand",
+    "subcategory": "Coarse River Sand",
+    "brand": "Sahu Traders Sourced",
+    "description": "Standard local tractor trolley supply of clean river sand for residential brickwork in Samastipur area.",
+    "specifications": {
+      "Volume": "Approx 100-120 CFT per Trolley",
+      "Grain Size": "Medium Graded"
+    },
+    "images": [
+      "assets/images/products/prod-sand-plaster.webp",
+      "assets/images/categories/cat-sand.webp"
+    ],
+    "price": 55,
+    "unit": "CFT",
+    "minimumQuantity": 100,
+    "featured": false,
+    "priceVerificationStatus": "indicative",
+    "searchKeywords": [
+      "sand",
+      "balu",
+      "tractor",
+      "trolley",
+      "masonry",
+      "cft"
+    ]
+  },
+  {
+    "id": "gitti-05",
+    "name": "Coarse Crushed Blue Metal Aggregate (40mm Gitti)",
+    "category": "Aggregate (Gitti)",
+    "categorySlug": "aggregate",
+    "subcategory": "40mm Aggregate",
+    "brand": "Sahu Traders Sourced",
+    "description": "Heavy 40mm angular crushed stones used for road soling, deep foundation footings, and mass bed concrete.",
+    "specifications": {
+      "Nominal Size": "40 mm",
+      "Material": "Hard Blue Basalt Rock"
+    },
+    "images": [
+      "assets/images/products/prod-gitti-20mm.webp",
+      "assets/images/categories/cat-aggregate.webp"
+    ],
+    "price": 55,
+    "unit": "CFT",
+    "minimumQuantity": 100,
+    "featured": false,
+    "priceVerificationStatus": "indicative",
+    "searchKeywords": [
+      "gitti",
+      "aggregate",
+      "40mm",
+      "soling",
+      "foundation",
+      "cft"
+    ]
+  },
+  {
+    "id": "brick-05",
+    "name": "Perforated Wire-Cut Clay Bricks (Red Terracotta)",
+    "category": "Bricks & Blocks",
+    "categorySlug": "bricks",
+    "subcategory": "Specialty Bricks",
+    "brand": "Standard Kiln",
+    "description": "Wire-cut hollow perforated bricks offering superior thermal insulation and aesthetic exposed brick facade appeal.",
+    "specifications": {
+      "Size": "230 x 115 x 75 mm",
+      "Perforations": "3-Hole Vertical"
+    },
+    "images": [
+      "assets/images/products/prod-bricks-red.webp",
+      "assets/images/categories/cat-bricks.webp"
+    ],
+    "price": 9,
+    "unit": "Piece",
+    "minimumQuantity": 500,
+    "featured": false,
+    "priceVerificationStatus": "indicative",
+    "searchKeywords": [
+      "bricks",
+      "wire cut",
+      "perforated",
+      "exposed brick",
+      "piece"
+    ]
+  },
+  {
+    "id": "steel-05",
+    "name": "High Tensile Stirrup Rings (8mm TMT Ring / Ringa)",
+    "category": "Steel & TMT Bar",
+    "categorySlug": "steel",
+    "subcategory": "Stirrups",
+    "brand": "Tata / Jindal Steel",
+    "description": "Factory bent precision 8mm TMT rectangular stirrup rings for columns and roof beams with 135-degree seismic hooks.",
+    "specifications": {
+      "Size": "7\"x7\", 7\"x9\", 7\"x12\"",
+      "Steel Grade": "Fe 500D / 550D"
+    },
+    "images": [
+      "assets/images/products/prod-steel-tata.webp",
+      "assets/images/categories/cat-steel.webp"
+    ],
+    "price": 65,
+    "unit": "Kg",
+    "minimumQuantity": 50,
+    "featured": false,
+    "priceVerificationStatus": "indicative",
+    "searchKeywords": [
+      "ringa",
+      "rings",
+      "stirrups",
+      "steel",
+      "8mm",
+      "column ring",
+      "kg"
+    ]
+  },
+  {
+    "id": "plumb-06",
+    "name": "PVC Overhead Water Storage Tank (1000 Litre 4-Layer)",
+    "category": "Plumbing & Sanitary",
+    "categorySlug": "plumbing",
+    "subcategory": "Water Tanks",
+    "brand": "Supreme / Sintex Standard",
+    "description": "UV-stabilized anti-bacterial 4-layer virgin food-grade plastic roof water tank keeping water cool in extreme summer.",
+    "specifications": {
+      "Capacity": "1000 Litres",
+      "Layers": "4 Layer (White Outer / Black UV / Foam / Antibacterial Inner)"
+    },
+    "images": [
+      "assets/images/products/prod-plumb-faucet.webp",
+      "assets/images/categories/cat-plumbing.webp"
+    ],
+    "price": 1850,
+    "unit": "Piece",
+    "minimumQuantity": 1,
+    "featured": false,
+    "priceVerificationStatus": "indicative",
+    "searchKeywords": [
+      "water tank",
+      "tank",
+      "plumbing",
+      "1000 litre",
+      "overhead tank",
+      "piece"
+    ]
+  },
+  {
+    "id": "elec-07",
+    "name": "Havells Modular 5-Speed Rotary Fan Step Regulator",
+    "category": "Electrical Items",
+    "categorySlug": "electrical",
+    "subcategory": "Switches & Sockets",
+    "brand": "Havells Standard",
+    "description": "Compact 1-module hum-free capacitor rotary fan speed regulator for seamless flush mounting in modular switch plates.",
+    "specifications": {
+      "Module Size": "1 Module",
+      "Steps": "5-Step Rotary Speed Control"
+    },
+    "images": [
+      "assets/images/products/prod-elec-switchboard.webp",
+      "assets/images/categories/cat-electrical.webp"
+    ],
+    "price": 250,
+    "unit": "Piece",
+    "minimumQuantity": 2,
+    "featured": false,
+    "priceVerificationStatus": "indicative",
+    "searchKeywords": [
+      "fan regulator",
+      "regulator",
+      "havells",
+      "modular",
+      "electrical",
+      "piece"
+    ]
+  }
+]
