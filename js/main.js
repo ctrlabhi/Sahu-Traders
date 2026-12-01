@@ -617,8 +617,23 @@ function initFeaturedProducts() {
 
 
 
+function initSiteFooter() {
+  const footer = document.querySelector('.site-footer');
+  if (!footer) return;
+
+  const year = new Intl.DateTimeFormat('en-IN', { year: 'numeric', timeZone: 'Asia/Kolkata' });
+  footer.querySelector('[data-footer-year]').textContent = year.format(new Date());
+
+  const desktop = matchMedia('(min-width: 700px)');
+  const accordions = footer.querySelectorAll('.footer-accordion');
+  const syncAccordions = () => accordions.forEach(accordion => { accordion.open = desktop.matches; });
+  syncAccordions();
+  desktop.addEventListener('change', syncAccordions);
+}
+
 // Initialize on DOMContentLoaded
 document.addEventListener('DOMContentLoaded', async () => {
+  initSiteFooter();
   initMobileMenu();
   initLiveClock();
   initBusinessLocation();

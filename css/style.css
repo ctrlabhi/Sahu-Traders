@@ -2713,190 +2713,6 @@ body.filter-drawer-open {
   color: #FFFFFF;
 }
 
-/* 8. Premium 5-Column Dark Navy Footer */
-.main-footer-v2 {
-  background-color: #020D20;
-  color: #94A3B8;
-  padding: 50px 0 0;
-  border-top: 1px solid rgba(255,255,255,0.06);
-}
-
-.footer-columns-grid {
-  display: grid;
-  grid-template-columns: 2.2fr 1.2fr 1.4fr 1.8fr 1.4fr;
-  gap: 32px;
-  margin-bottom: 40px;
-}
-
-.footer-brand-logo {
-  display: inline-block;
-  margin-bottom: 14px;
-}
-
-.footer-intro-text {
-  font-size: 0.84rem;
-  line-height: 1.5;
-  color: #94A3B8;
-  margin-bottom: 18px;
-  max-width: 320px;
-}
-
-.footer-social-row {
-  display: flex;
-  gap: 10px;
-}
-
-.social-icon-circle {
-  width: 32px;
-  height: 32px;
-  border-radius: 50%;
-  background-color: rgba(255,255,255,0.08);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  color: #FFFFFF;
-  text-decoration: none;
-  transition: background-color 0.2s ease, transform 0.15s ease;
-}
-
-.social-icon-circle:hover {
-  background-color: #FF7900;
-  transform: translateY(-2px);
-}
-
-.social-icon-circle svg {
-  width: 15px;
-  height: 15px;
-  fill: currentColor;
-}
-
-.footer-col-title {
-  font-size: 0.96rem;
-  font-weight: 800;
-  color: #FFFFFF;
-  margin: 0 0 16px;
-  position: relative;
-  letter-spacing: 0.2px;
-}
-
-.footer-links-list,
-.footer-contact-list {
-  list-style: none;
-  padding: 0;
-  margin: 0;
-  display: flex;
-  flex-direction: column;
-  gap: 10px;
-}
-
-.footer-links-list a {
-  color: #94A3B8;
-  text-decoration: none;
-  font-size: 0.85rem;
-  transition: color 0.15s ease, transform 0.15s ease;
-  display: inline-block;
-}
-
-.footer-links-list a:hover {
-  color: #FF7900;
-  transform: translateX(3px);
-}
-
-.footer-contact-list li {
-  display: flex;
-  align-items: flex-start;
-  gap: 10px;
-  font-size: 0.84rem;
-  color: #94A3B8;
-  line-height: 1.4;
-}
-
-.footer-contact-list svg {
-  width: 15px;
-  height: 15px;
-  fill: #FF7900;
-  flex-shrink: 0;
-  margin-top: 2px;
-}
-
-.footer-contact-list a {
-  color: #FFFFFF;
-  font-weight: 700;
-  text-decoration: none;
-}
-
-.footer-contact-list a:hover {
-  color: #FF7900;
-}
-
-.footer-col-delivery {
-  display: flex;
-  align-items: center;
-}
-
-.footer-delivery-card {
-  background-color: rgba(255, 121, 0, 0.08);
-  border: 1px dashed rgba(255, 121, 0, 0.4);
-  border-radius: 12px;
-  padding: 24px 20px;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  text-align: center;
-  width: 100%;
-}
-
-.footer-truck-icon {
-  width: 44px;
-  height: 44px;
-  fill: #FF7900;
-  margin-bottom: 12px;
-}
-
-.footer-delivery-title {
-  font-size: 1rem;
-  font-weight: 800;
-  color: #FFFFFF;
-  line-height: 1.3;
-}
-
-.footer-bottom-bar {
-  border-top: 1px solid rgba(255,255,255,0.08);
-  padding: 18px 0;
-}
-
-.footer-bottom-inner {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  font-size: 0.82rem;
-  color: #64748B;
-}
-
-.copyright-text {
-  margin: 0;
-}
-
-.footer-legal-links {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-}
-
-.footer-legal-links a {
-  color: #64748B;
-  text-decoration: none;
-  transition: color 0.15s ease;
-}
-
-.footer-legal-links a:hover {
-  color: #FF7900;
-}
-
-.legal-sep {
-  color: #475569;
-}
-
 /* Responsive adjustments for V2 layout */
 @media (max-width: 1200px) {
   .categories-grid {
@@ -2907,9 +2723,6 @@ body.filter-drawer-open {
   }
   .showroom-strip-grid {
     grid-template-columns: repeat(4, 1fr);
-  }
-  .footer-columns-grid {
-    grid-template-columns: repeat(3, 1fr);
   }
 }
 
@@ -2931,9 +2744,6 @@ body.filter-drawer-open {
   }
   .showroom-strip-grid {
     grid-template-columns: repeat(3, 1fr);
-  }
-  .footer-columns-grid {
-    grid-template-columns: 1fr 1fr;
   }
 }
 
@@ -2957,13 +2767,5 @@ body.filter-drawer-open {
   }
   .showroom-strip-grid {
     grid-template-columns: repeat(2, 1fr);
-  }
-  .footer-columns-grid {
-    grid-template-columns: 1fr;
-  }
-  .footer-bottom-inner {
-    flex-direction: column;
-    gap: 10px;
-    text-align: center;
   }
 }

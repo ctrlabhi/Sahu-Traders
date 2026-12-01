@@ -36,6 +36,15 @@ document.addEventListener('DOMContentLoaded', async () => {
 
   const products = await loadGlobalCatalog();
 
+  function readBrand(params) {
+    const requested = params.get('brand')?.trim().toLowerCase();
+    return products.find(item => item.brandStatus === 'confirmed' && item.brand?.toLowerCase() === requested)?.brand || '';
+  }
+
+  function matchesBrand(item) {
+    return !activeBrand || (item.brandStatus === 'confirmed' && item.brand === activeBrand);
+  }
+
   // Update category count badges dynamically
   updateCategoryBadges();
 
@@ -43,6 +52,7 @@ document.addEventListener('DOMContentLoaded', async () => {
   const urlParams = new URLSearchParams(window.location.search);
   let activeCategory = urlParams.get('category') || 'all';
   let activeSubfilter = urlParams.get('sub') || 'all';
+  let activeBrand = readBrand(urlParams);
   let currentSort = urlParams.get('sort') || 'featured';
   sortSelect.value = currentSort;
   currentSort = sortSelect.value || 'featured';
@@ -145,6 +155,7 @@ document.addEventListener('DOMContentLoaded', async () => {
 
     // Group counts by subcategory
     const subMap = {};
+    catProducts = catProducts.filter(matchesBrand);
     catProducts.forEach(p => {
       const sub = p.subcategory || 'General';
       subMap[sub] = (subMap[sub] || 0) + 1;
@@ -198,6 +209,9 @@ document.addEventListener('DOMContentLoaded', async () => {
     }
     if (activeSubfilter && activeSubfilter !== 'all') {
       params.set('sub', activeSubfilter);
+    }
+    if (activeBrand) {
+      params.set('brand', activeBrand);
     }
     const currentSearch = searchInput ? searchInput.value.trim() : '';
     if (currentSearch) {
@@ -262,6 +276,7 @@ document.addEventListener('DOMContentLoaded', async () => {
     const p = new URLSearchParams(window.location.search);
     activeCategory = p.get('category') || 'all';
     activeSubfilter = p.get('sub') || 'all';
+    activeBrand = readBrand(p);
     currentSort = p.get('sort') || 'featured';
     if (sortSelect) sortSelect.value = currentSort;
     const sq = p.get('search') || '';
@@ -292,6 +307,7 @@ document.addEventListener('DOMContentLoaded', async () => {
     btnFilterReset.addEventListener('click', () => {
       activeCategory = 'all';
       activeSubfilter = 'all';
+      activeBrand = '';
       if (searchInput) searchInput.value = '';
       currentSort = 'featured';
       if (sortSelect) sortSelect.value = 'featured';
@@ -308,6 +324,7 @@ document.addEventListener('DOMContentLoaded', async () => {
     btn.addEventListener('click', () => {
       activeCategory = btn.dataset.category;
       activeSubfilter = 'all';
+      activeBrand = '';
       visibleLimit = ITEMS_PER_PAGE;
       syncUrlWithState();
       updateActiveCategoryNav();
@@ -358,7 +375,7 @@ document.addEventListener('DOMContentLoaded', async () => {
   renderProducts();
 
   function getFilteredAndSortedProducts() {
-    let filtered = products;
+    let filtered = activeBrand ? products.filter(matchesBrand) : products;
 
     if (activeCategory === 'simpolo') {
       filtered = filtered.filter(isSimpoloTile);
@@ -401,7 +418,7 @@ document.addEventListener('DOMContentLoaded', async () => {
     if (showroomPreviews) {
       const category = activeCategory === 'simpolo' ? 'tiles' : activeCategory;
       showroomCollections.forEach(section => {
-        const matchesCategory = !currentSearch && section.dataset.showroomCategory === category;
+        const matchesCategory = !activeBrand && !currentSearch && section.dataset.showroomCategory === category;
         const photos = [...section.querySelectorAll('[data-showroom-subfilters]')];
         for (const photo of photos) {
           const matchesBrand = activeCategory !== 'simpolo' || photo.hasAttribute('data-showroom-simpolo');
@@ -416,7 +433,9 @@ document.addEventListener('DOMContentLoaded', async () => {
 
     // Update status text
     if (statusEl) {
-      if (currentSearch) {
+      if (activeBrand) {
+        statusEl.textContent = `Showing ${activeBrand}${currentSearch ? ` results for “${currentSearch}”` : ''} (${totalCount} ${totalCount === 1 ? 'item' : 'items'})`;
+      } else if (currentSearch) {
         statusEl.innerHTML = `Showing results for "<strong>${escapeHtml(currentSearch)}</strong>" (${totalCount} materials found)`;
       } else if (activeCategory === 'simpolo') {
         statusEl.innerHTML = `Showing <strong>Simpolo Tiles Collection</strong> ${activeSubfilter !== 'all' ? `• ${escapeHtml(activeSubfilter)}` : ''} (${totalCount} designs)`;

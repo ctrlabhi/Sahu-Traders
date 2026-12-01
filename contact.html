@@ -17,6 +17,7 @@
   <meta property="og:locale" content="en_IN">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="stylesheet" href="css/premium.css">
+  <link rel="stylesheet" href="css/footer.css">
 </head>
 <body>
   <a href="#main-content" class="skip-link">Skip to main content</a>
@@ -155,93 +156,161 @@
   </main>
 
   <!-- Bottom Contact Bar -->
-    <!-- ========================================================================
-       PREMIUM 5-COLUMN DARK NAVY FOOTER
-       ======================================================================== -->
-  <footer class="main-footer-v2" aria-label="Main footer">
-    <div class="site-container">
-      <div class="footer-columns-grid">
-        <!-- Col 1: Brand & Intro -->
-        <div class="footer-col footer-col-brand">
-          <a href="index.html" class="footer-brand-logo" aria-label="Sahu Traders Home">
-            <img src="assets/images/branding/logo-inverse.svg" alt="Sahu Traders" width="200" height="42">
+    <!-- Site footer. Edit index.html and run node scripts/sync-footer.cjs. -->
+  <footer class="main-footer-v2 site-footer" id="site-footer" aria-label="Site footer">
+    <svg class="footer-icon-library" width="0" height="0" aria-hidden="true">
+      <symbol id="footer-icon-shield" viewBox="0 0 24 24">
+        <path d="M12 22s8-4.5 8-11V5l-8-3-8 3v6c0 6.5 8 11 8 11Z"/><path d="m8.5 11.5 2.5 2.5 4.5-5"/>
+      </symbol>
+      <symbol id="footer-icon-truck" viewBox="0 0 24 24">
+        <path d="M1.5 4.5H15v12H8m-4.5 0h-2v-12M15 8.5h4l3.5 4v4h-2.3m-4.9 0H15M4.5 16.5a2 2 0 1 0 4 0 2 2 0 0 0-4 0Zm12 0a2 2 0 1 0 4 0 2 2 0 0 0-4 0Z"/><path d="M15 12.5h7.5"/>
+      </symbol>
+      <symbol id="footer-icon-support" viewBox="0 0 24 24">
+        <path d="M3 13v-1a9 9 0 0 1 18 0v1M3 13h2a2 2 0 0 1 2 2v2a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2v-2a2 2 0 0 1 1-2Zm18 0h-2a2 2 0 0 0-2 2v2a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-2a2 2 0 0 0-1-2Zm-2 6c-.5 2-2 3-4 3h-3"/>
+      </symbol>
+      <symbol id="footer-icon-shop" viewBox="0 0 24 24">
+        <path d="M4 10v11h16V10M2 10l2-6h16l2 6a2.5 2.5 0 0 1-5 0 2.5 2.5 0 0 1-5 0 2.5 2.5 0 0 1-5 0 2.5 2.5 0 0 1-5 0Zm7 11v-6h5v6M8 4l-1 6m9-6 1 6"/>
+      </symbol>
+      <symbol id="footer-icon-pin" viewBox="0 0 24 24">
+        <path d="M20 10c0 5-8 12-8 12s-8-7-8-12a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.7"/>
+      </symbol>
+      <symbol id="footer-icon-phone" viewBox="0 0 24 24">
+        <path d="M4 3h3.2l1.9 5.1-2.1 2.1a14.3 14.3 0 0 0 6.8 6.8l2.1-2.1 5.1 1.9V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1Z"/>
+      </symbol>
+      <symbol id="footer-icon-person" viewBox="0 0 24 24">
+        <circle cx="12" cy="7.5" r="3.5"/><path d="M4.5 21v-2a7.5 7.5 0 0 1 15 0v2"/>
+      </symbol>
+      <symbol id="footer-icon-clock" viewBox="0 0 24 24">
+        <circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/>
+      </symbol>
+      <symbol id="footer-icon-whatsapp" viewBox="0 0 24 24">
+        <path d="M21.5 11.7a9.3 9.3 0 0 1-13.8 8.2L3 21l1.2-4.6a9.3 9.3 0 1 1 17.3-4.7Z"/>
+        <path fill="currentColor" stroke="none" d="M8.3 7.2c.3 0 .6 0 .7.4l1 2c.1.3.1.5-.1.8l-.7.7c.9 1.5 1.8 2.4 3.4 3.1l.7-.9c.2-.2.4-.3.7-.1l2 1c.3.1.4.4.3.7-.2 1.2-1.2 1.9-2.4 1.9-2.4 0-6.8-3.1-7.3-6.5-.2-1.6.5-3.1 1.7-3.1Z"/>
+      </symbol>
+      <symbol id="footer-icon-chevron" viewBox="0 0 24 24">
+        <path d="m9 6 6 6-6 6"/>
+      </symbol>
+    </svg>
+
+    <div class="footer-main">
+      <div class="site-container footer-layout">
+        <div class="footer-brand">
+          <a href="index.html" class="footer-logo" aria-label="Sahu Traders home">
+            <img src="assets/images/branding/logo-inverse.svg" alt="Sahu Traders – Building Materials &amp; Tiles" width="320" height="64" decoding="async">
           </a>
-          <p class="footer-intro-text">
-            Your trusted partner for Tiles, Cement, Sand, Bricks, Steel, Plumbing, Electrical and more in Kothia, Samastipur (Bihar).
+          <p class="footer-introduction">Your trusted partner for Tiles, Cement, Sand, Bricks, Steel, Plumbing, Electrical and more in Kothia, Samastipur (Bihar).</p>
+          <ul class="footer-highlights" aria-label="Sahu Traders services">
+            <li class="footer-highlight">
+              <svg class="footer-icon" aria-hidden="true"><use href="#footer-icon-shield"/></svg>
+              <span>Quality Products</span>
+            </li>
+            <li class="footer-highlight">
+              <svg class="footer-icon" aria-hidden="true"><use href="#footer-icon-truck"/></svg>
+              <span class="footer-wide-label">Delivery Across Bihar</span><span class="footer-compact-label">Bihar Delivery</span>
+            </li>
+            <li class="footer-highlight">
+              <svg class="footer-icon" aria-hidden="true"><use href="#footer-icon-support"/></svg>
+              <span>Expert Guidance</span>
+            </li>
+            <li>
+              <a class="footer-highlight" href="about.html#showroom-gallery">
+                <svg class="footer-icon" aria-hidden="true"><use href="#footer-icon-shop"/></svg>
+                <span class="footer-wide-label">Visit Our Showroom</span><span class="footer-compact-label">Visit Showroom</span>
+              </a>
+            </li>
+          </ul>
+        </div>
+
+        <div class="footer-group footer-quick-links">
+          <h2 class="footer-heading">Quick Links</h2>
+          <details class="footer-accordion">
+            <summary>Quick Links <svg class="footer-icon" aria-hidden="true"><use href="#footer-icon-chevron"/></svg></summary>
+            <ul class="footer-navigation" aria-label="Quick links">
+              <li><svg class="footer-icon" aria-hidden="true"><use href="#footer-icon-chevron"/></svg><a href="index.html">Home</a></li>
+              <li><svg class="footer-icon" aria-hidden="true"><use href="#footer-icon-chevron"/></svg><a href="products.html">All Products</a></li>
+              <li><svg class="footer-icon" aria-hidden="true"><use href="#footer-icon-chevron"/></svg><a href="bulk-enquiry.html">Bulk Enquiry</a></li>
+              <li><svg class="footer-icon" aria-hidden="true"><use href="#footer-icon-chevron"/></svg><a href="about.html">About Us</a></li>
+              <li><svg class="footer-icon" aria-hidden="true"><use href="#footer-icon-chevron"/></svg><a href="contact.html">Contact Us</a></li>
+            </ul>
+          </details>
+        </div>
+
+        <div class="footer-group footer-product-links">
+          <h2 class="footer-heading">Our Products</h2>
+          <details class="footer-accordion">
+            <summary>Our Products <svg class="footer-icon" aria-hidden="true"><use href="#footer-icon-chevron"/></svg></summary>
+            <ul class="footer-navigation" aria-label="Product categories">
+              <li><svg class="footer-icon" aria-hidden="true"><use href="#footer-icon-chevron"/></svg><a href="products.html?category=tiles">Tiles &amp; Wall Tiles</a></li>
+              <li><svg class="footer-icon" aria-hidden="true"><use href="#footer-icon-chevron"/></svg><a href="products.html?category=cement">Cement</a></li>
+              <li>
+                <svg class="footer-icon" aria-hidden="true"><use href="#footer-icon-chevron"/></svg>
+                <span class="footer-category-pair"><a href="products.html?category=sand">Sand</a><span aria-hidden="true">&amp;</span><a href="products.html?category=aggregate">Aggregate</a></span>
+              </li>
+              <li><svg class="footer-icon" aria-hidden="true"><use href="#footer-icon-chevron"/></svg><a href="products.html?category=bricks">Bricks &amp; Blocks</a></li>
+              <li><svg class="footer-icon" aria-hidden="true"><use href="#footer-icon-chevron"/></svg><a href="products.html?category=steel">Steel &amp; TMT</a></li>
+              <li><svg class="footer-icon" aria-hidden="true"><use href="#footer-icon-chevron"/></svg><a href="products.html?category=plumbing">Plumbing &amp; Sanitary</a></li>
+              <li><svg class="footer-icon" aria-hidden="true"><use href="#footer-icon-chevron"/></svg><a href="products.html?category=electrical">Electrical Items</a></li>
+            </ul>
+          </details>
+        </div>
+
+        <div class="footer-group footer-contact">
+          <h2 class="footer-heading">Contact Info</h2>
+          <details class="footer-accordion">
+            <summary>Contact Info <svg class="footer-icon" aria-hidden="true"><use href="#footer-icon-chevron"/></svg></summary>
+            <address class="footer-address">
+              <ul>
+                <li><svg class="footer-icon" aria-hidden="true"><use href="#footer-icon-pin"/></svg><span>Kothia, Samastipur, Bihar – 848122</span></li>
+                <li><svg class="footer-icon" aria-hidden="true"><use href="#footer-icon-phone"/></svg><a href="tel:+919430047804">+91 94300 47804</a></li>
+                <li><svg class="footer-icon" aria-hidden="true"><use href="#footer-icon-person"/></svg><span>Prop: Manoj &amp; Rahul</span></li>
+                <li><svg class="footer-icon" aria-hidden="true"><use href="#footer-icon-clock"/></svg><span>Mon – Sun: 8:00 AM – 10:00 PM</span></li>
+              </ul>
+            </address>
+          </details>
+        </div>
+
+        <section class="footer-delivery" aria-labelledby="footer-delivery-title">
+          <svg class="footer-icon footer-delivery-truck" aria-hidden="true"><use href="#footer-icon-truck"/></svg>
+          <h2 id="footer-delivery-title">Delivery Across Bihar</h2>
+          <p class="footer-delivery-description">
+            <svg class="footer-icon" aria-hidden="true"><use href="#footer-icon-pin"/></svg>
+            <span>Supplying building materials to all 38 districts of Bihar.</span>
           </p>
-          <div class="footer-social-row">
-            <a href="https://wa.me/919430047804" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp" class="social-icon-circle">
-              <svg viewBox="0 0 24 24"><path d="M17.5 14.4c-.2-.1-1.4-.7-1.6-.8-.2-.1-.4-.1-.5.1-.2.2-.6.8-.8.9-.1.2-.3.2-.5.1-.2-.1-.9-.3-1.8-1.1-.7-.6-1.1-1.3-1.3-1.6-.1-.2 0-.4.1-.5.1-.1.2-.2.3-.4.1-.1.1-.2.2-.4.1-.1 0-.3 0-.4-.1-.1-.5-1.3-.7-1.8-.2-.5-.4-.4-.5-.4h-.5c-.2 0-.5.1-.7.3-.3.3-1 1-1 2.4s1 2.8 1.2 3c.2.2 2 3.1 4.9 4.3.7.3 1.2.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.3-.7.3-1.3.2-1.4-.1-.1-.3-.2-.5-.3z"/></svg>
-            </a>
-          </div>
-        </div>
+        </section>
 
-        <!-- Col 2: Quick Links -->
-        <div class="footer-col">
-          <h4 class="footer-col-title">Quick Links</h4>
-          <ul class="footer-links-list">
-            <li><a href="index.html">Home</a></li>
-            <li><a href="products.html">All Products</a></li>
-            <li><a href="bulk-enquiry.html">Bulk Enquiry</a></li>
-            <li><a href="about.html">About Us</a></li>
-            <li><a href="contact.html">Contact Us</a></li>
-          </ul>
-        </div>
-
-        <!-- Col 3: Our Products -->
-        <div class="footer-col">
-          <h4 class="footer-col-title">Our Products</h4>
-          <ul class="footer-links-list">
-            <li><a href="products.html?category=tiles">Tiles &amp; Wall Tiles</a></li>
-            <li><a href="products.html?category=cement">Cement</a></li>
-            <li><a href="products.html?category=sand">Sand &amp; Aggregate</a></li>
-            <li><a href="products.html?category=bricks">Bricks &amp; Blocks</a></li>
-            <li><a href="products.html?category=steel">Steel &amp; TMT</a></li>
-            <li><a href="products.html?category=plumbing">Plumbing &amp; Sanitary</a></li>
-            <li><a href="products.html?category=electrical">Electrical Items</a></li>
-          </ul>
-        </div>
-
-        <!-- Col 4: Contact Info -->
-        <div class="footer-col">
-          <h4 class="footer-col-title">Contact Info</h4>
-          <ul class="footer-contact-list">
-            <li>
-              <svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5a2.5 2.5 0 110-5 2.5 2.5 0 010 5z"/></svg>
-              <span>Kothia, Samastipur, Bihar &ndash; 848122</span>
-            </li>
-            <li>
-              <svg viewBox="0 0 24 24"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
-              <a href="tel:+919430047804">+91 94300 47804</a>
-            </li>
-            <li>
-              <svg viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
-              <a href="mailto:info@sahutraders.com">info@sahutraders.com</a>
-            </li>
-            <li>
-              <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
-              <span>Mon &ndash; Sun: 8:00 AM &ndash; 10:00 PM</span>
-            </li>
-          </ul>
-        </div>
-
-        <!-- Col 5: Delivery Card -->
-        <div class="footer-col footer-col-delivery">
-          <div class="footer-delivery-card">
-            <svg class="footer-truck-icon" viewBox="0 0 24 24">
-              <path d="M20 8h-3V4H1v13h2c0 1.66 1.34 3 3 3s3-1.34 3-3h6c0 1.66 1.34 3 3 3s3-1.34 3-3h2v-5l-3-4zM6 18.5c-.83 0-1.5-.67-1.5-1.5s.67-1.5 1.5-1.5 1.5.67 1.5 1.5-.67 1.5-1.5 1.5zm13.5-9l1.96 2.5H17V9.5h2.5zm-1.5 9c-.83 0-1.5-.67-1.5-1.5s.67-1.5 1.5-1.5 1.5.67 1.5 1.5-.67 1.5-1.5 1.5z"/>
-            </svg>
-            <span class="footer-delivery-title">Delivery Across Bihar</span>
-          </div>
+        <div class="footer-actions" role="group" aria-label="Contact Sahu Traders">
+          <a class="footer-action footer-action-whatsapp" href="https://wa.me/919430047804" target="_blank" rel="noopener noreferrer">
+            <svg class="footer-icon" aria-hidden="true"><use href="#footer-icon-whatsapp"/></svg>
+            <span>WhatsApp Enquiry</span>
+          </a>
+          <a class="footer-action footer-action-call" href="tel:+919430047804">
+            <svg class="footer-icon" aria-hidden="true"><use href="#footer-icon-phone"/></svg>
+            <span>Call Now</span>
+          </a>
+          <a class="footer-action footer-action-map" href="https://maps.app.goo.gl/UK6SfYcs5dU8xfAy8" data-business-map target="_blank" rel="noopener noreferrer">
+            <svg class="footer-icon" aria-hidden="true"><use href="#footer-icon-pin"/></svg>
+            <span>Get Directions</span>
+          </a>
         </div>
       </div>
+      <svg class="footer-wave" viewBox="0 0 1440 72" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M0 4C165 37 353 75 695 72c331-3 509-66 745-42v42H0Z"/>
+      </svg>
+    </div>
 
-      <div class="footer-bottom-bar">
-        <div class="footer-bottom-inner">
-          <p class="copyright-text">&copy; 2026 Sahu Traders. All Rights Reserved.</p>
-          <div class="footer-legal-links">
-            <a href="sitemap.xml">Sitemap</a>
-          </div>
+    <div class="footer-bottom-bar">
+      <div class="site-container footer-bottom-layout">
+        <p class="footer-copyright">&copy; <span data-footer-year>2026</span> Sahu Traders. All Rights Reserved.</p>
+        <nav class="footer-site-links" aria-label="Footer site links">
+          <a href="sitemap.xml">Sitemap</a>
+        </nav>
+        <div class="footer-contact-icons">
+          <a class="footer-icon-whatsapp" href="https://wa.me/919430047804" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp Sahu Traders">
+            <svg class="footer-icon" aria-hidden="true"><use href="#footer-icon-whatsapp"/></svg>
+          </a>
+          <a class="footer-icon-map" href="https://maps.app.goo.gl/UK6SfYcs5dU8xfAy8" data-business-map target="_blank" rel="noopener noreferrer" aria-label="Sahu Traders on Google Maps">
+            <svg class="footer-icon" aria-hidden="true"><use href="#footer-icon-pin"/></svg>
+          </a>
         </div>
       </div>
     </div>

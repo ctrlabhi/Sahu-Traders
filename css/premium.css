@@ -168,9 +168,49 @@ main { min-width: 0; }
 .showroom-strip-card:first-child .showroom-strip-img { object-fit: contain; background: #08152d; }
 .showroom-view-all-card { color: var(--orange-text); padding: 10px; }
 .view-all-title { font-size: .88rem; line-height: 1.25; }
-.brands-strip-inner { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); max-width: 560px; width: 100%; margin-inline: auto; }
-.brand-item { width: auto; min-width: 0; }
-.brand-logo-img { width: min(100%, 180px); height: 45px; object-fit: contain; }
+.brands-strip-inner {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: stretch;
+  gap: clamp(8px, 1.1vw, 15px);
+  padding: clamp(10px, 1.5vw, 20px);
+  list-style: none;
+}
+.brand-item {
+  flex-direction: column;
+  gap: 5px;
+  width: 100%;
+  min-width: 0;
+  min-height: 92px;
+  height: 100%;
+  padding: 8px;
+  text-align: center;
+  color: var(--color-primary-navy);
+  background: #fff;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  transition: border-color var(--transition-fast), background var(--transition-fast);
+}
+.brand-item:hover, .brand-item:focus-visible {
+  transform: none;
+  opacity: 1;
+  border-color: var(--color-primary-orange);
+  background: #fff9f2;
+}
+.brand-logo-img, .brand-wordmark { height: 34px; }
+.brand-logo-img { width: min(100%, 148px); object-fit: contain; }
+.brand-wordmark {
+  display: grid;
+  place-items: center;
+  font-size: clamp(.92rem, 1.6vw, 1.25rem);
+  font-weight: 800;
+  line-height: 1.08;
+  letter-spacing: -.02em;
+}
+.brand-category { color: var(--color-text-secondary); font-size: .8rem; line-height: 1.25; }
+@media (min-width: 720px) {
+  .brands-strip-inner { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+}
 .location-three-col-grid { grid-template-columns: 1fr 1.38fr 1fr; gap: clamp(12px, 1.8vw, 24px); }
 .location-col-card { min-width: 0; border-radius: var(--radius-md); }
 .location-card-tag, .google-reviews-link { color: var(--orange-text); }
@@ -274,7 +314,7 @@ main { min-width: 0; }
 .cart-table td { overflow-wrap: anywhere; }
 .cart-thumb-img { flex-shrink: 0; object-fit: contain; background: #f3f5f8; }
 
-/* Business pages and footer */
+/* Business pages */
 .about-hero-banner { background: var(--color-deep-navy); padding-block: clamp(22px, 4vw, 48px); }
 .about-hero-title, .showroom-page h1 { font-size: clamp(1.65rem, 3vw, 2.7rem); letter-spacing: -.038em; line-height: 1.15; }
 .about-card { padding: clamp(15px, 3vw, 36px); }
@@ -287,13 +327,6 @@ main { min-width: 0; }
 .showroom-page .site-container { max-width: var(--layout-max); }
 .showroom-storefront { margin-top: 12px; }
 .showroom-actions a { font-size: .94rem; }
-.footer-columns-grid { gap: clamp(16px, 2.3vw, 34px); }
-.footer-brand-logo img { width: 205px; height: auto; }
-.footer-intro-text, .footer-links-list a, .footer-contact-list li, .footer-bottom-inner, .footer-legal-links a { color: #b9c9dc; font-size: .88rem; }
-.footer-contact-list a { overflow-wrap: anywhere; }
-.footer-links-list a { padding-block: 3px; }
-.social-icon-circle { width: 44px; height: 44px; }
-.footer-delivery-card { border-style: solid; padding: 16px; }
 
 @media (min-width: 1260px) {
   .products-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
@@ -402,13 +435,6 @@ main { min-width: 0; }
   .location-rating-col { grid-column: auto; }
   .about-gallery-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .details-specifications { grid-template-columns: minmax(0, 1fr); }
-  .footer-columns-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .footer-col-brand, .footer-col:nth-child(4), .footer-col-delivery { grid-column: 1 / -1; }
-  .footer-links-list { gap: 3px; }
-  .footer-links-list a { padding-block: 7px; }
-  .footer-delivery-card { flex-direction: row; justify-content: center; gap: 10px; }
-  .footer-delivery-title { word-spacing: .1em; }
-  .footer-truck-icon { width: 29px; height: 29px; margin: 0; }
   .product-actions-row .btn-add-cart, .product-actions-row .btn-whatsapp-quote { font-size: .79rem; }
   .product-item-details { gap: 6px; }
   .catalog-sort-select, .search-box .search-input { font-size: 1rem !important; }
