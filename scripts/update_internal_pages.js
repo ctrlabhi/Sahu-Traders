@@ -210,7 +210,7 @@ const aboutHtml = `<!DOCTYPE html>
   <header class="top-bar">
     <div class="site-container top-bar-inner">
       <div class="top-info-group">
-        <a href="https://maps.app.goo.gl/UK6SfYcs5dU8xfAy8" data-business-map target="_blank" rel="noopener noreferrer" class="top-info-item top-location-item" aria-label="Open Sahu Traders location in Google Maps">
+        <a href="https://maps.app.goo.gl/yPE56fT82W3TPRut6" data-business-map target="_blank" rel="noopener noreferrer" class="top-info-item top-location-item" aria-label="Open Sahu Traders location in Google Maps">
           <svg class="info-icon" viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5a2.5 2.5 0 110-5 2.5 2.5 0 010 5z"/></svg>
           <span class="location-full">Kothia, Samastipur, Bihar - 848122</span>
           <span class="location-short">Kothia, Samastipur</span>

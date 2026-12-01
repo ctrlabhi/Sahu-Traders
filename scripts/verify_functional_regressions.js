@@ -76,7 +76,7 @@ const edgePath = 'C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.
   results.maps = await page.evaluate(() => {
     const dirBtn = document.querySelector('.loc-btn-orange');
     const href = dirBtn?.getAttribute('href') || '';
-    return { hasDirBtn: !!dirBtn, href, isCorrectLink: href.includes('UK6SfYcs5dU8xfAy8') };
+    return { hasDirBtn: !!dirBtn, href, isCorrectLink: href.includes('yPE56fT82W3TPRut6') };
   });
 
   // 7. Product details page & quantity

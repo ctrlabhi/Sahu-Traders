@@ -30,10 +30,9 @@ button, a, input, select, textarea {
 }
 
 /* --------------------------------------------------------------------------
-   1. TABLET & LAPTOP ADAPTATION (max-width: 1024px)
-   Matches Tablet in Reference Image
+   1. COMPACT LAYOUT (below 1024px)
    -------------------------------------------------------------------------- */
-@media (max-width: 1024px) {
+@media (width < 1024px) {
   /* Top Bar Tablet */
   .top-delivery-item,
   .top-delivery-sep {
@@ -197,10 +196,8 @@ button, a, input, select, textarea {
   }
 }
 
-/* --------------------------------------------------------------------------
-   2. INTERMEDIATE TABLET PORTRAIT / MOBILE TOOLBAR COLLAPSE (max-width: 900px)
-   -------------------------------------------------------------------------- */
-@media (max-width: 900px) {
+/* Catalogue filtering shares the compact navigation breakpoint. */
+@media (width < 1024px) {
   /* Catalog Sidebar becomes off-canvas mobile filter drawer */
   .catalog-layout {
     grid-template-columns: 1fr;
@@ -333,7 +330,9 @@ button, a, input, select, textarea {
     border-color: var(--color-primary-orange);
     color: var(--color-primary-orange);
   }
+}
 
+@media (max-width: 900px) {
   /* Product Details 1-Column Layout */
   .product-details-container {
     grid-template-columns: 1fr !important;
@@ -343,10 +342,10 @@ button, a, input, select, textarea {
 }
 
 /* --------------------------------------------------------------------------
-   3. SMARTPHONE / MOBILE ADAPTATION (max-width: 767px)
+   3. SMARTPHONE / MOBILE ADAPTATION (below 768px)
    Matches the Smartphone in Reference Image
    -------------------------------------------------------------------------- */
-@media (max-width: 767px) {
+@media (width < 768px) {
   /* Top Bar Mobile: Location + Prop: Manoj & Rahul */
   .top-bar {
     height: 32px;

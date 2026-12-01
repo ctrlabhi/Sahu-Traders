@@ -135,7 +135,8 @@ async function swipe(page, selector) {
     await visit(page, routes.home);
     assert(await page.$('.hero-slide:first-child.active img'));
     assert.equal(await page.$eval('.slider-pause', button => button.getAttribute('aria-label')), 'Play slideshow');
-    for (let slide = 2; slide <= 4; slide++) {
+    const heroSlideCount = (await page.$$('.hero-slide')).length;
+    for (let slide = 2; slide <= heroSlideCount; slide++) {
       await page.click('.slider-control-btn.next');
       await clip(page, '.hero-slider-section', `hero-slide-${slide}-390`);
     }
@@ -247,12 +248,13 @@ async function swipe(page, selector) {
     results.interactions.bulkEnquiry = true;
 
     await visit(page, routes.home);
+    const galleryCount = (await page.$$('.showroom-strip-grid .showroom-photo')).length;
     await page.click('.showroom-view-all-card');
-    assert.match(await page.$eval('[data-viewer-counter]', element => element.textContent), /1 \/ 8/);
+    assert.equal(await page.$eval('[data-viewer-counter]', element => element.textContent), `1 / ${galleryCount}`);
     await page.keyboard.press('ArrowLeft');
-    assert.match(await page.$eval('[data-viewer-counter]', element => element.textContent), /8 \/ 8/);
+    assert.equal(await page.$eval('[data-viewer-counter]', element => element.textContent), `${galleryCount} / ${galleryCount}`);
     await swipe(page, '.showroom-viewer-stage');
-    assert.match(await page.$eval('[data-viewer-counter]', element => element.textContent), /1 \/ 8/);
+    assert.equal(await page.$eval('[data-viewer-counter]', element => element.textContent), `1 / ${galleryCount}`);
     await page.click('[data-viewer-zoom]');
     assert.equal(await page.$eval('[data-viewer-zoom]', button => button.getAttribute('aria-pressed')), 'true');
     await page.click('[data-viewer-zoom]');

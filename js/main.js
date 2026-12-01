@@ -429,7 +429,7 @@ function initMobileMenu() {
 
   const close = connectDrawer({
     panel, opener, closer: header.querySelector('button'), backdrop,
-    breakpoint: '(max-width: 1024px)', openClass: 'mobile-active', bodyClass: 'nav-drawer-open'
+    breakpoint: '(width < 1024px)', openClass: 'mobile-active', bodyClass: 'nav-drawer-open'
   });
   panel.addEventListener('click', event => {
     if (event.target.closest('a[href]')) close();

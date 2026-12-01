@@ -101,57 +101,27 @@ function initShowroomMap() {
   const iframe = map.querySelector('iframe');
   const message = map.querySelector('.showroom-map-message');
 
-  async function loadMap() {
-    const business = await loadBusinessConfig();
-    const url = business?.googleMapsEmbedUrl || iframe.dataset.src;
-    map.setAttribute('aria-busy', 'true');
-    message.textContent = 'Loading Google Maps…';
-
-    function showFallback() {
-      iframe.hidden = true;
-      iframe.removeAttribute('src');
-      map.setAttribute('aria-busy', 'false');
-      message.textContent = 'The map is unavailable here. Open Google Maps for the showroom location.';
-    }
-
-    // Browsers dispatch iframe load even for navigation failures.
-    const reachable = await new Promise(resolve => {
-      const probe = new Image();
-      const timeout = setTimeout(() => resolve(false), 7500);
-      const finish = result => {
-        clearTimeout(timeout);
-        resolve(result);
-      };
-      probe.onload = () => finish(true);
-      probe.onerror = () => finish(false);
-      probe.src = new URL('/favicon.ico', url).href;
-    });
-    if (!reachable) {
-      showFallback();
-      return;
-    }
-
-    const timeout = setTimeout(showFallback, 12000);
-    iframe.addEventListener('load', () => {
-      if (iframe.hidden) return;
-      clearTimeout(timeout);
-      map.setAttribute('aria-busy', 'false');
-      message.hidden = true;
-    }, { once: true });
-    iframe.addEventListener('error', () => {
-      clearTimeout(timeout);
-      showFallback();
-    }, { once: true });
-    iframe.src = url;
-    iframe.hidden = false;
+  function showFallback() {
+    clearTimeout(timeout);
+    iframe.hidden = true;
+    iframe.removeAttribute('src');
+    map.setAttribute('aria-busy', 'false');
+    message.textContent = 'The map is unavailable here. Open Google Maps for the showroom location.';
   }
 
-  const observer = new IntersectionObserver(entries => {
-    if (!entries[0].isIntersecting) return;
-    observer.disconnect();
-    loadMap();
-  }, { rootMargin: '200px' });
-  observer.observe(map);
+  const timeout = setTimeout(showFallback, 12000);
+  iframe.addEventListener('load', () => {
+    if (iframe.hidden) return;
+    clearTimeout(timeout);
+    map.setAttribute('aria-busy', 'false');
+    message.hidden = true;
+  }, { once: true });
+  iframe.addEventListener('error', showFallback, { once: true });
+
+  map.setAttribute('aria-busy', 'true');
+  message.textContent = 'Loading Google Maps…';
+  iframe.src = iframe.dataset.src;
+  iframe.hidden = false;
 }
 
 document.addEventListener('DOMContentLoaded', () => {
