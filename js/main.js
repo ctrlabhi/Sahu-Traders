@@ -5,17 +5,30 @@
 
 // Cache of Centralized Products loaded from data/products.json
 let GLOBAL_CATALOG = [];
+let catalogRequest;
 
-async function loadGlobalCatalog() {
-  try {
-    const res = await fetch('data/products.json');
-    GLOBAL_CATALOG = await res.json();
-  } catch (e) {
-    console.warn('Loading products.json failed, falling back to static items', e);
-    if (typeof CATALOG_ITEMS !== 'undefined') {
-      GLOBAL_CATALOG = CATALOG_ITEMS;
-    }
-  }
+function loadGlobalCatalog() {
+  catalogRequest ??= fetch('data/products.json')
+    .then(response => {
+      if (!response.ok) throw new Error(`Catalogue HTTP ${response.status}`);
+      return response.json();
+    })
+    .catch(error => {
+      console.warn('Could not load the material catalogue', error);
+      return typeof CATALOG_ITEMS !== 'undefined' ? CATALOG_ITEMS : [];
+    })
+    .then(products => { GLOBAL_CATALOG = products; return products; });
+  return catalogRequest;
+}
+
+function productImageNote(image) {
+  if (image?.endsWith('/photo-unavailable.svg')) return 'Model photo unavailable';
+  return image?.includes('/products/tiles/tile-') ? 'Illustrative tile sample' : 'Representative image';
+}
+
+function normalizeQuantity(value, fallback = 1) {
+  const quantity = Number.parseInt(value, 10);
+  return Number.isFinite(quantity) ? Math.min(99999, Math.max(1, quantity)) : fallback;
 }
 
 // Enquiry Cart Management via localStorage
@@ -43,10 +56,10 @@ const CartManager = {
     const item = (GLOBAL_CATALOG && GLOBAL_CATALOG.length) ? GLOBAL_CATALOG.find(p => p.id === productId) : null;
     let cart = this.getCart();
     const existingIndex = cart.findIndex(p => p.id === productId);
-    const addQty = parseInt(quantity, 10) || 1;
+    const addQty = normalizeQuantity(quantity);
 
     if (existingIndex > -1) {
-      cart[existingIndex].quantity += addQty;
+      cart[existingIndex].quantity = normalizeQuantity(cart[existingIndex].quantity + addQty);
     } else if (item) {
       cart.push({
         id: item.id,
@@ -84,7 +97,7 @@ const CartManager = {
     let cart = this.getCart();
     const target = cart.find(p => p.id === productId);
     if (target) {
-      target.quantity = Math.max(1, parseInt(quantity, 10));
+      target.quantity = normalizeQuantity(quantity, target.quantity);
       this.saveCart(cart);
     }
   },
@@ -103,7 +116,8 @@ const CartManager = {
     const count = this.getCount();
     const badges = document.querySelectorAll('.cart-badge');
     badges.forEach(badge => {
-      badge.textContent = count;
+      badge.textContent = count > 99 ? '99+' : count;
+      badge.closest('a')?.setAttribute('aria-label', `View enquiry cart, ${count} units`);
       badge.style.display = 'flex';
     });
   }
@@ -115,6 +129,7 @@ function showToast(message) {
   if (!toast) {
     toast = document.createElement('div');
     toast.className = 'toast-notice';
+    toast.setAttribute('role', 'status');
     document.body.appendChild(toast);
   }
   toast.innerHTML = `
@@ -128,67 +143,76 @@ function showToast(message) {
   }, 3200);
 }
 
-// Hero Slider Implementation
 function initHeroSlider() {
-  const slides = document.querySelectorAll('.hero-slide');
-  const dots = document.querySelectorAll('.slider-dot');
-  const prevBtn = document.querySelector('.slider-control-btn.prev');
-  const nextBtn = document.querySelector('.slider-control-btn.next');
-  const sliderContainer = document.querySelector('.hero-slider-section');
+  const slider = document.querySelector('.hero-slider-section');
+  if (!slider) return;
+  const slides = [...slider.querySelectorAll('.hero-slide')];
+  const dots = [...slider.querySelectorAll('.slider-dot')];
+  const controls = slider.querySelector('.slider-dots');
+  const motion = matchMedia('(prefers-reduced-motion: reduce)');
+  const pause = document.createElement('button');
+  pause.type = 'button';
+  pause.className = 'slider-pause';
+  controls.append(pause);
 
-  if (!slides.length) return;
+  let current = 0;
+  let timer;
+  let paused = motion.matches;
+  let hovering = false;
+  let touchStart;
 
-  let currentSlide = 0;
-  let slideInterval = null;
-  const intervalTime = 6000;
-
-  function goToSlide(index) {
-    slides[currentSlide].classList.remove('active');
-    if (dots[currentSlide]) dots[currentSlide].classList.remove('active');
-
-    currentSlide = (index + slides.length) % slides.length;
-
-    slides[currentSlide].classList.add('active');
-    if (dots[currentSlide]) dots[currentSlide].classList.add('active');
+  function schedule() {
+    clearTimeout(timer);
+    if (paused || hovering || slider.contains(document.activeElement) || document.hidden) return;
+    timer = setTimeout(() => show(current + 1), current === 0 ? 12000 : 8000);
   }
 
-  function nextSlide() {
-    goToSlide(currentSlide + 1);
-  }
-
-  function prevSlide() {
-    goToSlide(currentSlide - 1);
-  }
-
-  if (nextBtn) nextBtn.addEventListener('click', nextSlide);
-  if (prevBtn) prevBtn.addEventListener('click', prevSlide);
-
-  dots.forEach((dot, idx) => {
-    dot.addEventListener('click', () => goToSlide(idx));
-  });
-
-  // Touch Swipe for Mobile
-  let startX = 0;
-  let endX = 0;
-  if (sliderContainer) {
-    sliderContainer.addEventListener('touchstart', (e) => {
-      startX = e.touches[0].clientX;
-    }, { passive: true });
-
-    sliderContainer.addEventListener('touchend', (e) => {
-      endX = e.changedTouches[0].clientX;
-      if (startX - endX > 50) nextSlide();
-      else if (endX - startX > 50) prevSlide();
-    }, { passive: true });
-
-    sliderContainer.addEventListener('mouseenter', () => clearInterval(slideInterval));
-    sliderContainer.addEventListener('mouseleave', () => {
-      clearInterval(slideInterval);
-      slideInterval = setInterval(nextSlide, intervalTime);
+  function show(index) {
+    current = (index + slides.length) % slides.length;
+    slides.forEach((slide, i) => slide.classList.toggle('active', i === current));
+    dots.forEach((dot, i) => {
+      dot.classList.toggle('active', i === current);
+      dot.setAttribute('aria-current', String(i === current));
     });
+    schedule();
   }
 
-  slideInterval = setInterval(nextSlide, intervalTime);
+  function setPaused(value) {
+    paused = value;
+    pause.textContent = paused ? '▶' : 'Ⅱ';
+    pause.setAttribute('aria-label', paused ? 'Play slideshow' : 'Pause slideshow');
+    schedule();
+  }
+
+  slider.querySelector('.slider-control-btn.prev').addEventListener('click', () => show(current - 1));
+  slider.querySelector('.slider-control-btn.next').addEventListener('click', () => show(current + 1));
+  dots.forEach((dot, index) => dot.addEventListener('click', () => show(index)));
+  pause.addEventListener('click', () => setPaused(!paused));
+  motion.addEventListener('change', event => setPaused(event.matches));
+  document.addEventListener('visibilitychange', schedule);
+  slider.addEventListener('mouseenter', () => { hovering = true; schedule(); });
+  slider.addEventListener('mouseleave', () => { hovering = false; schedule(); });
+  slider.addEventListener('focusin', schedule);
+  slider.addEventListener('focusout', () => setTimeout(schedule, 0));
+  slider.addEventListener('keydown', event => {
+    if (event.key !== 'ArrowLeft' && event.key !== 'ArrowRight') return;
+    event.preventDefault();
+    show(current + (event.key === 'ArrowLeft' ? -1 : 1));
+  });
+  slider.addEventListener('touchstart', event => {
+    const { clientX, clientY } = event.touches[0];
+    touchStart = { clientX, clientY };
+  }, { passive: true });
+  slider.addEventListener('touchend', event => {
+    if (!touchStart) return;
+    const dx = event.changedTouches[0].clientX - touchStart.clientX;
+    const dy = event.changedTouches[0].clientY - touchStart.clientY;
+    touchStart = null;
+    if (Math.abs(dx) > 50 && Math.abs(dx) > Math.abs(dy) * 1.5) show(current + (dx < 0 ? 1 : -1));
+  }, { passive: true });
+  slider.addEventListener('touchcancel', () => { touchStart = null; }, { passive: true });
+  show(0);
+  setPaused(paused);
 }
 
 // Search System with Live Auto-Suggestions from products.json
@@ -196,6 +220,8 @@ function initSearch() {
   const searchInputs = document.querySelectorAll('.search-input');
 
   searchInputs.forEach(input => {
+    input.setAttribute('aria-label', 'Search building materials');
+    input.setAttribute('autocomplete', 'off');
     const parentBox = input.closest('.search-box');
     const container = input.closest('.header-search') || parentBox.parentElement;
 
@@ -236,29 +262,31 @@ function initSearch() {
         const thumb = (item.images && item.images[0]) ? item.images[0] : (item.image || 'assets/images/categories/cat-tiles.webp');
         const priceDisplay = item.price ? `Rs. ${item.price}/${item.unit}` : 'Contact for Price';
         return `
-          <div class="search-suggestion-item" data-id="${item.id}" data-category="${item.categorySlug || 'tiles'}">
-            <img src="${thumb}" alt="${escapeHtml(item.name)}" class="search-suggestion-img">
+          <a class="search-suggestion-item" href="product-details.html?id=${encodeURIComponent(item.id)}">
+            <img src="${thumb}" alt="" width="44" height="44" class="search-suggestion-img">
             <div class="search-suggestion-info">
               <div class="search-suggestion-name">${escapeHtml(item.name)}</div>
               <div class="search-suggestion-category">${escapeHtml(item.category)} • ${priceDisplay}</div>
             </div>
-          </div>
+          </a>
         `;
       }).join('');
 
       dropdown.classList.add('active');
     });
 
-    dropdown.addEventListener('click', (e) => {
-      const itemEl = e.target.closest('.search-suggestion-item');
-      if (itemEl) {
-        const id = itemEl.dataset.id;
-        window.location.href = `product-details.html?id=${id}`;
+    container.addEventListener('keydown', event => {
+      if (event.key === 'Escape') {
+        dropdown.classList.remove('active');
+        input.focus();
+      }
+      if (event.key === 'ArrowDown' && dropdown.classList.contains('active') && event.target === input) {
+        event.preventDefault();
+        dropdown.querySelector('a')?.focus();
       }
     });
 
     const form = input.closest('form') || parentBox;
-    const submitBtn = parentBox.querySelector('.search-btn');
     const handleSearchSubmit = (e) => {
       if (e) e.preventDefault();
       const query = input.value.trim();
@@ -267,10 +295,7 @@ function initSearch() {
       }
     };
 
-    if (submitBtn) submitBtn.addEventListener('click', handleSearchSubmit);
-    input.addEventListener('keypress', (e) => {
-      if (e.key === 'Enter') handleSearchSubmit(e);
-    });
+    form.addEventListener('submit', handleSearchSubmit);
   });
 
   // Mobile search toggle button listener
@@ -296,118 +321,118 @@ function initSearch() {
   });
 }
 
-// Mobile Drawer Navigation
+function connectDrawer({ panel, opener, closer, backdrop, breakpoint, openClass, bodyClass }) {
+  const mobile = matchMedia(breakpoint);
+  const isOpen = () => panel.classList.contains(openClass);
+
+  function close(restoreFocus = true) {
+    if (!isOpen()) return;
+    panel.classList.remove(openClass);
+    panel.removeAttribute('aria-modal');
+    panel.removeAttribute('role');
+    backdrop.classList.remove('active');
+    document.body.classList.remove(bodyClass);
+    opener.setAttribute('aria-expanded', 'false');
+    if (restoreFocus && mobile.matches) opener.focus({ preventScroll: true });
+  }
+
+  opener.addEventListener('click', () => {
+    if (!mobile.matches) return;
+    panel.classList.add(openClass);
+    panel.setAttribute('role', 'dialog');
+    panel.setAttribute('aria-modal', 'true');
+    backdrop.classList.add('active');
+    document.body.classList.add(bodyClass);
+    opener.setAttribute('aria-expanded', 'true');
+    closer.focus({ preventScroll: true });
+  });
+  closer.addEventListener('click', () => close());
+  backdrop.addEventListener('click', () => close());
+  mobile.addEventListener('change', () => close(false));
+  document.addEventListener('keydown', event => {
+    if (!isOpen()) return;
+    if (event.key === 'Escape') {
+      event.preventDefault();
+      close();
+    }
+    if (event.key !== 'Tab') return;
+    const controls = [...panel.querySelectorAll('a[href], button:not(:disabled), summary, input, select')]
+      .filter(control => control.getClientRects().length && control.tabIndex >= 0);
+    const first = controls[0];
+    const last = controls.at(-1);
+    if (!panel.contains(document.activeElement) || (event.shiftKey && document.activeElement === first) || (!event.shiftKey && document.activeElement === last)) {
+      event.preventDefault();
+      (event.shiftKey ? last : first)?.focus();
+    }
+  });
+  return close;
+}
+
 function initMobileMenu() {
-  const openBtn = document.querySelector('.mobile-menu-btn');
-  const nav = document.querySelector('.main-nav');
-  let backdrop = document.querySelector('.nav-backdrop');
+  const opener = document.querySelector('.mobile-menu-btn');
+  const panel = document.querySelector('.main-nav');
+  if (!opener || !panel) return;
 
-  if (!backdrop) {
-    backdrop = document.createElement('div');
-    backdrop.className = 'nav-backdrop';
-    document.body.appendChild(backdrop);
+  const backdrop = document.createElement('div');
+  backdrop.className = 'nav-backdrop';
+  document.body.append(backdrop);
+  const header = document.createElement('div');
+  header.className = 'mobile-close-btn';
+  header.innerHTML = '<img src="assets/images/branding/logo-inverse.svg" alt="Sahu Traders" width="170" height="34"><button type="button" aria-label="Close navigation"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 6l12 12M18 6 6 18"/></svg></button>';
+  panel.prepend(header);
+
+  const list = panel.querySelector('.nav-list');
+  const categoryGroup = document.createElement('li');
+  categoryGroup.className = 'nav-item mobile-only-nav';
+  categoryGroup.innerHTML = '<details class="mobile-nav-categories"><summary>Product Categories</summary><ul><li><a class="nav-link" href="products.html">All Materials</a></li><li><a class="nav-link" href="products.html?category=simpolo">Simpolo Tiles</a></li></ul></details>';
+  const categoryList = categoryGroup.querySelector('ul');
+  list.querySelectorAll('a[href*="category="]').forEach(link => {
+    const navItem = link.closest('.nav-item');
+    navItem.classList.add('desktop-category');
+    const item = document.createElement('li');
+    const copy = link.cloneNode(true);
+    const category = new URL(copy.href).searchParams.get('category');
+    if (category === 'sand') {
+      copy.querySelector('span').textContent = 'Sand (Balu)';
+    }
+    item.append(copy);
+    categoryList.append(item);
+    if (category === 'sand') {
+      categoryList.insertAdjacentHTML('beforeend', '<li><a class="nav-link" href="products.html?category=aggregate">Aggregate (Gitti)</a></li>');
+      navItem.insertAdjacentHTML('beforeend', '<ul class="dropdown-menu"><li class="dropdown-item"><a href="products.html?category=sand">Sand (Balu)</a></li><li class="dropdown-item"><a href="products.html?category=aggregate">Aggregate (Gitti)</a></li></ul>');
+    } else if (category === 'tiles') {
+      navItem.insertAdjacentHTML('beforeend', '<ul class="dropdown-menu"><li class="dropdown-item"><a href="products.html?category=tiles">All Tiles</a></li><li class="dropdown-item"><a href="products.html?category=simpolo">Simpolo Tiles</a></li></ul>');
+    }
+  });
+  list.firstElementChild.after(categoryGroup);
+  const selected = new URLSearchParams(location.search).get('category');
+  [...categoryList.querySelectorAll('a')].find(link => selected && new URL(link.href).searchParams.get('category') === selected)?.setAttribute('aria-current', 'page');
+  if (!list.querySelector('a[href*="showroom-gallery"]')) {
+    list.insertAdjacentHTML('beforeend', '<li class="nav-item mobile-only-nav"><a class="nav-link" href="about.html#showroom-gallery">Showroom</a></li>');
   }
-
-  function openDrawer() {
-    if (nav) nav.classList.add('mobile-active');
-    if (backdrop) backdrop.classList.add('active');
-    document.body.classList.add('nav-drawer-open');
-    if (openBtn) openBtn.setAttribute('aria-expanded', 'true');
-    const firstFocusable = nav ? nav.querySelector('button, a') : null;
-    if (firstFocusable) firstFocusable.focus();
-  }
-
-  function closeDrawer() {
-    if (nav) nav.classList.remove('mobile-active');
-    if (backdrop) backdrop.classList.remove('active');
-    document.body.classList.remove('nav-drawer-open');
-    if (openBtn) {
-      openBtn.setAttribute('aria-expanded', 'false');
-      openBtn.focus();
+  for (const [href, label] of [['about.html', 'About Us'], ['contact.html', 'Contact Us'], ['enquiry.html', 'Send an Enquiry']]) {
+    if (!list.querySelector(`a[href="${href}"]`)) {
+      list.insertAdjacentHTML('beforeend', `<li class="nav-item mobile-only-nav"><a class="nav-link" href="${href}">${label}</a></li>`);
     }
   }
 
-  if (openBtn && nav) {
-    openBtn.addEventListener('click', openDrawer);
-    backdrop.addEventListener('click', closeDrawer);
-
-    // Escape key closes drawer
-    document.addEventListener('keydown', (e) => {
-      if (e.key === 'Escape' && nav.classList.contains('mobile-active')) {
-        closeDrawer();
-      }
-    });
-
-    // Close when tapping any link inside
-    nav.querySelectorAll('a').forEach(link => {
-      link.addEventListener('click', () => {
-        if (window.innerWidth <= 1024) {
-          closeDrawer();
-        }
-      });
-    });
-
-    let closeBtn = nav.querySelector('.mobile-close-btn');
-    if (!closeBtn) {
-      closeBtn = document.createElement('div');
-      closeBtn.className = 'mobile-close-btn';
-      closeBtn.innerHTML = `
-        <div style="display: flex; align-items: center; gap: 8px;">
-          <img src="assets/images/branding/logo.svg" alt="Sahu Traders" style="height: 28px; width: auto;">
-        </div>
-        <button type="button" aria-label="Close mobile navigation menu" id="btnCloseNavDrawer">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
-        </button>
-      `;
-      nav.insertBefore(closeBtn, nav.firstChild);
-
-      // Add Quick Action Call/WhatsApp buttons at bottom of drawer if not present
-      if (!nav.querySelector('.mobile-drawer-actions')) {
-        const actionsDiv = document.createElement('div');
-        actionsDiv.className = 'mobile-drawer-actions';
-        actionsDiv.innerHTML = `
-          <div style="font-size: 0.76rem; color: #94A3B8; margin-bottom: 2px;">
-            Proprietors: <strong>Manoj &amp; Rahul</strong>
-          </div>
-          <a href="tel:+919430047804" class="mobile-drawer-btn call">
-            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-            <span>Call: 94300 47804</span>
-          </a>
-          <a href="https://wa.me/919430047804" target="_blank" rel="noopener noreferrer" class="mobile-drawer-btn whatsapp">
-            <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M17.5 14.4c-.2-.1-1.4-.7-1.6-.8-.2-.1-.4-.1-.5.1-.2.2-.6.8-.8.9-.1.2-.3.2-.5.1-.2-.1-.9-.3-1.8-1.1-.7-.6-1.1-1.3-1.3-1.6-.1-.2 0-.4.1-.5.1-.1.2-.2.3-.4.1-.1.1-.2.2-.4.1-.1 0-.3 0-.4-.1-.1-.5-1.3-.7-1.8-.2-.5-.4-.4-.5-.4h-.5c-.2 0-.5.1-.7.3-.3.3-1 1-1 2.4s1 2.8 1.2 3c.2.2 2 3.1 4.9 4.3.7.3 1.2.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.3-.7.3-1.3.2-1.4-.1-.1-.3-.2-.5-.3z"/></svg>
-            <span>Chat on WhatsApp</span>
-          </a>
-        `;
-        const locationLink = document.querySelector('.top-location-item[data-business-map]');
-        if (locationLink) {
-          const directions = locationLink.cloneNode(true);
-          directions.className = 'mobile-drawer-btn directions';
-          directions.querySelector('.location-full').textContent = 'Get Directions';
-          directions.querySelector('.location-short').remove();
-          directions.querySelector('svg').setAttribute('aria-hidden', 'true');
-          directions.addEventListener('click', closeDrawer);
-          actionsDiv.appendChild(directions);
-        }
-        nav.appendChild(actionsDiv);
-      }
-    }
-
-    const btnClose = nav.querySelector('#btnCloseNavDrawer') || closeBtn;
-    btnClose.addEventListener('click', closeDrawer);
+  const actions = document.createElement('div');
+  actions.className = 'mobile-drawer-actions';
+  actions.innerHTML = '<div class="mobile-drawer-business"><strong>Kothia, Samastipur, Bihar – 848122</strong><span class="live-date-text"></span><span class="live-clock-time"></span><span data-business-status></span><span>Mon–Sun 8:00 AM–10:00 PM · Delivery Across Bihar</span><span>Proprietors Manoj &amp; Rahul</span></div><a href="tel:+919430047804" class="mobile-drawer-btn call">Call +91 94300 47804</a><a href="https://wa.me/919430047804" target="_blank" rel="noopener noreferrer" class="mobile-drawer-btn whatsapp">Chat on WhatsApp</a>';
+  const directions = document.querySelector('.top-location-item[data-business-map]')?.cloneNode(false);
+  if (directions) {
+    directions.className = 'mobile-drawer-btn directions';
+    directions.textContent = 'Get Directions';
+    actions.append(directions);
   }
+  panel.append(actions);
 
-  const navItems = document.querySelectorAll('.nav-item');
-  navItems.forEach(item => {
-    const link = item.querySelector('.nav-link');
-    const submenu = item.querySelector('.dropdown-menu');
-    if (submenu && link) {
-      link.addEventListener('click', (e) => {
-        if (window.innerWidth <= 1024) {
-          e.preventDefault();
-          item.classList.toggle('open');
-        }
-      });
-    }
+  const close = connectDrawer({
+    panel, opener, closer: header.querySelector('button'), backdrop,
+    breakpoint: '(max-width: 1024px)', openClass: 'mobile-active', bodyClass: 'nav-drawer-open'
+  });
+  panel.addEventListener('click', event => {
+    if (event.target.closest('a[href]')) close();
   });
 }
 
@@ -522,12 +547,21 @@ function initFeaturedProducts() {
   const nextBtn = document.getElementById('featuredNextBtn');
 
   if (track && prevBtn && nextBtn) {
-    prevBtn.addEventListener('click', () => {
-      track.scrollBy({ left: -320, behavior: 'smooth' });
+    function updateControls() {
+      const max = track.scrollWidth - track.clientWidth;
+      prevBtn.hidden = nextBtn.hidden = max < 4;
+      prevBtn.disabled = track.scrollLeft < 2;
+      nextBtn.disabled = track.scrollLeft >= max - 2;
+    }
+    const move = direction => track.scrollBy({
+      left: direction * track.clientWidth,
+      behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth'
     });
-    nextBtn.addEventListener('click', () => {
-      track.scrollBy({ left: 320, behavior: 'smooth' });
-    });
+    prevBtn.addEventListener('click', () => move(-1));
+    nextBtn.addEventListener('click', () => move(1));
+    track.addEventListener('scroll', updateControls, { passive: true });
+    new ResizeObserver(updateControls).observe(track);
+    updateControls();
   }
 
   document.querySelectorAll('.featured-product-card').forEach(card => {
@@ -536,66 +570,61 @@ function initFeaturedProducts() {
     const input = card.querySelector('.qty-input');
     const addBtn = card.querySelector('.featured-add-cart-btn');
     const productId = card.dataset.productId;
+    const product = GLOBAL_CATALOG.find(item => item.id === productId);
+    if (!product) return;
+    const image = card.querySelector('img');
+    const badge = card.querySelector('.featured-card-badge');
+    const price = card.querySelector('.featured-card-price');
+    const priceTag = card.querySelector('.featured-card-indicative');
+    const body = card.querySelector('.featured-card-body');
+    const note = document.createElement('p');
+    const subtotal = document.createElement('p');
+    const initialQuantity = product.minimumQuantity || 1;
+    const hasPrice = product.price != null;
 
-    if (minusBtn && input) {
-      minusBtn.addEventListener('click', () => {
-        let val = parseInt(input.value, 10) || 1;
-        if (val > 1) {
-          input.value = val - 1;
-        }
-      });
-    }
+    card.querySelector('.featured-card-title a').textContent = product.name;
+    image.src = product.images?.[0] || product.image;
+    image.alt = '';
+    image.closest('a').setAttribute('aria-label', `View ${product.name}`);
+    badge.textContent = product.brandStatus === 'confirmed' ? product.brand : (product.subcategory || product.category);
+    badge.style.removeProperty('visibility');
+    price.textContent = hasPrice ? `₹ ${product.price.toLocaleString('en-IN')} / ${product.unit}` : 'Contact for Price';
+    priceTag.hidden = !hasPrice;
+    note.className = 'product-image-note';
+    note.textContent = productImageNote(image.getAttribute('src'));
+    body.prepend(note);
+    subtotal.className = 'card-subtotal-text';
+    subtotal.hidden = !hasPrice;
+    body.insertBefore(subtotal, card.querySelector('.featured-card-qty-row'));
+    input.value = initialQuantity;
 
-    if (plusBtn && input) {
-      plusBtn.addEventListener('click', () => {
-        let val = parseInt(input.value, 10) || 1;
-        input.value = val + 1;
-      });
+    function updateSubtotal() {
+      if (hasPrice) subtotal.textContent = `Est. subtotal ₹ ${(product.price * normalizeQuantity(input.value, initialQuantity)).toLocaleString('en-IN')}`;
     }
+    function setQuantity(value) {
+      input.value = normalizeQuantity(value, initialQuantity);
+      updateSubtotal();
+    }
+    updateSubtotal();
 
-    if (addBtn && input && productId) {
-      addBtn.addEventListener('click', () => {
-        const qty = parseInt(input.value, 10) || 1;
-        CartManager.addItem(productId, qty);
-      });
-    }
+    minusBtn.addEventListener('click', () => setQuantity(normalizeQuantity(input.value) - 1));
+    plusBtn.addEventListener('click', () => setQuantity(normalizeQuantity(input.value) + 1));
+    input.addEventListener('input', updateSubtotal);
+    input.addEventListener('change', () => setQuantity(input.value));
+    addBtn.addEventListener('click', () => CartManager.addItem(productId, normalizeQuantity(input.value, initialQuantity)));
   });
 }
 
-function initLazyMap() {
-  const mapIframe = document.querySelector('.map-iframe-container iframe[data-src]');
-  if (!mapIframe) return;
 
-  const loadMap = () => {
-    if (mapIframe.dataset.src && mapIframe.src !== mapIframe.dataset.src) {
-      mapIframe.src = mapIframe.dataset.src;
-    }
-  };
-
-  if ('IntersectionObserver' in window) {
-    const observer = new IntersectionObserver((entries, obs) => {
-      entries.forEach(entry => {
-        if (entry.isIntersecting) {
-          loadMap();
-          obs.disconnect();
-        }
-      });
-    }, { rootMargin: '300px' });
-    observer.observe(mapIframe);
-  } else {
-    loadMap();
-  }
-}
 
 // Initialize on DOMContentLoaded
 document.addEventListener('DOMContentLoaded', async () => {
-  initLiveClock();
   initMobileMenu();
+  initLiveClock();
   initBusinessLocation();
-  initLazyMap();
-  await loadGlobalCatalog();
   CartManager.updateBadge();
   initHeroSlider();
+  await loadGlobalCatalog();
   initSearch();
   initFeaturedProducts();
 });

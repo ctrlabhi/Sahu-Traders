@@ -137,6 +137,7 @@
   <meta property="og:image" content="assets/images/shop/optimized/sahu-traders-storefront.webp">
   <meta property="og:locale" content="en_IN">
   <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="css/premium.css">
 </head>
 <body>
   <a href="#main-content" class="skip-link">Skip to main content</a>
@@ -182,7 +183,7 @@
       </a>
       <div class="header-search">
         <form class="search-box" action="products.html" method="GET">
-          <input type="text" name="search" class="search-input" placeholder="Search for Tiles, Cement, Sand, Bricks, etc...">
+          <input type="text" name="search" class="search-input" placeholder="Search building materials">
           <button type="submit" class="search-btn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/></svg></button>
         </form>
       </div>
@@ -201,21 +202,21 @@
           <svg viewBox="0 0 24 24" fill="none" stroke="#03122E" stroke-width="2.2"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 002 1.61h9.72a2 2 0 002-1.61L23 6H6"/></svg>
           <span class="cart-badge">0</span>
         </a>
-        <button type="button" class="mobile-menu-btn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="18" x2="21" y2="18"/></svg></button>
+        <button type="button" class="mobile-menu-btn" aria-controls="main-navigation" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="18" x2="21" y2="18"/></svg></button>
       </div>
     </div>
   </header>
 
   <!-- Mobile Search Bar -->
-  <div class="mobile-search-bar">
+  <div class="mobile-search-bar" id="mobile-material-search">
     <form class="search-box" action="products.html" method="GET">
-      <input type="text" name="search" class="search-input" placeholder="Search Balu, Gitti, Sariya, Cement, Tiles...">
+      <input type="text" name="search" class="search-input" placeholder="Search building materials">
       <button type="submit" class="search-btn" aria-label="Submit Search"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/></svg></button>
     </form>
   </div>
 
   <!-- Navigation Bar -->
-  <nav class="main-nav">
+  <nav class="main-nav" id="main-navigation">
     <div class="site-container">
       <ul class="nav-list">
         <li class="nav-item"><a href="index.html" class="nav-link"><svg viewBox="0 0 24 24" style="width:14px;height:14px;fill:currentColor;"><path d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z"/></svg><span>Home</span></a></li>
@@ -263,26 +264,14 @@
         <!-- Col 1: Brand & Intro -->
         <div class="footer-col footer-col-brand">
           <a href="index.html" class="footer-brand-logo" aria-label="Sahu Traders Home">
-            <img src="assets/images/branding/logo.svg" alt="Sahu Traders" width="200" height="42">
+            <img src="assets/images/branding/logo-inverse.svg" alt="Sahu Traders" width="200" height="42">
           </a>
           <p class="footer-intro-text">
             Your trusted partner for Tiles, Cement, Sand, Bricks, Steel, Plumbing, Electrical and more in Kothia, Samastipur (Bihar).
           </p>
           <div class="footer-social-row">
-            <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" aria-label="Facebook" class="social-icon-circle">
-              <svg viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
-            </a>
             <a href="https://wa.me/919430047804" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp" class="social-icon-circle">
               <svg viewBox="0 0 24 24"><path d="M17.5 14.4c-.2-.1-1.4-.7-1.6-.8-.2-.1-.4-.1-.5.1-.2.2-.6.8-.8.9-.1.2-.3.2-.5.1-.2-.1-.9-.3-1.8-1.1-.7-.6-1.1-1.3-1.3-1.6-.1-.2 0-.4.1-.5.1-.1.2-.2.3-.4.1-.1.1-.2.2-.4.1-.1 0-.3 0-.4-.1-.1-.5-1.3-.7-1.8-.2-.5-.4-.4-.5-.4h-.5c-.2 0-.5.1-.7.3-.3.3-1 1-1 2.4s1 2.8 1.2 3c.2.2 2 3.1 4.9 4.3.7.3 1.2.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.3-.7.3-1.3.2-1.4-.1-.1-.3-.2-.5-.3z"/></svg>
-            </a>
-            <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Instagram" class="social-icon-circle">
-              <svg viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
-            </a>
-            <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" class="social-icon-circle">
-              <svg viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
-            </a>
-            <a href="https://youtube.com" target="_blank" rel="noopener noreferrer" aria-label="YouTube" class="social-icon-circle">
-              <svg viewBox="0 0 24 24"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"/><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"/></svg>
             </a>
           </div>
         </div>
@@ -342,7 +331,7 @@
             <svg class="footer-truck-icon" viewBox="0 0 24 24">
               <path d="M20 8h-3V4H1v13h2c0 1.66 1.34 3 3 3s3-1.34 3-3h6c0 1.66 1.34 3 3 3s3-1.34 3-3h2v-5l-3-4zM6 18.5c-.83 0-1.5-.67-1.5-1.5s.67-1.5 1.5-1.5 1.5.67 1.5 1.5-.67 1.5-1.5 1.5zm13.5-9l1.96 2.5H17V9.5h2.5zm-1.5 9c-.83 0-1.5-.67-1.5-1.5s.67-1.5 1.5-1.5 1.5.67 1.5 1.5-.67 1.5-1.5 1.5z"/>
             </svg>
-            <span class="footer-delivery-title">Delivery<br>Across Bihar</span>
+            <span class="footer-delivery-title">Delivery Across Bihar</span>
           </div>
         </div>
       </div>
@@ -351,10 +340,6 @@
         <div class="footer-bottom-inner">
           <p class="copyright-text">&copy; 2026 Sahu Traders. All Rights Reserved.</p>
           <div class="footer-legal-links">
-            <a href="contact.html">Privacy Policy</a>
-            <span class="legal-sep">&bull;</span>
-            <a href="contact.html">Terms &amp; Conditions</a>
-            <span class="legal-sep">&bull;</span>
             <a href="sitemap.xml">Sitemap</a>
           </div>
         </div>
@@ -364,6 +349,7 @@
 
   <script src="js/main.js"></script>
   <script src="js/enquiry.js"></script>
+  <script src="js/product-cards.js"></script>
   <script src="js/product-details.js"></script>
 </body>
 </html>

@@ -1,35 +1,27 @@
 [
   {
     "imagePath": "assets/images/products/plumbing/basins/ceramic-wash-basin-wall.webp",
-    "source": "Unsplash Photography",
-    "originalUrl": "https://images.unsplash.com/photo-1584622650111-993a426fbf0a?w=600&h=600&fit=crop&q=80",
-    "license": "Unsplash Commercial & Non-Commercial License (Permitted Free Reuse)",
-    "downloadDate": "2026-11-30",
-    "status": "Accurate Representative Photograph"
+    "source": "Original Sahu Traders showroom photography",
+    "sourceAsset": "assets/images/shop/optimized/sanitaryware-collection.webp",
+    "status": "Representative showroom photograph. Model and finish may vary."
   },
   {
     "imagePath": "assets/images/products/plumbing/basins/pedestal-wash-basin.webp",
-    "source": "Unsplash Photography",
-    "originalUrl": "https://images.unsplash.com/photo-1620626011761-996317b8d101?w=600&h=600&fit=crop&q=80",
-    "license": "Unsplash Commercial & Non-Commercial License (Permitted Free Reuse)",
-    "downloadDate": "2026-11-30",
-    "status": "Accurate Representative Photograph"
+    "source": "Original Sahu Traders showroom photography",
+    "sourceAsset": "assets/images/shop/optimized/sanitaryware-collection.webp",
+    "status": "Representative showroom photograph. Model and finish may vary."
   },
   {
     "imagePath": "assets/images/products/plumbing/basins/countertop-vessel-basin.webp",
-    "source": "Unsplash Photography",
-    "originalUrl": "https://images.unsplash.com/photo-1598928506311-c55ded91a20c?w=600&h=600&fit=crop&q=80",
-    "license": "Unsplash Commercial & Non-Commercial License (Permitted Free Reuse)",
-    "downloadDate": "2026-11-30",
-    "status": "Accurate Representative Photograph"
+    "source": "Original Sahu Traders showroom photography",
+    "sourceAsset": "assets/images/shop/optimized/luxury-bathroom-display.webp",
+    "status": "Representative showroom photograph. Model and finish may vary."
   },
   {
     "imagePath": "assets/images/products/plumbing/basins/rectangular-counter-basin.webp",
-    "source": "Unsplash Photography",
-    "originalUrl": "https://images.unsplash.com/photo-1584622781564-1d987f7333c1?w=600&h=600&fit=crop&q=80",
-    "license": "Unsplash Commercial & Non-Commercial License (Permitted Free Reuse)",
-    "downloadDate": "2026-11-30",
-    "status": "Accurate Representative Photograph"
+    "source": "Original Sahu Traders showroom photography",
+    "sourceAsset": "assets/images/shop/optimized/sanitaryware-collection.webp",
+    "status": "Representative showroom photograph. Model and finish may vary."
   },
   {
     "imagePath": "assets/images/products/plumbing/basins/corner-wash-basin.webp",
@@ -41,11 +33,9 @@
   },
   {
     "imagePath": "assets/images/products/plumbing/toilets/western-commode-one-piece.webp",
-    "source": "Unsplash Photography",
-    "originalUrl": "https://images.unsplash.com/photo-1585060544812-6b45742d762f?w=600&h=600&fit=crop&q=80",
-    "license": "Unsplash Commercial & Non-Commercial License (Permitted Free Reuse)",
-    "downloadDate": "2026-11-30",
-    "status": "Accurate Representative Photograph"
+    "source": "Original Sahu Traders showroom photography",
+    "sourceAsset": "assets/images/shop/optimized/luxury-bathroom-display.webp",
+    "status": "Representative showroom photograph. Model and finish may vary."
   },
   {
     "imagePath": "assets/images/products/plumbing/toilets/wall-hung-western-wc.webp",
@@ -553,11 +543,9 @@
   },
   {
     "imagePath": "assets/images/products/cement/cement-opc-53-bag.webp",
-    "source": "Unsplash Photography",
-    "originalUrl": "https://images.unsplash.com/photo-1589939705384-5185137a7f0f?w=600&h=600&fit=crop&q=80",
-    "license": "Unsplash Commercial & Non-Commercial License (Permitted Free Reuse)",
-    "downloadDate": "2026-11-30",
-    "status": "Accurate Representative Photograph"
+    "source": "Generated artwork for Sahu Traders",
+    "sourceAsset": "assets/images/banners/promo-cement-900.webp",
+    "status": "Illustrative unbranded cement sacks. Packaging and grade vary by product."
   },
   {
     "imagePath": "assets/images/products/cement/cement-white-bag.webp",

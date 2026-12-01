@@ -8,14 +8,7 @@ document.addEventListener('DOMContentLoaded', async () => {
   const wrapper = document.getElementById('productDetailsWrapper');
   const relatedGrid = document.getElementById('relatedProductsGrid');
 
-  let products = [];
-  try {
-    const res = await fetch('data/products.json');
-    products = await res.json();
-  } catch (e) {
-    console.error('Failed to load products.json, using fallback CATALOG_ITEMS', e);
-    products = typeof CATALOG_ITEMS !== 'undefined' ? CATALOG_ITEMS : [];
-  }
+  const products = await loadGlobalCatalog();
 
   const product = productId ? products.find(p => p.id === productId) : products[0];
 
@@ -70,19 +63,21 @@ document.addEventListener('DOMContentLoaded', async () => {
   const initialQty = product.minimumQuantity || 1;
   const hasPrice = product.price !== null && product.price !== undefined;
   const initialSubtotal = hasPrice ? product.price * initialQty : null;
+  const gallery = product.images?.length ? product.images : [product.image || 'assets/images/categories/cat-tiles.webp'];
 
   wrapper.innerHTML = `
     <div class="product-details-container">
       <!-- Left: Image Gallery -->
       <div class="gallery-column">
         <div class="gallery-main">
-          <img id="mainGalleryImg" src="${product.images && product.images[0] ? product.images[0] : (product.image || 'assets/images/categories/cat-tiles.webp')}" alt="${escapeHtml(product.name)}">
+          <img id="mainGalleryImg" src="${gallery[0]}" alt="${escapeHtml(product.name)}" fetchpriority="high">
         </div>
-        <div class="gallery-thumbs">
-          ${(product.images || [product.image || 'assets/images/categories/cat-tiles.webp']).map((img, idx) => `
-            <div class="gallery-thumb ${idx === 0 ? 'active' : ''}" data-src="${img}">
-              <img src="${img}" alt="${escapeHtml(product.name)} thumb">
-            </div>
+        <p class="product-image-note" id="galleryImageNote">${productImageNote(gallery[0])}</p>
+        <div class="gallery-thumbs" ${gallery.length < 2 ? 'hidden' : ''}>
+          ${gallery.map((img, idx) => `
+            <button type="button" class="gallery-thumb ${idx === 0 ? 'active' : ''}" data-src="${img}" aria-label="View image ${idx + 1}" aria-pressed="${idx === 0}">
+              <img src="${img}" alt="">
+            </button>
           `).join('')}
         </div>
       </div>
@@ -90,9 +85,7 @@ document.addEventListener('DOMContentLoaded', async () => {
       <!-- Right: Product Information -->
       <div class="info-column">
         <span class="product-brand-tag">${escapeHtml(
-          (product.brand && product.brand.toLowerCase() === 'simpolo') ? 'Simpolo Ceramics' :
-          (product.brand && !product.brand.toLowerCase().includes('sahu') && !product.brand.toLowerCase().includes('verified')) ? product.brand :
-          (product.subcategory || product.category)
+          product.brandStatus === 'confirmed' ? product.brand : (product.subcategory || product.category)
         )}</span>
         <h1 class="product-main-heading">${escapeHtml(product.name)}</h1>
         <p style="font-size: 0.88rem; color: #475569; margin-bottom: 16px;">Category: <strong>${escapeHtml(product.category)}</strong> ${product.subcategory ? `• <em>${escapeHtml(product.subcategory)}</em>` : ''}</p>
@@ -101,7 +94,7 @@ document.addEventListener('DOMContentLoaded', async () => {
         <div class="price-box">
           <div>
             ${hasPrice ? `
-              <span class="price-value">Rs. ${product.price}</span>
+              <span class="price-value">₹ ${product.price.toLocaleString('en-IN')}</span>
               <span style="font-size: 0.95rem; font-weight: 600; color: #475569;">/ ${escapeHtml(product.unit)}</span>
               <span class="price-indicative-tag">Indicative Price</span>
             ` : `
@@ -110,7 +103,7 @@ document.addEventListener('DOMContentLoaded', async () => {
           </div>
           ${hasPrice ? `
             <div class="subtotal-preview" id="subtotalDisplay">
-              Estimated Subtotal: <strong>Rs. ${initialSubtotal.toLocaleString('en-IN')}</strong> (${initialQty} ${escapeHtml(product.unit)})
+              Estimated subtotal <strong>₹ ${initialSubtotal.toLocaleString('en-IN')}</strong> (${initialQty} ${escapeHtml(product.unit)})
             </div>
           ` : ''}
           <div style="font-size: 0.76rem; color: #64748B; margin-top: 6px;">
@@ -120,14 +113,14 @@ document.addEventListener('DOMContentLoaded', async () => {
 
         <!-- Quantity Selector -->
         <div style="margin-bottom: 20px;">
-          <label style="display: block; font-size: 0.85rem; font-weight: 700; color: #03122E; margin-bottom: 8px;">
-            Select Required Quantity (${escapeHtml(product.unit)}):
+          <label for="detailsQtyInput" style="display: block; font-size: 0.85rem; font-weight: 700; color: #03122E; margin-bottom: 8px;">
+            Required quantity
           </label>
           <div style="display: flex; align-items: center; gap: 12px;">
             <div class="qty-control" style="border-width: 1.5px;">
-              <button type="button" class="qty-btn" id="detailsQtyMinus" style="width: 36px; height: 36px; font-size: 1.1rem;">-</button>
-              <input type="number" class="qty-input" id="detailsQtyInput" value="${initialQty}" min="1" max="99999" style="width: 65px; height: 36px; font-size: 1rem;">
-              <button type="button" class="qty-btn" id="detailsQtyPlus" style="width: 36px; height: 36px; font-size: 1.1rem;">+</button>
+              <button type="button" class="qty-btn" id="detailsQtyMinus" aria-label="Decrease quantity">−</button>
+              <input type="number" class="qty-input" id="detailsQtyInput" inputmode="numeric" value="${initialQty}" min="1" max="99999">
+              <button type="button" class="qty-btn" id="detailsQtyPlus" aria-label="Increase quantity">+</button>
             </div>
             <span style="font-size: 0.85rem; color: #64748B; font-weight: 600;">${escapeHtml(product.unit)}</span>
           </div>
@@ -151,40 +144,38 @@ document.addEventListener('DOMContentLoaded', async () => {
           </button>
 
           <a href="tel:+919430047804" class="hero-cta-btn" style="background: var(--color-btn-gradient);">
-            <svg viewBox="0 0 24 24" style="width: 16px; height: 16px; fill: #FFF;"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+            <svg viewBox="0 0 24 24" style="width: 16px; height: 16px; fill: currentColor;"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
             <span>Call Now</span>
           </a>
           </div>
         </form>
 
-        <!-- Description -->
-        <div style="margin-top: 24px; padding-top: 18px; border-top: 1px solid var(--color-border-light);">
-          <h3 style="font-size: 1rem; font-weight: 700; color: #03122E; margin-bottom: 8px;">Material Description</h3>
-          <p style="font-size: 0.9rem; color: #475569; line-height: 1.55;">${escapeHtml(product.description || '')}</p>
-        </div>
-
-        <!-- Specifications Table -->
-        ${product.specifications ? `
-          <div style="margin-top: 20px;">
-            <h3 style="font-size: 1rem; font-weight: 700; color: #03122E; margin-bottom: 8px;">Technical Specifications</h3>
-            <table class="spec-table">
-              <tbody>
-                ${Object.entries(product.specifications).map(([key, val]) => `
-                  <tr>
-                    <td>${escapeHtml(key)}</td>
-                    <td>${escapeHtml(val)}</td>
-                  </tr>
-                `).join('')}
-              </tbody>
-            </table>
-          </div>
-        ` : ''}
-
-        <!-- Delivery note -->
-        <div style="background: #FFFBEB; border: 1px solid #FDE68A; border-radius: 6px; padding: 10px 14px; margin-top: 16px; font-size: 0.82rem; color: #92400E;">
-          <strong>🚚 Delivery Coverage:</strong> Delivery Available Across Bihar. Delivery charges will be confirmed based on your order quantity and delivery location.
+        <div class="details-delivery">
+          <strong>Delivery across Bihar</strong>
+          <p>Delivery charges depend on your quantity and location.</p>
         </div>
       </div>
+    </div>
+    <div class="details-specifications">
+      <section class="details-section">
+        <h2>Material Description</h2>
+        <p>${escapeHtml(product.description || '')}</p>
+      </section>
+      ${product.specifications ? `
+        <section class="details-section">
+          <h2>Technical Specifications</h2>
+          <table class="spec-table">
+            <tbody>
+              ${Object.entries(product.specifications).map(([key, val]) => `
+                <tr>
+                  <th scope="row">${escapeHtml(key)}</th>
+                  <td>${escapeHtml(val)}</td>
+                </tr>
+              `).join('')}
+            </tbody>
+          </table>
+        </section>
+      ` : ''}
     </div>
   `;
 
@@ -193,9 +184,12 @@ document.addEventListener('DOMContentLoaded', async () => {
   const thumbs = document.querySelectorAll('.gallery-thumb');
   thumbs.forEach(thumb => {
     thumb.addEventListener('click', () => {
-      thumbs.forEach(t => t.classList.remove('active'));
-      thumb.classList.add('active');
+      thumbs.forEach(t => {
+        t.classList.toggle('active', t === thumb);
+        t.setAttribute('aria-pressed', String(t === thumb));
+      });
       mainImg.src = thumb.dataset.src;
+      document.getElementById('galleryImageNote').textContent = productImageNote(thumb.dataset.src);
     });
   });
 
@@ -206,29 +200,32 @@ document.addEventListener('DOMContentLoaded', async () => {
   const subtotalEl = document.getElementById('subtotalDisplay');
 
   function updateSubtotal() {
-    const qty = Math.max(1, parseInt(qtyInput.value || 1, 10));
-    qtyInput.value = qty;
+    const qty = normalizeQuantity(qtyInput.value);
     if (hasPrice && subtotalEl) {
       const sub = product.price * qty;
-      subtotalEl.innerHTML = `Estimated Subtotal: <strong>Rs. ${sub.toLocaleString('en-IN')}</strong> (${qty} ${escapeHtml(product.unit)})`;
+      subtotalEl.innerHTML = `Estimated subtotal <strong>₹ ${sub.toLocaleString('en-IN')}</strong> (${qty} ${escapeHtml(product.unit)})`;
     }
   }
 
   plusBtn.addEventListener('click', () => {
-    qtyInput.value = parseInt(qtyInput.value || 1, 10) + 1;
+    qtyInput.value = normalizeQuantity(normalizeQuantity(qtyInput.value) + 1);
     updateSubtotal();
   });
 
   minusBtn.addEventListener('click', () => {
-    qtyInput.value = Math.max(1, parseInt(qtyInput.value || 1, 10) - 1);
+    qtyInput.value = normalizeQuantity(normalizeQuantity(qtyInput.value) - 1);
     updateSubtotal();
   });
 
   qtyInput.addEventListener('input', updateSubtotal);
+  qtyInput.addEventListener('change', () => {
+    qtyInput.value = normalizeQuantity(qtyInput.value);
+    updateSubtotal();
+  });
 
   // Add to Enquiry Cart button
   document.getElementById('detailsAddToCartBtn').addEventListener('click', () => {
-    const qty = parseInt(qtyInput.value || 1, 10);
+    const qty = normalizeQuantity(qtyInput.value);
     CartManager.addItem(product.id, qty);
   });
 
@@ -243,30 +240,7 @@ document.addEventListener('DOMContentLoaded', async () => {
   // Render Related Products (same category, excluding current product)
   const related = products.filter(p => p.categorySlug === product.categorySlug && p.id !== product.id).slice(0, 4);
   if (relatedGrid && related.length) {
-    relatedGrid.innerHTML = related.map(rel => `
-      <div class="product-item-card" data-id="${rel.id}">
-        <div class="product-item-thumb">
-          <a href="product-details.html?id=${rel.id}">
-            <img src="${rel.images && rel.images[0] ? rel.images[0] : (rel.image || 'assets/images/categories/cat-tiles.webp')}" alt="${escapeHtml(rel.name)}" loading="lazy">
-          </a>
-          <span class="product-badge">${escapeHtml(rel.brand || 'Verified')}</span>
-        </div>
-        <div class="product-item-details">
-          <span class="product-cat-label">${escapeHtml(rel.category)}</span>
-          <h3 class="product-item-title"><a href="product-details.html?id=${rel.id}">${escapeHtml(rel.name)}</a></h3>
-          <div class="product-price-label">
-            ${rel.price !== null ? `Rs. ${rel.price} <span style="font-size: 0.75rem; color: #64748B;">/ ${escapeHtml(rel.unit)}</span>` : 'Contact for Price'}
-          </div>
-          <div class="product-actions-row">
-            <a href="product-details.html?id=${rel.id}" class="btn-add-cart" style="text-decoration: none; display: flex; align-items: center; justify-content: center;">
-              View Details
-            </a>
-            <button type="button" class="btn-whatsapp-quote" onclick="CartManager.addItem('${rel.id}', ${rel.minimumQuantity || 1})">
-              + Enquiry
-            </button>
-          </div>
-        </div>
-      </div>
-    `).join('');
+    relatedGrid.innerHTML = related.map(renderProductCard).join('');
+    initProductCardControls(relatedGrid);
   }
 });

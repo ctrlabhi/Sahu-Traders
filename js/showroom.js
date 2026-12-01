@@ -36,26 +36,22 @@ function initShowroomViewer() {
     counter.textContent = `${current + 1} / ${photos.length}`;
   }
 
-  photoLinks.forEach(photo => {
-    photo.addEventListener('click', event => {
-      if (event.defaultPrevented || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
-      event.preventDefault();
-      opener = photo;
-      photos = photoLinks.filter(link => !link.closest('[hidden]'));
-      previousButton.disabled = nextButton.disabled = photos.length < 2;
-      showPhoto(photos.indexOf(photo));
-      dialog.showModal();
-      document.body.classList.add('showroom-viewer-open');
-    });
-  });
+  function openViewer(photo, trigger) {
+    opener = trigger;
+    photos = photoLinks.filter(link => link.hasAttribute('data-gallery-only') || !link.closest('[hidden]'));
+    previousButton.disabled = nextButton.disabled = photos.length < 2;
+    showPhoto(photos.indexOf(photo));
+    dialog.showModal();
+    document.body.classList.add('showroom-viewer-open');
+  }
 
-  const viewAllCard = document.querySelector('.showroom-view-all-card');
-  if (viewAllCard) {
-    viewAllCard.addEventListener('click', event => {
-      if (photoLinks.length > 0) {
-        event.preventDefault();
-        photoLinks[0].click();
-      }
+  for (const link of [...photoLinks, ...document.querySelectorAll('.showroom-view-all-card')]) {
+    link.addEventListener('click', event => {
+      if (event.defaultPrevented || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+      const photo = link.matches('.showroom-view-all-card') ? photoLinks[0] : link;
+      if (!photo) return;
+      event.preventDefault();
+      openViewer(photo, link);
     });
   }
 

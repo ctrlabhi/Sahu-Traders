@@ -34,14 +34,7 @@ document.addEventListener('DOMContentLoaded', async () => {
   const ITEMS_PER_PAGE = 24;
   let visibleLimit = ITEMS_PER_PAGE;
 
-  let products = [];
-  try {
-    const res = await fetch('data/products.json');
-    products = await res.json();
-  } catch (e) {
-    console.warn('Falling back to local catalog data', e);
-    products = typeof CATALOG_ITEMS !== 'undefined' ? CATALOG_ITEMS : [];
-  }
+  const products = await loadGlobalCatalog();
 
   // Update category count badges dynamically
   updateCategoryBadges();
@@ -50,7 +43,10 @@ document.addEventListener('DOMContentLoaded', async () => {
   const urlParams = new URLSearchParams(window.location.search);
   let activeCategory = urlParams.get('category') || 'all';
   let activeSubfilter = urlParams.get('sub') || 'all';
-  let currentSort = 'featured';
+  let currentSort = urlParams.get('sort') || 'featured';
+  sortSelect.value = currentSort;
+  currentSort = sortSelect.value || 'featured';
+  sortSelect.value = currentSort;
   const searchQuery = urlParams.get('search') || '';
   let selectedView = productsTab;
 
@@ -236,6 +232,11 @@ document.addEventListener('DOMContentLoaded', async () => {
         }
       }
     });
+    document.querySelectorAll('.mobile-nav-categories a').forEach(link => {
+      const category = new URL(link.href).searchParams.get('category') || 'all';
+      if (category === activeCategory) link.setAttribute('aria-current', 'page');
+      else link.removeAttribute('aria-current');
+    });
   }
 
   function updatePageHeaderTitle() {
@@ -280,22 +281,12 @@ document.addEventListener('DOMContentLoaded', async () => {
   const btnFilterApply = document.getElementById('btnFilterApply');
   const btnFilterReset = document.getElementById('btnFilterReset');
 
-  function openFilterDrawer() {
-    if (filterSidebar) filterSidebar.classList.add('filter-drawer-open');
-    if (filterBackdrop) filterBackdrop.classList.add('active');
-    document.body.classList.add('filter-drawer-open');
-  }
-
-  function closeFilterDrawer() {
-    if (filterSidebar) filterSidebar.classList.remove('filter-drawer-open');
-    if (filterBackdrop) filterBackdrop.classList.remove('active');
-    document.body.classList.remove('filter-drawer-open');
-  }
-
-  if (btnOpenFilterDrawer) btnOpenFilterDrawer.addEventListener('click', openFilterDrawer);
-  if (btnCloseFilterDrawer) btnCloseFilterDrawer.addEventListener('click', closeFilterDrawer);
-  if (filterBackdrop) filterBackdrop.addEventListener('click', closeFilterDrawer);
-  if (btnFilterApply) btnFilterApply.addEventListener('click', closeFilterDrawer);
+  const closeFilterDrawer = connectDrawer({
+    panel: filterSidebar, opener: btnOpenFilterDrawer, closer: btnCloseFilterDrawer,
+    backdrop: filterBackdrop, breakpoint: '(max-width: 900px)',
+    openClass: 'filter-drawer-open', bodyClass: 'filter-drawer-open'
+  });
+  btnFilterApply.addEventListener('click', () => closeFilterDrawer());
 
   if (btnFilterReset) {
     btnFilterReset.addEventListener('click', () => {
@@ -358,24 +349,7 @@ document.addEventListener('DOMContentLoaded', async () => {
     });
   }
 
-  // Helper to extract legitimate product feature badge (removes misleading 'Sahu Traders Verified')
-  function getProductFeatureBadge(item) {
-    if (item.brand && item.brand.toLowerCase() === 'simpolo') {
-      return 'Simpolo';
-    }
-    if (item.brand && !item.brand.toLowerCase().includes('sahu') && !item.brand.toLowerCase().includes('verified')) {
-      return item.brand;
-    }
-    if (item.specifications) {
-      if (item.specifications['Grade']) return item.specifications['Grade'];
-      if (item.specifications['Material']) return item.specifications['Material'];
-      if (item.specifications['Finish']) return item.specifications['Finish'];
-      if (item.specifications['Type']) return item.specifications['Type'];
-      if (item.specifications['Size']) return item.specifications['Size'];
-    }
-    if (item.subcategory) return item.subcategory;
-    return item.category;
-  }
+  initProductCardControls(grid);
 
   // Initial render with URL and navigation sync
   updateActiveCategoryNav();
@@ -472,61 +446,7 @@ document.addEventListener('DOMContentLoaded', async () => {
     // Slice to visible limit
     const itemsToShow = filtered.slice(0, visibleLimit);
 
-    grid.innerHTML = itemsToShow.map(item => {
-      const minQty = item.minimumQuantity || 1;
-      const hasPrice = item.price !== null && item.price !== undefined;
-      const priceStr = hasPrice ? `Rs. ${item.price.toLocaleString('en-IN')}` : 'Contact for Price';
-      const initialSubtotal = hasPrice ? item.price * minQty : null;
-      const thumb = (item.images && item.images[0]) || item.image || 'assets/images/categories/cat-tiles.webp';
-
-      return `
-        <div class="product-item-card" data-id="${item.id}">
-          <div class="product-item-thumb">
-            <a href="product-details.html?id=${item.id}" aria-label="View details for ${escapeHtml(item.name)}">
-              <img src="${thumb}" alt="${escapeHtml(item.name)}" loading="lazy">
-            </a>
-            <span class="product-badge">${escapeHtml(getProductFeatureBadge(item))}</span>
-          </div>
-          <div class="product-item-details">
-            <span class="product-cat-label">${escapeHtml(item.subcategory || item.category)}</span>
-            <h3 class="product-item-title">
-              <a href="product-details.html?id=${item.id}">${escapeHtml(item.name)}</a>
-            </h3>
-
-            <div class="product-price-row">
-              <span class="product-price-label" style="margin-bottom:0;">${priceStr}</span>
-              ${hasPrice ? `<span style="font-size: 0.75rem; color: #64748B;">/ ${escapeHtml(item.unit)}</span>` : ''}
-              ${hasPrice ? `<span class="indicative-badge">Indicative</span>` : ''}
-            </div>
-
-            ${hasPrice ? `
-              <div class="card-subtotal-text" id="subtotal-${item.id}">
-                Est. Subtotal: Rs. ${initialSubtotal.toLocaleString('en-IN')}
-              </div>
-            ` : `<div style="height: 18px;"></div>`}
-            
-            <div class="product-qty-row">
-              <span style="font-size: 0.78rem; font-weight: 600; color: #475569;">Qty:</span>
-              <div class="qty-control">
-                <button type="button" class="qty-btn minus" data-id="${item.id}">-</button>
-                <input type="number" class="qty-input" id="qty-${item.id}" value="${minQty}" min="1" max="99999" data-unit-price="${hasPrice ? item.price : 0}">
-                <button type="button" class="qty-btn plus" data-id="${item.id}">+</button>
-              </div>
-              <span style="font-size: 0.75rem; color: #64748B;">${escapeHtml(item.unit)}</span>
-            </div>
-
-            <div class="product-actions-row">
-              <button type="button" class="btn-add-cart" data-id="${item.id}">
-                Add to Enquiry
-              </button>
-              <a href="product-details.html?id=${item.id}" class="btn-whatsapp-quote" style="background: var(--color-primary-navy);">
-                Details &rarr;
-              </a>
-            </div>
-          </div>
-        </div>
-      `;
-    }).join('');
+    grid.innerHTML = itemsToShow.map(renderProductCard).join('');
 
     // Update Load More visibility
     if (loadMoreContainer) {
@@ -537,69 +457,6 @@ document.addEventListener('DOMContentLoaded', async () => {
         loadMoreContainer.style.display = 'none';
       }
     }
-
-    // Attach Stepper & Subtotal listeners
-    grid.querySelectorAll('.qty-btn.plus').forEach(btn => {
-      btn.addEventListener('click', () => {
-        const id = btn.dataset.id;
-        const input = document.getElementById(`qty-${id}`);
-        if (input) {
-          input.value = parseInt(input.value || 1, 10) + 1;
-          updateCardSubtotal(id, input);
-        }
-      });
-    });
-
-    grid.querySelectorAll('.qty-btn.minus').forEach(btn => {
-      btn.addEventListener('click', () => {
-        const id = btn.dataset.id;
-        const input = document.getElementById(`qty-${id}`);
-        if (input) {
-          input.value = Math.max(1, parseInt(input.value || 1, 10) - 1);
-          updateCardSubtotal(id, input);
-        }
-      });
-    });
-
-    grid.querySelectorAll('.qty-input').forEach(input => {
-      input.addEventListener('input', () => {
-        const id = input.id.replace('qty-', '');
-        updateCardSubtotal(id, input);
-      });
-    });
-
-    function updateCardSubtotal(id, input) {
-      const unitPrice = parseFloat(input.dataset.unitPrice || 0);
-      const subtotalEl = document.getElementById(`subtotal-${id}`);
-      if (unitPrice && subtotalEl) {
-        const qty = Math.max(1, parseInt(input.value || 1, 10));
-        const sub = unitPrice * qty;
-        subtotalEl.textContent = `Est. Subtotal: Rs. ${sub.toLocaleString('en-IN')}`;
-      }
-    }
-
-    // Save the material to the enquiry cart
-    grid.querySelectorAll('.btn-add-cart').forEach(btn => {
-      btn.addEventListener('click', () => {
-        const id = btn.dataset.id;
-        const input = document.getElementById(`qty-${id}`);
-        const qty = input ? parseInt(input.value || 1, 10) : 1;
-        if (typeof CartManager !== 'undefined' && CartManager.addItem) {
-          CartManager.addItem(id, qty);
-        } else {
-          // Fallback direct cart update
-          const cart = JSON.parse(localStorage.getItem('sahu_cart') || '[]');
-          const existing = cart.find(i => i.id === id);
-          if (existing) {
-            existing.quantity = (existing.quantity || 1) + qty;
-          } else {
-            cart.push({ id, quantity: qty });
-          }
-          localStorage.setItem('sahu_cart', JSON.stringify(cart));
-          if (typeof updateCartCountBadge === 'function') updateCartCountBadge();
-        }
-      });
-    });
   }
 
   function escapeHtml(str) {
