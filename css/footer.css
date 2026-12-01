@@ -659,19 +659,15 @@
 @media (min-width: 700px) {
 
   .site-footer .footer-bottom-layout {
-    grid-template-columns: minmax(0, 1fr) auto auto;
+    grid-template-columns: minmax(0, 1fr) auto;
     grid-template-areas:
-      "copyright sitemap icons"
-      "credit credit credit";
+      "copyright icons"
+      "credit credit";
     gap: 12px;
   }
 
   .site-footer .footer-copyright {
     grid-area: copyright;
-  }
-
-  .site-footer .footer-site-links {
-    grid-area: sitemap;
   }
 
   .site-footer .footer-contact-icons {
@@ -688,9 +684,9 @@
 @media (min-width: 1024px) {
 
   .site-footer .footer-bottom-layout {
-    grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr) auto;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) auto;
     grid-template-areas:
-      "copyright sitemap credit icons";
+      "copyright credit icons";
     gap: 20px;
     align-items: center;
   }

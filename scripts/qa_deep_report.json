@@ -1,0 +1,309 @@
+{
+  "assetCheck": {
+    "totalProducts": 261,
+    "missingProductImagesCount": 0,
+    "missingProductImages": []
+  },
+  "pages": {
+    "index.html": {
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "desktop": {
+        "title": "Sahu Traders | Building Materials & Tiles | Kothia, Samastipur, Bihar",
+        "overflow": false,
+        "docWidth": 1366,
+        "innerWidth": 1366,
+        "brokenImgs": [
+          {
+            "src": "assets/images/brands/featured-simpolo.webp",
+            "alt": "Simpolo"
+          },
+          {
+            "src": "assets/images/brands/featured-ultratech.webp",
+            "alt": "UltraTech"
+          },
+          {
+            "src": "assets/images/brands/featured-acc.webp",
+            "alt": "ACC"
+          },
+          {
+            "src": "assets/images/brands/featured-dalmia.webp",
+            "alt": "Dalmia Cement"
+          },
+          {
+            "src": "assets/images/brands/featured-varmora.webp",
+            "alt": "Varmora"
+          },
+          {
+            "src": "assets/images/brands/featured-tata-tiscon.webp",
+            "alt": "Tata Tiscon"
+          },
+          {
+            "src": "assets/images/brands/featured-supreme.webp",
+            "alt": "Supreme"
+          },
+          {
+            "src": "assets/images/brands/featured-havells.webp",
+            "alt": "Havells"
+          },
+          {
+            "src": "assets/images/brands/featured-polycab.webp",
+            "alt": "Polycab"
+          }
+        ],
+        "emptyLinks": []
+      },
+      "mobile": {
+        "overflow": false,
+        "docWidth": 390,
+        "innerWidth": 390
+      }
+    },
+    "products.html": {
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "desktop": {
+        "title": "Product Catalogue & Materials | Sahu Traders",
+        "overflow": false,
+        "docWidth": 1366,
+        "innerWidth": 1366,
+        "brokenImgs": [
+          {
+            "src": "assets/images/products/tiles/tile-calacatta-gold.webp",
+            "alt": ""
+          },
+          {
+            "src": "assets/images/products/tiles/tile-wooden-plank-teak.webp",
+            "alt": ""
+          },
+          {
+            "src": "assets/images/products/tiles/tile-grey-granite-finish.webp",
+            "alt": ""
+          },
+          {
+            "src": "assets/images/products/tiles/tile-parking-heavy-duty.webp",
+            "alt": ""
+          }
+        ],
+        "emptyLinks": []
+      },
+      "mobile": {
+        "overflow": false,
+        "docWidth": 390,
+        "innerWidth": 390
+      }
+    },
+    "products.html?category=simpolo": {
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "desktop": {
+        "title": "Simpolo Tiles Collection | Sahu Traders",
+        "overflow": false,
+        "docWidth": 1366,
+        "innerWidth": 1366,
+        "brokenImgs": [],
+        "emptyLinks": []
+      },
+      "mobile": {
+        "overflow": false,
+        "docWidth": 390,
+        "innerWidth": 390
+      }
+    },
+    "products.html?category=cement&brand=UltraTech": {
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "desktop": {
+        "title": "Cement | Sahu Traders - Kothia, Samastipur",
+        "overflow": false,
+        "docWidth": 1366,
+        "innerWidth": 1366,
+        "brokenImgs": [],
+        "emptyLinks": []
+      },
+      "mobile": {
+        "overflow": false,
+        "docWidth": 390,
+        "innerWidth": 390
+      }
+    },
+    "product-details.html?id=tile-01": {
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "desktop": {
+        "title": "Simpolo Carrara White Glazed Vitrified Tiles (600x1200mm) | Sahu Traders - Kothia, Samastipur",
+        "overflow": false,
+        "docWidth": 1366,
+        "innerWidth": 1366,
+        "brokenImgs": [],
+        "emptyLinks": []
+      },
+      "mobile": {
+        "overflow": false,
+        "docWidth": 390,
+        "innerWidth": 390
+      }
+    },
+    "cart.html": {
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "desktop": {
+        "title": "Enquiry Cart & Material Estimate | Sahu Traders",
+        "overflow": false,
+        "docWidth": 1366,
+        "innerWidth": 1366,
+        "brokenImgs": [],
+        "emptyLinks": []
+      },
+      "mobile": {
+        "overflow": false,
+        "docWidth": 390,
+        "innerWidth": 390
+      }
+    },
+    "enquiry.html": {
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "desktop": {
+        "title": "Direct Material Enquiry & Site Supply | Sahu Traders Samastipur",
+        "overflow": false,
+        "docWidth": 1366,
+        "innerWidth": 1366,
+        "brokenImgs": [],
+        "emptyLinks": []
+      },
+      "mobile": {
+        "overflow": false,
+        "docWidth": 390,
+        "innerWidth": 390
+      }
+    },
+    "bulk-enquiry.html": {
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "desktop": {
+        "title": "Bulk Site Supply & Contractor Quotation | Sahu Traders",
+        "overflow": false,
+        "docWidth": 1366,
+        "innerWidth": 1366,
+        "brokenImgs": [],
+        "emptyLinks": []
+      },
+      "mobile": {
+        "overflow": false,
+        "docWidth": 390,
+        "innerWidth": 390
+      }
+    },
+    "about.html": {
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "desktop": {
+        "title": "About Sahu Traders | Showroom & Building Materials Supplier Kothia",
+        "overflow": false,
+        "docWidth": 1366,
+        "innerWidth": 1366,
+        "brokenImgs": [
+          {
+            "src": "assets/images/shop/thumbnails/showers-and-tap-fittings-360.webp",
+            "alt": "Chrome showers, taps and mixer fittings"
+          },
+          {
+            "src": "assets/images/shop/thumbnails/luxury-bathroom-display-360.webp",
+            "alt": "Luxury bathroom display"
+          },
+          {
+            "src": "assets/images/shop/thumbnails/premium-bathroom-display-360.webp",
+            "alt": "Premium bathroom tile display"
+          },
+          {
+            "src": "assets/images/shop/thumbnails/warehouse-boxed-tile-stock-360.webp",
+            "alt": "Tile cartons stacked in the warehouse"
+          },
+          {
+            "src": "assets/images/shop/thumbnails/warehouse-tile-slab-aisle-360.webp",
+            "alt": "Warehouse aisle with tile slabs and cartons"
+          },
+          {
+            "src": "assets/images/shop/thumbnails/simpolo-tile-stockroom-360.webp",
+            "alt": "Simpolo slab and tile stockroom"
+          },
+          {
+            "src": "assets/images/shop/thumbnails/stockroom-tiles-and-fittings-360.webp",
+            "alt": "Boxed tiles and plumbing fittings in the stockroom"
+          },
+          {
+            "src": "assets/images/shop/thumbnails/warehouse-tiles-and-rebar-360.webp",
+            "alt": "Warehouse stock of tiles and steel reinforcement bars"
+          },
+          {
+            "src": "assets/images/shop/thumbnails/tmt-rebar-bundles-360.webp",
+            "alt": "Bundles of TMT reinforcement bars"
+          },
+          {
+            "src": "assets/images/shop/thumbnails/warehouse-steel-coils-360.webp",
+            "alt": "Steel coils and cartons of tiles in the warehouse"
+          }
+        ],
+        "emptyLinks": []
+      },
+      "mobile": {
+        "overflow": false,
+        "docWidth": 390,
+        "innerWidth": 390
+      }
+    },
+    "contact.html": {
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "desktop": {
+        "title": "Contact Sahu Traders | Storefront Location, Phone & Directions",
+        "overflow": false,
+        "docWidth": 1366,
+        "innerWidth": 1366,
+        "brokenImgs": [],
+        "emptyLinks": []
+      },
+      "mobile": {
+        "overflow": false,
+        "docWidth": 390,
+        "innerWidth": 390
+      }
+    }
+  },
+  "flows": {
+    "searchDropdown": {
+      "exists": false,
+      "visible": false,
+      "items": 0
+    },
+    "indexMap": {
+      "hasIframe": true,
+      "hiddenAttr": false,
+      "src": "https://maps.google.com/maps?q=25.8502068%2C85.6122312&z=17&output=embed",
+      "dataSrc": "https://maps.google.com/maps?q=25.8502068%2C85.6122312&z=17&output=embed",
+      "msgHidden": true
+    },
+    "heroSlider": {
+      "slideBefore": 0,
+      "slideAfter": 1
+    },
+    "mobileDrawer": {
+      "toggleExists": false
+    },
+    "cartPage": {
+      "cartItemsRendered": 1,
+      "bodyTextSnippet": ""
+    }
+  }
+}

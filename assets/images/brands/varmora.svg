@@ -1,10 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 50" width="200" height="50">
-  <g fill="#D81B60">
-    <path d="M30 18 Q26 12 30 6 Q34 12 30 18 Z" fill="#D81B60"/>
-    <path d="M30 18 Q24 22 18 18 Q24 14 30 18 Z" fill="#E91E63"/>
-    <path d="M30 18 Q36 22 42 18 Q36 14 30 18 Z" fill="#E91E63"/>
-    <circle cx="30" cy="18" r="3" fill="#FFEB3B"/>
-    <text x="50" y="27" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="800" letter-spacing="1.5" fill="#C2185B">VARMORA</text>
-    <text x="51" y="41" font-family="Arial, Helvetica, sans-serif" font-size="8" font-weight="600" letter-spacing="2.5" fill="#64748B">TILES • BATHWARE</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 56" width="220" height="56">
+  <g>
+    <path d="M24 22 C18 14, 22 6, 26 14 C30 6, 34 14, 28 22 Z" fill="#E11D74"/>
+    <path d="M26 22 C16 20, 12 26, 20 28 C14 32, 20 36, 26 28 Z" fill="#EC4899"/>
+    <path d="M26 22 C36 20, 40 26, 32 28 C38 32, 32 36, 26 28 Z" fill="#EC4899"/>
+    <circle cx="26" cy="23" r="3.2" fill="#FACC15"/>
+    <text x="46" y="30" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="24" font-weight="800" letter-spacing="1.2" fill="#D81B60">VARMORA</text>
+    <text x="47" y="46" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="9.5" font-weight="700" letter-spacing="2.1" fill="#475569">TILES • BATHWARE</text>
   </g>
 </svg>

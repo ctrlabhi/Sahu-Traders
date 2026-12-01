@@ -184,8 +184,8 @@ function initHeroSlider() {
     schedule();
   }
 
-  slider.querySelector('.slider-control-btn.prev').addEventListener('click', () => show(current - 1));
-  slider.querySelector('.slider-control-btn.next').addEventListener('click', () => show(current + 1));
+  slider.querySelector('.slider-control-btn.prev')?.addEventListener('click', () => show(current - 1));
+  slider.querySelector('.slider-control-btn.next')?.addEventListener('click', () => show(current + 1));
   dots.forEach((dot, index) => dot.addEventListener('click', () => show(index)));
   pause.addEventListener('click', () => setPaused(!paused));
   motion.addEventListener('change', event => setPaused(event.matches));
@@ -622,7 +622,8 @@ function initSiteFooter() {
   if (!footer) return;
 
   const year = new Intl.DateTimeFormat('en-IN', { year: 'numeric', timeZone: 'Asia/Kolkata' });
-  footer.querySelector('[data-footer-year]').textContent = year.format(new Date());
+  const currentYear = Number(year.format(new Date()));
+  footer.querySelector('[data-footer-year]').textContent = String(Math.max(2027, currentYear));
 
   const desktop = matchMedia('(min-width: 700px)');
   const accordions = footer.querySelectorAll('.footer-accordion');
