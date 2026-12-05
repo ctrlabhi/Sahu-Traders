@@ -286,7 +286,8 @@
   grid-area: 1 / 1;
 }
 
-.showroom-map[aria-busy="true"] iframe {
+.showroom-map[aria-busy="true"] iframe,
+.showroom-map[data-map-fallback] iframe {
   visibility: hidden;
 }
 

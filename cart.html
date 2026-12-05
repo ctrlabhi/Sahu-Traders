@@ -3,11 +3,12 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Enquiry Cart & Material Estimate | Sahu Traders</title>
-  <meta name="description" content="Review your selected building materials, estimate quantities, and send a direct site supply enquiry via WhatsApp to Sahu Traders.">
+  <title>Shopping Cart | Sahu Traders</title>
+  <meta name="description" content="Review your Shopping Cart, adjust material quantities, and proceed to checkout for PDF order summary and WhatsApp confirmation with Sahu Traders.">
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
   <link rel="stylesheet" href="css/style.css">
   <link rel="stylesheet" href="css/responsive.css">
+  <link rel="stylesheet" href="css/order-summary.css">
   <style>
     .cart-table-wrap {
       background: var(--color-white);
@@ -78,7 +79,7 @@
     }
   </style>
 
-  <meta property="og:title" content="Enquiry Cart & Material Estimate | Sahu Traders">
+  <meta property="og:title" content="Shopping Cart | Sahu Traders">
   <meta property="og:description" content="Review your selected building materials, estimate quantities, and send a direct site supply enquiry via WhatsApp to Sahu Traders.">
   <meta property="og:type" content="website">
   <meta property="og:image" content="assets/images/shop/optimized/sahu-traders-storefront.webp">
@@ -143,7 +144,7 @@
           <span>Enquiry</span>
         </a>
         <span class="v-separator-dark"></span>
-        <a href="cart.html" class="action-cart">
+        <a href="cart.html" class="action-cart" aria-label="View Shopping Cart" title="Shopping Cart">
           <svg viewBox="0 0 24 24" fill="none" stroke="#03122E" stroke-width="2.2"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 002 1.61h9.72a2 2 0 002-1.61L23 6H6"/></svg>
           <span class="cart-badge">0</span>
         </a>
@@ -181,9 +182,9 @@
 
   <!-- Main Cart Section -->
   <main id="main-content" style="padding: 36px 0 60px;">
-    <div class="site-container" style="max-width: 960px;">
+    <div class="site-container" style="max-width: 1160px;">
       <div class="section-header" style="margin-top: 0;">
-        <h1 class="section-title">Your Material Enquiry Cart</h1>
+        <h1 class="section-title">Shopping Cart</h1>
       </div>
 
       <div id="cartContentArea">
@@ -410,176 +411,174 @@
 
     <div class="footer-bottom-bar">
       <div class="site-container footer-bottom-layout">
-        <p class="footer-copyright">&copy; <span data-footer-year>2027</span> Sahu Traders. All Rights Reserved.</p>
+        <p class="footer-copyright">&copy; <span data-footer-year>2026</span> Sahu Traders. All Rights Reserved.</p>
         <!-- AbhishekKumar -->
-        <div class="footer-developer-credit">
-          <span>
-            Designed &amp; Developed by
-            <a href="https://wa.me/919135010134?text=Hello%20Abhishek%20Kumar%2C%20I%20visited%20the%20Sahu%20Traders%20website%20and%20would%20like%20to%20connect." target="_blank" rel="noopener noreferrer" aria-label="Chat with website developer Abhishek Kumar on WhatsApp"><strong>Abhishek Kumar</strong></a>
+        <div class="footer-bottom-right">
+          <span class="footer-developer-credit">
+            Developed &amp; Designed by
+            <a href="https://wa.me/919135010134?text=Hello%20Abhishek%2C%20I%20came%20across%20the%20Sahu%20Traders%20website%20and%20would%20like%20to%20discuss%20website%20development."
+              target="_blank" rel="noopener noreferrer"
+              aria-label="Chat with developer Abhishek Kumar on WhatsApp"><strong>Abhishek Kumar</strong></a>
           </span>
+          <span class="footer-bar-sep" aria-hidden="true">|</span>
+          <nav class="footer-site-links" aria-label="Footer support links">
+            <a href="contact.html">Help &amp; Support</a>
+          </nav>
         </div>
         <!-- AbhishekKumar -->
-        <div class="footer-contact-icons">
-          <a class="footer-icon-whatsapp" href="https://wa.me/919430047804" target="_blank" rel="noopener noreferrer"
-            aria-label="WhatsApp Sahu Traders">
-            <svg class="footer-icon" aria-hidden="true">
-              <use href="#footer-icon-whatsapp" />
-            </svg>
-          </a>
-          <a class="footer-icon-map" href="https://maps.app.goo.gl/7EXvJ3gmepK197v2A" data-business-map target="_blank"
-            rel="noopener noreferrer" aria-label="Sahu Traders on Google Maps">
-            <svg class="footer-icon" aria-hidden="true">
-              <use href="#footer-icon-pin" />
-            </svg>
-          </a>
-        </div>
       </div>
     </div>
   </footer>
 
   <script src="js/main.js"></script>
-  <script src="js/enquiry.js"></script>
+  <script src="js/order-summary.js"></script>
   <script>
     function renderCartPage() {
       const area = document.getElementById('cartContentArea');
       const cart = CartManager.getCart();
-      const previousForm = document.getElementById('cartEnquiryForm');
-      const draft = previousForm ? new FormData(previousForm) : null;
-      const deliveryOpen = previousForm?.querySelector('.enquiry-delivery-options').open;
 
       if (!cart.length) {
         area.innerHTML = `
-          <div style="text-align: center; padding: 50px 20px; background: #FFF; border-radius: 12px; border: 1px solid #E2E8F0;">
-            <svg style="width: 54px; height: 54px; stroke: #CBD5E1; margin-bottom: 16px;" viewBox="0 0 24 24" fill="none" stroke-width="1.8"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 002 1.61h9.72a2 2 0 002-1.61L23 6H6"/></svg>
-            <h3 style="color: #03122E; margin-bottom: 8px;">Your Enquiry Cart is Empty</h3>
-            <p style="color: #64748B; font-size: 0.92rem; margin-bottom: 24px;">Browse our product categories and add required materials to generate a bulk price enquiry.</p>
-            <a href="products.html" class="hero-cta-btn" style="display: inline-flex;">Browse Catalogue</a>
+          <div style="text-align: center; padding: 54px 20px; background: #FFF; border-radius: 12px; border: 1px solid #E2E8F0;">
+            <svg style="width: 56px; height: 56px; stroke: #CBD5E1; margin-bottom: 16px;" viewBox="0 0 24 24" fill="none" stroke-width="1.8"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 002 1.61h9.72a2 2 0 002-1.61L23 6H6"/></svg>
+            <h2 style="color: #03122E; font-size: 1.25rem; margin-bottom: 8px;">Your shopping cart is empty.</h2>
+            <p style="color: #64748B; font-size: 0.92rem; margin-bottom: 24px;">Browse our 260+ building materials and tiles to add items to your cart.</p>
+            <a href="products.html" class="hero-cta-btn" style="display: inline-flex;">Start Shopping</a>
           </div>
         `;
         return;
       }
 
-      // Calculate estimated material total
-      let totalEst = 0;
-      let hasEstimatedPrices = false;
+      const summary = window.SahuOrder.summarizeOrder(cart);
 
-      cart.forEach(item => {
-        if (item.price != null) {
-          totalEst += (item.price * item.quantity);
-          hasEstimatedPrices = true;
-        }
-      });
+      const cardsHtml = summary.items.map(item => {
+        const currentProduct = GLOBAL_CATALOG.find(product => product.id === item.id);
+        const image = currentProduct?.images?.[0] || currentProduct?.image || item.image || 'assets/images/categories/cat-tiles.webp';
+        const brandRaw = currentProduct?.brand || item.brand || '';
+        const showBrand = brandRaw && brandRaw.toLowerCase() !== 'standard commercial' && brandRaw.toLowerCase() !== 'verified';
+        const isDecimal = window.SahuOrder.isDecimalUnit(item.unit);
+        const stepAttr = isDecimal ? '0.5' : '1';
+        const minAttr = isDecimal ? '0.01' : '1';
+        const qtyDisplay = window.SahuOrder.formatQuantity(item.quantity, item.unit);
+        const stepDelta = isDecimal && String(item.unit).toLowerCase() === 'ton' ? 0.5 : 1;
+
+        return `
+          <article class="cart-item-card" data-id="${escapeHtml(item.id)}">
+            <a href="product-details.html?id=${encodeURIComponent(item.id)}" class="cart-item-thumb-link" aria-label="View ${escapeHtml(item.name)}">
+              <img src="${image}" alt="${escapeHtml(item.name)}" width="88" height="88" loading="lazy">
+            </a>
+            <div class="cart-item-info">
+              <div class="cart-item-meta-row">
+                ${showBrand ? `<span class="cart-brand-pill">${escapeHtml(brandRaw)}</span>` : ''}
+                <span>${escapeHtml(item.category || 'Building Materials')}</span>
+              </div>
+              <a href="product-details.html?id=${encodeURIComponent(item.id)}" class="cart-item-title">${escapeHtml(item.name)}</a>
+              <div class="cart-item-price-line">
+                ${item.priced
+                  ? `${window.SahuOrder.formatINR(item.unitPrice)} <span>/ ${escapeHtml(item.unit)}</span><span class="indicative-tag">Indicative</span>`
+                  : '<span>Contact for Price</span>'}
+              </div>
+              <div class="cart-item-links">
+                <a href="product-details.html?id=${encodeURIComponent(item.id)}" class="cart-view-link">View Product</a>
+                <button type="button" class="cart-remove-text-btn" onclick="removeItem('${escapeHtml(item.id)}')">Remove</button>
+              </div>
+            </div>
+            <div class="cart-item-controls">
+              <div class="cart-qty-wrap">
+                <div class="qty-control">
+                  <button type="button" class="qty-btn minus" aria-label="Decrease quantity of ${escapeHtml(item.name)}" onclick="stepItemQty('${escapeHtml(item.id)}', -${stepDelta}, this)">&minus;</button>
+                  <input type="number" class="qty-input" aria-label="Quantity in ${escapeHtml(item.unit)}" inputmode="${isDecimal ? 'decimal' : 'numeric'}" value="${qtyDisplay}" min="${minAttr}" max="99999" step="${stepAttr}" onchange="updateItemQty('${escapeHtml(item.id)}', this.value, this)">
+                  <button type="button" class="qty-btn plus" aria-label="Increase quantity of ${escapeHtml(item.name)}" onclick="stepItemQty('${escapeHtml(item.id)}', ${stepDelta}, this)">+</button>
+                </div>
+                <span class="cart-unit-badge">${escapeHtml(item.unit)}</span>
+              </div>
+              <div class="cart-item-subtotal">
+                <span class="cart-item-subtotal-label">Estimated Subtotal</span>
+                ${item.subtotal !== null ? window.SahuOrder.formatINR(item.subtotal) : 'To be quoted'}
+              </div>
+            </div>
+          </article>
+        `;
+      }).join('');
+
+      const totalDisplay = summary.hasEstimatedPrices
+        ? (summary.hasPartialEstimate
+          ? `${window.SahuOrder.formatINR(summary.subtotal)} <small style="display:block;font-size:0.72rem;color:#92400E;">(Partial Estimate)</small>`
+          : window.SahuOrder.formatINR(summary.subtotal))
+        : 'To be quoted';
 
       area.innerHTML = `
-        <div class="cart-table-wrap">
-          <table class="cart-table">
-            <thead>
-              <tr>
-                <th>Product / Material</th>
-                <th>Category</th>
-                <th>Unit Price</th>
-                <th>Quantity</th>
-                <th>Estimated Subtotal</th>
-                <th>Action</th>
-              </tr>
-            </thead>
-            <tbody>
-              ${cart.map(item => {
-                const itemSubtotal = item.price != null ? item.price * item.quantity : null;
-                const currentProduct = GLOBAL_CATALOG.find(product => product.id === item.id);
-                const image = currentProduct?.images?.[0] || currentProduct?.image || item.image || 'assets/images/products/photo-unavailable.svg';
-                return `
-                  <tr class="cart-item-row" data-id="${item.id}">
-                    <td data-label="Material">
-                      <div class="cart-product-cell">
-                        <img src="${image}" alt="" width="58" height="58" class="cart-thumb-img">
-                        <div>
-                          <a href="product-details.html?id=${item.id}" style="font-weight: 700; color: #03122E;">${escapeHtml(item.name)}</a>
-                        </div>
-                      </div>
-                    </td>
-                    <td data-label="Category" style="color: #64748B; font-size: 0.85rem;">${escapeHtml(item.category)}</td>
-                    <td data-label="Unit Price" style="font-weight: 700; color: #03122E; font-size: 0.88rem;">
-                      <span>${item.price != null ? `₹ ${item.price.toLocaleString('en-IN')} <span class="product-unit">/ ${escapeHtml(item.unit || 'Unit')}</span>` : 'Contact for Price'}</span>
-                    </td>
-                    <td data-label="Quantity">
-                      <div class="qty-control">
-                        <button type="button" class="qty-btn minus" aria-label="Decrease quantity" onclick="updateItemQty('${item.id}', ${item.quantity - 1}, this)">−</button>
-                        <input type="number" class="qty-input" aria-label="Quantity in ${escapeHtml(item.unit || 'units')}" inputmode="numeric" value="${item.quantity}" min="1" max="99999" onchange="updateItemQty('${item.id}', this.value, this)">
-                        <button type="button" class="qty-btn plus" aria-label="Increase quantity" onclick="updateItemQty('${item.id}', ${item.quantity + 1}, this)">+</button>
-                      </div>
-                    </td>
-                    <td data-label="Estimated Subtotal" style="font-weight: 800; color: var(--color-primary-orange); font-size: 0.95rem;">
-                      ${itemSubtotal != null ? `₹ ${itemSubtotal.toLocaleString('en-IN')}` : 'To be quoted'}
-                    </td>
-                    <td data-label="Action">
-                      <button type="button" class="cart-remove-btn" onclick="removeItem('${item.id}')">Remove Item</button>
-                    </td>
-                  </tr>
-                `;
-              }).join('')}
-            </tbody>
-          </table>
-        </div>
-
-        <!-- Summary Bar -->
-        <div class="cart-summary-bar">
-          <div>
-            <span style="font-size: 0.85rem; color: #64748B; font-weight: 600;">Total Materials Selected:</span>
-            <strong style="color: #03122E; margin-left: 6px;">${cart.length} Products (${CartManager.getCount()} Units)</strong>
-          </div>
-          <div>
-            <span style="font-size: 0.9rem; color: #475569; font-weight: 700; margin-right: 8px;">Total Estimated Material Cost:</span>
-            <span class="cart-total-val">${hasEstimatedPrices ? `₹ ${totalEst.toLocaleString('en-IN')}` : 'Contact for Price'}</span>
-            ${hasEstimatedPrices ? `<span style="font-size: 0.72rem; background: #FEF3C7; color: #92400E; padding: 2px 6px; border-radius: 4px; margin-left: 6px; vertical-align: middle;">Indicative</span>` : ''}
-          </div>
-        </div>
-
-        <div class="enquiry-card">
-          <h3 class="quick-enquiry-heading">Ask for Today's Price</h3>
-          <p class="quick-enquiry-intro">Your selected materials and quantities are already included. Add your area to open the enquiry on WhatsApp.</p>
-
-          <form id="cartEnquiryForm" class="quick-enquiry-form" onsubmit="event.preventDefault(); submitCartWhatsApp(event);">
-            <div class="form-group">
-              <label for="cartArea" class="form-label">Village, town or area</label>
-              <input type="text" name="area" id="cartArea" class="form-control" maxlength="100" autocomplete="address-level2" placeholder="e.g. Kothia, Samastipur" required>
-            </div>
-            <div class="quick-enquiry-actions">
-              <button type="submit" value="price" class="btn-submit-enquiry">Ask for Today's Price on WhatsApp</button>
-              <button type="button" onclick="clearCartConfirm()" class="quick-enquiry-clear">Clear Enquiry Cart</button>
-            </div>
-            <details class="enquiry-delivery-options">
-              <summary>Request a delivery quote</summary>
-              <div class="form-group">
-                <label for="cartAddress" class="form-label">Full delivery address</label>
-                <input type="text" name="address" id="cartAddress" class="form-control" autocomplete="street-address" maxlength="240" placeholder="Street, village and landmark">
+        <div class="cart-order-layout">
+          <div class="cart-items-panel">
+            <div class="cart-toolbar">
+              <div class="cart-toolbar-count">
+                Selected Materials: <span>${summary.productLines} ${summary.productLines === 1 ? 'Product' : 'Products'}</span>
               </div>
-              <div class="form-group">
-                <label for="cartPin" class="form-label">PIN code</label>
-                <input type="text" name="pincode" id="cartPin" class="form-control" inputmode="numeric" autocomplete="postal-code" maxlength="6" placeholder="6-digit PIN code">
-              </div>
-              <p class="enquiry-delivery-error" role="alert" data-delivery-error hidden></p>
-              <button type="submit" value="delivery" class="btn-submit-enquiry">Ask for Delivery Quote on WhatsApp</button>
-            </details>
-          </form>
+              <button type="button" class="cart-clear-link" onclick="clearCartConfirm()">Clear Cart</button>
+            </div>
+            ${cardsHtml}
+          </div>
+
+          <aside class="order-summary-card" aria-label="Order Summary">
+            <h2 class="order-summary-title">Order Summary</h2>
+            <div class="summary-line">
+              <span>Total Items</span>
+              <strong>${summary.productLines}</strong>
+            </div>
+            <div class="summary-line">
+              <span>Estimated Material Subtotal</span>
+              <strong>${summary.hasEstimatedPrices ? window.SahuOrder.formatINR(summary.subtotal) : 'To be quoted'}</strong>
+            </div>
+            <div class="summary-line">
+              <span>Delivery Charges</span>
+              <strong>To be confirmed</strong>
+            </div>
+            <hr class="summary-divider">
+            <div class="summary-total-line">
+              <span>Estimated Order Total</span>
+              <span class="summary-total-amount">${totalDisplay}</span>
+            </div>
+            <p class="summary-indicative-note">
+              ${summary.hasPartialEstimate
+                ? 'Some selected items require a custom quote. The total shown is a partial indicative estimate.'
+                : 'Prices shown are indicative. Final prices, stock availability and delivery charges will be confirmed by Sahu Traders.'}
+            </p>
+            <a href="checkout.html" class="btn-proceed-order">
+              <span>Proceed to Checkout</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </a>
+            <a href="products.html" class="btn-continue-shopping">Continue Shopping</a>
+          </aside>
         </div>
       `;
-      if (draft) {
-        const form = document.getElementById('cartEnquiryForm');
-        for (const [name, value] of draft) {
-          form.elements.namedItem(name).value = value;
-        }
-        form.querySelector('.enquiry-delivery-options').open = deliveryOpen;
+    }
+
+    function stepItemQty(id, delta, trigger) {
+      const cart = CartManager.getCart();
+      const item = cart.find(p => p.id === id);
+      if (!item) return;
+      const next = Math.round(((Number(item.quantity) || 1) + delta) * 100) / 100;
+      const minAllowed = window.SahuOrder.isDecimalUnit(item.unit) ? 0.01 : 1;
+      if (next < minAllowed) {
+        showToast('Minimum quantity is ' + minAllowed + ' ' + (item.unit || 'unit'));
+        return;
       }
+      updateItemQty(id, next, trigger);
     }
 
     function updateItemQty(id, qty, trigger) {
+      const parsed = Number(qty);
+      if (!Number.isFinite(parsed) || parsed <= 0) {
+        showToast('Please enter a valid quantity greater than zero');
+        renderCartPage();
+        return;
+      }
       const restoreFocus = trigger === document.activeElement;
-      const controlIndex = Array.from(trigger.parentElement.children).indexOf(trigger);
-      CartManager.updateQuantity(id, qty);
+      const controlIndex = trigger?.parentElement ? Array.from(trigger.parentElement.children).indexOf(trigger) : -1;
+      CartManager.updateQuantity(id, parsed);
       renderCartPage();
-      if (restoreFocus) {
-        document.querySelector(`.cart-item-row[data-id="${CSS.escape(id)}"] .qty-control`)
+      if (restoreFocus && controlIndex > -1) {
+        document.querySelector(`.cart-item-card[data-id="${CSS.escape(id)}"] .qty-control`)
           ?.children[controlIndex]?.focus({ preventScroll: true });
       }
     }
@@ -591,23 +590,11 @@
     }
 
     function clearCartConfirm() {
-      if (confirm('Are you sure you want to clear your enquiry cart?')) {
+      if (confirm('Are you sure you want to clear all materials from your cart?')) {
         CartManager.clearCart();
         renderCartPage();
+        showToast('Cart cleared');
       }
-    }
-
-    function submitCartWhatsApp(event) {
-      const form = event.currentTarget;
-      const cart = CartManager.getCart();
-      const area = readEnquiryArea(form);
-      if (!cart.length || !area) return;
-
-      const wantsDelivery = event.submitter?.value === 'delivery';
-      const delivery = wantsDelivery ? readEnquiryDelivery(form) : null;
-      if (wantsDelivery && !delivery) return;
-
-      openMaterialEnquiry(cart, area, delivery);
     }
 
     document.addEventListener('DOMContentLoaded', async () => {

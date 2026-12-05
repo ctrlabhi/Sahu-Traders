@@ -29,12 +29,67 @@ document.addEventListener('DOMContentLoaded', async () => {
   const productsTab = document.getElementById('catalogProductsTab');
   const photosTab = document.getElementById('catalogPhotosTab');
   const productsPanel = document.getElementById('catalogProductsPanel');
-  const isSimpoloTile = item => item.categorySlug === 'tiles' && item.brand?.toLowerCase() === 'simpolo';
+  const isSimpoloProduct = item => item.brand?.toLowerCase() === 'simpolo';
 
   const ITEMS_PER_PAGE = 24;
   let visibleLimit = ITEMS_PER_PAGE;
 
-  const products = await loadGlobalCatalog();
+  const products = (await loadGlobalCatalog()).filter(item => !item.catalogueHidden);
+  const cementFilters = document.getElementById('cementFilters');
+  const simpoloFilters = document.getElementById('simpoloFilters');
+  const simpoloShowcaseBanner = document.getElementById('simpoloShowcaseBanner');
+  const cementFacets = {
+    brand: { label: 'Brand', values: item => item.brandStatus === 'confirmed' ? [item.brand] : [] },
+    grade: { label: 'Grade', values: item => item.cement?.grade ? [item.cement.grade] : [], format: value => `${value} Grade` },
+    weight: { label: 'Bag weight', values: item => (item.cement?.packWeights || []).map(String), format: value => `${value} kg` },
+    pricing: {
+      label: 'Pricing',
+      values: item => {
+        if (!item.cement) return [];
+        return item.price == null ? ['on-request'] : ['estimated', `price:${item.price}`];
+      },
+      format: value => {
+        if (value === 'estimated') return 'Any indicative price';
+        if (value.startsWith('price:')) return `₹${Number(value.slice(6)).toLocaleString('en-IN')} per bag`;
+        return 'Contact for price';
+      }
+    }
+  };
+  const simpoloFacets = {
+    collection: { label: 'Collection', values: item => item.collection ? [item.collection] : [] },
+    size: { label: 'Size', values: item => Array.isArray(item.sizes) ? item.sizes : [] },
+    finish: { label: 'Finish', values: item => Array.isArray(item.finishes) ? item.finishes : [] },
+    color: { label: 'Color', values: item => Array.isArray(item.colors) ? item.colors : [] },
+    application: { label: 'Application', values: item => Array.isArray(item.applications) ? item.applications : [] },
+    pricing: {
+      label: 'Pricing',
+      values: item => item.price == null ? ['contact'] : ['indicative'],
+      format: value => value === 'indicative' ? 'Indicative Price' : 'Contact for Price'
+    }
+  };
+  const cementTypes = [
+    ['all', 'All Cement'], ['OPC Cement', 'OPC'], ['PPC Cement', 'PPC'], ['PSC Cement', 'PSC'],
+    ['Composite Cement', 'PCC'], ['premium', 'Premium'], ['White Cement', 'White Cement'],
+    ['Specialty Cement', 'Specialized']
+  ];
+
+  function readCementFacets(params) {
+    return Object.fromEntries(Object.entries(cementFacets).filter(([key]) => key !== 'brand')
+      .map(([key, facet]) => {
+        const requested = params.get(key);
+        const known = requested && products.some(item => item.cement && facet.values(item).includes(requested));
+        return [key, known ? requested : ''];
+      }));
+  }
+
+  function readSimpoloFacets(params) {
+    return Object.fromEntries(Object.entries(simpoloFacets)
+      .map(([key, facet]) => {
+        const requested = params.get(`sp_${key}`);
+        const known = requested && products.some(item => isSimpoloProduct(item) && facet.values(item).includes(requested));
+        return [key, known ? requested : ''];
+      }));
+  }
 
   function readBrand(params) {
     const requested = params.get('brand')?.trim().toLowerCase();
@@ -52,7 +107,10 @@ document.addEventListener('DOMContentLoaded', async () => {
   const urlParams = new URLSearchParams(window.location.search);
   let activeCategory = urlParams.get('category') || 'all';
   let activeSubfilter = urlParams.get('sub') || 'all';
+  let activeSimpoloType = urlParams.get('stype') || 'all';
   let activeBrand = readBrand(urlParams);
+  let activeCementFacets = readCementFacets(urlParams);
+  let activeSimpoloFacets = readSimpoloFacets(urlParams);
   let currentSort = urlParams.get('sort') || 'featured';
   sortSelect.value = currentSort;
   currentSort = sortSelect.value || 'featured';
@@ -98,7 +156,7 @@ document.addEventListener('DOMContentLoaded', async () => {
     products.forEach(p => {
       const c = p.categorySlug || p.category;
       counts[c] = (counts[c] || 0) + 1;
-      if (isSimpoloTile(p)) {
+      if (isSimpoloProduct(p)) {
         counts.simpolo++;
       }
     });
@@ -133,6 +191,7 @@ document.addEventListener('DOMContentLoaded', async () => {
 
   function renderSubcategoryPills() {
     if (!dynamicSubfilters || !subfilterPillsContainer) return;
+    if (activeCategory === 'cement' || activeCategory === 'simpolo') return;
 
     if (activeCategory === 'all') {
       dynamicSubfilters.classList.remove('active');
@@ -140,17 +199,11 @@ document.addEventListener('DOMContentLoaded', async () => {
     }
 
     // Get all products in the active category
-    let catProducts = products;
+    let catProducts = products.filter(p => p.categorySlug === activeCategory);
     let label = 'Category Subfilters';
-    if (activeCategory === 'simpolo') {
-      catProducts = products.filter(isSimpoloTile);
-      label = 'Featured Brand: Simpolo Ceramics';
-    } else {
-      catProducts = products.filter(p => p.categorySlug === activeCategory);
-      const catBtn = Array.from(filterBtns).find(b => b.dataset.category === activeCategory);
-      if (catBtn) {
-        label = `${catBtn.querySelector('span')?.textContent || activeCategory} Subcategories`;
-      }
+    const catBtn = Array.from(filterBtns).find(b => b.dataset.category === activeCategory);
+    if (catBtn) {
+      label = `${catBtn.querySelector('span')?.textContent || activeCategory} Subcategories`;
     }
 
     // Group counts by subcategory
@@ -201,6 +254,186 @@ document.addEventListener('DOMContentLoaded', async () => {
     });
   }
 
+  function matchesCementType(item, type = activeSubfilter) {
+    if (type === 'all') return true;
+    if (type === 'premium') return Boolean(item.cement?.premium);
+    return item.subcategory === type || Boolean(item.cement?.typeFilters?.includes(type));
+  }
+
+  function cementFacetValue(key) {
+    return key === 'brand' ? activeBrand : activeCementFacets[key];
+  }
+
+  function matchesCementFacets(item, except) {
+    return Object.entries(cementFacets).every(([key, facet]) => {
+      const value = cementFacetValue(key);
+      return key === except || !value || facet.values(item).includes(value);
+    });
+  }
+
+  function renderCementFilters() {
+    cementFilters.hidden = activeCategory !== 'cement';
+    if (cementFilters.hidden) return;
+    const group = products.filter(item => item.categorySlug === 'cement' && matchesSearch(item));
+    const matches = group.filter(item => matchesCementFacets(item));
+    const previousFocus = document.activeElement;
+    const focusedType = subfilterPillsContainer.contains(previousFocus) && previousFocus.dataset.sub;
+    const focusedFacet = cementFilters.contains(previousFocus) && previousFocus.dataset.cementFacet;
+    const choices = new Map(cementTypes);
+    group.forEach(item => {
+      if (!item.cement && item.subcategory) choices.set(item.subcategory, item.subcategory);
+    });
+    subfilterTitle.textContent = 'Cement Filters';
+    subfilterHint.textContent = 'Confirm prices and availability with Sahu Traders.';
+    subfilterPillsContainer.innerHTML = [...choices].map(([value, label]) => {
+      const count = matches.filter(item => matchesCementType(item, value)).length;
+      const selected = value === activeSubfilter;
+      if (!count && !selected && value !== 'all') return '';
+      return `<button type="button" class="subfilter-pill${selected ? ' active' : ''}"
+        data-sub="${escapeHtml(value)}" aria-pressed="${selected}">${escapeHtml(label)}
+        <span class="pill-count">${count}</span></button>`;
+    }).join('');
+    cementFilters.innerHTML = Object.entries(cementFacets).map(([key, facet]) => {
+      const selected = cementFacetValue(key);
+      const counts = new Map();
+      for (const item of group) {
+        if (!matchesCementType(item) || !matchesCementFacets(item, key)) continue;
+        for (const value of facet.values(item)) counts.set(value, (counts.get(value) || 0) + 1);
+      }
+      if (selected && !counts.has(selected)) counts.set(selected, 0);
+      if (!counts.size) return '';
+      const options = [...counts].sort(([a], [b]) => a.localeCompare(b, undefined, { numeric: true }));
+      return `<label class="cement-filter-field">${facet.label}
+        <select data-cement-facet="${key}"><option value="">Any ${facet.label.toLowerCase()}</option>
+        ${options.map(([value, count]) => `<option value="${escapeHtml(value)}"${value === selected ? ' selected' : ''}>
+          ${escapeHtml(facet.format ? facet.format(value) : value)} (${count})</option>`).join('')}
+        </select></label>`;
+    }).join('');
+    dynamicSubfilters.classList.add('active');
+    if (focusedType) subfilterPillsContainer.querySelector(`[data-sub="${CSS.escape(focusedType)}"]`)?.focus();
+    if (focusedFacet) cementFilters.querySelector(`[data-cement-facet="${CSS.escape(focusedFacet)}"]`)?.focus();
+  }
+
+  function applyCementFilters() {
+    visibleLimit = ITEMS_PER_PAGE;
+    syncUrlWithState();
+    renderProducts();
+  }
+
+  function matchesSimpoloType(item, type = activeSimpoloType) {
+    if (type === 'all') return true;
+    return (item.simpoloType || 'tiles') === type;
+  }
+
+  function matchesSimpoloFacets(item, except) {
+    return Object.entries(simpoloFacets).every(([key, facet]) => {
+      const value = activeSimpoloFacets[key];
+      return key === except || !value || facet.values(item).includes(value);
+    });
+  }
+
+  function renderSimpoloFilters() {
+    if (!simpoloFilters || !simpoloShowcaseBanner) return;
+    const isSimpolo = activeCategory === 'simpolo';
+    simpoloFilters.hidden = !isSimpolo;
+    simpoloShowcaseBanner.hidden = !isSimpolo;
+    if (!isSimpolo) return;
+
+    const group = products.filter(item => isSimpoloProduct(item) && matchesSearch(item));
+    const matches = group.filter(item => matchesSimpoloFacets(item));
+    const tilesTotal = group.filter(item => (item.simpoloType || 'tiles') === 'tiles').length;
+    const bathTotal = group.filter(item => item.simpoloType === 'bathware').length;
+    const hasActiveSimpolo = activeSimpoloType !== 'all' || Object.values(activeSimpoloFacets).some(Boolean);
+
+    simpoloShowcaseBanner.innerHTML = `
+      <div class="simpolo-banner-inner">
+        <div class="simpolo-banner-brand">
+          <img src="assets/images/brands/simpolo-logo.webp" alt="Simpolo Ceramics" class="simpolo-official-logo" width="120" height="76">
+          <div>
+            <h2 class="simpolo-banner-title">Simpolo Tiles &amp; Bathware</h2>
+            <p class="simpolo-banner-sub">${tilesTotal.toLocaleString('en-IN')} Tiles &middot; ${bathTotal.toLocaleString('en-IN')} Bathware models verified from official Simpolo specifications.</p>
+          </div>
+        </div>
+        ${hasActiveSimpolo ? `<button type="button" class="btn-simpolo-reset" id="btnSimpoloReset">Reset Filters</button>` : ''}
+      </div>
+    `;
+
+    const typeChoices = [
+      ['all', 'All Simpolo'],
+      ['tiles', 'Simpolo Tiles'],
+      ['bathware', 'Simpolo Bathware']
+    ];
+    subfilterTitle.textContent = 'Simpolo Product Range';
+    subfilterHint.textContent = 'Filter by Tiles or Bathware, collection, size, finish, color & application.';
+    subfilterPillsContainer.innerHTML = typeChoices.map(([value, label]) => {
+      const count = matches.filter(item => matchesSimpoloType(item, value)).length;
+      const selected = value === activeSimpoloType;
+      return `<button type="button" class="subfilter-pill${selected ? ' active' : ''}" data-stype="${value}" aria-pressed="${selected}">${escapeHtml(label)} <span class="pill-count">${count}</span></button>`;
+    }).join('');
+
+    simpoloFilters.innerHTML = Object.entries(simpoloFacets).map(([key, facet]) => {
+      const selected = activeSimpoloFacets[key] || '';
+      const counts = new Map();
+      for (const item of group) {
+        if (!matchesSimpoloType(item) || !matchesSimpoloFacets(item, key)) continue;
+        for (const value of facet.values(item)) counts.set(value, (counts.get(value) || 0) + 1);
+      }
+      if (selected && !counts.has(selected)) counts.set(selected, 0);
+      if (!counts.size) return '';
+      const options = [...counts].sort(([a], [b]) => a.localeCompare(b, undefined, { numeric: true }));
+      return `<label class="cement-filter-field">${facet.label}
+        <select data-simpolo-facet="${key}"><option value="">Any ${facet.label.toLowerCase()}</option>
+        ${options.map(([value, count]) => `<option value="${escapeHtml(value)}"${value === selected ? ' selected' : ''}>${escapeHtml(facet.format ? facet.format(value) : value)} (${count})</option>`).join('')}
+        </select></label>`;
+    }).join('');
+    dynamicSubfilters.classList.add('active');
+  }
+
+  function applySimpoloFilters() {
+    visibleLimit = ITEMS_PER_PAGE;
+    syncUrlWithState();
+    renderProducts();
+  }
+
+  subfilterPillsContainer.addEventListener('click', event => {
+    const stypePill = event.target.closest('[data-stype]');
+    if (activeCategory === 'simpolo' && stypePill) {
+      activeSimpoloType = stypePill.dataset.stype;
+      applySimpoloFilters();
+      return;
+    }
+    const pill = event.target.closest('[data-sub]');
+    if (activeCategory !== 'cement' || !pill) return;
+    activeSubfilter = pill.dataset.sub;
+    applyCementFilters();
+  });
+
+  cementFilters.addEventListener('change', event => {
+    const { cementFacet } = event.target.dataset;
+    if (!cementFacet) return;
+    if (cementFacet === 'brand') activeBrand = event.target.value;
+    else activeCementFacets[cementFacet] = event.target.value;
+    applyCementFilters();
+  });
+
+  if (simpoloFilters) {
+    simpoloFilters.addEventListener('change', event => {
+      const { simpoloFacet } = event.target.dataset;
+      if (!simpoloFacet) return;
+      activeSimpoloFacets[simpoloFacet] = event.target.value;
+      applySimpoloFilters();
+    });
+  }
+
+  if (simpoloShowcaseBanner) {
+    simpoloShowcaseBanner.addEventListener('click', event => {
+      if (!event.target.closest('#btnSimpoloReset')) return;
+      activeSimpoloType = 'all';
+      activeSimpoloFacets = readSimpoloFacets(new URLSearchParams());
+      applySimpoloFilters();
+    });
+  }
+
   // URL Synchronization and History State Management
   function syncUrlWithState() {
     const params = new URLSearchParams();
@@ -212,6 +445,17 @@ document.addEventListener('DOMContentLoaded', async () => {
     }
     if (activeBrand) {
       params.set('brand', activeBrand);
+    }
+    if (activeCategory === 'cement') {
+      for (const [key, value] of Object.entries(activeCementFacets)) {
+        if (value) params.set(key, value);
+      }
+    }
+    if (activeCategory === 'simpolo') {
+      if (activeSimpoloType && activeSimpoloType !== 'all') params.set('stype', activeSimpoloType);
+      for (const [key, value] of Object.entries(activeSimpoloFacets)) {
+        if (value) params.set(`sp_${key}`, value);
+      }
     }
     const currentSearch = searchInput ? searchInput.value.trim() : '';
     if (currentSearch) {
@@ -257,8 +501,8 @@ document.addEventListener('DOMContentLoaded', async () => {
     const sectionTitleEl = document.querySelector('.section-title');
     if (sectionTitleEl) {
       if (activeCategory === 'simpolo') {
-        sectionTitleEl.textContent = 'Simpolo Ceramics & Designer Tiles';
-        document.title = 'Simpolo Tiles Collection | Sahu Traders';
+        sectionTitleEl.textContent = 'Simpolo Tiles & Bathware Collection';
+        document.title = 'Simpolo Tiles & Bathware Collection | Sahu Traders';
       } else if (activeCategory !== 'all') {
         const catBtn = Array.from(filterBtns).find(b => b.dataset.category === activeCategory);
         const catName = catBtn ? catBtn.querySelector('span')?.textContent : activeCategory;
@@ -276,7 +520,10 @@ document.addEventListener('DOMContentLoaded', async () => {
     const p = new URLSearchParams(window.location.search);
     activeCategory = p.get('category') || 'all';
     activeSubfilter = p.get('sub') || 'all';
+    activeSimpoloType = p.get('stype') || 'all';
     activeBrand = readBrand(p);
+    activeCementFacets = readCementFacets(p);
+    activeSimpoloFacets = readSimpoloFacets(p);
     currentSort = p.get('sort') || 'featured';
     if (sortSelect) sortSelect.value = currentSort;
     const sq = p.get('search') || '';
@@ -307,7 +554,10 @@ document.addEventListener('DOMContentLoaded', async () => {
     btnFilterReset.addEventListener('click', () => {
       activeCategory = 'all';
       activeSubfilter = 'all';
+      activeSimpoloType = 'all';
       activeBrand = '';
+      activeCementFacets = readCementFacets(new URLSearchParams());
+      activeSimpoloFacets = readSimpoloFacets(new URLSearchParams());
       if (searchInput) searchInput.value = '';
       currentSort = 'featured';
       if (sortSelect) sortSelect.value = 'featured';
@@ -324,7 +574,10 @@ document.addEventListener('DOMContentLoaded', async () => {
     btn.addEventListener('click', () => {
       activeCategory = btn.dataset.category;
       activeSubfilter = 'all';
+      activeSimpoloType = 'all';
       activeBrand = '';
+      activeCementFacets = readCementFacets(new URLSearchParams());
+      activeSimpoloFacets = readSimpoloFacets(new URLSearchParams());
       visibleLimit = ITEMS_PER_PAGE;
       syncUrlWithState();
       updateActiveCategoryNav();
@@ -374,36 +627,50 @@ document.addEventListener('DOMContentLoaded', async () => {
   updatePageHeaderTitle();
   renderProducts();
 
+  function matchesSearch(item) {
+    const query = searchInput?.value.trim().toLowerCase();
+    if (!query) return true;
+    const fields = [item.name, item.category, item.brand, item.subcategory, item.collection, item.modelCode, ...(item.searchKeywords || [])]
+      .filter(Boolean).map(value => value.toLowerCase());
+    if (item.cement) return query.split(/\s+/).every(term => fields.some(field => field.includes(term)));
+    return fields.some(field => field.includes(query));
+  }
+
   function getFilteredAndSortedProducts() {
     let filtered = activeBrand ? products.filter(matchesBrand) : products;
 
     if (activeCategory === 'simpolo') {
-      filtered = filtered.filter(isSimpoloTile);
+      filtered = filtered.filter(isSimpoloProduct);
     } else if (activeCategory && activeCategory !== 'all') {
       filtered = filtered.filter(item => item.categorySlug === activeCategory);
     }
 
-    if (activeSubfilter && activeSubfilter !== 'all') {
+    if (activeCategory === 'cement') {
+      filtered = filtered.filter(item => matchesCementType(item) && matchesCementFacets(item));
+    } else if (activeCategory === 'simpolo') {
+      filtered = filtered.filter(item => matchesSimpoloType(item) && matchesSimpoloFacets(item));
+    } else if (activeSubfilter && activeSubfilter !== 'all') {
       filtered = filtered.filter(item => item.subcategory === activeSubfilter);
     }
 
-    const currentSearch = searchInput ? searchInput.value.trim().toLowerCase() : '';
-    if (currentSearch) {
-      filtered = filtered.filter(item => 
-        item.name.toLowerCase().includes(currentSearch) ||
-        item.category.toLowerCase().includes(currentSearch) ||
-        (item.searchKeywords && item.searchKeywords.some(k => k.toLowerCase().includes(currentSearch))) ||
-        (item.brand && item.brand.toLowerCase().includes(currentSearch)) ||
-        (item.subcategory && item.subcategory.toLowerCase().includes(currentSearch))
-      );
-    }
+    filtered = filtered.filter(matchesSearch);
 
     // Sort products
     const sorted = [...filtered];
     if (currentSort === 'price-asc') {
-      sorted.sort((a, b) => (a.price || 0) - (b.price || 0));
+      sorted.sort((a, b) => {
+        if (a.price == null || b.price == null) {
+          return Number(a.price == null) - Number(b.price == null);
+        }
+        return a.price - b.price;
+      });
     } else if (currentSort === 'price-desc') {
-      sorted.sort((a, b) => (b.price || 0) - (a.price || 0));
+      sorted.sort((a, b) => {
+        if (a.price == null || b.price == null) {
+          return Number(a.price == null) - Number(b.price == null);
+        }
+        return b.price - a.price;
+      });
     } else if (currentSort === 'name-asc') {
       sorted.sort((a, b) => a.name.localeCompare(b.name));
     }
@@ -412,6 +679,8 @@ document.addEventListener('DOMContentLoaded', async () => {
   }
 
   function renderProducts(shouldScrollToTop = true) {
+    renderCementFilters();
+    renderSimpoloFilters();
     const filtered = getFilteredAndSortedProducts();
     const totalCount = filtered.length;
     const currentSearch = searchInput ? searchInput.value.trim() : '';
@@ -438,7 +707,12 @@ document.addEventListener('DOMContentLoaded', async () => {
       } else if (currentSearch) {
         statusEl.innerHTML = `Showing results for "<strong>${escapeHtml(currentSearch)}</strong>" (${totalCount} materials found)`;
       } else if (activeCategory === 'simpolo') {
-        statusEl.innerHTML = `Showing <strong>Simpolo Tiles Collection</strong> ${activeSubfilter !== 'all' ? `• ${escapeHtml(activeSubfilter)}` : ''} (${totalCount} designs)`;
+        const spLabel = activeSimpoloType === 'bathware'
+          ? 'Simpolo Bathware Collection'
+          : activeSimpoloType === 'tiles'
+            ? 'Simpolo Tiles Collection'
+            : 'Simpolo Tiles & Bathware Collection';
+        statusEl.innerHTML = `Showing <strong>${spLabel}</strong> (${totalCount} models)`;
       } else if (activeCategory && activeCategory !== 'all') {
         const catBtn = Array.from(filterBtns).find(b => b.dataset.category === activeCategory);
         const name = catBtn ? catBtn.querySelector('span')?.textContent : activeCategory;

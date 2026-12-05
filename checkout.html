@@ -1,0 +1,587 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Order Review &amp; Checkout | Sahu Traders</title>
+  <meta name="description" content="Review your building material order, enter delivery or pickup details, download PDF order summary, and submit via WhatsApp to Sahu Traders.">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <link rel="stylesheet" href="css/order-summary.css">
+  <link rel="stylesheet" href="css/checkout.css">
+  <meta property="og:title" content="Order Review &amp; Checkout | Sahu Traders">
+  <meta property="og:description" content="Review your selected building materials, download PDF order summary, and place your order request via WhatsApp.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/images/shop/optimized/sahu-traders-storefront.webp">
+  <meta property="og:locale" content="en_IN">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="css/premium.css">
+  <link rel="stylesheet" href="css/footer.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Top Bar -->
+  <header class="top-bar">
+    <div class="site-container top-bar-inner">
+      <div class="top-info-group">
+        <a href="https://maps.app.goo.gl/7EXvJ3gmepK197v2A" data-business-map target="_blank" rel="noopener noreferrer" class="top-info-item top-location-item" aria-label="Open the Sahu Traders location in Google Maps">
+          <svg class="info-icon" viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5a2.5 2.5 0 110-5 2.5 2.5 0 010 5z"/></svg>
+          <span class="location-full">Kothia, Samastipur, Bihar - 848122</span>
+          <span class="location-short">Kothia, Samastipur</span>
+        </a>
+        <span class="v-separator" aria-hidden="true"></span>
+        <div class="top-info-item top-timing-item">
+          <svg class="info-icon" viewBox="0 0 24 24"><path d="M19 4h-1V2h-2v2H8V2H6v2H5c-1.11 0-1.99.9-1.99 2L3 20a2 2 0 002 2h14c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 16H5V10h14v10zm0-12H5V6h14v2z"/></svg>
+          <span class="live-date-text" id="liveDateText">Monday, 30 Nov 2026</span>
+          <span class="hours-text">• Mon - Sun: 8:00 AM – 10:00 PM</span>
+          <span class="live-clock-badge" id="topLiveClockWrap" title="Real-time live clock and business status">
+            <span class="live-pulse-dot" aria-hidden="true"></span>
+            <span class="live-clock-time" id="liveClockTime">--:--:--</span>
+            <span class="live-clock-status" id="liveClockStatus">• Open Now</span>
+          </span>
+        </div>
+        <span class="v-separator top-delivery-sep" aria-hidden="true"></span>
+        <span class="top-info-item top-delivery-item">Delivery Across Bihar</span>
+      </div>
+      <a href="tel:+919430047804" class="top-bar-phone" aria-label="Proprietors Manoj & Rahul - Call 94300 47804" title="Proprietors: Manoj & Rahul | Call: +91 94300 47804">
+        <svg viewBox="0 0 24 24"><path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/></svg>
+        <span>Prop: Manoj &amp; Rahul</span>
+      </a>
+    </div>
+  </header>
+
+  <!-- Main Header -->
+  <header class="main-header">
+    <div class="site-container header-inner">
+      <a href="index.html" class="brand-logo">
+        <img src="assets/images/branding/logo.svg" alt="Sahu Traders" width="240" height="48">
+      </a>
+      <div class="header-search">
+        <form class="search-box" action="products.html" method="GET">
+          <input type="text" name="search" class="search-input" placeholder="Search building materials">
+          <button type="submit" class="search-btn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/></svg></button>
+        </form>
+      </div>
+      <div class="header-actions">
+        <a href="https://wa.me/919430047804" target="_blank" rel="noopener noreferrer" class="action-whatsapp">
+          <div class="whatsapp-icon-wrap"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="12" fill="#25D366"/><path fill="#FFFFFF" d="M17.5 14.4c-.2-.1-1.4-.7-1.6-.8-.2-.1-.4-.1-.5.1-.2.2-.6.8-.8.9-.1.2-.3.2-.5.1-.2-.1-.9-.3-1.8-1.1-.7-.6-1.1-1.3-1.3-1.6-.1-.2 0-.4.1-.5.1-.1.2-.2.3-.4.1-.1.1-.2.2-.4.1-.1 0-.3 0-.4-.1-.1-.5-1.3-.7-1.8-.2-.5-.4-.4-.5-.4h-.5c-.2 0-.5.1-.7.3-.3.3-1 1-1 2.4s1 2.8 1.2 3c.2.2 2 3.1 4.9 4.3.7.3 1.2.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.3-.7.3-1.3.2-1.4-.1-.1-.3-.2-.5-.3z"/></svg></div>
+          <div class="whatsapp-text-wrap"><span class="whatsapp-title">WhatsApp</span><span class="whatsapp-sub">Chat with Us</span></div>
+        </a>
+        <span class="v-separator-dark"></span>
+        <a href="enquiry.html" class="action-enquiry">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#FF7800" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg>
+          <span>Enquiry</span>
+        </a>
+        <span class="v-separator-dark"></span>
+        <a href="cart.html" class="action-cart" aria-label="View Shopping Cart" title="Shopping Cart">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#03122E" stroke-width="2.2"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 002 1.61h9.72a2 2 0 002-1.61L23 6H6"/></svg>
+          <span class="cart-badge">0</span>
+        </a>
+        <button type="button" class="mobile-menu-btn" aria-controls="main-navigation" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="18" x2="21" y2="18"/></svg></button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Search Bar -->
+  <div class="mobile-search-bar" id="mobile-material-search">
+    <form class="search-box" action="products.html" method="GET">
+      <input type="text" name="search" class="search-input" placeholder="Search building materials">
+      <button type="submit" class="search-btn" aria-label="Submit Search"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/></svg></button>
+    </form>
+  </div>
+
+  <!-- Navigation Bar -->
+  <nav class="main-nav" id="main-navigation">
+    <div class="site-container">
+      <ul class="nav-list">
+        <li class="nav-item"><a href="index.html" class="nav-link"><svg viewBox="0 0 24 24" style="width:14px;height:14px;fill:currentColor;"><path d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z"/></svg><span>Home</span></a></li>
+        <li class="nav-item"><a href="products.html?category=tiles" class="nav-link"><span>Tiles</span></a></li>
+        <li class="nav-item"><a href="products.html?category=cement" class="nav-link"><span>Cement</span></a></li>
+        <li class="nav-item"><a href="products.html?category=sand" class="nav-link"><span>Sand &amp; Aggregate</span></a></li>
+        <li class="nav-item"><a href="products.html?category=bricks" class="nav-link"><span>Bricks &amp; Blocks</span></a></li>
+        <li class="nav-item"><a href="products.html?category=steel" class="nav-link"><span>Steel &amp; TMT</span></a></li>
+        <li class="nav-item"><a href="products.html?category=plumbing" class="nav-link"><span>Plumbing</span></a></li>
+        <li class="nav-item"><a href="products.html?category=electrical" class="nav-link"><span>Electrical</span></a></li>
+        <li class="nav-item"><a href="bulk-enquiry.html" class="nav-link"><span>Bulk Order</span></a></li>
+        <li class="nav-item"><a href="index.html#showroom-gallery" class="nav-link"><span>Showroom</span></a></li>
+        <li class="nav-item"><a href="contact.html" class="nav-link"><span>Contact</span></a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Main Checkout Section -->
+  <main id="main-content" style="padding: 36px 0 60px;">
+    <div class="site-container" style="max-width: 1180px;">
+      <div class="section-header" style="margin-top: 0;">
+        <h1 class="section-title">Order Review &amp; Checkout</h1>
+      </div>
+
+      <!-- Empty Cart Guard -->
+      <div id="checkoutEmpty" hidden style="text-align: center; padding: 54px 20px; background: #FFF; border-radius: 12px; border: 1px solid #E2E8F0;">
+        <svg style="width: 56px; height: 56px; stroke: #CBD5E1; margin-bottom: 16px;" viewBox="0 0 24 24" fill="none" stroke-width="1.8"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 002 1.61h9.72a2 2 0 002-1.61L23 6H6"/></svg>
+        <h2 style="color: #03122E; font-size: 1.25rem; margin-bottom: 8px;">Your Material Cart is Empty</h2>
+        <p style="color: #64748B; font-size: 0.92rem; margin-bottom: 24px;">Please add building materials or tiles to your cart before proceeding to checkout.</p>
+        <a href="products.html" class="hero-cta-btn" style="display: inline-flex;">Browse Catalogue</a>
+      </div>
+
+      <!-- Two-Column Checkout Layout -->
+      <div id="checkoutMain" class="checkout-layout" hidden>
+        <!-- Left Column: Delivery, Customer Details & Payment Info -->
+        <div>
+          <form id="checkoutForm" novalidate>
+            <!-- 1. Delivery or Store Pickup -->
+            <section class="checkout-card" aria-labelledby="delivery-heading">
+              <h2 class="checkout-card-heading" id="delivery-heading">
+                <span><span class="checkout-step-badge">1</span>Delivery or Store Pickup</span>
+              </h2>
+              <div class="delivery-method-grid">
+                <label class="delivery-option-label">
+                  <input type="radio" name="deliveryMethod" value="delivery" checked>
+                  <span>
+                    <span class="delivery-option-title">Home / Site Delivery</span>
+                    <span class="delivery-option-sub">Supply across all 38 districts of Bihar</span>
+                  </span>
+                </label>
+                <label class="delivery-option-label">
+                  <input type="radio" name="deliveryMethod" value="pickup">
+                  <span>
+                    <span class="delivery-option-title">Store Pickup</span>
+                    <span class="delivery-option-sub">Collect from Kothia showroom</span>
+                  </span>
+                </label>
+              </div>
+
+              <div id="deliveryConfirmBanner" class="delivery-info-banner">
+                Delivery charges and availability will be confirmed by Sahu Traders.
+              </div>
+
+              <div id="storePickupInfo" class="pickup-store-box" hidden>
+                <h3>Sahu Traders — Showroom Pickup</h3>
+                <p><strong>Address:</strong> Kothia, Samastipur, Bihar - 848122</p>
+                <p><strong>Working Hours:</strong> Monday to Sunday, 8:00 AM - 10:00 PM</p>
+                <a href="https://maps.app.goo.gl/7EXvJ3gmepK197v2A" data-business-map target="_blank" rel="noopener noreferrer" class="btn-store-directions">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5a2.5 2.5 0 110-5 2.5 2.5 0 010 5z"/></svg>
+                  <span>Get Directions</span>
+                </a>
+              </div>
+            </section>
+
+            <!-- 2. Customer & Address Details -->
+            <section class="checkout-card" aria-labelledby="customer-heading">
+              <h2 class="checkout-card-heading" id="customer-heading">
+                <span><span class="checkout-step-badge">2</span>Customer Details</span>
+              </h2>
+              <div class="checkout-form-grid">
+                <div>
+                  <label for="custName" class="checkout-label">Full Name <span class="req">*</span></label>
+                  <input type="text" id="custName" name="fullName" class="checkout-input" maxlength="100" autocomplete="name" placeholder="Enter your full name" required>
+                  <p class="field-error-msg" id="err-custName" role="alert" hidden></p>
+                </div>
+
+                <div>
+                  <label for="custMobile" class="checkout-label">Mobile Number <span class="req">*</span></label>
+                  <input type="tel" id="custMobile" name="mobile" class="checkout-input" inputmode="numeric" maxlength="10" autocomplete="tel-national" placeholder="10-digit mobile number" required>
+                  <p class="field-error-msg" id="err-custMobile" role="alert" hidden></p>
+                </div>
+
+                <div>
+                  <label for="custAltMobile" class="checkout-label">Alternate Mobile Number (Optional)</label>
+                  <input type="tel" id="custAltMobile" name="altMobile" class="checkout-input" inputmode="numeric" maxlength="10" placeholder="Optional 10-digit number">
+                  <p class="field-error-msg" id="err-custAltMobile" role="alert" hidden></p>
+                </div>
+
+                <div>
+                  <label for="custType" class="checkout-label">Customer Type <span class="req">*</span></label>
+                  <select id="custType" name="customerType" class="checkout-select" required></select>
+                  <p class="field-error-msg" id="err-custType" role="alert" hidden></p>
+                </div>
+
+                <!-- Delivery Address Fields -->
+                <div id="deliveryAddressFields" class="checkout-field-full checkout-form-grid" style="margin-top: 4px;">
+                  <div class="checkout-field-full">
+                    <label for="custAddress" class="checkout-label">Delivery Address <span class="req">*</span></label>
+                    <input type="text" id="custAddress" name="address" class="checkout-input" maxlength="240" autocomplete="street-address" placeholder="House / Site / Road / Street details">
+                    <p class="field-error-msg" id="err-custAddress" role="alert" hidden></p>
+                  </div>
+
+                  <div>
+                    <label for="custCity" class="checkout-label">Village / Town / City <span class="req">*</span></label>
+                    <input type="text" id="custCity" name="city" class="checkout-input" maxlength="100" autocomplete="address-level2" placeholder="e.g. Kothia">
+                    <p class="field-error-msg" id="err-custCity" role="alert" hidden></p>
+                  </div>
+
+                  <div>
+                    <label for="custDistrict" class="checkout-label">District (Bihar) <span class="req">*</span></label>
+                    <select id="custDistrict" name="district" class="checkout-select"></select>
+                    <p class="field-error-msg" id="err-custDistrict" role="alert" hidden></p>
+                  </div>
+
+                  <div>
+                    <label for="custState" class="checkout-label">State</label>
+                    <input type="text" id="custState" name="state" class="checkout-input" value="Bihar" readonly style="background: #F1F5F9; font-weight: 700;">
+                  </div>
+
+                  <div>
+                    <label for="custPincode" class="checkout-label">PIN Code <span class="req">*</span></label>
+                    <input type="text" id="custPincode" name="pincode" class="checkout-input" inputmode="numeric" maxlength="6" autocomplete="postal-code" placeholder="6-digit PIN (e.g. 848122)">
+                    <p class="field-error-msg" id="err-custPincode" role="alert" hidden></p>
+                  </div>
+
+                  <div class="checkout-field-full">
+                    <label for="custLandmark" class="checkout-label">Landmark (Optional)</label>
+                    <input type="text" id="custLandmark" name="landmark" class="checkout-input" maxlength="150" placeholder="Near school, chowk, temple, etc.">
+                  </div>
+                </div>
+
+                <div class="checkout-field-full">
+                  <label for="custInstructions" class="checkout-label">Additional Instructions (Optional)</label>
+                  <textarea id="custInstructions" name="instructions" class="checkout-textarea" maxlength="400" placeholder="Preferred delivery timing, site contact person, or material notes..."></textarea>
+                </div>
+              </div>
+            </section>
+
+            <!-- 3. Payment Information -->
+            <section class="checkout-card" aria-labelledby="payment-heading">
+              <h2 class="checkout-card-heading" id="payment-heading">
+                <span><span class="checkout-step-badge">3</span>Payment Information</span>
+              </h2>
+              <div class="payment-status-grid">
+                <div class="payment-stat-box">
+                  <span class="payment-stat-label">Payment Method</span>
+                  <span class="payment-stat-value">To be confirmed with Sahu Traders</span>
+                </div>
+                <div class="payment-stat-box">
+                  <span class="payment-stat-label">Payment Status</span>
+                  <span class="payment-stat-value">Not Paid</span>
+                </div>
+                <div class="payment-stat-box">
+                  <span class="payment-stat-label">Order Status</span>
+                  <span class="payment-stat-value status-pending">Awaiting Confirmation</span>
+                </div>
+              </div>
+            </section>
+          </form>
+        </div>
+
+        <!-- Right Column: Order Review & Final Actions -->
+        <aside class="checkout-review-sticky" aria-label="Order Review and Actions">
+          <div class="checkout-card">
+            <h2 class="checkout-card-heading" style="margin-bottom: 12px;">
+              <span>Order Review</span>
+              <a href="cart.html" style="font-size: 0.82rem; font-weight: 700; color: #FF7800; text-decoration: none;">Edit Cart</a>
+            </h2>
+
+            <div class="order-ref-banner">
+              <div>
+                <div style="font-size: 0.7rem; color: #94A3B8; text-transform: uppercase; letter-spacing: 0.5px;">Order Reference</div>
+                <div class="order-ref-code" id="reviewOrderRef">ST-YYYYMMDD-XXXXXX</div>
+              </div>
+              <div class="order-ref-time" id="reviewOrderTime">--/--/----</div>
+            </div>
+
+            <div class="review-items-list" id="reviewItemsList"></div>
+
+            <div class="summary-line">
+              <span>Total Product Lines</span>
+              <strong id="reviewLinesCount">0</strong>
+            </div>
+            <div class="summary-line">
+              <span>Estimated Material Subtotal</span>
+              <strong id="reviewSubtotal">₹ 0</strong>
+            </div>
+            <div class="summary-line">
+              <span>Delivery Charges</span>
+              <strong>To be confirmed</strong>
+            </div>
+            <hr class="summary-divider">
+            <div class="summary-total-line">
+              <span>Estimated Order Total</span>
+              <span class="summary-total-amount" id="reviewTotal">₹ 0</span>
+            </div>
+
+            <div class="amount-words-box" id="reviewAmountWords">
+              <strong>Amount in Words:</strong> Zero Rupees Only
+            </div>
+
+            <div class="checkout-actions-stack">
+              <button type="button" id="btnDownloadPdf" class="btn-pdf-download">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                <span>Download Order Summary (PDF)</span>
+              </button>
+
+              <button type="button" id="btnPlaceWhatsapp" class="btn-whatsapp-order">
+                <svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.2-.1-1.4-.7-1.6-.8-.2-.1-.4-.1-.5.1-.2.2-.6.8-.8.9-.1.2-.3.2-.5.1-.2-.1-.9-.3-1.8-1.1-.7-.6-1.1-1.3-1.3-1.6-.1-.2 0-.4.1-.5.1-.1.2-.2.3-.4.1-.1.1-.2.2-.4.1-.1 0-.3 0-.4-.1-.1-.5-1.3-.7-1.8-.2-.5-.4-.4-.5-.4h-.5c-.2 0-.5.1-.7.3-.3.3-1 1-1 2.4s1 2.8 1.2 3c.2.2 2 3.1 4.9 4.3.7.3 1.2.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.3-.7.3-1.3.2-1.4-.1-.1-.3-.2-.5-.3z"/></svg>
+                <span>Place Order via WhatsApp</span>
+              </button>
+
+              <button type="button" id="btnSharePdf" class="btn-secondary-outline" hidden>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg>
+                <span>Share Order PDF</span>
+              </button>
+
+              <div class="secondary-actions-row">
+                <a href="cart.html" class="btn-secondary-outline">Edit Cart</a>
+                <button type="button" id="btnCopyOrder" class="btn-secondary-outline">Copy Order Details</button>
+              </div>
+            </div>
+
+            <div id="longOrderWarning" class="long-order-warning" hidden>
+              <strong>Large Order Notice:</strong> Because your order contains many materials, WhatsApp opened with a summary. Please attach the downloaded PDF file in WhatsApp so Sahu Traders receives the full list.
+            </div>
+
+            <div id="orderStatusFeedback" class="order-status-feedback" role="status" hidden>
+              <strong>Order Request Ready</strong>
+              <span data-status-detail>Send your order request on WhatsApp. Sahu Traders will confirm product availability, final prices and delivery charges.</span>
+              <div style="margin-top: 10px;">
+                <button type="button" id="btnClearCartManual" class="btn-secondary-outline" style="font-size: 0.78rem; min-height: 34px; padding: 4px 10px;">Clear Cart Manually</button>
+              </div>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </main>
+
+  <footer class="main-footer-v2 site-footer" id="site-footer" aria-label="Site footer">
+    <svg class="footer-icon-library" width="0" height="0" aria-hidden="true">
+      <symbol id="footer-icon-shield" viewBox="0 0 24 24">
+        <path d="M12 22s8-4.5 8-11V5l-8-3-8 3v6c0 6.5 8 11 8 11Z" />
+        <path d="m8.5 11.5 2.5 2.5 4.5-5" />
+      </symbol>
+      <symbol id="footer-icon-truck" viewBox="0 0 24 24">
+        <path
+          d="M1.5 4.5H15v12H8m-4.5 0h-2v-12M15 8.5h4l3.5 4v4h-2.3m-4.9 0H15M4.5 16.5a2 2 0 1 0 4 0 2 2 0 0 0-4 0Zm12 0a2 2 0 1 0 4 0 2 2 0 0 0-4 0Z" />
+        <path d="M15 12.5h7.5" />
+      </symbol>
+      <symbol id="footer-icon-support" viewBox="0 0 24 24">
+        <path
+          d="M3 13v-1a9 9 0 0 1 18 0v1M3 13h2a2 2 0 0 1 2 2v2a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2v-2a2 2 0 0 1 1-2Zm18 0h-2a2 2 0 0 0-2 2v2a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-2a2 2 0 0 0-1-2Zm-2 6c-.5 2-2 3-4 3h-3" />
+      </symbol>
+      <symbol id="footer-icon-shop" viewBox="0 0 24 24">
+        <path
+          d="M4 10v11h16V10M2 10l2-6h16l2 6a2.5 2.5 0 0 1-5 0 2.5 2.5 0 0 1-5 0 2.5 2.5 0 0 1-5 0 2.5 2.5 0 0 1-5 0Zm7 11v-6h5v6M8 4l-1 6m9-6 1 6" />
+      </symbol>
+      <symbol id="footer-icon-pin" viewBox="0 0 24 24">
+        <path d="M20 10c0 5-8 12-8 12s-8-7-8-12a8 8 0 1 1 16 0Z" />
+        <circle cx="12" cy="10" r="2.7" />
+      </symbol>
+      <symbol id="footer-icon-phone" viewBox="0 0 24 24">
+        <path
+          d="M4 3h3.2l1.9 5.1-2.1 2.1a14.3 14.3 0 0 0 6.8 6.8l2.1-2.1 5.1 1.9V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1Z" />
+      </symbol>
+      <symbol id="footer-icon-person" viewBox="0 0 24 24">
+        <circle cx="12" cy="7.5" r="3.5" />
+        <path d="M4.5 21v-2a7.5 7.5 0 0 1 15 0v2" />
+      </symbol>
+      <symbol id="footer-icon-clock" viewBox="0 0 24 24">
+        <circle cx="12" cy="12" r="9" />
+        <path d="M12 7v5l3.5 2" />
+      </symbol>
+      <symbol id="footer-icon-whatsapp" viewBox="0 0 24 24">
+        <path d="M21.5 11.7a9.3 9.3 0 0 1-13.8 8.2L3 21l1.2-4.6a9.3 9.3 0 1 1 17.3-4.7Z" />
+        <path fill="currentColor" stroke="none"
+          d="M8.3 7.2c.3 0 .6 0 .7.4l1 2c.1.3.1.5-.1.8l-.7.7c.9 1.5 1.8 2.4 3.4 3.1l.7-.9c.2-.2.4-.3.7-.1l2 1c.3.1.4.4.3.7-.2 1.2-1.2 1.9-2.4 1.9-2.4 0-6.8-3.1-7.3-6.5-.2-1.6.5-3.1 1.7-3.1Z" />
+      </symbol>
+      <symbol id="footer-icon-chevron" viewBox="0 0 24 24">
+        <path d="m9 6 6 6-6 6" />
+      </symbol>
+    </svg>
+
+    <div class="footer-main">
+      <div class="site-container footer-layout">
+        <div class="footer-brand">
+          <a href="index.html" class="footer-logo" aria-label="Sahu Traders home">
+            <img src="assets/images/branding/logo-inverse.svg" alt="Sahu Traders – Building Materials &amp; Tiles"
+              width="320" height="64" decoding="async">
+          </a>
+          <p class="footer-introduction">Your trusted partner for Tiles, Cement, Sand, Bricks, Steel, Plumbing,
+            Electrical and more in Kothia, Samastipur (Bihar).</p>
+          <ul class="footer-highlights" aria-label="Sahu Traders services">
+            <li class="footer-highlight">
+              <svg class="footer-icon" aria-hidden="true">
+                <use href="#footer-icon-shield" />
+              </svg>
+              <span>Quality Products</span>
+            </li>
+            <li class="footer-highlight">
+              <svg class="footer-icon" aria-hidden="true">
+                <use href="#footer-icon-truck" />
+              </svg>
+              <span class="footer-wide-label">Delivery Across Bihar</span><span class="footer-compact-label">Bihar
+                Delivery</span>
+            </li>
+            <li class="footer-highlight">
+              <svg class="footer-icon" aria-hidden="true">
+                <use href="#footer-icon-support" />
+              </svg>
+              <span>Expert Guidance</span>
+            </li>
+            <li>
+              <a class="footer-highlight" href="about.html#showroom-gallery">
+                <svg class="footer-icon" aria-hidden="true">
+                  <use href="#footer-icon-shop" />
+                </svg>
+                <span class="footer-wide-label">Visit Our Showroom</span><span class="footer-compact-label">Visit
+                  Showroom</span>
+              </a>
+            </li>
+          </ul>
+        </div>
+
+        <div class="footer-group footer-quick-links">
+          <h2 class="footer-heading">Quick Links</h2>
+          <details class="footer-accordion">
+            <summary>Quick Links <svg class="footer-icon" aria-hidden="true">
+                <use href="#footer-icon-chevron" />
+              </svg></summary>
+            <ul class="footer-navigation" aria-label="Quick links">
+              <li><svg class="footer-icon" aria-hidden="true">
+                  <use href="#footer-icon-chevron" />
+                </svg><a href="index.html">Home</a></li>
+              <li><svg class="footer-icon" aria-hidden="true">
+                  <use href="#footer-icon-chevron" />
+                </svg><a href="products.html">All Products</a></li>
+              <li><svg class="footer-icon" aria-hidden="true">
+                  <use href="#footer-icon-chevron" />
+                </svg><a href="bulk-enquiry.html">Bulk Enquiry</a></li>
+              <li><svg class="footer-icon" aria-hidden="true">
+                  <use href="#footer-icon-chevron" />
+                </svg><a href="about.html">About Us</a></li>
+              <li><svg class="footer-icon" aria-hidden="true">
+                  <use href="#footer-icon-chevron" />
+                </svg><a href="contact.html">Contact Us</a></li>
+            </ul>
+          </details>
+        </div>
+
+        <div class="footer-group footer-product-links">
+          <h2 class="footer-heading">Our Products</h2>
+          <details class="footer-accordion">
+            <summary>Our Products <svg class="footer-icon" aria-hidden="true">
+                <use href="#footer-icon-chevron" />
+              </svg></summary>
+            <ul class="footer-navigation" aria-label="Product categories">
+              <li><svg class="footer-icon" aria-hidden="true">
+                  <use href="#footer-icon-chevron" />
+                </svg><a href="products.html?category=tiles">Tiles &amp; Wall Tiles</a></li>
+              <li><svg class="footer-icon" aria-hidden="true">
+                  <use href="#footer-icon-chevron" />
+                </svg><a href="products.html?category=cement">Cement</a></li>
+              <li>
+                <svg class="footer-icon" aria-hidden="true">
+                  <use href="#footer-icon-chevron" />
+                </svg>
+                <span class="footer-category-pair"><a href="products.html?category=sand">Sand</a><span
+                    aria-hidden="true">&amp;</span><a href="products.html?category=aggregate">Aggregate</a></span>
+              </li>
+              <li><svg class="footer-icon" aria-hidden="true">
+                  <use href="#footer-icon-chevron" />
+                </svg><a href="products.html?category=bricks">Bricks &amp; Blocks</a></li>
+              <li><svg class="footer-icon" aria-hidden="true">
+                  <use href="#footer-icon-chevron" />
+                </svg><a href="products.html?category=steel">Steel &amp; TMT</a></li>
+              <li><svg class="footer-icon" aria-hidden="true">
+                  <use href="#footer-icon-chevron" />
+                </svg><a href="products.html?category=plumbing">Plumbing &amp; Sanitary</a></li>
+              <li><svg class="footer-icon" aria-hidden="true">
+                  <use href="#footer-icon-chevron" />
+                </svg><a href="products.html?category=electrical">Electrical Items</a></li>
+            </ul>
+          </details>
+        </div>
+
+        <div class="footer-group footer-contact">
+          <h2 class="footer-heading">Contact Info</h2>
+          <details class="footer-accordion">
+            <summary>Contact Info <svg class="footer-icon" aria-hidden="true">
+                <use href="#footer-icon-chevron" />
+              </svg></summary>
+            <address class="footer-address">
+              <ul>
+                <li><svg class="footer-icon" aria-hidden="true">
+                    <use href="#footer-icon-pin" />
+                  </svg><span>Kothia, Samastipur, Bihar – 848122</span></li>
+                <li><svg class="footer-icon" aria-hidden="true">
+                    <use href="#footer-icon-phone" />
+                  </svg><a href="tel:+919430047804">+91 94300 47804</a></li>
+                <li><svg class="footer-icon" aria-hidden="true">
+                    <use href="#footer-icon-person" />
+                  </svg><span>Prop: Manoj &amp; Rahul</span></li>
+                <li><svg class="footer-icon" aria-hidden="true">
+                    <use href="#footer-icon-clock" />
+                  </svg><span>Mon – Sun: 8:00 AM – 10:00 PM</span></li>
+              </ul>
+            </address>
+          </details>
+        </div>
+
+        <section class="footer-delivery" aria-labelledby="footer-delivery-title">
+          <svg class="footer-icon footer-delivery-truck" aria-hidden="true">
+            <use href="#footer-icon-truck" />
+          </svg>
+          <h2 id="footer-delivery-title">Delivery Across Bihar</h2>
+          <p class="footer-delivery-description">
+            <svg class="footer-icon" aria-hidden="true">
+              <use href="#footer-icon-pin" />
+            </svg>
+            <span>Supplying building materials to all 38 districts of Bihar.</span>
+          </p>
+        </section>
+
+        <div class="footer-actions" role="group" aria-label="Contact Sahu Traders">
+          <a class="footer-action footer-action-whatsapp" href="https://wa.me/919430047804" target="_blank"
+            rel="noopener noreferrer">
+            <svg class="footer-icon" aria-hidden="true">
+              <use href="#footer-icon-whatsapp" />
+            </svg>
+            <span>WhatsApp Enquiry</span>
+          </a>
+          <a class="footer-action footer-action-call" href="tel:+919430047804">
+            <svg class="footer-icon" aria-hidden="true">
+              <use href="#footer-icon-phone" />
+            </svg>
+            <span>Call Now</span>
+          </a>
+          <a class="footer-action footer-action-map" href="https://maps.app.goo.gl/7EXvJ3gmepK197v2A" data-business-map
+            target="_blank" rel="noopener noreferrer">
+            <svg class="footer-icon" aria-hidden="true">
+              <use href="#footer-icon-pin" />
+            </svg>
+            <span>Get Directions</span>
+          </a>
+        </div>
+      </div>
+      <svg class="footer-wave" viewBox="0 0 1440 72" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M0 4C165 37 353 75 695 72c331-3 509-66 745-42v42H0Z" />
+      </svg>
+    </div>
+
+    <div class="footer-bottom-bar">
+      <div class="site-container footer-bottom-layout">
+        <p class="footer-copyright">&copy; <span data-footer-year>2026</span> Sahu Traders. All Rights Reserved.</p>
+        <!-- AbhishekKumar -->
+        <div class="footer-bottom-right">
+          <span class="footer-developer-credit">
+            Developed &amp; Designed by
+            <a href="https://wa.me/919135010134?text=Hello%20Abhishek%2C%20I%20came%20across%20the%20Sahu%20Traders%20website%20and%20would%20like%20to%20discuss%20website%20development."
+              target="_blank" rel="noopener noreferrer"
+              aria-label="Chat with developer Abhishek Kumar on WhatsApp"><strong>Abhishek Kumar</strong></a>
+          </span>
+          <span class="footer-bar-sep" aria-hidden="true">|</span>
+          <nav class="footer-site-links" aria-label="Footer support links">
+            <a href="contact.html">Help &amp; Support</a>
+          </nav>
+        </div>
+        <!-- AbhishekKumar -->
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/order-summary.js"></script>
+  <script src="js/whatsapp-order.js"></script>
+  <script src="js/checkout.js"></script>
+</body>
+</html>

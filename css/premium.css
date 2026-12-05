@@ -591,7 +591,7 @@ main { min-width: 0; }
   .location-rating-col { grid-column: auto; }
   .about-gallery-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .details-specifications { grid-template-columns: minmax(0, 1fr); }
-  .product-actions-row .btn-add-cart, .product-actions-row .btn-whatsapp-quote { font-size: .79rem; }
+  .product-actions-row .btn-add-cart, .product-actions-row .btn-buy-now, .product-actions-row .btn-whatsapp-quote { font-size: .79rem; }
   .product-item-details { gap: 6px; }
   .catalog-sort-select, .search-box .search-input { font-size: 1rem !important; }
 }
@@ -601,7 +601,7 @@ main { min-width: 0; }
   .category-card { min-height: 107px; }
   .featured-carousel-wrapper { --featured-columns: 2; --featured-gap: 9px; }
   .products-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .product-actions-row { flex-direction: column; }
+  .product-actions-row { grid-template-columns: 1fr; }
   .why-card-v2 { align-items: flex-start; flex-direction: column; gap: 7px; }
   .why-icon-wrap { width: 36px; height: 36px; }
   .why-icon-wrap svg { width: 20px; height: 20px; }
@@ -622,4 +622,127 @@ main { min-width: 0; }
   .top-bar-inner { gap: 4px; }
   .section-title::before, .section-title::after, .title-dash { display: none; }
   .hero-actions-row { gap: 6px; }
+}
+
+/* Simpolo Tiles & Bathware Showcase + Variant Selectors */
+.simpolo-showcase-banner {
+  background: linear-gradient(135deg, #061426 0%, #0F2744 100%);
+  color: #FFFFFF;
+  border-radius: 10px;
+  padding: 16px 20px;
+  margin-bottom: 16px;
+  border: 1px solid rgba(255, 121, 0, 0.3);
+}
+.simpolo-showcase-banner[hidden] {
+  display: none;
+}
+.simpolo-banner-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+.simpolo-banner-brand {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+.simpolo-official-logo {
+  height: 44px;
+  width: auto;
+  background: #FFFFFF;
+  padding: 5px 10px;
+  border-radius: 6px;
+  object-fit: contain;
+}
+.simpolo-banner-title {
+  font-size: 1.15rem;
+  font-weight: 800;
+  color: #FFFFFF;
+  margin: 0 0 3px;
+}
+.simpolo-banner-sub {
+  font-size: 0.84rem;
+  color: #CBD5E1;
+  margin: 0;
+}
+.btn-simpolo-reset {
+  background: #FF7900;
+  color: #FFFFFF;
+  border: none;
+  border-radius: 6px;
+  padding: 8px 14px;
+  font-size: 0.8rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+.btn-simpolo-reset:hover {
+  background: #E56B00;
+}
+.simpolo-detail-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 8px 0 12px;
+}
+.simpolo-meta-chip {
+  font-size: 0.78rem;
+  background: #F1F5F9;
+  color: #334155;
+  padding: 4px 10px;
+  border-radius: 999px;
+  border: 1px solid #E2E8F0;
+}
+.simpolo-availability-chip {
+  background: #FFF7ED;
+  color: #C2410C;
+  border-color: #FDBA74;
+  font-weight: 700;
+}
+.simpolo-variants-box {
+  background: #F8FAFC;
+  border: 1px solid #E2E8F0;
+  border-radius: 8px;
+  padding: 12px 14px;
+  margin-bottom: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.variant-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.variant-label {
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: #03122E;
+}
+.variant-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.variant-chip {
+  padding: 5px 12px;
+  font-size: 0.78rem;
+  font-weight: 600;
+  border: 1px solid #CBD5E1;
+  border-radius: 6px;
+  background: #FFFFFF;
+  color: #334155;
+  cursor: pointer;
+  transition: border-color 0.12s ease;
+}
+.variant-chip:hover {
+  border-color: #FF7900;
+  color: #03122E;
+}
+.variant-chip.active {
+  background: #061426;
+  color: #FFFFFF;
+  border-color: #061426;
 }

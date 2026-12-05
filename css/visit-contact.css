@@ -1,0 +1,487 @@
+:is(.visit-contact, .showroom-contact) {
+  --visit-navy: #061426;
+  --visit-orange: #ff7900;
+  --visit-green: var(--green-action, #087945);
+}
+
+:is(.visit-contact, .showroom-contact) .visit-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 44px;
+  padding: 10px 14px;
+  border: 1px solid transparent;
+  border-radius: 8px;
+  font-size: .94rem;
+  font-weight: 700;
+  line-height: 1.25;
+  text-align: center;
+  text-decoration: none;
+  transition: background-color var(--transition-fast), border-color var(--transition-fast);
+}
+
+:is(.visit-contact, .showroom-contact) .visit-button svg,
+.visit-contact :is(.visit-info-icon, .visit-details li, .visit-review-link) svg {
+  flex: none;
+  width: 18px;
+  height: 18px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+:is(.visit-contact, .showroom-contact) .visit-button-outline {
+  border-color: #c7d2df;
+  background: #fff;
+  color: var(--visit-navy);
+}
+
+:is(.visit-contact, .showroom-contact) .visit-button-outline:hover {
+  border-color: #df8641;
+  background: #fff6eb;
+}
+
+:is(.visit-contact, .showroom-contact) .visit-button-orange {
+  background: var(--visit-orange);
+  color: var(--visit-navy);
+}
+
+:is(.visit-contact, .showroom-contact) .visit-button-orange:hover {
+  background: #ff932e;
+}
+
+:is(.visit-contact, .showroom-contact) .visit-button-navy {
+  background: var(--visit-navy);
+  color: #fff;
+}
+
+:is(.visit-contact, .showroom-contact) .visit-button-navy:hover {
+  background: #18324f;
+}
+
+:is(.visit-contact, .showroom-contact) .visit-button-whatsapp {
+  background: var(--visit-green);
+  color: #fff;
+}
+
+:is(.visit-contact, .showroom-contact) .visit-button-whatsapp:hover {
+  background: #086539;
+}
+
+.visit-contact {
+  --visit-border: #dce4ed;
+  --visit-muted: #526176;
+  --visit-gap: clamp(12px, 1.65vw, 24px);
+  --visit-padding: clamp(16px, 2vw, 28px);
+  padding-block: clamp(32px, 4.4vw, 64px);
+  border-top: 1px solid var(--visit-border);
+  background: #f6f8fb;
+  color: var(--visit-navy);
+}
+
+.visit-contact .visit-heading {
+  margin-bottom: clamp(20px, 2.3vw, 32px);
+  text-align: center;
+}
+
+.visit-contact .visit-heading h2 {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: clamp(8px, 1.4vw, 22px);
+  font-size: clamp(1.75rem, 3.2vw, 3.1rem);
+  font-weight: 850;
+  letter-spacing: -.035em;
+  line-height: 1.13;
+}
+
+.visit-contact .visit-heading h2::before,
+.visit-contact .visit-heading h2::after {
+  content: "";
+  flex: 0 1 clamp(14px, 4vw, 60px);
+  height: 2px;
+  border-radius: 2px;
+  background: linear-gradient(90deg, #ffcf9e, var(--visit-orange));
+}
+
+.visit-contact .visit-heading h2::after {
+  transform: scaleX(-1);
+}
+
+.visit-contact .visit-heading p {
+  max-width: 76ch;
+  margin: 9px auto 0;
+  color: var(--visit-muted);
+  font-size: clamp(.93rem, 1.22vw, 1.04rem);
+}
+
+.visit-contact :is(.visit-overview, .visit-grid) {
+  display: grid;
+  gap: var(--visit-gap);
+}
+
+.visit-contact .visit-overview {
+  align-items: center;
+  margin-bottom: var(--visit-gap);
+}
+
+.visit-contact .visit-info,
+.visit-contact .visit-card {
+  min-width: 0;
+  border: 1px solid var(--visit-border);
+  border-radius: var(--radius-lg);
+  background: #fff;
+}
+
+.visit-contact .visit-info {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  align-self: stretch;
+  padding: 12px clamp(12px, 1.5vw, 20px);
+  font-size: .94rem;
+}
+
+.visit-contact .visit-info-icon {
+  display: grid;
+  flex: none;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: #fff0de;
+  color: #a94d00;
+}
+
+.visit-contact .visit-info-icon svg {
+  width: 21px;
+  height: 21px;
+}
+
+.visit-contact .visit-info h3 {
+  margin-bottom: 2px;
+  font-size: 1rem;
+  font-weight: 750;
+}
+
+.visit-contact :is(.visit-info p, .visit-hours) {
+  color: var(--visit-muted);
+}
+
+.visit-contact .visit-hours {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px 8px;
+}
+
+.visit-contact .visit-status {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 2px 8px;
+  border: 0;
+  background: #e8f6ed;
+  color: #08643b;
+  font-size: .74rem;
+  font-weight: 700;
+}
+
+.visit-contact .visit-status::before {
+  content: "";
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: currentColor;
+}
+
+.visit-contact .visit-status.closed {
+  background: #fceced;
+  color: #9a222c;
+}
+
+.visit-contact .visit-chat {
+  min-height: 52px;
+  padding-inline: clamp(13px, 1.6vw, 24px);
+  border-radius: 10px;
+  box-shadow: 0 5px 16px #08794524;
+  font-size: 1rem;
+}
+
+.visit-contact .visit-chat svg:first-child,
+.visit-contact .visit-form button svg {
+  width: 21px;
+  height: 21px;
+}
+
+.visit-contact .visit-card {
+  box-shadow: 0 4px 14px #102a430a;
+}
+
+.visit-contact :is(.visit-location, .visit-assistance) {
+  display: flex;
+  flex-direction: column;
+}
+
+.visit-contact .visit-map {
+  position: relative;
+}
+
+.visit-contact .visit-map-frame {
+  height: clamp(270px, 55vw, 320px);
+  min-height: 0;
+  margin: 0;
+  border: 0;
+  border-radius: calc(var(--radius-lg) - 1px) calc(var(--radius-lg) - 1px) 0 0;
+  background: #eaf0f5;
+}
+
+.visit-contact .visit-map-frame > iframe {
+  height: 100%;
+  min-height: 0;
+}
+
+.visit-contact .visit-map-frame .showroom-map-message {
+  color: var(--visit-muted);
+}
+
+.visit-contact .visit-map-link {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  box-shadow: 0 2px 8px #102a4324;
+  font-size: .88rem;
+}
+
+.visit-contact .visit-business,
+.visit-contact .visit-enquiry {
+  flex: 1;
+  padding: var(--visit-padding);
+}
+
+.visit-contact .visit-business {
+  display: flex;
+  flex-direction: column;
+}
+
+.visit-contact :is(.visit-business, .visit-enquiry) h3 {
+  font-size: clamp(1.38rem, 2.15vw, 1.9rem);
+  font-weight: 800;
+  letter-spacing: -.025em;
+  line-height: 1.2;
+}
+
+.visit-contact .visit-business-type,
+.visit-contact .visit-enquiry > p {
+  margin-top: 6px;
+  color: var(--visit-muted);
+  font-size: .94rem;
+}
+
+.visit-contact .visit-business-type {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2px 10px;
+}
+
+.visit-contact .visit-business-type span::before {
+  content: "·";
+  margin-right: 10px;
+}
+
+.visit-contact .visit-details {
+  display: grid;
+  gap: 8px 16px;
+  margin: 16px 0;
+  list-style: none;
+}
+
+.visit-contact .visit-details li {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  font-size: .94rem;
+}
+
+.visit-contact .visit-details svg {
+  margin-top: 1px;
+  color: #ab5000;
+}
+
+.visit-contact .visit-details a {
+  font-weight: 700;
+}
+
+.visit-contact .visit-details a:hover {
+  text-decoration: underline;
+}
+
+.visit-contact .visit-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: auto;
+}
+
+.visit-contact .visit-form {
+  display: grid;
+  gap: 12px;
+  margin-top: 17px;
+}
+
+.visit-contact .visit-field label {
+  display: block;
+  margin-bottom: 5px;
+  font-size: .92rem;
+  font-weight: 700;
+}
+
+.visit-contact .visit-field label span {
+  color: var(--visit-muted);
+  font-size: .84rem;
+  font-weight: 400;
+}
+
+.visit-contact .visit-field :is(input, textarea) {
+  display: block;
+  width: 100%;
+  min-height: 44px;
+  padding: 9px 11px;
+  border: 1px solid #b9c7d6;
+  border-radius: 8px;
+  background: #fff;
+  color: var(--visit-navy);
+  font: inherit;
+  font-size: 16px;
+}
+
+.visit-contact .visit-field textarea {
+  min-height: 96px;
+  resize: vertical;
+}
+
+.visit-contact .visit-field textarea::placeholder {
+  color: #596a7e;
+}
+
+.visit-contact .visit-form button {
+  width: 100%;
+  min-height: 48px;
+}
+
+.visit-contact .visit-reviews {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 12px;
+  padding: 14px var(--visit-padding);
+  border-top: 1px solid var(--visit-border);
+  border-radius: 0 0 calc(var(--radius-lg) - 1px) calc(var(--radius-lg) - 1px);
+  background: #f8fafc;
+}
+
+.visit-contact .visit-google-mark {
+  flex: none;
+  width: 25px;
+  height: 25px;
+}
+
+.visit-contact .visit-reviews h3 {
+  font-size: .94rem;
+  font-weight: 750;
+}
+
+.visit-contact .visit-reviews p {
+  color: var(--visit-muted);
+  font-size: .84rem;
+}
+
+.visit-contact .visit-review-rating {
+  margin-left: 5px;
+}
+
+.visit-contact .visit-review-rating > [aria-hidden] {
+  color: #a95a00;
+}
+
+.visit-contact .visit-review-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  min-height: 44px;
+  margin-left: auto;
+  color: #9a4400;
+  font-size: .9rem;
+  font-weight: 750;
+}
+
+.visit-contact .visit-review-link:hover {
+  text-decoration: underline;
+}
+
+.visit-contact .visit-review-link svg {
+  width: 15px;
+  height: 15px;
+}
+
+@media (min-width: 640px) {
+  .visit-contact .visit-overview {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .visit-contact .visit-chat {
+    grid-column: 1 / -1;
+  }
+
+  .visit-contact .visit-details {
+    grid-template-columns: minmax(0, 1.45fr) minmax(0, 1fr);
+  }
+}
+
+@media (min-width: 960px) {
+  .visit-contact .visit-overview {
+    grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr) auto;
+  }
+
+  .visit-contact .visit-chat {
+    grid-column: auto;
+  }
+
+  .visit-contact .visit-grid {
+    grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
+  }
+
+  .visit-contact .visit-map-frame {
+    height: clamp(320px, 25.5vw, 376px);
+  }
+}
+
+@media (max-width: 479px) {
+  .visit-contact .visit-business-type span::before {
+    content: none;
+  }
+
+  .visit-contact .visit-actions {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .visit-contact .visit-actions .visit-button:first-child {
+    grid-column: 1 / -1;
+  }
+
+  .visit-contact .visit-actions .visit-button {
+    padding-inline: 7px;
+  }
+
+  .visit-contact .visit-review-link {
+    margin-left: 37px;
+  }
+
+  .visit-contact .visit-reviews {
+    row-gap: 0;
+  }
+}

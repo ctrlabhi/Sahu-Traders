@@ -26,6 +26,7 @@ document.addEventListener('DOMContentLoaded', async () => {
 
   // Update Page Title
   document.title = `${product.name} | Sahu Traders - Kothia, Samastipur`;
+  const hasPrice = product.price !== null && product.price !== undefined;
 
   // Inject Product Schema JSON-LD
   let schemaScript = document.getElementById('productSchemaJsonLd');
@@ -45,10 +46,10 @@ document.addEventListener('DOMContentLoaded', async () => {
       '@type': 'Brand',
       name: product.brand || 'Standard Grade'
     },
-    offers: {
+    ...(hasPrice && !product.cement && { offers: {
       '@type': 'Offer',
       priceCurrency: 'INR',
-      price: product.price || 0,
+      price: product.price,
       priceValidUntil: '2026-12-31',
       availability: 'https://schema.org/InStock',
       seller: {
@@ -56,23 +57,35 @@ document.addEventListener('DOMContentLoaded', async () => {
         name: 'Sahu Traders',
         telephone: '+919430047804'
       }
-    }
+    } })
   });
 
   // Render Product Details
   const initialQty = product.minimumQuantity || 1;
-  const hasPrice = product.price !== null && product.price !== undefined;
   const initialSubtotal = hasPrice ? product.price * initialQty : null;
-  const gallery = product.images?.length ? product.images : [product.image || 'assets/images/categories/cat-tiles.webp'];
+  const isSimpolo = product.brand?.toLowerCase() === 'simpolo';
+  const fallbackImg = product.imageProvenance === 'Model Photo Unavailable'
+    ? 'assets/images/products/photo-unavailable.svg'
+    : 'assets/images/categories/cat-tiles.webp';
+  const gallery = product.images?.length ? product.images : [product.image || fallbackImg];
+  const cement = product.cement;
+  const hasPackshot = cement?.photo === 'manufacturer';
+  const hasZoom = hasPackshot || (isSimpolo && product.imageProvenance !== 'Model Photo Unavailable');
+  const sizesList = Array.isArray(product.sizes) ? product.sizes : [];
+  const finishesList = Array.isArray(product.finishes) ? product.finishes : [];
+  let selectedSize = sizesList[0] || '';
+  let selectedFinish = finishesList[0] || '';
+  const picture = `<img id="mainGalleryImg" src="${gallery[0]}" alt="${escapeHtml(product.name)}"
+    ${product.imageWidth ? `width="${product.imageWidth}" height="${product.imageHeight}"` : ''} fetchpriority="high">`;
 
   wrapper.innerHTML = `
     <div class="product-details-container">
       <!-- Left: Image Gallery -->
       <div class="gallery-column">
         <div class="gallery-main">
-          <img id="mainGalleryImg" src="${gallery[0]}" alt="${escapeHtml(product.name)}" fetchpriority="high">
+          ${hasZoom ? `<button class="cement-zoom-trigger" type="button" aria-label="Enlarge product photo">${picture}</button>` : picture}
         </div>
-        <p class="product-image-note" id="galleryImageNote">${productImageNote(gallery[0])}</p>
+        <p class="product-image-note" id="galleryImageNote">${productImageNote(gallery[0], product)}</p>
         <div class="gallery-thumbs" ${gallery.length < 2 ? 'hidden' : ''}>
           ${gallery.map((img, idx) => `
             <button type="button" class="gallery-thumb ${idx === 0 ? 'active' : ''}" data-src="${img}" aria-label="View image ${idx + 1}" aria-pressed="${idx === 0}">
@@ -88,7 +101,19 @@ document.addEventListener('DOMContentLoaded', async () => {
           product.brandStatus === 'confirmed' ? product.brand : (product.subcategory || product.category)
         )}</span>
         <h1 class="product-main-heading">${escapeHtml(product.name)}</h1>
-        <p style="font-size: 0.88rem; color: #475569; margin-bottom: 16px;">Category: <strong>${escapeHtml(product.category)}</strong> ${product.subcategory ? `• <em>${escapeHtml(product.subcategory)}</em>` : ''}</p>
+        ${cement ? `
+          <p class="cement-detail-pack">${escapeHtml([
+            cement.type || 'Cement type on enquiry',
+            cement.grade && `Grade ${cement.grade}`,
+            cement.packLabel || 'Bag size on enquiry'
+          ].filter(Boolean).join(' · '))}</p>` : isSimpolo ? `
+          <div class="simpolo-detail-meta">
+            ${product.collection ? `<span class="simpolo-meta-chip">Collection: <strong>${escapeHtml(product.collection)}</strong></span>` : ''}
+            ${product.modelCode ? `<span class="simpolo-meta-chip">Model: <strong>${escapeHtml(product.modelCode)}</strong></span>` : ''}
+            <span class="simpolo-meta-chip simpolo-availability-chip">${escapeHtml(product.availabilityStatus || 'Check Availability')}</span>
+          </div>
+          <p style="font-size: 0.88rem; color: #475569; margin-bottom: 16px;">Category: <strong>${escapeHtml(product.category)}</strong> ${product.subcategory ? `• <em>${escapeHtml(product.subcategory)}</em>` : ''}</p>` : `
+          <p style="font-size: 0.88rem; color: #475569; margin-bottom: 16px;">Category: <strong>${escapeHtml(product.category)}</strong> ${product.subcategory ? `• <em>${escapeHtml(product.subcategory)}</em>` : ''}</p>`}
 
         <!-- Pricing Block -->
         <div class="price-box">
@@ -111,42 +136,70 @@ document.addEventListener('DOMContentLoaded', async () => {
           </div>
         </div>
 
+        ${(sizesList.length > 0 || finishesList.length > 0) ? `
+          <div class="simpolo-variants-box" id="simpoloVariantsBox">
+            ${sizesList.length > 0 ? `
+              <div class="variant-group">
+                <span class="variant-label">Select Size:</span>
+                <div class="variant-chips" data-variant-type="size">
+                  ${sizesList.map((sz, idx) => `<button type="button" class="variant-chip${idx === 0 ? ' active' : ''}" data-value="${escapeHtml(sz)}" aria-pressed="${idx === 0}">${escapeHtml(sz)}</button>`).join('')}
+                </div>
+              </div>
+            ` : ''}
+            ${finishesList.length > 0 ? `
+              <div class="variant-group">
+                <span class="variant-label">Finish:</span>
+                <div class="variant-chips" data-variant-type="finish">
+                  ${finishesList.map((fn, idx) => `<button type="button" class="variant-chip${idx === 0 ? ' active' : ''}" data-value="${escapeHtml(fn)}" aria-pressed="${idx === 0}">${escapeHtml(fn)}</button>`).join('')}
+                </div>
+              </div>
+            ` : ''}
+          </div>
+        ` : ''}
+
         <!-- Quantity Selector -->
         <div style="margin-bottom: 20px;">
           <label for="detailsQtyInput" style="display: block; font-size: 0.85rem; font-weight: 700; color: #03122E; margin-bottom: 8px;">
-            Required quantity
+            Required quantity ${initialQty > 1 ? `<span style="font-weight: 600; color: #64748B; font-size: 0.78rem;">(Min. order: ${initialQty} ${escapeHtml(product.unit)})</span>` : ''}
           </label>
           <div style="display: flex; align-items: center; gap: 12px;">
             <div class="qty-control" style="border-width: 1.5px;">
               <button type="button" class="qty-btn" id="detailsQtyMinus" aria-label="Decrease quantity">−</button>
-              <input type="number" class="qty-input" id="detailsQtyInput" inputmode="numeric" value="${initialQty}" min="1" max="99999">
+              <input type="number" class="qty-input" id="detailsQtyInput" inputmode="${isDecimalUnit(product.unit) ? 'decimal' : 'numeric'}" value="${initialQty}" min="${isDecimalUnit(product.unit) ? '0.01' : '1'}" max="99999" step="${isDecimalUnit(product.unit) ? '0.5' : '1'}">
               <button type="button" class="qty-btn" id="detailsQtyPlus" aria-label="Increase quantity">+</button>
             </div>
             <span style="font-size: 0.85rem; color: #64748B; font-weight: 600;">${escapeHtml(product.unit)}</span>
           </div>
         </div>
 
-        <!-- Enquiry actions -->
+        <!-- Shopping & Enquiry actions -->
         <form id="detailsEnquiryForm">
+          <div class="btn-action-group" style="margin-bottom: 16px;">
+            <button type="button" id="detailsAddToCartBtn" class="hero-cta-btn" style="background: #061426; color: #FFFFFF; box-shadow: 0 4px 12px rgba(6,20,38,0.28);">
+              <svg viewBox="0 0 24 24" style="width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 2;"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 002 1.61h9.72a2 2 0 002-1.61L23 6H6"/></svg>
+              <span>Add to Cart</span>
+            </button>
+
+            <button type="button" id="detailsBuyNowBtn" class="hero-cta-btn" style="background: #FF7900; color: #FFFFFF; box-shadow: 0 4px 12px rgba(255,121,0,0.32);">
+              <svg viewBox="0 0 24 24" style="width: 18px; height: 18px; fill: currentColor;"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+              <span>Buy Now</span>
+            </button>
+          </div>
+
           <div class="form-group">
-            <label for="detailsEnquiryArea" class="form-label">Village, town or area for WhatsApp</label>
+            <label for="detailsEnquiryArea" class="form-label">Village, town or area for quick WhatsApp enquiry</label>
             <input type="text" name="area" id="detailsEnquiryArea" class="form-control" maxlength="100" autocomplete="address-level2" placeholder="e.g. Kothia, Samastipur" required>
           </div>
           <div class="btn-action-group">
-          <button type="button" id="detailsAddToCartBtn" class="hero-cta-btn" style="background: var(--color-primary-navy); box-shadow: 0 4px 12px rgba(3,18,46,0.3);">
-            <svg viewBox="0 0 24 24" style="width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 2;"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 002 1.61h9.72a2 2 0 002-1.61L23 6H6"/></svg>
-            <span>Add to Enquiry Cart</span>
-          </button>
-          
-          <button type="submit" id="detailsWhatsAppBtn" class="hero-cta-btn" style="background: #25D366; box-shadow: 0 4px 12px rgba(37,211,102,0.35);">
-            <svg viewBox="0 0 24 24" style="width: 18px; height: 18px; fill: currentColor;"><path d="M17.5 14.4c-.2-.1-1.4-.7-1.6-.8-.2-.1-.4-.1-.5.1-.2.2-.6.8-.8.9-.1.2-.3.2-.5.1-.2-.1-.9-.3-1.8-1.1-.7-.6-1.1-1.3-1.3-1.6-.1-.2 0-.4.1-.5.1-.1.2-.2.3-.4.1-.1.1-.2.2-.4.1-.1 0-.3 0-.4-.1-.1-.5-1.3-.7-1.8-.2-.5-.4-.4-.5-.4h-.5c-.2 0-.5.1-.7.3-.3.3-1 1-1 2.4s1 2.8 1.2 3c.2.2 2 3.1 4.9 4.3.7.3 1.2.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.3-.7.3-1.3.2-1.4-.1-.1-.3-.2-.5-.3z"/></svg>
-            <span>Enquire on WhatsApp</span>
-          </button>
+            <button type="submit" id="detailsWhatsAppBtn" class="hero-cta-btn" style="background: #25D366; box-shadow: 0 4px 12px rgba(37,211,102,0.35);">
+              <svg viewBox="0 0 24 24" style="width: 18px; height: 18px; fill: currentColor;"><path d="M17.5 14.4c-.2-.1-1.4-.7-1.6-.8-.2-.1-.4-.1-.5.1-.2.2-.6.8-.8.9-.1.2-.3.2-.5.1-.2-.1-.9-.3-1.8-1.1-.7-.6-1.1-1.3-1.3-1.6-.1-.2 0-.4.1-.5.1-.1.2-.2.3-.4.1-.1.1-.2.2-.4.1-.1 0-.3 0-.4-.1-.1-.5-1.3-.7-1.8-.2-.5-.4-.4-.5-.4h-.5c-.2 0-.5.1-.7.3-.3.3-1 1-1 2.4s1 2.8 1.2 3c.2.2 2 3.1 4.9 4.3.7.3 1.2.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.3-.7.3-1.3.2-1.4-.1-.1-.3-.2-.5-.3z"/></svg>
+              <span>Enquire on WhatsApp</span>
+            </button>
 
-          <a href="tel:+919430047804" class="hero-cta-btn" style="background: var(--color-btn-gradient);">
-            <svg viewBox="0 0 24 24" style="width: 16px; height: 16px; fill: currentColor;"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
-            <span>Call Now</span>
-          </a>
+            <a href="tel:+919430047804" class="hero-cta-btn" style="background: #03122E; color: #FFFFFF;">
+              <svg viewBox="0 0 24 24" style="width: 16px; height: 16px; fill: currentColor;"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+              <span>Call Now</span>
+            </a>
           </div>
         </form>
 
@@ -158,7 +211,7 @@ document.addEventListener('DOMContentLoaded', async () => {
     </div>
     <div class="details-specifications">
       <section class="details-section">
-        <h2>Material Description</h2>
+        <h2>${cement ? 'Product Overview' : 'Material Description'}</h2>
         <p>${escapeHtml(product.description || '')}</p>
       </section>
       ${product.specifications ? `
@@ -176,7 +229,55 @@ document.addEventListener('DOMContentLoaded', async () => {
           </table>
         </section>
       ` : ''}
+      ${cement ? `
+        <section class="details-section">
+          <h2>Manufacturer-Recommended Applications</h2>
+          <p>${escapeHtml(cement.applications || 'Product-specific applications are not specified in the published source.')}</p>
+          <p>For structural work, confirm the cement selection with a qualified engineer.</p>
+        </section>
+        <section class="details-section">
+          <h2>Packaging Information</h2>
+          <p>${escapeHtml(cement.packLabel || 'Confirm the available bag size before ordering.')}</p>
+        </section>
+        <section class="details-section">
+          <h2>Storage and Handling</h2>
+          <p>${escapeHtml(cement.storage || 'Follow the storage, handling and shelf-life instructions on the bag supplied.')}</p>
+          ${cement.source ? `<p><a class="cement-source-link" href="${escapeHtml(cement.source)}" target="_blank" rel="noopener noreferrer">Manufacturer product information ↗</a></p>` : ''}
+          ${cement.datasheet ? `<p><a class="cement-source-link" href="${escapeHtml(cement.datasheet)}" target="_blank" rel="noopener noreferrer">Manufacturer technical literature ↗</a></p>` : ''}
+        </section>` : isSimpolo ? `
+        ${product.packaging && (product.packaging.tilesPerBox || product.packaging.areaPerBox) ? `
+          <section class="details-section">
+            <h2>Packaging &amp; Coverage</h2>
+            <p>${escapeHtml([
+              product.packaging.tilesPerBox && `Tiles per box: ${product.packaging.tilesPerBox}`,
+              product.packaging.areaPerBox && `Coverage per box: ${product.packaging.areaPerBox} sq.ft`
+            ].filter(Boolean).join(' · '))}</p>
+          </section>
+        ` : ''}
+        ${product.applications?.length ? `
+          <section class="details-section">
+            <h2>Recommended Applications</h2>
+            <p>${escapeHtml(product.applications.join(', '))}</p>
+          </section>
+        ` : ''}
+        ${product.features?.length ? `
+          <section class="details-section">
+            <h2>Key Features</h2>
+            <p>${escapeHtml(product.features.join(' · '))}</p>
+          </section>
+        ` : ''}
+        ${product.sourceUrl ? `
+          <section class="details-section">
+            <h2>Manufacturer Reference</h2>
+            <p><a class="cement-source-link" href="${escapeHtml(product.sourceUrl)}" target="_blank" rel="noopener noreferrer">Official Simpolo Product Page ↗</a></p>
+          </section>
+        ` : ''}` : ''}
     </div>
+    ${hasZoom ? `
+      <dialog class="cement-packshot-dialog" aria-label="Enlarged product photo">
+        <form method="dialog"><button type="submit">Close</button></form>
+        <img alt="${escapeHtml(product.name)}">
+      </dialog>` : ''}
   `;
 
   // Gallery thumbnail click handler
@@ -189,9 +290,34 @@ document.addEventListener('DOMContentLoaded', async () => {
         t.setAttribute('aria-pressed', String(t === thumb));
       });
       mainImg.src = thumb.dataset.src;
-      document.getElementById('galleryImageNote').textContent = productImageNote(thumb.dataset.src);
+      document.getElementById('galleryImageNote').textContent = productImageNote(thumb.dataset.src, product);
     });
   });
+  if (hasZoom) {
+    const dialog = wrapper.querySelector('.cement-packshot-dialog');
+    wrapper.querySelector('.cement-zoom-trigger')?.addEventListener('click', () => {
+      dialog.querySelector('img').src = mainImg.currentSrc;
+      dialog.showModal();
+    });
+  }
+
+  wrapper.querySelectorAll('.variant-chips').forEach(group => {
+    group.addEventListener('click', event => {
+      const chip = event.target.closest('.variant-chip');
+      if (!chip) return;
+      group.querySelectorAll('.variant-chip').forEach(c => {
+        c.classList.toggle('active', c === chip);
+        c.setAttribute('aria-pressed', String(c === chip));
+      });
+      if (group.dataset.variantType === 'size') selectedSize = chip.dataset.value;
+      if (group.dataset.variantType === 'finish') selectedFinish = chip.dataset.value;
+    });
+  });
+
+  function getSelectedVariant() {
+    if (!selectedSize && !selectedFinish) return null;
+    return { size: selectedSize, finish: selectedFinish };
+  }
 
   // Quantity Stepper and Subtotal Update
   const qtyInput = document.getElementById('detailsQtyInput');
@@ -200,33 +326,39 @@ document.addEventListener('DOMContentLoaded', async () => {
   const subtotalEl = document.getElementById('subtotalDisplay');
 
   function updateSubtotal() {
-    const qty = normalizeQuantity(qtyInput.value);
+    const qty = normalizeQuantity(qtyInput.value, initialQty, product.unit);
     if (hasPrice && subtotalEl) {
-      const sub = product.price * qty;
+      const sub = Math.round(product.price * qty * 100) / 100;
       subtotalEl.innerHTML = `Estimated subtotal <strong>₹ ${sub.toLocaleString('en-IN')}</strong> (${qty} ${escapeHtml(product.unit)})`;
     }
   }
 
+  const stepDelta = isDecimalUnit(product.unit) && String(product.unit).toLowerCase() === 'ton' ? 0.5 : 1;
   plusBtn.addEventListener('click', () => {
-    qtyInput.value = normalizeQuantity(normalizeQuantity(qtyInput.value) + 1);
+    qtyInput.value = normalizeQuantity(normalizeQuantity(qtyInput.value, initialQty, product.unit) + stepDelta, initialQty, product.unit);
     updateSubtotal();
   });
 
   minusBtn.addEventListener('click', () => {
-    qtyInput.value = normalizeQuantity(normalizeQuantity(qtyInput.value) - 1);
+    qtyInput.value = normalizeQuantity(normalizeQuantity(qtyInput.value, initialQty, product.unit) - stepDelta, initialQty, product.unit);
     updateSubtotal();
   });
 
   qtyInput.addEventListener('input', updateSubtotal);
   qtyInput.addEventListener('change', () => {
-    qtyInput.value = normalizeQuantity(qtyInput.value);
+    qtyInput.value = normalizeQuantity(qtyInput.value, initialQty, product.unit);
     updateSubtotal();
   });
 
-  // Add to Enquiry Cart button
+  // Add to Cart & Buy Now buttons
   document.getElementById('detailsAddToCartBtn').addEventListener('click', () => {
-    const qty = normalizeQuantity(qtyInput.value);
-    CartManager.addItem(product.id, qty);
+    const qty = normalizeQuantity(qtyInput.value, initialQty, product.unit);
+    CartManager.addItem(product.id, qty, getSelectedVariant());
+  });
+
+  document.getElementById('detailsBuyNowBtn').addEventListener('click', () => {
+    const qty = normalizeQuantity(qtyInput.value, initialQty, product.unit);
+    CartManager.buyNow(product.id, qty, getSelectedVariant());
   });
 
   document.getElementById('detailsEnquiryForm').addEventListener('submit', event => {
@@ -234,11 +366,32 @@ document.addEventListener('DOMContentLoaded', async () => {
     const area = readEnquiryArea(event.currentTarget);
     if (!area || !qtyInput.reportValidity()) return;
     const quantity = Number(qtyInput.value) || Number(qtyInput.min);
-    openMaterialEnquiry([{ name: product.name, quantity, unit: product.unit }], area);
+    const v = getSelectedVariant();
+    const vText = v ? [v.size && `Size: ${v.size}`, v.finish && `Finish: ${v.finish}`].filter(Boolean).join(', ') : '';
+    const displayName = vText ? `${product.name} (${vText})` : product.name;
+    openMaterialEnquiry([{ name: displayName, quantity, unit: product.unit }], area);
   });
 
   // Render Related Products (same category, excluding current product)
-  const related = products.filter(p => p.categorySlug === product.categorySlug && p.id !== product.id).slice(0, 4);
+  const related = products.filter(p => !p.catalogueHidden && p.id !== product.id && (
+    isSimpolo
+      ? (p.brand?.toLowerCase() === 'simpolo' && (p.simpoloType || 'tiles') === (product.simpoloType || 'tiles'))
+      : (p.categorySlug === product.categorySlug && (!cement || p.cement))
+  ))
+    .sort((a, b) => {
+      if (isSimpolo && product.collection) {
+        return Number(b.collection === product.collection) - Number(a.collection === product.collection);
+      }
+      return cement ? Number(b.brand === product.brand) - Number(a.brand === product.brand) : 0;
+    })
+    .slice(0, 4);
+  if (cement) {
+    const heading = relatedGrid?.parentElement.querySelector('h2');
+    if (heading) heading.textContent = 'Related Cement Products';
+  } else if (isSimpolo) {
+    const heading = relatedGrid?.parentElement.querySelector('h2');
+    if (heading) heading.textContent = product.collection ? `More from Simpolo ${product.collection}` : 'Related Simpolo Products';
+  }
   if (relatedGrid && related.length) {
     relatedGrid.innerHTML = related.map(renderProductCard).join('');
     initProductCardControls(relatedGrid);

@@ -9,26 +9,41 @@ function renderProductCard(item) {
   const hasPrice = item.price !== null && item.price !== undefined;
   const priceStr = hasPrice ? `₹ ${item.price.toLocaleString('en-IN')}` : 'Contact for Price';
   const initialSubtotal = hasPrice ? item.price * minQty : null;
-  const thumb = (item.images && item.images[0]) || item.image || 'assets/images/categories/cat-tiles.webp';
+  const thumb = item.thumbnail || item.images?.[0] || item.image || (item.imageProvenance === 'Model Photo Unavailable' ? 'assets/images/products/photo-unavailable.svg' : 'assets/images/categories/cat-tiles.webp');
+  const unit = item.unit || 'Unit';
+  const decimal = typeof isDecimalUnit === 'function' && isDecimalUnit(unit);
+  const cementTypes = item.cement?.typeFilters;
+  const categoryLabel = cementTypes?.length > 1
+    ? cementTypes.map(type => type === 'Composite Cement' ? 'PCC' : type.replace(' Cement', '')).join(' / ')
+    : item.subcategory || item.category;
+  const isSimpolo = item.brand?.toLowerCase() === 'simpolo';
+  const simpoloMeta = isSimpolo ? [
+    item.collection,
+    item.modelCode,
+    item.sizes?.[0]
+  ].filter(Boolean).slice(0, 2).join(' · ') : '';
 
   return `
-    <article class="product-item-card" data-id="${item.id}">
+    <article class="product-item-card${item.cement ? ' cement-product-card' : ''}${isSimpolo ? ' simpolo-product-card' : ''}" data-id="${item.id}" data-unit="${escapeHtml(unit)}">
       <div class="product-item-thumb">
         <a href="product-details.html?id=${item.id}" aria-label="View details for ${escapeHtml(item.name)}">
-          <img src="${thumb}" alt="" loading="lazy" decoding="async">
+          <img src="${thumb}" alt="" ${item.imageWidth ? `width="${item.imageWidth}" height="${item.imageHeight}"` : ''} loading="lazy" decoding="async">
         </a>
         <span class="product-badge">${escapeHtml(productCardBadge(item))}</span>
       </div>
       <div class="product-item-details">
-        <p class="product-image-note">${productImageNote(thumb)}</p>
-        <span class="product-cat-label">${escapeHtml(item.subcategory || item.category)}</span>
+        <p class="product-image-note">${productImageNote(thumb, item)}</p>
+        <span class="product-cat-label">${escapeHtml(categoryLabel)}</span>
         <h3 class="product-item-title">
           <a href="product-details.html?id=${item.id}">${escapeHtml(item.name)}</a>
         </h3>
+        ${item.cement ? `<p class="cement-card-pack">${escapeHtml([
+          item.cement.grade && `Grade ${item.cement.grade}`, item.cement.packLabel || 'Pack size on enquiry'
+        ].filter(Boolean).join(' · '))}</p>` : simpoloMeta ? `<p class="cement-card-pack">${escapeHtml(simpoloMeta)}</p>` : ''}
 
         <div class="product-price-row">
           <span class="product-price-label">${priceStr}</span>
-          ${hasPrice ? `<span class="product-unit">/ ${escapeHtml(item.unit)}</span>` : ''}
+          ${hasPrice ? `<span class="product-unit">/ ${escapeHtml(unit)}</span>` : ''}
           ${hasPrice ? `<span class="indicative-badge">Indicative Price</span>` : ''}
         </div>
 
@@ -36,26 +51,31 @@ function renderProductCard(item) {
           <div class="card-subtotal-text">
             Est. subtotal ₹ ${initialSubtotal.toLocaleString('en-IN')}
           </div>
-        ` : ''}
+        ` : item.cement ? '<p class="card-subtotal-text">Subtotal on enquiry</p>' : ''}
 
         <div class="product-qty-row">
           <span class="product-qty-label">Qty</span>
           <div class="qty-control">
             <button type="button" class="qty-btn minus" aria-label="Decrease quantity">−</button>
-            <input type="number" class="qty-input" value="${minQty}" min="1" max="99999" inputmode="numeric" aria-label="Quantity in ${escapeHtml(item.unit)}" data-unit-price="${hasPrice ? item.price : 0}">
+            <input type="number" class="qty-input" value="${minQty}" min="${decimal ? '0.01' : '1'}" max="99999" step="${decimal ? '0.5' : '1'}" inputmode="${decimal ? 'decimal' : 'numeric'}" aria-label="Quantity in ${escapeHtml(unit)}" data-unit-price="${hasPrice ? item.price : ''}">
             <button type="button" class="qty-btn plus" aria-label="Increase quantity">+</button>
           </div>
-          <span class="product-unit">${escapeHtml(item.unit)}</span>
+          <span class="product-unit">${escapeHtml(unit)}</span>
         </div>
 
         <div class="product-actions-row">
           <button type="button" class="btn-add-cart">
-            Add to Enquiry
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 002 1.61h9.72a2 2 0 002-1.61L23 6H6"/></svg>
+            <span>Add to Cart</span>
           </button>
-          <a href="product-details.html?id=${item.id}" class="btn-whatsapp-quote">
-            Details
-          </a>
+          <button type="button" class="btn-buy-now">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+            <span>Buy Now</span>
+          </button>
         </div>
+        <a href="product-details.html?id=${item.id}" class="product-card-details-link">
+          Product Details &rarr;
+        </a>
       </div>
     </article>
   `;
@@ -64,23 +84,31 @@ function renderProductCard(item) {
 function initProductCardControls(grid) {
   function updateSubtotal(card, input) {
     const subtotal = card.querySelector('.card-subtotal-text');
-    if (subtotal) {
+    if (subtotal && input.dataset.unitPrice !== '') {
       const price = Number(input.dataset.unitPrice);
-      subtotal.textContent = `Est. subtotal ₹ ${(price * normalizeQuantity(input.value)).toLocaleString('en-IN')}`;
+      const unit = card.dataset.unit || '';
+      const qty = normalizeQuantity(input.value, 1, unit);
+      subtotal.textContent = `Est. subtotal ₹ ${Math.round(price * qty * 100 / 100).toLocaleString('en-IN')}`;
     }
   }
 
   grid.addEventListener('click', event => {
-    const action = event.target.closest('.qty-btn, .btn-add-cart');
+    const action = event.target.closest('.qty-btn, .btn-add-cart, .btn-buy-now');
     if (!action) return;
     const card = action.closest('.product-item-card');
     const input = card.querySelector('.qty-input');
-    const quantity = normalizeQuantity(input.value);
+    const unit = card.dataset.unit || '';
+    const quantity = normalizeQuantity(input.value, 1, unit);
     if (action.matches('.btn-add-cart')) {
       CartManager.addItem(card.dataset.id, quantity);
       return;
     }
-    input.value = normalizeQuantity(quantity + (action.matches('.plus') ? 1 : -1));
+    if (action.matches('.btn-buy-now')) {
+      CartManager.buyNow(card.dataset.id, quantity);
+      return;
+    }
+    const delta = (typeof isDecimalUnit === 'function' && isDecimalUnit(unit) && unit.toLowerCase() === 'ton') ? 0.5 : 1;
+    input.value = normalizeQuantity(quantity + (action.matches('.plus') ? delta : -delta), 1, unit);
     updateSubtotal(card, input);
   });
 
@@ -88,8 +116,10 @@ function initProductCardControls(grid) {
     grid.addEventListener(type, event => {
       const input = event.target;
       if (!input.matches('.qty-input')) return;
-      if (type === 'change') input.value = normalizeQuantity(input.value);
-      updateSubtotal(input.closest('.product-item-card'), input);
+      const card = input.closest('.product-item-card');
+      const unit = card?.dataset.unit || '';
+      if (type === 'change') input.value = normalizeQuantity(input.value, 1, unit);
+      updateSubtotal(card, input);
     });
   }
 }

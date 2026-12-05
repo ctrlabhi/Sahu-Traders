@@ -173,6 +173,7 @@
   <meta name="twitter:card" content="summary_large_image">
   <link rel="stylesheet" href="css/premium.css">
   <link rel="stylesheet" href="css/footer.css">
+  <link rel="stylesheet" href="css/cement.css">
 </head>
 <body>
   <a href="#main-content" class="skip-link">Skip to main content</a>
@@ -233,7 +234,7 @@
           <span>Enquiry</span>
         </a>
         <span class="v-separator-dark"></span>
-        <a href="cart.html" class="action-cart">
+        <a href="cart.html" class="action-cart" aria-label="View Shopping Cart" title="Shopping Cart">
           <svg viewBox="0 0 24 24" fill="none" stroke="#03122E" stroke-width="2.2"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 002 1.61h9.72a2 2 0 002-1.61L23 6H6"/></svg>
           <span class="cart-badge">0</span>
         </a>
@@ -362,6 +363,9 @@
 
         <!-- Product Grid Area (Occupies remaining width) -->
         <div class="products-container">
+          <!-- Simpolo Brand Showcase Header (visible on category=simpolo) -->
+          <div class="simpolo-showcase-banner" id="simpoloShowcaseBanner" hidden></div>
+
           <!-- Dynamic Category Subfilters Bar -->
           <div class="dynamic-subfilters" id="dynamicSubfilters">
             <div class="subfilter-header">
@@ -371,6 +375,8 @@
             <div class="subfilter-pill-group" id="subfilterPillsContainer">
               <!-- Rendered dynamically -->
             </div>
+            <div class="cement-filters" id="cementFilters" hidden></div>
+            <div class="cement-filters simpolo-filters" id="simpoloFilters" hidden></div>
           </div>
 
           <!-- Catalog Toolbar (Filters button + Status + Sorting) -->
@@ -846,29 +852,21 @@
 
     <div class="footer-bottom-bar">
       <div class="site-container footer-bottom-layout">
-        <p class="footer-copyright">&copy; <span data-footer-year>2027</span> Sahu Traders. All Rights Reserved.</p>
+        <p class="footer-copyright">&copy; <span data-footer-year>2026</span> Sahu Traders. All Rights Reserved.</p>
         <!-- AbhishekKumar -->
-        <div class="footer-developer-credit">
-          <span>
-            Designed &amp; Developed by
-            <a href="https://wa.me/919135010134?text=Hello%20Abhishek%20Kumar%2C%20I%20visited%20the%20Sahu%20Traders%20website%20and%20would%20like%20to%20connect." target="_blank" rel="noopener noreferrer" aria-label="Chat with website developer Abhishek Kumar on WhatsApp"><strong>Abhishek Kumar</strong></a>
+        <div class="footer-bottom-right">
+          <span class="footer-developer-credit">
+            Developed &amp; Designed by
+            <a href="https://wa.me/919135010134?text=Hello%20Abhishek%2C%20I%20came%20across%20the%20Sahu%20Traders%20website%20and%20would%20like%20to%20discuss%20website%20development."
+              target="_blank" rel="noopener noreferrer"
+              aria-label="Chat with developer Abhishek Kumar on WhatsApp"><strong>Abhishek Kumar</strong></a>
           </span>
+          <span class="footer-bar-sep" aria-hidden="true">|</span>
+          <nav class="footer-site-links" aria-label="Footer support links">
+            <a href="contact.html">Help &amp; Support</a>
+          </nav>
         </div>
         <!-- AbhishekKumar -->
-        <div class="footer-contact-icons">
-          <a class="footer-icon-whatsapp" href="https://wa.me/919430047804" target="_blank" rel="noopener noreferrer"
-            aria-label="WhatsApp Sahu Traders">
-            <svg class="footer-icon" aria-hidden="true">
-              <use href="#footer-icon-whatsapp" />
-            </svg>
-          </a>
-          <a class="footer-icon-map" href="https://maps.app.goo.gl/7EXvJ3gmepK197v2A" data-business-map target="_blank"
-            rel="noopener noreferrer" aria-label="Sahu Traders on Google Maps">
-            <svg class="footer-icon" aria-hidden="true">
-              <use href="#footer-icon-pin" />
-            </svg>
-          </a>
-        </div>
       </div>
     </div>
   </footer>

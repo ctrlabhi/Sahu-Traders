@@ -21,14 +21,29 @@ function loadGlobalCatalog() {
   return catalogRequest;
 }
 
-function productImageNote(image) {
+function productImageNote(image, product) {
   if (image?.endsWith('/photo-unavailable.svg')) return 'Model photo unavailable';
+  if (product?.imageProvenance) return product.imageProvenance;
+  if (product?.cement?.photo === 'manufacturer') return 'Manufacturer packaging';
   return image?.includes('/products/tiles/tile-') ? 'Illustrative tile sample' : 'Representative image';
 }
 
-function normalizeQuantity(value, fallback = 1) {
-  const quantity = Number.parseInt(value, 10);
-  return Number.isFinite(quantity) ? Math.min(99999, Math.max(1, quantity)) : fallback;
+const DECIMAL_UNITS = new Set(['ton', 'kg', 'sq. ft.', 'cft', 'meter']);
+
+function isDecimalUnit(unit) {
+  return DECIMAL_UNITS.has(String(unit || '').trim().toLowerCase());
+}
+
+function normalizeQuantity(value, fallback = 1, unit = '') {
+  const num = Number(typeof value === 'string' ? value.trim() : value);
+  if (!Number.isFinite(num) || num <= 0) {
+    return fallback;
+  }
+  const clamped = Math.min(99999, num);
+  if (isDecimalUnit(unit)) {
+    return Math.max(0.01, Math.round(clamped * 100) / 100);
+  }
+  return Math.max(1, Math.round(clamped));
 }
 
 // Enquiry Cart Management via localStorage
@@ -52,20 +67,25 @@ const CartManager = {
     }
   },
 
-  addItem(productId, quantity = 1) {
+  addItem(productId, quantity = 1, variant = null) {
     const item = (GLOBAL_CATALOG && GLOBAL_CATALOG.length) ? GLOBAL_CATALOG.find(p => p.id === productId) : null;
     let cart = this.getCart();
-    const existingIndex = cart.findIndex(p => p.id === productId);
-    const addQty = normalizeQuantity(quantity);
+    const variantLabel = variant && (variant.size || variant.finish)
+      ? [variant.size && `Size: ${variant.size}`, variant.finish && `Finish: ${variant.finish}`].filter(Boolean).join(' · ')
+      : '';
+    const existingIndex = cart.findIndex(p => p.id === productId && (p.variant || '') === variantLabel);
+    const unit = item?.unit || cart[existingIndex]?.unit || 'Unit';
+    const addQty = normalizeQuantity(quantity, 1, unit);
 
     if (existingIndex > -1) {
-      cart[existingIndex].quantity = normalizeQuantity(cart[existingIndex].quantity + addQty);
+      cart[existingIndex].quantity = normalizeQuantity(cart[existingIndex].quantity + addQty, addQty, unit);
     } else if (item) {
       cart.push({
         id: item.id,
-        name: item.name,
+        name: variantLabel ? `${item.name} (${variantLabel})` : item.name,
+        variant: variantLabel || undefined,
         category: item.category,
-        brand: item.brand || 'Verified',
+        brand: item.brand || 'Standard Commercial',
         price: item.price !== undefined ? item.price : null,
         unit: item.unit || 'Unit',
         image: (item.images && item.images[0]) ? item.images[0] : (item.image || 'assets/images/categories/cat-tiles.webp'),
@@ -74,7 +94,8 @@ const CartManager = {
     } else {
       cart.push({
         id: productId,
-        name: productId,
+        name: variantLabel ? `${productId} (${variantLabel})` : productId,
+        variant: variantLabel || undefined,
         category: 'Materials',
         unit: 'Unit',
         price: null,
@@ -84,7 +105,43 @@ const CartManager = {
     }
 
     this.saveCart(cart);
-    showToast(`Added to Enquiry Cart (${addQty} ${item ? item.unit || 'units' : 'units'})`);
+    showToast('Product added to your cart.', true);
+  },
+
+  buyNow(productId, quantity = 1, variant = null) {
+    const item = (GLOBAL_CATALOG && GLOBAL_CATALOG.length) ? GLOBAL_CATALOG.find(p => p.id === productId) : null;
+    const unit = item?.unit || 'Unit';
+    const qty = normalizeQuantity(quantity, 1, unit);
+    const variantLabel = variant && (variant.size || variant.finish)
+      ? [variant.size && `Size: ${variant.size}`, variant.finish && `Finish: ${variant.finish}`].filter(Boolean).join(' · ')
+      : '';
+    const buyNowItem = item ? {
+      id: item.id,
+      name: variantLabel ? `${item.name} (${variantLabel})` : item.name,
+      variant: variantLabel || undefined,
+      category: item.category,
+      brand: item.brand || 'Standard Commercial',
+      price: item.price !== undefined ? item.price : null,
+      unit: item.unit || 'Unit',
+      image: (item.images && item.images[0]) ? item.images[0] : (item.image || 'assets/images/categories/cat-tiles.webp'),
+      quantity: qty
+    } : {
+      id: productId,
+      name: variantLabel ? `${productId} (${variantLabel})` : productId,
+      variant: variantLabel || undefined,
+      category: 'Materials',
+      unit: 'Unit',
+      price: null,
+      image: 'assets/images/categories/cat-tiles.webp',
+      quantity: qty
+    };
+
+    try {
+      sessionStorage.setItem('sahu_buy_now', JSON.stringify([buyNowItem]));
+    } catch (e) {
+      console.error('Error saving Buy Now item', e);
+    }
+    window.location.href = 'checkout.html?mode=buynow';
   },
 
   removeItem(productId) {
@@ -97,7 +154,7 @@ const CartManager = {
     let cart = this.getCart();
     const target = cart.find(p => p.id === productId);
     if (target) {
-      target.quantity = normalizeQuantity(quantity, target.quantity);
+      target.quantity = normalizeQuantity(quantity, target.quantity, target.unit);
       this.saveCart(cart);
     }
   },
@@ -109,22 +166,27 @@ const CartManager = {
 
   getCount() {
     const cart = this.getCart();
-    return cart.reduce((total, item) => total + item.quantity, 0);
+    return cart.length;
+  },
+
+  getTotalUnits() {
+    const cart = this.getCart();
+    return Math.round(cart.reduce((total, item) => total + (Number(item.quantity) || 0), 0) * 100) / 100;
   },
 
   updateBadge() {
-    const count = this.getCount();
+    const lineCount = this.getCount();
     const badges = document.querySelectorAll('.cart-badge');
     badges.forEach(badge => {
-      badge.textContent = count > 99 ? '99+' : count;
-      badge.closest('a')?.setAttribute('aria-label', `View enquiry cart, ${count} units`);
+      badge.textContent = lineCount > 99 ? '99+' : lineCount;
+      badge.closest('a')?.setAttribute('aria-label', `View Shopping Cart, ${lineCount} ${lineCount === 1 ? 'item' : 'items'}`);
       badge.style.display = 'flex';
     });
   }
 };
 
 // Toast Notification
-function showToast(message) {
+function showToast(message, showViewCart = false) {
   let toast = document.querySelector('.toast-notice');
   if (!toast) {
     toast = document.createElement('div');
@@ -134,13 +196,14 @@ function showToast(message) {
   }
   toast.innerHTML = `
     <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#FF7800" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
-    <span>${message}</span>
+    <span>${escapeHtml(message)}</span>
+    ${showViewCart ? '<a href="cart.html" class="toast-cart-link">View Cart</a>' : ''}
   `;
   toast.classList.add('show');
   clearTimeout(toast._timer);
   toast._timer = setTimeout(() => {
     toast.classList.remove('show');
-  }, 3200);
+  }, 3800);
 }
 
 function initHeroSlider() {
@@ -241,12 +304,12 @@ function initSearch() {
       }
 
       const list = GLOBAL_CATALOG.length ? GLOBAL_CATALOG : [];
-      const matches = list.filter(item => 
+      const matches = list.filter(item => !item.catalogueHidden && (
         item.name.toLowerCase().includes(query) ||
         item.category.toLowerCase().includes(query) ||
         (item.searchKeywords && item.searchKeywords.some(k => k.toLowerCase().includes(query))) ||
         (item.brand && item.brand.toLowerCase().includes(query))
-      ).slice(0, 6);
+      )).slice(0, 6);
 
       if (!matches.length) {
         dropdown.innerHTML = `
@@ -583,7 +646,7 @@ function initFeaturedProducts() {
     const hasPrice = product.price != null;
 
     card.querySelector('.featured-card-title a').textContent = product.name;
-    image.src = product.images?.[0] || product.image;
+    image.src = product.thumbnail || product.images?.[0] || product.image;
     image.alt = '';
     image.closest('a').setAttribute('aria-label', `View ${product.name}`);
     badge.textContent = product.brandStatus === 'confirmed' ? product.brand : (product.subcategory || product.category);
@@ -591,7 +654,7 @@ function initFeaturedProducts() {
     price.textContent = hasPrice ? `₹ ${product.price.toLocaleString('en-IN')} / ${product.unit}` : 'Contact for Price';
     priceTag.hidden = !hasPrice;
     note.className = 'product-image-note';
-    note.textContent = productImageNote(image.getAttribute('src'));
+    note.textContent = productImageNote(image.getAttribute('src'), product);
     body.prepend(note);
     subtotal.className = 'card-subtotal-text';
     subtotal.hidden = !hasPrice;
@@ -599,19 +662,25 @@ function initFeaturedProducts() {
     input.value = initialQuantity;
 
     function updateSubtotal() {
-      if (hasPrice) subtotal.textContent = `Est. subtotal ₹ ${(product.price * normalizeQuantity(input.value, initialQuantity)).toLocaleString('en-IN')}`;
+      if (hasPrice) subtotal.textContent = `Est. subtotal ₹ ${(product.price * normalizeQuantity(input.value, initialQuantity, product.unit)).toLocaleString('en-IN')}`;
     }
     function setQuantity(value) {
-      input.value = normalizeQuantity(value, initialQuantity);
+      input.value = normalizeQuantity(value, initialQuantity, product.unit);
       updateSubtotal();
     }
     updateSubtotal();
 
-    minusBtn.addEventListener('click', () => setQuantity(normalizeQuantity(input.value) - 1));
-    plusBtn.addEventListener('click', () => setQuantity(normalizeQuantity(input.value) + 1));
+    const stepDelta = isDecimalUnit(product.unit) && String(product.unit).toLowerCase() === 'ton' ? 0.5 : 1;
+    minusBtn.addEventListener('click', () => setQuantity(normalizeQuantity(input.value, initialQuantity, product.unit) - stepDelta));
+    plusBtn.addEventListener('click', () => setQuantity(normalizeQuantity(input.value, initialQuantity, product.unit) + stepDelta));
     input.addEventListener('input', updateSubtotal);
     input.addEventListener('change', () => setQuantity(input.value));
-    addBtn.addEventListener('click', () => CartManager.addItem(productId, normalizeQuantity(input.value, initialQuantity)));
+    addBtn.addEventListener('click', () => CartManager.addItem(productId, normalizeQuantity(input.value, initialQuantity, product.unit)));
+
+    let buyNowBtn = card.querySelector('.featured-buy-now-btn');
+    if (buyNowBtn) {
+      buyNowBtn.addEventListener('click', () => CartManager.buyNow(productId, normalizeQuantity(input.value, initialQuantity, product.unit)));
+    }
   });
 }
 
@@ -622,8 +691,7 @@ function initSiteFooter() {
   if (!footer) return;
 
   const year = new Intl.DateTimeFormat('en-IN', { year: 'numeric', timeZone: 'Asia/Kolkata' });
-  const currentYear = Number(year.format(new Date()));
-  footer.querySelector('[data-footer-year]').textContent = String(Math.max(2027, currentYear));
+  footer.querySelector('[data-footer-year]').textContent = year.format(new Date());
 
   const desktop = matchMedia('(min-width: 700px)');
   const accordions = footer.querySelectorAll('.footer-accordion');

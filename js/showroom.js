@@ -98,33 +98,80 @@ function initShowroomViewer() {
 function initShowroomMap() {
   const map = document.querySelector('.showroom-map');
   if (!map) return;
-  const iframe = map.querySelector('iframe');
+  const iframe = map.querySelector('iframe[data-src]');
   const message = map.querySelector('.showroom-map-message');
+  if (!iframe || !message) return;
 
-  function showFallback() {
-    clearTimeout(timeout);
-    iframe.hidden = true;
-    iframe.removeAttribute('src');
-    map.setAttribute('aria-busy', 'false');
-    message.textContent = 'The map is unavailable here. Open Google Maps for the showroom location.';
+  function loadMap() {
+    const timeout = setTimeout(showFallback, 12000);
+
+    function showFallback() {
+      clearTimeout(timeout);
+      map.setAttribute('aria-busy', 'false');
+      map.setAttribute('data-map-fallback', '');
+      message.textContent = 'The map is unavailable here. Open Google Maps for the showroom location.';
+    }
+
+    iframe.addEventListener('load', () => {
+      clearTimeout(timeout);
+      map.setAttribute('aria-busy', 'false');
+      map.removeAttribute('data-map-fallback');
+      message.hidden = true;
+    }, { once: true });
+    iframe.addEventListener('error', showFallback, { once: true });
+
+    map.setAttribute('aria-busy', 'true');
+    message.textContent = 'Loading Google Maps…';
+    iframe.src = iframe.dataset.src;
+    iframe.hidden = false;
   }
 
-  const timeout = setTimeout(showFallback, 12000);
-  iframe.addEventListener('load', () => {
-    if (iframe.hidden) return;
-    clearTimeout(timeout);
-    map.setAttribute('aria-busy', 'false');
-    message.hidden = true;
-  }, { once: true });
-  iframe.addEventListener('error', showFallback, { once: true });
+  if (iframe.loading === 'lazy' && 'IntersectionObserver' in window) {
+    const observer = new IntersectionObserver(([entry]) => {
+      if (!entry.isIntersecting) return;
+      observer.disconnect();
+      loadMap();
+    }, { rootMargin: '200px 0px' });
+    observer.observe(map);
+  } else {
+    loadMap();
+  }
+}
 
-  map.setAttribute('aria-busy', 'true');
-  message.textContent = 'Loading Google Maps…';
-  iframe.src = iframe.dataset.src;
-  iframe.hidden = false;
+function initShowroomEnquiry() {
+  const form = document.querySelector('[data-whatsapp-enquiry]');
+  if (!form) return;
+  const name = form.elements.namedItem('visit-enquiry-name');
+  const mobile = form.elements.namedItem('visit-enquiry-mobile');
+  const requirement = form.elements.namedItem('visit-enquiry-message');
+
+  requirement.addEventListener('input', () => requirement.setCustomValidity(''));
+  form.addEventListener('submit', event => {
+    event.preventDefault();
+    const message = requirement.value.trim();
+    if (!message) {
+      requirement.setCustomValidity('Please enter your enquiry.');
+      requirement.reportValidity();
+      return;
+    }
+
+    const customer = [];
+    if (name.value.trim()) customer.push(`Name: ${name.value.trim()}`);
+    if (mobile.value.trim()) customer.push(`Mobile: ${mobile.value.trim()}`);
+    const enquiry = [
+      'Hello Sahu Traders,',
+      'I would like to enquire about your products and services.',
+      ...customer,
+      `Requirement:\n${message}`,
+      'Please provide more information.'
+    ].join('\n\n');
+
+    window.open(`${form.dataset.whatsappEnquiry}?text=${encodeURIComponent(enquiry)}`, '_blank', 'noopener,noreferrer');
+  });
 }
 
 document.addEventListener('DOMContentLoaded', () => {
   initShowroomViewer();
   initShowroomMap();
+  initShowroomEnquiry();
 });
