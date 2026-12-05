@@ -1,0 +1,22 @@
+{
+  "checks": [
+    {
+      "name": "Homepage does not load PDF library",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "23-viewport responsive matrix across all 9 pages",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Zero uncaught JS page errors",
+      "ok": true,
+      "detail": ""
+    }
+  ],
+  "overflows": [],
+  "consoleErrors": [],
+  "pdfTimings": {}
+}

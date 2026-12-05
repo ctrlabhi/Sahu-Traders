@@ -1,50 +1,68 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>index.html</loc>
-    <lastmod>2026-11-30</lastmod>
+    <loc>https://sahutraders.netlify.app/</loc>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>products.html</loc>
-    <lastmod>2026-11-30</lastmod>
+    <loc>https://sahutraders.netlify.app/products.html</loc>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>product-details.html</loc>
-    <lastmod>2026-11-30</lastmod>
+    <loc>https://sahutraders.netlify.app/products.html?category=simpolo</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://sahutraders.netlify.app/products.html?category=tiles</loc>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>bulk-enquiry.html</loc>
-    <lastmod>2026-11-30</lastmod>
+    <loc>https://sahutraders.netlify.app/products.html?category=cement</loc>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>about.html</loc>
-    <lastmod>2026-11-30</lastmod>
+    <loc>https://sahutraders.netlify.app/products.html?category=plumbing</loc>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>cart.html</loc>
-    <lastmod>2026-11-30</lastmod>
+    <loc>https://sahutraders.netlify.app/product-details.html</loc>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>enquiry.html</loc>
-    <lastmod>2026-11-30</lastmod>
+    <loc>https://sahutraders.netlify.app/bulk-enquiry.html</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sahutraders.netlify.app/about.html</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sahutraders.netlify.app/enquiry.html</loc>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>contact.html</loc>
-    <lastmod>2026-11-30</lastmod>
+    <loc>https://sahutraders.netlify.app/contact.html</loc>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>

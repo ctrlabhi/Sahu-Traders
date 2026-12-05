@@ -2,7 +2,7 @@ const http = require('http');
 const fs = require('fs');
 const path = require('path');
 
-const PORT = 8888;
+const PORT = process.env.PORT || 8888;
 const MIME_TYPES = {
   '.html': 'text/html',
   '.css': 'text/css',
@@ -12,6 +12,8 @@ const MIME_TYPES = {
   '.jpg': 'image/jpeg',
   '.jpeg': 'image/jpeg',
   '.webp': 'image/webp',
+  '.ttf': 'font/ttf',
+  '.woff2': 'font/woff2',
   '.json': 'application/json',
   '.txt': 'text/plain',
   '.xml': 'application/xml'

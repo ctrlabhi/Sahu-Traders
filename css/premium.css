@@ -632,6 +632,29 @@ main { min-width: 0; }
   padding: 16px 20px;
   margin-bottom: 16px;
   border: 1px solid rgba(255, 121, 0, 0.3);
+  min-height: 110px;
+}
+.dynamic-subfilters.simpolo-subfilters-active {
+  min-height: 420px;
+}
+@media (min-width: 768px) {
+  .simpolo-showcase-banner {
+    min-height: 82px;
+  }
+  .dynamic-subfilters.simpolo-subfilters-active {
+    min-height: 195px;
+  }
+}
+#productsGrid:empty {
+  min-height: 960px;
+}
+.product-item-thumb {
+  aspect-ratio: 4 / 3;
+}
+.product-item-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
 }
 .simpolo-showcase-banner[hidden] {
   display: none;

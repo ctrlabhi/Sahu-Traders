@@ -1,0 +1,1244 @@
+{
+  "data": {
+    "banner": {
+      "banner": "uploads/media/banner/Gallery.jpg",
+      "mobile_banner": "uploads/media/banner/05.jpg",
+      "banner_alt": null,
+      "mobile_banner_alt": null,
+      "banner_text_1": "Product Gallery",
+      "banner_text_2": "High Quality Images"
+    },
+    "gallery": {
+      "data": [
+        {
+          "id": 21,
+          "order": 1,
+          "title": "GLYPHSTONE",
+          "thumbnail_image": "uploads/media/product-gallery/FINAL-Simpolo-Ceramics-Cavisama-Master-Bedroom-jpg.jpeg",
+          "downloadable_file": "https://simpolo-my.sharepoint.com/:f:/p/neogen/IgAZFE_Dmv_ITqFOmPGSjcTeAYmspb41DdPpvfQv053F5bo?e=8DdoZL",
+          "status": "P",
+          "created_by": 9,
+          "updated_by": 9,
+          "created_at": "2026-06-10T08:12:38.000000Z",
+          "updated_at": "2026-06-11T06:35:42.000000Z"
+        },
+        {
+          "id": 22,
+          "order": 2,
+          "title": "MARMORICA",
+          "thumbnail_image": "uploads/media/tiles-collection/marmorica-bathroom1.jpg",
+          "downloadable_file": "https://simpolo-my.sharepoint.com/:f:/p/neogen/IgAZFE_Dmv_ITqFOmPGSjcTeAYmspb41DdPpvfQv053F5bo?e=8DdoZL",
+          "status": "P",
+          "created_by": 9,
+          "updated_by": 9,
+          "created_at": "2026-06-10T08:57:04.000000Z",
+          "updated_at": "2026-10-07T08:22:35.000000Z"
+        },
+        {
+          "id": 27,
+          "order": 3,
+          "title": "VENITTO",
+          "thumbnail_image": "uploads/media/product-gallery/VENITTO-MUD-jpg.jpeg",
+          "downloadable_file": "https://simpolo-my.sharepoint.com/:f:/p/neogen/IgA9A5bCZUUnRZmYxXQpL1qcAadg2EnbEldgXzEVVz08lVI?e=g3dr7B",
+          "status": "P",
+          "created_by": 9,
+          "updated_by": 9,
+          "created_at": "2026-06-10T09:29:02.000000Z",
+          "updated_at": "2026-06-11T06:36:02.000000Z"
+        },
+        {
+          "id": 19,
+          "order": 4,
+          "title": "ALCHIMIA",
+          "thumbnail_image": "uploads/media/product-gallery/ALCHIMIA-SHELL-jpg.jpeg",
+          "downloadable_file": "https://simpolo-my.sharepoint.com/:f:/p/neogen/IgByA9tjSY96TbcJh0Bqw70YAd3skGbnJgtvvUf-pBgxNMY?e=wKaMV1",
+          "status": "P",
+          "created_by": 9,
+          "updated_by": 9,
+          "created_at": "2026-06-10T08:01:20.000000Z",
+          "updated_at": "2026-06-11T06:36:12.000000Z"
+        },
+        {
+          "id": 20,
+          "order": 5,
+          "title": "BASALTINO",
+          "thumbnail_image": "uploads/media/product-gallery/BASALTINO-GREY-jpg.jpeg",
+          "downloadable_file": "https://simpolo-my.sharepoint.com/:f:/p/neogen/IgAwQyPgU7OtR6sx64_GoO_RASg82fhHZNoUWbl2L41jSCM?e=R8Vglx",
+          "status": "P",
+          "created_by": 9,
+          "updated_by": 9,
+          "created_at": "2026-06-10T08:09:51.000000Z",
+          "updated_at": "2026-06-11T06:36:20.000000Z"
+        },
+        {
+          "id": 23,
+          "order": 6,
+          "title": "SPARKO",
+          "thumbnail_image": "uploads/media/product-gallery/SPARKO-KHAKI-jpg.jpeg",
+          "downloadable_file": "https://simpolo-my.sharepoint.com/:f:/p/neogen/IgAFkFkp8veBS5eTubhcf78PAbzyMhJdE2nzD-JEKCaAR3k?e=VTcKCI",
+          "status": "P",
+          "created_by": 9,
+          "updated_by": 9,
+          "created_at": "2026-06-10T09:00:21.000000Z",
+          "updated_at": "2026-06-11T06:36:29.000000Z"
+        },
+        {
+          "id": 24,
+          "order": 7,
+          "title": "PROZZO-NOVA",
+          "thumbnail_image": "uploads/media/product-gallery/SAVONA-GREY-jpg.jpeg",
+          "downloadable_file": "https://simpolo-my.sharepoint.com/:f:/p/neogen/IgDz0vkcyPTQTLng6Nb28RiwAYI7MsZ1rQE_lgLIpJZIU7A?e=CJNenN",
+          "status": "P",
+          "created_by": 9,
+          "updated_by": 9,
+          "created_at": "2026-06-10T09:24:41.000000Z",
+          "updated_at": "2026-06-11T06:36:38.000000Z"
+        },
+        {
+          "id": 25,
+          "order": 8,
+          "title": "ROCKDECK",
+          "thumbnail_image": "uploads/media/product-gallery/CASTLE-COTTA-jpg.jpeg",
+          "downloadable_file": "https://simpolo-my.sharepoint.com/:f:/p/neogen/IgBVk0DopEjFQ7p-m8UeF6BtAW0yqEy-P9Nvyv5iVR7SkT4?e=ErJcP4",
+          "status": "P",
+          "created_by": 9,
+          "updated_by": 9,
+          "created_at": "2026-06-10T09:26:17.000000Z",
+          "updated_at": "2026-06-11T06:36:48.000000Z"
+        },
+        {
+          "id": 6,
+          "order": 9,
+          "title": "SPECTRA",
+          "thumbnail_image": "uploads/media/menu/spectra.png",
+          "downloadable_file": "https://simpolo-my.sharepoint.com/:f:/p/connect/EgKoKScXoY5Ang9UGm_vLcgBoZEwAnVoLXAkqcp5nERElQ",
+          "status": "P",
+          "created_by": 4,
+          "updated_by": 9,
+          "created_at": "2025-03-10T08:59:21.000000Z",
+          "updated_at": "2026-06-11T06:37:24.000000Z"
+        },
+        {
+          "id": 4,
+          "order": 10,
+          "title": "TINY TILES",
+          "thumbnail_image": "uploads/media/product-gallery/TERRA-BADGE-.jpg",
+          "downloadable_file": "https://simpolo-my.sharepoint.com/:f:/p/connect/EqMeHFlQePFLtXRicgwUP-UBiFnanLdsDVOQMogHixjUsA",
+          "status": "P",
+          "created_by": 4,
+          "updated_by": 9,
+          "created_at": "2025-03-10T08:51:52.000000Z",
+          "updated_at": "2026-06-11T06:38:00.000000Z"
+        },
+        {
+          "id": 16,
+          "order": 11,
+          "title": "COMPETITIVE 2.0",
+          "thumbnail_image": "uploads/media/tiles-products/comp2-0-img.png",
+          "downloadable_file": "https://simpolo-my.sharepoint.com/:u:/p/connect/EcTfodV3PoZGhiTTaIZIQ_4BHO_i_cxOqMVxnwBCi-Dopg?e=hiyc2A",
+          "status": "P",
+          "created_by": 6,
+          "updated_by": 9,
+          "created_at": "2025-07-16T09:01:47.000000Z",
+          "updated_at": "2026-06-11T06:38:14.000000Z"
+        },
+        {
+          "id": 1,
+          "order": 12,
+          "title": "COURTYARD",
+          "thumbnail_image": "uploads/media/product-gallery/courtyard.jpg",
+          "downloadable_file": "https://simpolo-my.sharepoint.com/:u:/p/connect/EQiwgU9IX5xCrMuOrruDNAwBDpJNpoe7qo6QJd9A25UBrA",
+          "status": "P",
+          "created_by": 4,
+          "updated_by": 9,
+          "created_at": "2025-03-10T07:17:10.000000Z",
+          "updated_at": "2026-06-11T06:38:43.000000Z"
+        },
+        {
+          "id": 2,
+          "order": 13,
+          "title": "IMPATTO",
+          "thumbnail_image": "uploads/media/product-gallery/impatto-CALCUTTA-LIVID-.jpg",
+          "downloadable_file": "https://simpolo-my.sharepoint.com/:f:/p/connect/Enp_gzuz-RBKvPBFykoP464BuDdxG0eyXWvKaySfXdL7MA?e=fkXN4C",
+          "status": "P",
+          "created_by": 4,
+          "updated_by": 9,
+          "created_at": "2025-03-10T07:24:16.000000Z",
+          "updated_at": "2026-06-11T06:39:01.000000Z"
+        },
+        {
+          "id": 3,
+          "order": 14,
+          "title": "IMPERO",
+          "thumbnail_image": "uploads/media/product-gallery/imperro-AFYON-SLATE-P.jpg",
+          "downloadable_file": "https://simpolo-my.sharepoint.com/:f:/p/connect/Es9q6rGVGKtIm0mQa-O9k6QBRNcxqHBjryxM6ZCOlCromA?e=Wxu4F1",
+          "status": "P",
+          "created_by": 4,
+          "updated_by": 9,
+          "created_at": "2025-03-10T07:25:33.000000Z",
+          "updated_at": "2026-06-11T06:39:23.000000Z"
+        },
+        {
+          "id": 7,
+          "order": 15,
+          "title": "OTTIMO",
+          "thumbnail_image": "uploads/media/product-gallery/ottimo-STELO-BLUSH-P.jpg",
+          "downloadable_file": "https://simpolo-my.sharepoint.com/:f:/p/connect/Egacme4VAWdHjcVeOsrS0tYBjFuda6-HR3C2cAaIy89Drw?e=LIh78h",
+          "status": "P",
+          "created_by": 4,
+          "updated_by": 9,
+          "created_at": "2025-03-10T09:01:29.000000Z",
+          "updated_at": "2026-06-11T06:39:43.000000Z"
+        },
+        {
+          "id": 8,
+          "order": 16,
+          "title": "RICCO 2.0",
+          "thumbnail_image": "uploads/media/product-gallery/ricco-2-0-AURORA-DOVE-P.jpg",
+          "downloadable_file": "https://simpolo-my.sharepoint.com/:f:/p/connect/EvyFUjk2OrJNmJeImt7vAcMBkGWS73S1ODHpXirc9dhRqQ?e=KZBHQK",
+          "status": "P",
+          "created_by": 4,
+          "updated_by": 9,
+          "created_at": "2025-03-10T09:05:26.000000Z",
+          "updated_at": "2026-06-11T06:40:02.000000Z"
+        },
+        {
+          "id": 17,
+          "order": 17,
+          "title": "ROCKDECK 2024",
+          "thumbnail_image": "uploads/media/tiles-products/rockdeck-1.png",
+          "downloadable_file": "https://simpolo-my.sharepoint.com/:u:/p/connect/EUhi-AwnodxMqFKhG3uNNS4BdD0sK2faePNjHC8C99622A?e=X24Wlf",
+          "status": "P",
+          "created_by": 6,
+          "updated_by": 9,
+          "created_at": "2025-07-16T09:44:32.000000Z",
+          "updated_at": "2026-06-11T06:40:29.000000Z"
+        },
+        {
+          "id": 18,
+          "order": 18,
+          "title": "PROZZO NOVA 2024",
+          "thumbnail_image": "uploads/media/tiles-products/prozzo-nova-2.png",
+          "downloadable_file": "https://simpolo-my.sharepoint.com/:u:/p/connect/ERoNrr1zlEhHt_Y3BGZcrYYBeXrnqdk4a7W7CSjn40d33A?e=ZPML33",
+          "status": "P",
+          "created_by": 6,
+          "updated_by": 9,
+          "created_at": "2025-07-16T09:45:18.000000Z",
+          "updated_at": "2026-06-11T06:40:53.000000Z"
+        },
+        {
+          "id": 5,
+          "order": 19,
+          "title": "SUPRA",
+          "thumbnail_image": "uploads/media/product-gallery/supra-Preview.jpg",
+          "downloadable_file": "https://simpolo-my.sharepoint.com/:f:/p/connect/ElLDpKIAc9xNtIPPsFUOWnABDPCm6mzsgM79NEXe55YB0Q",
+          "status": "P",
+          "created_by": 4,
+          "updated_by": 9,
+          "created_at": "2025-03-10T08:56:19.000000Z",
+          "updated_at": "2026-06-11T06:41:12.000000Z"
+        },
+        {
+          "id": 9,
+          "order": 20,
+          "title": "SOUL",
+          "thumbnail_image": "uploads/media/product-gallery/Soul-Decor.jpg",
+          "downloadable_file": "https://simpolo-my.sharepoint.com/:f:/p/connect/EjZTod46d7JNmjPFehnfP4sBxjB4ZjPKvYlM53bNfM4bfQ?e=MJoEQf",
+          "status": "P",
+          "created_by": 4,
+          "updated_by": 9,
+          "created_at": "2025-03-10T09:06:30.000000Z",
+          "updated_at": "2026-06-11T06:41:24.000000Z"
+        },
+        {
+          "id": 10,
+          "order": 21,
+          "title": "COPOS",
+          "thumbnail_image": "uploads/media/product-gallery/Copos-Grey.jpg",
+          "downloadable_file": "https://simpolo-my.sharepoint.com/:f:/p/connect/ErUPpQKZCZZHv_YHbFsyBbwBkqEsYAp5LRG9OYBylidYig",
+          "status": "P",
+          "created_by": 4,
+          "updated_by": 9,
+          "created_at": "2025-03-10T09:08:06.000000Z",
+          "updated_at": "2026-06-11T06:41:43.000000Z"
+        },
+        {
+          "id": 12,
+          "order": 22,
+          "title": "PROZZO REJOICE",
+          "thumbnail_image": "uploads/media/product-gallery/1160-P.jpg",
+          "downloadable_file": "https://simpolo-my.sharepoint.com/:u:/p/connect/ER4edMnOImRNis6z9b0WDI0BHWoDSgR79YUnJrsmFSoJvw?e=n66aDp",
+          "status": "P",
+          "created_by": 6,
+          "updated_by": 9,
+          "created_at": "2025-03-10T12:59:39.000000Z",
+          "updated_at": "2026-06-11T06:42:00.000000Z"
+        },
+        {
+          "id": 11,
+          "order": 23,
+          "title": "CORDIAL 60X120",
+          "thumbnail_image": "uploads/media/product-gallery/cordial-Cord-Marfil-Smoky-Hazel.jpg",
+          "downloadable_file": "https://simpolo-my.sharepoint.com/:f:/p/connect/Ej_j_-BczCtMuZtTMp8SQLcBfewWYccPVRVBM9QLvyIC6A?e=L0sKBQ",
+          "status": "P",
+          "created_by": 4,
+          "updated_by": 9,
+          "created_at": "2025-03-10T09:10:57.000000Z",
+          "updated_at": "2026-06-11T06:42:43.000000Z"
+        },
+        {
+          "id": 13,
+          "order": 24,
+          "title": "PROZZO 800X1600",
+          "thumbnail_image": "uploads/media/product-gallery/collection-prozzo.jpg",
+          "downloadable_file": "https://simpolo-my.sharepoint.com/:u:/p/connect/EQBAb2aoYLZNt2pYw7jieJ4BbZtUa5Jwx1XiVU7XyU5hYg?e=QZiGb7",
+          "status": "P",
+          "created_by": 6,
+          "updated_by": 9,
+          "created_at": "2025-03-11T08:37:48.000000Z",
+          "updated_at": "2026-06-11T06:43:01.000000Z"
+        },
+        {
+          "id": 14,
+          "order": 25,
+          "title": "POZZOLANO",
+          "thumbnail_image": "uploads/media/product-gallery/Pozzolana-Gris.jpg",
+          "downloadable_file": "https://simpolo-my.sharepoint.com/:u:/p/connect/EYX-TsTmtxhJqF_Fi41HjkEBGNsbqvytUL0CZvtUyyZs8w?e=4lTMA8",
+          "status": "P",
+          "created_by": 6,
+          "updated_by": 9,
+          "created_at": "2025-03-11T08:38:50.000000Z",
+          "updated_at": "2026-06-11T06:43:28.000000Z"
+        },
+        {
+          "id": 15,
+          "order": 26,
+          "title": "PIATTO",
+          "thumbnail_image": "uploads/media/product-gallery/piatto-GLORY-WHITE-P.jpg",
+          "downloadable_file": "https://simpolo-my.sharepoint.com/:u:/p/connect/EYX-TsTmtxhJqF_Fi41HjkEBGNsbqvytUL0CZvtUyyZs8w?e=4lTMA8",
+          "status": "P",
+          "created_by": 6,
+          "updated_by": 9,
+          "created_at": "2025-03-11T08:39:49.000000Z",
+          "updated_at": "2026-06-11T06:43:39.000000Z"
+        }
+      ],
+      "current_page": 1,
+      "items_per_page": 100,
+      "total": 26,
+      "last_page": 1
+    },
+    "seo": {
+      "id": 18,
+      "page_name": "Product Gallery",
+      "slug": "product-gallery",
+      "meta_title": "Product Gallery - Simpolo TIles & Bathware",
+      "meta_description": "Explore Simpolo's Product Gallery featuring premium tiles and bathware designs. Discover innovative styles, textures, and finishes for every space.",
+      "meta_keywords": null,
+      "canonical_url": null,
+      "og_title": null,
+      "og_description": null,
+      "og_image": "",
+      "twitter_title": null,
+      "twitter_description": null,
+      "twitter_image": null,
+      "robots": null,
+      "created_at": null,
+      "updated_at": "2025-05-09T11:45:43.000000Z",
+      "created_by": 1,
+      "updated_by": 6,
+      "status": 1,
+      "image_schema": null
+    }
+  },
+  "currentPageNo": 1,
+  "currentUrl": "/product-gallery",
+  "initialState": {
+    "calculator": {
+      "space": "",
+      "totalArea": 0,
+      "areaDiamention": [],
+      "areaWidth": 0,
+      "areaHeight": 0,
+      "unit": "",
+      "tileWidth": 0,
+      "tileHeight": 0,
+      "tileArea": 0,
+      "totalTiles": 0,
+      "calculateArea": false,
+      "groute": 0,
+      "tilesPerBox": []
+    },
+    "stepsReducer": {
+      "step_1": false,
+      "step_2": false,
+      "step_3": false
+    },
+    "homeDataReducer": {},
+    "header": {
+      "logo": "uploads/media/logo/black-logo-400-x-252.png",
+      "logo_light": "uploads/media/logo/white-logo-400-x-252.png",
+      "corporate_menu": [
+        {
+          "id": 38,
+          "order": 0,
+          "name": "Corporate",
+          "slug": "",
+          "sub_menus": [
+            {
+              "id": 95,
+              "order": 1,
+              "name": "Simpolo Story",
+              "thumbnail_show": 0,
+              "thumbnail": "",
+              "slug": "/simpolo-story",
+              "sub_menus": []
+            },
+            {
+              "id": 96,
+              "order": 2,
+              "name": "Chairman Message",
+              "thumbnail_show": 0,
+              "thumbnail": "",
+              "slug": "/chairman",
+              "sub_menus": []
+            },
+            {
+              "id": 97,
+              "order": 3,
+              "name": "About Us",
+              "thumbnail_show": 0,
+              "thumbnail": "",
+              "slug": "/about-us",
+              "sub_menus": []
+            },
+            {
+              "id": 98,
+              "order": 4,
+              "name": "News & media",
+              "thumbnail_show": 0,
+              "thumbnail": "",
+              "slug": "/news-media",
+              "sub_menus": []
+            },
+            {
+              "id": 99,
+              "order": 5,
+              "name": "Foundation",
+              "thumbnail_show": 0,
+              "thumbnail": "",
+              "slug": "/foundation",
+              "sub_menus": []
+            },
+            {
+              "id": 101,
+              "order": 7,
+              "name": "Career",
+              "thumbnail_show": 0,
+              "thumbnail": "",
+              "slug": "/career",
+              "sub_menus": []
+            },
+            {
+              "id": 102,
+              "order": 8,
+              "name": "Gallery",
+              "thumbnail_show": 0,
+              "thumbnail": "",
+              "slug": "/gallery",
+              "sub_menus": []
+            },
+            {
+              "id": 142,
+              "order": 10,
+              "name": "Blogs",
+              "thumbnail_show": 0,
+              "thumbnail": "",
+              "slug": "/blog",
+              "sub_menus": []
+            },
+            {
+              "id": 156,
+              "order": 10,
+              "name": "Policies",
+              "thumbnail_show": 0,
+              "thumbnail": "",
+              "slug": "policies",
+              "sub_menus": []
+            }
+          ]
+        }
+      ],
+      "main_menu": [
+        {
+          "id": 39,
+          "order": 1,
+          "name": "Tiles",
+          "slug": "/tiles/products",
+          "sub_menus": [
+            {
+              "id": 44,
+              "order": 1,
+              "name": "Location",
+              "thumbnail_show": 0,
+              "thumbnail": "",
+              "slug": "#",
+              "sub_menus": [
+                {
+                  "id": 48,
+                  "order": 1,
+                  "name": "Living Room tiles",
+                  "thumbnail_show": 1,
+                  "thumbnail": "uploads/media/menu/livingroom.jpg",
+                  "slug": "/tiles/livingroom-tiles"
+                },
+                {
+                  "id": 49,
+                  "order": 2,
+                  "name": "Bathroom Tiles",
+                  "thumbnail_show": 1,
+                  "thumbnail": "uploads/media/menu/Bathroom.jpg",
+                  "slug": "/tiles/bathroom-tiles"
+                },
+                {
+                  "id": 50,
+                  "order": 3,
+                  "name": "Bedroom Tiles",
+                  "thumbnail_show": 1,
+                  "thumbnail": "uploads/media/menu/Bedroom.jpg",
+                  "slug": "/tiles/bedroom-tiles"
+                },
+                {
+                  "id": 51,
+                  "order": 4,
+                  "name": "Kitchen Tiles",
+                  "thumbnail_show": 1,
+                  "thumbnail": "uploads/media/menu/Kitchen.jpg",
+                  "slug": "/tiles/kitchen-tiles"
+                },
+                {
+                  "id": 52,
+                  "order": 4,
+                  "name": "Outdoor Tiles",
+                  "thumbnail_show": 1,
+                  "thumbnail": "uploads/media/menu/Outdoor2.jpg",
+                  "slug": "/tiles/outdoor-tiles"
+                },
+                {
+                  "id": 53,
+                  "order": 5,
+                  "name": "Balcony Tiles",
+                  "thumbnail_show": 1,
+                  "thumbnail": "uploads/media/menu/balcony.jpg",
+                  "slug": "/tiles/balcony-tiles"
+                },
+                {
+                  "id": 54,
+                  "order": 6,
+                  "name": "Staircase Tiles",
+                  "thumbnail_show": 1,
+                  "thumbnail": "uploads/media/menu/staircase.jpg",
+                  "slug": "/tiles/staircase-tiles"
+                },
+                {
+                  "id": 55,
+                  "order": 7,
+                  "name": "Elevation Tiles",
+                  "thumbnail_show": 1,
+                  "thumbnail": "uploads/media/menu/Elevation.jpg",
+                  "slug": "/tiles/elevation-tiles"
+                },
+                {
+                  "id": 56,
+                  "order": 8,
+                  "name": "Commercial Tiles",
+                  "thumbnail_show": 1,
+                  "thumbnail": "uploads/media/menu/Commercial.jpg",
+                  "slug": "/tiles/commercial-tiles"
+                },
+                {
+                  "id": 148,
+                  "order": 10,
+                  "name": "Countertop Tiles",
+                  "thumbnail_show": 1,
+                  "thumbnail": "uploads/media/menu/STARY-BLACK-P.jpg",
+                  "slug": "/tiles/countertop-tiles"
+                }
+              ]
+            },
+            {
+              "id": 45,
+              "order": 2,
+              "name": "Look & Feel",
+              "thumbnail_show": 0,
+              "thumbnail": "",
+              "slug": "#",
+              "sub_menus": [
+                {
+                  "id": 126,
+                  "order": 2,
+                  "name": "Concrete",
+                  "thumbnail_show": 1,
+                  "thumbnail": "uploads/media/menu/concrete.png",
+                  "slug": "/tiles/products/concrete-tiles"
+                },
+                {
+                  "id": 127,
+                  "order": 3,
+                  "name": "Decor",
+                  "thumbnail_show": 1,
+                  "thumbnail": "uploads/media/menu/decor.png",
+                  "slug": "/tiles/products/decor-tiles"
+                },
+                {
+                  "id": 129,
+                  "order": 5,
+                  "name": "Marble",
+                  "thumbnail_show": 1,
+                  "thumbnail": "uploads/media/menu/marble.png",
+                  "slug": "/tiles/products/marble-tiles"
+                },
+                {
+                  "id": 130,
+                  "order": 6,
+                  "name": "Metallic",
+                  "thumbnail_show": 1,
+                  "thumbnail": "uploads/media/menu/metallic.png",
+                  "slug": "/tiles/products/metallic-tiles"
+                },
+                {
+                  "id": 131,
+                  "order": 7,
+                  "name": "Rustic",
+                  "thumbnail_show": 1,
+                  "thumbnail": "uploads/media/menu/rustic.png",
+                  "slug": "/tiles/products/rustic-tiles"
+                },
+                {
+                  "id": 132,
+                  "order": 8,
+                  "name": "Stone",
+                  "thumbnail_show": 1,
+                  "thumbnail": "uploads/media/menu/stone.png",
+                  "slug": "/tiles/products/stone-tiles"
+                },
+                {
+                  "id": 133,
+                  "order": 9,
+                  "name": "wood",
+                  "thumbnail_show": 1,
+                  "thumbnail": "uploads/media/menu/wood.png",
+                  "slug": "/tiles/products/wood-tiles"
+                }
+              ]
+            },
+            {
+              "id": 46,
+              "order": 3,
+              "name": "Color",
+              "thumbnail_show": 0,
+              "thumbnail": "",
+              "slug": "#",
+              "sub_menus": [
+                {
+                  "id": 120,
+                  "order": 1,
+                  "name": "Black",
+                  "thumbnail_show": 1,
+                  "thumbnail": "uploads/media/menu/black.png",
+                  "slug": "/tiles/products/black-color-tiles"
+                },
+                {
+                  "id": 122,
+                  "order": 3,
+                  "name": "Grey",
+                  "thumbnail_show": 1,
+                  "thumbnail": "uploads/media/menu/grey.png",
+                  "slug": "/tiles/products/grey-color-\ttiles"
+                },
+                {
+                  "id": 123,
+                  "order": 4,
+                  "name": "Special",
+                  "thumbnail_show": 1,
+                  "thumbnail": "uploads/media/menu/special.png",
+                  "slug": "/tiles/products/special-color-tiles"
+                },
+                {
+                  "id": 124,
+                  "order": 5,
+                  "name": "White",
+                  "thumbnail_show": 1,
+                  "thumbnail": "uploads/media/menu/white.png",
+                  "slug": "/tiles/products/white-color-tiles"
+                },
+                {
+                  "id": 145,
+                  "order": 5,
+                  "name": "Brown",
+                  "thumbnail_show": 1,
+                  "thumbnail": "uploads/media/menu/brown.jpg",
+                  "slug": "/tiles/products/brown-color-tiles"
+                },
+                {
+                  "id": 146,
+                  "order": 6,
+                  "name": "Cream",
+                  "thumbnail_show": 1,
+                  "thumbnail": "uploads/media/menu/cream.jpg",
+                  "slug": "/tiles/products/cream-color-tiles"
+                }
+              ]
+            },
+            {
+              "id": 47,
+              "order": 4,
+              "name": "Collection",
+              "thumbnail_show": 0,
+              "thumbnail": "",
+              "slug": "#",
+              "sub_menus": [
+                {
+                  "id": 114,
+                  "order": 1,
+                  "name": "Alchimia",
+                  "thumbnail_show": 1,
+                  "thumbnail": "uploads/media/tiles-collection/ALCHIMIA--264X175.jpg",
+                  "slug": "/tiles/collection/alchimia"
+                },
+                {
+                  "id": 111,
+                  "order": 2,
+                  "name": "Basaltino",
+                  "thumbnail_show": 1,
+                  "thumbnail": "uploads/media/tiles-collection/BASALSTINO---264X175.jpg",
+                  "slug": "/tiles/collection/basaltino"
+                },
+                {
+                  "id": 112,
+                  "order": 3,
+                  "name": "Glyphstone",
+                  "thumbnail_show": 1,
+                  "thumbnail": "uploads/media/tiles-collection/Glyphstone---264X175.jpg",
+                  "slug": "/tiles/collection/glyphstone"
+                },
+                {
+                  "id": 118,
+                  "order": 4,
+                  "name": "Sparko",
+                  "thumbnail_show": 1,
+                  "thumbnail": "uploads/media/tiles-collection/Sparko---264X175.jpg",
+                  "slug": "/tiles/collection/sparko"
+                },
+                {
+                  "id": 117,
+                  "order": 5,
+                  "name": "Venitto",
+                  "thumbnail_show": 1,
+                  "thumbnail": "uploads/media/tiles-collection/Venitto---264X175.jpg",
+                  "slug": "/tiles/collection/venitto"
+                },
+                {
+                  "id": 110,
+                  "order": 6,
+                  "name": "Marmorica",
+                  "thumbnail_show": 1,
+                  "thumbnail": "uploads/media/menu/Untitled-design.jpg",
+                  "slug": "/tiles/collection/marmorica"
+                },
+                {
+                  "id": 115,
+                  "order": 7,
+                  "name": "Spectra",
+                  "thumbnail_show": 1,
+                  "thumbnail": "uploads/media/menu/spectra.png",
+                  "slug": "/tiles/collection/spectra"
+                },
+                {
+                  "id": 113,
+                  "order": 8,
+                  "name": "Ricco 2.0",
+                  "thumbnail_show": 1,
+                  "thumbnail": "uploads/media/menu/ricco2-0.png",
+                  "slug": "/tiles/collection/ricco-2.0"
+                },
+                {
+                  "id": 153,
+                  "order": 9,
+                  "name": "Kitchdeck",
+                  "thumbnail_show": 1,
+                  "thumbnail": "uploads/media/menu/Kitchen.jpg",
+                  "slug": "/tiles/collection/kitchdeck"
+                },
+                {
+                  "id": 154,
+                  "order": 10,
+                  "name": "All Collections",
+                  "thumbnail_show": 1,
+                  "thumbnail": "uploads/media/menu/Commercial.jpg",
+                  "slug": "/tiles/collections"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": 72,
+          "order": 2,
+          "name": "Bathware",
+          "slug": "/bathware",
+          "sub_menus": [
+            {
+              "id": 134,
+              "order": 1,
+              "name": "",
+              "thumbnail_show": 0,
+              "thumbnail": "",
+              "slug": "#",
+              "sub_menus": [
+                {
+                  "id": 141,
+                  "order": 0,
+                  "name": "Suits",
+                  "thumbnail_show": 1,
+                  "thumbnail": "uploads/media/menu/spotlight-thumb1.jpg",
+                  "slug": "/bathware/bathroom-suits"
+                },
+                {
+                  "id": 151,
+                  "order": 0,
+                  "name": "Bold Collection",
+                  "thumbnail_show": 1,
+                  "thumbnail": "uploads/media/menu/Q2.jpg",
+                  "slug": "/bathware/bathroom-suits"
+                },
+                {
+                  "id": 135,
+                  "order": 1,
+                  "name": "EWC",
+                  "thumbnail_show": 1,
+                  "thumbnail": "uploads/media/bathware-landing-page/1629090868-01-Crona.jpg",
+                  "slug": "/bathware/ewc"
+                },
+                {
+                  "id": 136,
+                  "order": 2,
+                  "name": "Urinals",
+                  "thumbnail_show": 1,
+                  "thumbnail": "uploads/media/menu/thumb0002.jpg",
+                  "slug": "/bathware/urinals"
+                },
+                {
+                  "id": 137,
+                  "order": 3,
+                  "name": "Basins",
+                  "thumbnail_show": 1,
+                  "thumbnail": "uploads/media/menu/1629094913-01-Nason---A.jpg",
+                  "slug": "/bathware/wash-basin"
+                },
+                {
+                  "id": 139,
+                  "order": 5,
+                  "name": "Cistern",
+                  "thumbnail_show": 1,
+                  "thumbnail": "uploads/media/menu/cistern.jpg",
+                  "slug": "/bathware/cistern"
+                },
+                {
+                  "id": 150,
+                  "order": 6,
+                  "name": "Handcrafted Basins",
+                  "thumbnail_show": 1,
+                  "thumbnail": "uploads/media/menu/Q4.jpg",
+                  "slug": "/bathware/handcrafted-basin"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": 79,
+          "order": 3,
+          "name": "Digital Visualizer",
+          "slug": "/visualizer",
+          "sub_menus": [
+            {
+              "id": 103,
+              "order": 1,
+              "name": "Digital Showroom",
+              "thumbnail_show": 0,
+              "thumbnail": "",
+              "slug": "https://www.simpolo.com/digital-showroom",
+              "sub_menus": []
+            },
+            {
+              "id": 104,
+              "order": 2,
+              "name": "Virtual Space Creator",
+              "thumbnail_show": 0,
+              "thumbnail": "",
+              "slug": "https://www.simpolo.com/virtual-space-creator",
+              "sub_menus": []
+            },
+            {
+              "id": 105,
+              "order": 3,
+              "name": "Tiles Calculator",
+              "thumbnail_show": 0,
+              "thumbnail": "",
+              "slug": "/tiles-calculator",
+              "sub_menus": []
+            }
+          ]
+        },
+        {
+          "id": 81,
+          "order": 5,
+          "name": "Simpolo Solution",
+          "slug": "#",
+          "sub_menus": [
+            {
+              "id": 82,
+              "order": 1,
+              "name": "Technical Videos",
+              "thumbnail_show": 0,
+              "thumbnail": "",
+              "slug": "/technical-videos",
+              "sub_menus": []
+            },
+            {
+              "id": 83,
+              "order": 2,
+              "name": "Certifications",
+              "thumbnail_show": 0,
+              "thumbnail": "",
+              "slug": "/certification",
+              "sub_menus": []
+            },
+            {
+              "id": 85,
+              "order": 4,
+              "name": "Technical Guide",
+              "thumbnail_show": 0,
+              "thumbnail": "",
+              "slug": "https://simpolo-web.s3.ap-south-1.amazonaws.com/uploads/media/guides/Simpolo-Technical.pdf",
+              "sub_menus": []
+            },
+            {
+              "id": 86,
+              "order": 5,
+              "name": "Selection Guide",
+              "thumbnail_show": 0,
+              "thumbnail": "",
+              "slug": "https://simpolo-web.s3.ap-south-1.amazonaws.com/uploads/media/guides/V2-Selection-Guide.pdf",
+              "sub_menus": []
+            },
+            {
+              "id": 87,
+              "order": 6,
+              "name": "installation guide",
+              "thumbnail_show": 0,
+              "thumbnail": "",
+              "slug": "/installation-guide",
+              "sub_menus": []
+            }
+          ]
+        },
+        {
+          "id": 108,
+          "order": 6,
+          "name": "Downloads",
+          "slug": "#",
+          "sub_menus": [
+            {
+              "id": 88,
+              "order": 1,
+              "name": "Catalogues",
+              "thumbnail_show": 0,
+              "thumbnail": "",
+              "slug": "/catalogues",
+              "sub_menus": []
+            },
+            {
+              "id": 109,
+              "order": 2,
+              "name": "Product Gallery",
+              "thumbnail_show": 0,
+              "thumbnail": "",
+              "slug": "/product-gallery",
+              "sub_menus": []
+            },
+            {
+              "id": 147,
+              "order": 3,
+              "name": "Brand Kit",
+              "thumbnail_show": 0,
+              "thumbnail": "",
+              "slug": "/brand-kit",
+              "sub_menus": []
+            }
+          ]
+        },
+        {
+          "id": 89,
+          "order": 7,
+          "name": "Professional",
+          "slug": "#",
+          "sub_menus": [
+            {
+              "id": 80,
+              "order": 1,
+              "name": "Projects",
+              "thumbnail_show": 0,
+              "thumbnail": "",
+              "slug": "/projects",
+              "sub_menus": []
+            },
+            {
+              "id": 143,
+              "order": 2,
+              "name": "Architect Events",
+              "thumbnail_show": 0,
+              "thumbnail": "",
+              "slug": "/architectural-project?page=interiors",
+              "sub_menus": []
+            }
+          ]
+        },
+        {
+          "id": 90,
+          "order": 8,
+          "name": "Contact Us",
+          "slug": "#",
+          "sub_menus": [
+            {
+              "id": 91,
+              "order": 1,
+              "name": "Become A Dealer",
+              "thumbnail_show": 0,
+              "thumbnail": "",
+              "slug": "/become-a-dealer",
+              "sub_menus": []
+            },
+            {
+              "id": 92,
+              "order": 2,
+              "name": "Enquiry",
+              "thumbnail_show": 0,
+              "thumbnail": "",
+              "slug": "/enquiry",
+              "sub_menus": []
+            },
+            {
+              "id": 93,
+              "order": 3,
+              "name": "Customer Complaints",
+              "thumbnail_show": 0,
+              "thumbnail": "",
+              "slug": "/customer-complaints",
+              "sub_menus": []
+            },
+            {
+              "id": 94,
+              "order": 4,
+              "name": "Work With Us",
+              "thumbnail_show": 0,
+              "thumbnail": "",
+              "slug": "/career/career-form",
+              "sub_menus": []
+            },
+            {
+              "id": 155,
+              "order": 5,
+              "name": "Bathware Support",
+              "thumbnail_show": 0,
+              "thumbnail": "",
+              "slug": "https://support.simpolo.com/",
+              "sub_menus": []
+            }
+          ]
+        }
+      ]
+    },
+    "footer": {
+      "section_1": {
+        "id": 1,
+        "section": "section_1",
+        "content": {
+          "logo": "uploads/media/logo/logo-white.webp",
+          "icons": {
+            "twitter": "https://twitter.com/simpoloceramics",
+            "youtube": "https://www.youtube.com/channel/UCMEkOkZVMJgODJYrCjlAndQ",
+            "facebook": "https://www.facebook.com/simpolotilesandbathware/",
+            "linkedin": "https://www.linkedin.com/company/simpoloceramic/",
+            "whatsapp": "+917433978200",
+            "instagram": "https://www.instagram.com/simpolotilesandbathware/",
+            "pinterest": "https://in.pinterest.com/simpoloceramic/"
+          },
+          "description": "<p style=\"text-align:justify\"><span style=\"font-size:16px\">Simpolo is a brand that believes in continuous development and growth. We always try to innovate and bring something new to reform the approach of the market and the certificates that we have achieved over the years are proof of our creativity and credibility.</span></p>"
+        },
+        "status": "P",
+        "created_at": null,
+        "updated_at": "2026-04-30T08:48:03.000000Z",
+        "created_by": 1,
+        "updated_by": 1
+      },
+      "section_2": {
+        "id": 2,
+        "section": "section_2",
+        "content": {
+          "title": "Quick Links",
+          "menu": [
+            {
+              "name": "Tiles",
+              "slug": "/tiles/products"
+            },
+            {
+              "name": "Bathware",
+              "slug": "/bathware"
+            },
+            {
+              "name": "Digital Visualizer",
+              "slug": "/visualizer"
+            },
+            {
+              "name": "Projects",
+              "slug": "/projects"
+            },
+            {
+              "name": "Blogs",
+              "slug": "/blog"
+            },
+            {
+              "name": "Warranty",
+              "slug": "/warranty"
+            }
+          ]
+        },
+        "status": "P",
+        "created_at": null,
+        "updated_at": "2026-04-30T08:48:03.000000Z",
+        "created_by": 1,
+        "updated_by": 1
+      },
+      "section_3": {
+        "id": 3,
+        "section": "section_3",
+        "content": {
+          "title": "Corporate",
+          "menu": [
+            {
+              "name": "Simpolo Story",
+              "slug": "/simpolo-story"
+            },
+            {
+              "name": "Chairman Message",
+              "slug": "/chairman"
+            },
+            {
+              "name": "News & media",
+              "slug": "/news-media"
+            },
+            {
+              "name": "Foundation",
+              "slug": "/foundation"
+            },
+            {
+              "name": "Career",
+              "slug": "/career"
+            },
+            {
+              "name": "Gallery",
+              "slug": "/gallery"
+            }
+          ]
+        },
+        "status": "P",
+        "created_at": null,
+        "updated_at": "2026-04-30T08:48:03.000000Z",
+        "created_by": 1,
+        "updated_by": 1
+      },
+      "section_4": {
+        "id": 4,
+        "section": "section_4",
+        "content": {
+          "company_title": "Simpolo Vitrified Private Limited",
+          "email": "customercare@simpolo.com",
+          "phone": "+91 7228922222",
+          "address": "Registered Office: Office No. 414–416, D Block, Times Square Grand, Sindhu Bhavan Road, Ahmedabad - 380059, Gujarat, India.                                                      CIN:U26914GJ2007PTC051766",
+          "whatsapp": "+917433978200",
+          "more_info": "1800-233-2223",
+          "title": "Contact Us"
+        },
+        "status": "P",
+        "created_at": null,
+        "updated_at": "2026-04-30T08:48:03.000000Z",
+        "created_by": 1,
+        "updated_by": 1
+      },
+      "section_5": {
+        "id": 5,
+        "section": "section_5",
+        "content": {
+          "toggle_text": "<p style=\"text-align:justify\"><span style=\"font-size:14px\">Simpolo Tiles and Bathware is a top tile manufacturer in India, known for offering the best vitrified tile designs that combine innovation, quality, and elegance. Our premium collections elevate modern living spaces, providing durable and stylish solutions for homes and offices across the country. Experience excellence with Simpolo.</span></p>",
+          "copyright_text": "© 2026-27 Simpolo Vitrified Pvt Ltd. All Rights Reserved | <a href=\"/privacy-policy\">Privacy Policy</a>",
+          "designer_company_logo": "uploads/media/logo/kweb.webp",
+          "designer_company_website": "#"
+        },
+        "status": "P",
+        "created_at": null,
+        "updated_at": "2026-04-30T08:48:03.000000Z",
+        "created_by": 1,
+        "updated_by": 1
+      },
+      "newsletter": {
+        "title": "Find Out First",
+        "desc": "Get emails of the latest news about products, events and more!"
+      }
+    },
+    "simpoloHistory": {},
+    "aboutUsData": {},
+    "chairmanData": {},
+    "italyLandingData": {},
+    "foundationData": {},
+    "foundationDetailsData": {},
+    "sustainabilityData": {},
+    "galleryData": {},
+    "careerData": {},
+    "newsAndMediaData": {},
+    "newsDetailsData": {},
+    "collectionData": {},
+    "collectionLandingData": {},
+    "productData": {},
+    "productDetailsData": {},
+    "bathwareData": {},
+    "bathwareListData": {},
+    "bathwareProductDetailsData": {},
+    "projectData": {},
+    "projectListData": {},
+    "projectDetailsData": {},
+    "becomeADealerData": {},
+    "customerComplaintsData": {},
+    "certificationData": {},
+    "technicalVideosData": {},
+    "installationGuideData": {},
+    "technicalAreaData": {},
+    "technicalGuideData": {},
+    "selectionGuideData": {},
+    "globalEnquiryDropdownData": {},
+    "prodcutGalleryData": {},
+    "brandKitData": {},
+    "whereToBuyData": {},
+    "dealerLocationsData": {},
+    "catalogueData": {},
+    "searchResultData": {},
+    "favouritesData": {},
+    "profileData": {},
+    "professionalPageData": {},
+    "professionalDetailsData": {},
+    "tilesSlugData": {
+      "beSlug": ""
+    }
+  }
+}

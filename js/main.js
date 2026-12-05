@@ -6,6 +6,7 @@
 // Cache of Centralized Products loaded from data/products.json
 let GLOBAL_CATALOG = [];
 let catalogRequest;
+let featuredRequest;
 
 function loadGlobalCatalog() {
   catalogRequest ??= fetch('data/products.json')
@@ -19,6 +20,21 @@ function loadGlobalCatalog() {
     })
     .then(products => { GLOBAL_CATALOG = products; return products; });
   return catalogRequest;
+}
+
+function loadFeaturedCatalog() {
+  if (GLOBAL_CATALOG.length > 0) return Promise.resolve(GLOBAL_CATALOG);
+  featuredRequest ??= fetch('data/featured-products.json')
+    .then(response => {
+      if (!response.ok) throw new Error(`Featured HTTP ${response.status}`);
+      return response.json();
+    })
+    .then(products => {
+      if (!GLOBAL_CATALOG.length) GLOBAL_CATALOG = products;
+      return products;
+    })
+    .catch(() => loadGlobalCatalog());
+  return featuredRequest;
 }
 
 function productImageNote(image, product) {
@@ -224,6 +240,19 @@ function initHeroSlider() {
   let hovering = false;
   let touchStart;
 
+  function hydrateSlide(idx) {
+    const slide = slides[(idx + slides.length) % slides.length];
+    if (!slide) return;
+    slide.querySelectorAll('img[data-src]').forEach(img => {
+      if (img.dataset.srcset) {
+        img.srcset = img.dataset.srcset;
+        img.removeAttribute('data-srcset');
+      }
+      img.src = img.dataset.src;
+      img.removeAttribute('data-src');
+    });
+  }
+
   function schedule() {
     clearTimeout(timer);
     if (paused || hovering || slider.contains(document.activeElement) || document.hidden) return;
@@ -232,6 +261,8 @@ function initHeroSlider() {
 
   function show(index) {
     current = (index + slides.length) % slides.length;
+    hydrateSlide(current);
+    hydrateSlide(current + 1);
     slides.forEach((slide, i) => slide.classList.toggle('active', i === current));
     dots.forEach((dot, i) => {
       dot.classList.toggle('active', i === current);
@@ -239,6 +270,8 @@ function initHeroSlider() {
     });
     schedule();
   }
+
+  setTimeout(() => hydrateSlide(1), 2500);
 
   function setPaused(value) {
     paused = value;
@@ -295,21 +328,31 @@ function initSearch() {
       container.appendChild(dropdown);
     }
 
-    input.addEventListener('input', (e) => {
-      const query = e.target.value.trim().toLowerCase();
-      if (!query) {
-        dropdown.classList.remove('active');
-        dropdown.innerHTML = '';
-        return;
-      }
+    let searchTimer;
+    input.addEventListener('focus', () => {
+      if (!catalogRequest) loadGlobalCatalog();
+    }, { once: true });
 
-      const list = GLOBAL_CATALOG.length ? GLOBAL_CATALOG : [];
-      const matches = list.filter(item => !item.catalogueHidden && (
-        item.name.toLowerCase().includes(query) ||
-        item.category.toLowerCase().includes(query) ||
-        (item.searchKeywords && item.searchKeywords.some(k => k.toLowerCase().includes(query))) ||
-        (item.brand && item.brand.toLowerCase().includes(query))
-      )).slice(0, 6);
+    input.addEventListener('input', (e) => {
+      clearTimeout(searchTimer);
+      searchTimer = setTimeout(async () => {
+        const query = e.target.value.trim().toLowerCase();
+        if (!query) {
+          dropdown.classList.remove('active');
+          dropdown.innerHTML = '';
+          return;
+        }
+
+        if (!catalogRequest) await loadGlobalCatalog();
+        const list = GLOBAL_CATALOG.length ? GLOBAL_CATALOG : [];
+        const matches = list.filter(item => !item.catalogueHidden && (
+          item.name.toLowerCase().includes(query) ||
+          item.category.toLowerCase().includes(query) ||
+          (item.collection && item.collection.toLowerCase().includes(query)) ||
+          (item.modelCode && item.modelCode.toLowerCase().includes(query)) ||
+          (item.searchKeywords && item.searchKeywords.some(k => k.toLowerCase().includes(query))) ||
+          (item.brand && item.brand.toLowerCase().includes(query))
+        )).slice(0, 6);
 
       if (!matches.length) {
         dropdown.innerHTML = `
@@ -336,6 +379,7 @@ function initSearch() {
       }).join('');
 
       dropdown.classList.add('active');
+      }, 120);
     });
 
     container.addEventListener('keydown', event => {
@@ -708,7 +752,9 @@ document.addEventListener('DOMContentLoaded', async () => {
   initBusinessLocation();
   CartManager.updateBadge();
   initHeroSlider();
-  await loadGlobalCatalog();
   initSearch();
-  initFeaturedProducts();
+  if (document.getElementById('featuredProductsGrid')) {
+    await loadFeaturedCatalog();
+    initFeaturedProducts();
+  }
 });

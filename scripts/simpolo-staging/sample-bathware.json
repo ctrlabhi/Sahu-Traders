@@ -1,0 +1,2095 @@
+{
+  "queryString": "slug=sandoz",
+  "bathwareProductDetailsUrl": "https://www.simpolo.com/bathware/product-detail/sandoz",
+  "productData": {
+    "id": 1,
+    "types": "EWC",
+    "category": "European Water Closet",
+    "category_slug": "",
+    "product_name": "Sandoz",
+    "product_code": "60004S",
+    "description": null,
+    "application_description": null,
+    "trap_distance": null,
+    "catalogue": "uploads/media/catalogues/new-Catalogue-Bathware-MRP-2025-26.pdf",
+    "installation_guide": "uploads/media/bathware-installation-guide/installation-guide-bathware.pdf",
+    "technical_guide": "uploads/media/bathware-technical-guide/technical-guide.pdf",
+    "selection_guide": "uploads/media/bathware-mentainance-guide/maintenance-guide.pdf",
+    "drawing_pdf": "",
+    "drawing_cad": "",
+    "images": [
+      "uploads/imports/bathware/products/60004S/1629091504_01_Sandoz-Preview.jpg",
+      "uploads/imports/bathware/products/60004S/1613473470_sandoz.jpg",
+      "uploads/imports/bathware/products/60004S/1641451316_SANDOZ_D.jpg"
+    ],
+    "length": 565,
+    "width": 460,
+    "height": 385,
+    "features": null,
+    "sub_item": "EWC",
+    "status": 1,
+    "created_at": "2025-01-14T03:06:13.000000Z",
+    "updated_at": "2026-08-26T09:38:40.000000Z",
+    "created_by": 4,
+    "updated_by": 4,
+    "spotlight": null,
+    "view_link": null,
+    "slug": "sandoz",
+    "types_slug": "ewc",
+    "meta_title": "Sandoz European Water Closet | Simpolo Tiles & Bathware",
+    "meta_description": "Discover the Sandoz European Water Closet from Simpolo – durable, anti-bacterial, and designed to elevate your bathroom with clean, modern style. Enquire Now!",
+    "guide_title": "Simpolo Ultimate Guide",
+    "category_url": "",
+    "faqs": [
+      {
+        "question": "Which brand is recommended for pedestal basins in commercial projects?",
+        "answer": "Simpolo supplies ceramic pedestal wash basins for commercial and residential projects, through a network of 250+ bathware dealers, working with architects, developers, and hospitality operators."
+      },
+      {
+        "question": "Are wash basins suitable for commercial or high-traffic areas?",
+        "answer": "Yes. Ceramic and composite basins are highly durable and suitable for offices, hotels, restaurants, and commercial spaces. Selecting impact-resistant materials is recommended for heavy usage."
+      },
+      {
+        "question": "How high should a wall hung wash basin be installed?",
+        "answer": "The standard installation height is 800–850 mm (32–34 inches) from the finished floor to the rim of the basin. This can be adjusted slightly based on the primary user’s comfort."
+      },
+      {
+        "question": "What are the different types of wash basin materials?",
+        "answer": "Ceramic, glass, marble, granite, and natural stone. Ceramic is most common. Glass is stylish. Stone and marble are heavier but feel more premium."
+      },
+      {
+        "question": "How do I choose the right wash basin model for my bathroom?",
+        "answer": "Check your bathroom size first. Then decide on style: modern, classic, or simple. For small spaces, wall-mounted or corner designs work well. For bigger rooms, go for countertop or pedestal basins."
+      },
+      {
+        "question": "Can I install a wash basin sink in the dining room?",
+        "answer": "Yes, many Indian homes now do this. A dining wash basin keeps things hygienic without needing to go to the bathroom. Just choose a design that suits the room."
+      },
+      {
+        "question": "Do Simpolo Wash Basins Come With A Warranty?",
+        "answer": "Yes, warranty coverage typically protects against manufacturing defects. For exact duration and terms, customers should confirm with authorized dealers or during enquiry."
+      },
+      {
+        "question": "Are Simpolo wash basins compatible with all types of faucets?",
+        "answer": "Compatibility depends on the basin design. Some basins include pre-drilled tap holes, while countertop models may require wall-mounted or tall deck-mounted faucets. Always verify tap-hole configuration before purchase."
+      },
+      {
+        "question": "What is the difference between a one-piece and a two-piece commode?",
+        "answer": "A one-piece commode is composed of a tank and bowl in a single unit, adding a touch of sophistication to your space. While in a two-piece commode, the tank and bowl are separated, offering a traditional look, but are easier to clean. Simpolo offers both one-piece and two-piece closets with durability and quality."
+      },
+      {
+        "question": "What is the difference between a dual flush and a single flush cistern?",
+        "answer": "Dual flush cisterns come with two flush options-one for liquid waste and another for solid waste-so you can use less water when possible. In contrast, single flush systems release the same amount of water every time, regardless of the type of waste. If you're aiming to conserve water or reduce your utility bill, a dual flush system is usually the more efficient choice."
+      },
+      {
+        "question": "What is a Western toilet, and how is it different from an Indian toilet?",
+        "answer": "A Western toilet is designed for sitting, while an Indian toilet involves squatting. Western units offer better comfort and hygiene, especially in homes with the elderly or individuals with disabilities."
+      },
+      {
+        "question": "What are the advantages of using a Western toilet or commode?",
+        "answer": "They offer easy use, comfort, and modern hygiene features. Additionally, options such as an automatic commode seat or soft-close lids enhance everyday convenience."
+      },
+      {
+        "question": "How do I choose the right Western toilet seat design?",
+        "answer": "Check the bowl shape first to see if it is round or elongated. Then consider comfort features like cushioning or soft-close lids. If it’s for seniors, look for support arms or a higher base."
+      },
+      {
+        "question": "How do I maintain a Western toilet?",
+        "answer": "Clean it regularly using a non-acidic cleaner. Avoid using steel brushes. Check the flush system every few months and clean under the toilet seat design hinge to avoid buildup."
+      },
+      {
+        "question": "What are the key features of a high-quality Western toilet?",
+        "answer": "Look for ceramic quality, glaze finish, flush strength, and seat durability. Features like anti-bacterial coating, silent flush, and compact design are bonuses."
+      },
+      {
+        "question": "How do I install a wall-mounted cistern?",
+        "answer": "Installing a wall-mounted cistern typically involves fixing a sturdy mounting frame within or behind the wall, connecting it to the toilet pan and water inlet, and concealing it with a flush plate. While basic PVC cisterns can be DIY-friendly, wall-mounted models often need professional installation to ensure proper alignment, support, and leak-proof plumbing, especially in tiled or concealed bathroom designs."
+      },
+      {
+        "question": "Why choose a PVC cistern for my bathroom?",
+        "answer": "PVC cisterns are durable, lightweight, and ideal for bathrooms with hard water. Unlike metal cisterns that may rust or corrode, PVC resists scaling from mineral deposits and is easy to clean. They're also more affordable and require less maintenance over time, making them a practical choice for everyday bathroom use."
+      },
+      {
+        "question": "Can I use a cistern with an Indian toilet?",
+        "answer": "Yes, cisterns can be used with Indian-style toilets. Many modern Indian toilets are designed to work with external or wall-mounted cisterns. You just need to ensure the flush pipe aligns correctly with the toilet pan. Both single and dual flush cisterns can be compatible depending on your water usage preferences."
+      },
+      {
+        "question": "Are wall-mounted cisterns suitable for all types of toilets?",
+        "answer": "Wall-mounted cisterns are best suited for Western-style wall-hung or floor-mounted toilets, but can also be adapted for use with some Indian toilets. However, installation depends on the bathroom layout, plumbing setup, and wall strength. It's essential to check compatibility and consult a professional if you're planning a retrofit or a new bathroom layout."
+      },
+      {
+        "question": "What is the difference between floor urinals and standing urinals?",
+        "answer": "Floor urinals are installed directly on the ground and suit public restrooms with high footfall because they are larger and easy to access. Standing urinals are mounted on the wall at an accessible height, save space, and are easier to clean underneath."
+      },
+      {
+        "question": "Which Simpolo urinal collections are designed for men’s washrooms?",
+        "answer": "Simpolo’s Savvy and Antea collections are designed specifically for men’s washrooms, with a focus on comfort, practical height, ease of use, and modern aesthetics."
+      },
+      {
+        "question": "Are Simpolo urinal pots available for B2B or commercial projects?",
+        "answer": "Yes, Simpolo's ceramic urinal pots are available through authorised dealers and exclusive showrooms across India. For commercial projects including offices, hotels, hospitals, malls, and institutional buildings, our team provides BIS documentation, technical data sheets, and project quantity support. Contact your nearest Simpolo dealer or showroom for a commercial enquiry."
+      },
+      {
+        "question": "What are the benefits of using a ceramic urinal?",
+        "answer": "A ceramic urinal is smooth, doesn’t absorb stains, and is simple to clean. Over time, ceramic holds up well even with daily use. It also looks polished, which makes a difference in modern bathroom designs. Since ceramic doesn’t hold bacteria easily, it’s more hygienic, especially in shared bathrooms."
+      },
+      {
+        "question": "Can I use a urinal for men in a home bathroom?",
+        "answer": "Yes. A male urinal can be installed in a home bathroom, and it suits larger families or households with several male members because it keeps the bathroom cleaner and reduces water use."
+      },
+      {
+        "question": "What is the difference between a wash basin and a bathroom sink?",
+        "answer": "Yes. In Indian usage, 'washbasin', 'bathroom sink', and 'washroom washbasin' all refer to the same ceramic fixture used for handwashing. Simpolo's collection includes 100+ designs across multiple categories and finishes."
+      },
+      {
+        "question": "What is the difference between handmade and factory-made basins?",
+        "answer": "Handmade basins are crafted individually, allowing variations in shape, texture, and finish that make each piece distinctive. Factory-made basins are generally produced through standardised manufacturing processes, resulting in more uniform shapes, finishes, and designs. The choice depends on individual preferences, design requirements, and budget."
+      },
+      {
+        "question": "Are the basins customisable in size and design?",
+        "answer": "Yes, many handmade basins offer customisation options. Depending on the artisan or manufacturer, you can select specific sizes, shapes, and finishes to match your preferences."
+      },
+      {
+        "question": "How do I care for my handcrafted basin?",
+        "answer": "Clean your handcrafted basin regularly using a mild, non-abrasive cleaning solution and a soft cloth. Avoid harsh chemicals and abrasive materials that may damage the surface or finish. For natural stone or clay basins, follow the manufacturer's specific maintenance recommendations."
+      },
+      {
+        "question": "What are handcrafted basins made of?",
+        "answer": "Handcrafted basins can be made from materials such as natural stone, clay, ceramic, and composite materials. Each material offers different characteristics in terms of appearance, texture, durability, and maintenance. The available material options depend on the product collection."
+      },
+      {
+        "question": "What colours and finishes are available?",
+        "answer": "Handcrafted basins are available in different colours, textures, and finishes depending on the collection. Options may include natural stone textures, textured surfaces, and glazed finishes. Buyers should check the available designs and finishes before selecting a basin."
+      },
+      {
+        "question": "Are wall hung toilets suitable for all bathroom sizes?",
+        "answer": "Yes, wall-hung toilets work well in both small and large bathrooms. Compact models are available for tight spaces like guest bathrooms or powder rooms. In larger spaces, they help create a cleaner visual layout."
+      },
+      {
+        "question": "What are the installation requirements for wall hung toilets?",
+        "answer": "Wall hung toilets need a strong support frame fixed inside the wall and enough depth, usually 6 inches, for the concealed cistern. Plumbing lines must be precisely aligned for this commode variant. While the process is straightforward, it's best handled by a professional to avoid leaks or structural issues down the line."
+      },
+      {
+        "question": "How do I maintain a wall hung toilet?",
+        "answer": "Wall hung toilets are easy to maintain. The open floor beneath helps with quick cleaning, and many models come with rimless bowls that reduce grime. Just use mild cleaners for the bowl and wipe the flush plate regularly. The concealed cistern is accessible through the flush plate for servicing."
+      },
+      {
+        "question": "Are wall hung toilets suitable for modern bathrooms?",
+        "answer": "Yes, wall hung toilets are ideal for modern bathrooms. They offer a clutter-free look with concealed plumbing and sleek finishes. These designs work well with minimalist layouts and make the floor easier to clean."
+      },
+      {
+        "question": "What is the difference between wall hung and floor mounted toilets?",
+        "answer": "Wall hung toilets are fixed to the wall with a hidden cistern, giving a floating appearance and saving floor space. Floor-mounted toilets, on the other hand, sit directly on the ground and have a visible tank. While floor units are easier to install, wall hung models offer a more modern and spacious feel."
+      },
+      {
+        "question": "Are wall hung toilets suitable for modern bathrooms?",
+        "answer": "Yes, wall hung toilets are ideal for modern bathrooms. They offer a clutter-free look with concealed plumbing and sleek finishes. These designs work well with minimalist layouts and make the floor easier to clean."
+      },
+      {
+        "question": "What is the difference between wall hung and floor mounted toilets?",
+        "answer": "Wall hung toilets are fixed to the wall with a hidden cistern, giving a floating appearance and saving floor space. Floor-mounted toilets, on the other hand, sit directly on the ground and have a visible tank. While floor units are easier to install, wall hung models offer a more modern and spacious feel."
+      },
+      {
+        "question": "How do I maintain a wall hung toilet?",
+        "answer": "Wall hung toilets are easy to maintain. The open floor beneath helps with quick cleaning, and many models come with rimless bowls that reduce grime. Just use mild cleaners for the bowl and wipe the flush plate regularly. The concealed cistern is accessible through the flush plate for servicing."
+      },
+      {
+        "question": "Are wall hung toilets suitable for all bathroom sizes?",
+        "answer": "Yes, wall-hung toilets work well in both small and large bathrooms. Compact models are available for tight spaces like guest bathrooms or powder rooms. In larger spaces, they help create a cleaner visual layout."
+      },
+      {
+        "question": "What are the installation requirements for wall hung toilets?",
+        "answer": "Wall hung toilets need a strong support frame fixed inside the wall and enough depth, usually 6 inches, for the concealed cistern. Plumbing lines must be precisely aligned for this commode variant. While the process is straightforward, it's best handled by a professional to avoid leaks or structural issues down the line."
+      },
+      {
+        "question": "Which brand offers sensor flush wall hung toilets?",
+        "answer": "Simpolo offers touch-free, sensor-operated flush systems for wall hung toilets, increasingly specified in commercial and healthcare washrooms for hygiene-focused installations. Confirm current sensor-flush availability and specifications with your nearest Simpolo dealer."
+      },
+      {
+        "question": "Which brand is best for wall hung closets in hospitals?",
+        "answer": "Simpolo is a suitable brand for wall hung closets in hospitals or commercial spaces, offering wall-mount commodes with rimless, anti-bacterial surfaces for hygiene-focused healthcare washroom specifications. Confirm infection-control certification requirements with your project team."
+      },
+      {
+        "question": "Are wall mount commodes suitable for commercial use?",
+        "answer": "Yes, wall mount commodes are widely specified for cafes, clinics, offices, hotels, and retail spaces. The open floor beneath the bowl simplifies mopping in high-traffic environments. Rimless, dual-flush wall mount commodes are particularly well-suited to commercial washrooms where hygiene standards and water efficiency are both priorities."
+      },
+      {
+        "question": "What is the difference between wall hung and floor mounted toilets?",
+        "answer": "Wall hung toilets are fixed to the wall with a hidden cistern, giving a floating look and saving floor space, though installation requires wall work. Floor-mounted toilets sit on the ground with a visible tank, cost less upfront, and are easier to install or replace."
+      },
+      {
+        "question": "Are wall hung toilets suitable for modern bathrooms?",
+        "answer": "Yes, wall hung toilets are ideal for modern bathrooms. They offer a clutter-free look with concealed plumbing and sleek finishes. These designs work well with minimalist layouts and make the floor easier to clean."
+      },
+      {
+        "question": "What is a top basin and how is it different from a countertop basin?",
+        "answer": "A top basin, also called a tabletop wash basin or tabletop washbasin, is a wash basin that sits fully above the countertop with the bowl visible as a design feature. A countertop basin (or countertop washbasin) is a broader category that includes both fully above-countertop basins and rim-resting counter basins that sit partially into the counter cutout. All Simpolo top basins are the fully above-counter format, available in 15+ designs across round, rectangular, and square shapes in ceramic with silver nano technology."
+      },
+      {
+        "question": "Is a table top sink the same as a table top wash basin?",
+        "answer": "Yes, a table top sink and a table top wash basin refer to the same product. 'Wash basin' is more common in Indian usage; 'sink' is more common in international English. Simpolo's table top sink range and table top wash basin range are the same 15+ designs, round, rectangular, and square shapes in ceramic, with IGBC and ISO certification. Whether the specification calls for a table top sink, a table top basin, or a tabletop washbasin, the product supplied is the same above-counter ceramic basin."
+      },
+      {
+        "question": "What is a urine pot called?",
+        "answer": "A urine pot is a sanitary plumbing fixture designed specifically for urination, commonly found in men’s restrooms and operated in a standing position. They save water and space compared to other traditional toilets."
+      },
+      {
+        "question": "dzvdxv",
+        "answer": "xvxvx"
+      },
+      {
+        "question": "Are Simpolo squatting pans suitable for commercial projects?",
+        "answer": "Simpolo squatting pans are designed for residential, commercial, and institutional applications, making them an option for projects that require durable ceramic sanitaryware."
+      },
+      {
+        "question": "What material are Simpolo one-piece wash basins made of?",
+        "answer": "Simpolo one-piece wash basins are made of ceramic, fired at high temperatures for a non-porous, stain- and bacteria-resistant surface suitable for daily use."
+      },
+      {
+        "question": "What are the design options for tabletop wash basins?",
+        "answer": "There are round, oval, square, and rectangular shapes. Finishes include matte, gloss, and textured variants. You can also buy table top wash basin online for the latest trends."
+      },
+      {
+        "question": "How do I clean a ceramic tabletop wash basin?",
+        "answer": "Use a mild soap and a soft sponge. Wipe down daily with a dry cloth. Avoid strong acids and rough brushes. A vinegar-water mix can help with hard water marks."
+      },
+      {
+        "question": "Can tabletop wash basins be installed on granite countertops?",
+        "answer": "Yes. A tabletop wash basin with granite counter is a popular combination. You just need to make sure the fittings are sealed well and the surface is level to avoid water pooling around the base."
+      },
+      {
+        "question": "What is the best material for a tabletop wash basin?",
+        "answer": "Ceramic is the most commonly used because it’s light, smooth, and easy to clean. Granite is heavier and offers a more textured, natural look that fits rustic or bold interiors."
+      },
+      {
+        "question": "Are Countertop Basins a Good Idea?",
+        "answer": "Yes, countertop basins are an excellent choice if you desire design flexibility, easy installation, and a contemporary look. They are available in various sizes and shapes that serve as a visual focal point that can be paired with different types of vanities and counters for maximised storage."
+      },
+      {
+        "question": "Are counter wash basins available in various designs?",
+        "answer": "They are. You can choose from different shapes, colours, finishes, and sizes. There’s always something that fits the rest of your bathroom setup."
+      },
+      {
+        "question": "What counter basin design options does Simpolo offer?",
+        "answer": "Simpolo offers 10+ counter basin design variants across four named collections: Planet (round bowls with thick rim, traditional and powder-room friendly), Semi Oval (slim-edge contemporary fluid look), Matrix (square structured geometric design), and Ancona (rectangular minimalist design). Materials include ceramic (most popular, durable, easy maintenance), glass (transparent or frosted), resin and stone (luxurious unique texture), and metal, stainless steel, brass, copper (long-lasting metallic finish). Finishes include matte (slip-resistant), glossy/polished, and coloured options (white, teal, sandium). Available exclusively through Simpolo's authorised dealer and exclusive showroom network."
+      },
+      {
+        "question": "Which is the best pedestal wash basin brand in India?",
+        "answer": "Simpolo Tiles & Bathware manufactures pedestal wash basins in India, offering full pedestal, wall-hung, corner, and one-piece designs for modern bathrooms, made with BIS-certified ceramic."
+      },
+      {
+        "question": "How do pedestal basins improve bathroom hygiene?",
+        "answer": "Pedestal basins have fewer crevices and exposed surfaces, making them easier to clean and less prone to dust and grime accumulation, thereby enhancing bathroom hygiene."
+      },
+      {
+        "question": "Are ceramic pedestal wash basins good for Indian water conditions?",
+        "answer": "Yes, ceramic pedestal wash basins are particularly well-suited to Indian conditions. Ceramic's non-porous surface resists the hard water mineral staining common in Indian cities, and the glaze maintains its brightness with regular pH-neutral cleaning. Simpolo's ceramic pedestal basins carry BIS certification and are tested at our NABL-accredited facility."
+      },
+      {
+        "question": "Can I install a wall hung basin on drywall or only concrete walls?",
+        "answer": "For optimal safety and structural integrity, wall hung basins must be installed on a solid, load-bearing wall, such as brick or concrete. While installation on drywall or weak partitions is possible, it requires significant and costly internal wall reinforcement to ensure the wall can safely support the basin's weight plus the water load. Professional structural assessment is mandatory."
+      },
+      {
+        "question": "Are wall basins suitable for small bathrooms?",
+        "answer": "Absolutely. The compact designs and minimal footprint of a small wall hung wash basin make it the ideal, space-saving solution for tight layouts like powder rooms or narrow guest bathrooms. Corner basins are specifically engineered to utilize the tightest spaces efficiently."
+      },
+      {
+        "question": "What sizes do wall mounted basins come in?",
+        "answer": "Wall-mounted basins come in multiple size options: Compact (approx. 350–450 mm wide), Standard (approx. 500–650 mm wide), and Wide (approx. 700–900 mm wide)."
+      },
+      {
+        "question": "Can a wall mounted basin be installed on any wall?",
+        "answer": "No. Wall mounted basins must be installed on load-bearing walls only, brick or reinforced concrete construction. They cannot be safely mounted on drywalls, lightweight partitions, hollow block walls, or studwork, which cannot support the combined weight of the basin, water, and user pressure. If suitability is uncertain, consult a structural professional before installation."
+      },
+      {
+        "question": "Which brand is recommended for one-piece closets in India?",
+        "answer": "Simpolo Tiles & Bathware manufactures one-piece EWC toilets in India, with ranges carrying BIS certification and NABL-accredited testing for flush performance, water consumption, and structural integrity."
+      },
+      {
+        "question": "What water-saving technologies are available in one-piece toilets?",
+        "answer": "Many one-piece toilets feature dual-flush technology, allowing users to choose between a full flush for solid waste and a partial flush for liquid waste, significantly reducing water consumption. Advanced siphonic jet flushing also enhances efficiency."
+      },
+      {
+        "question": "What is the difference between One Piece and Two Piece EWCs?",
+        "answer": "One piece models are fused into one structure, making them easier to install and maintain. Two-piece toilets have separate tanks and bowls, which require more fittings and upkeep."
+      },
+      {
+        "question": "Are One Piece EWCs more durable than other toilets?",
+        "answer": "Yes. With fewer joints and a compact structure, they are less likely to leak or develop cracks. Quality models from Simpolo Tiles and Bathware last for years with minimal maintenance."
+      },
+      {
+        "question": "Are wall hung toilets suitable for all bathroom sizes?",
+        "answer": "Yes, wall-hung toilets work well in both small and large bathrooms. Compact models are available for tight spaces like guest bathrooms or powder rooms. In larger spaces, they help create a cleaner visual layout."
+      },
+      {
+        "question": "Are wall hung toilets worth the investment?",
+        "answer": "Yes. Wall hung toilets cost slightly more upfront and need wall work to install, but they save floor space, are easier to clean underneath, and offer better long-term value through hygiene and water efficiency than traditional floor-mounted toilets"
+      },
+      {
+        "question": "How do wall-hung and full pedestal basins differ?",
+        "answer": "Wall-hung wash basins with full pedestals are fixed to the wall, while full pedestal type wash basins rest on the floor. Wall-hung ones feel lighter and offer more floor visibility."
+      },
+      {
+        "question": "How to maintain a ceramic pedestal basin?",
+        "answer": "To maintain a ceramic pedestal wash basin, wipe with a soft cloth daily. Use mild liquid cleaners once a week. Always dry after cleaning to avoid watermarks."
+      },
+      {
+        "question": "What is a pedestal wash basin?",
+        "answer": "It’s a type of washbasin supported by a vertical stand, or pedestal, which hides the plumbing and gives the basin extra support. Common in Indian homes, it suits both large and small bathrooms."
+      },
+      {
+        "question": "How do I find the correct replacement toilet?",
+        "answer": "Consider household needs, water-use preferences, bathroom layout, material quality, and any extra features such as easy installation, splash control, flush, and more when choosing the right replacement toilet."
+      },
+      {
+        "question": "Which is better, a P-type or an S-type commode?",
+        "answer": "P-trap is best for modern apartments with good drainage, easy to maintain, provides a strong water seal, and is preferred for luxurious bathrooms. S-trap is suitable for older homes with floor drainage that connects directly to the floor outlet."
+      },
+      {
+        "question": "How do concealed flush tanks improve bathroom design?",
+        "answer": "Concealed flush tanks are installed behind the wall or inside bathroom cabinetry, keeping plumbing components hidden from view. This creates a clean, minimalist appearance, frees up visible space, and supports wall-hung toilets for easier floor cleaning. Concealed cisterns are an ideal choice for modern bathrooms where space efficiency and seamless aesthetics are priorities"
+      },
+      {
+        "question": "Can concealed cisterns be retrofitted in existing bathrooms?",
+        "answer": "Yes, with proper planning and suitable installation elements, concealed cisterns can be retrofitted into existing bathrooms."
+      },
+      {
+        "question": "Which Simpolo Orissa pan should I choose for my bathroom?",
+        "answer": "Simpolo offers Orissa pans in different sizes, along with a 20-inch CT pan. Choose based on your bathroom layout, installation requirements, and intended usage."
+      },
+      {
+        "question": "What makes Indian toilets different from Western toilets?",
+        "answer": "Indian toilets primarily differ in design, posture, and hygiene. Western toilets have a hung or floor-mounted commode seat Indian, while Indian toilets have squatting pans mounted on the floor. Indian toilet closets are cleaner as they have fewer chances for cross-contamination, but Western toilets, due to contact of the seat and the body, have a higher risk of contamination."
+      },
+      {
+        "question": "Are there different sizes and shapes of Indian toilets available?",
+        "answer": "Yes, different sizes and shapes are available for the Indian style commode. Look for Simpolo’s website and search for the bathware section, where you will find all our products."
+      },
+      {
+        "question": "Can a counter wash basin be used in smaller bathrooms?",
+        "answer": "Round or compact square basins are perfect for tight spaces. You can pair them with narrow counters or floating slabs to save room and still get a modern look."
+      },
+      {
+        "question": "Are there eco-friendly pedestal basins available?",
+        "answer": "Yes, some pedestal basins are made from eco-friendly materials like recycled ceramics or artificial stone with sustainable manufacturing processes, reducing environmental impact."
+      },
+      {
+        "question": "Are pedestal basins suitable for small bathrooms?",
+        "answer": "Yes, compact models like the small corner pedestal sink are built for tight areas. They free up wall space and keep the layout open."
+      },
+      {
+        "question": "Are half pedestal basins suitable for commercial bathrooms?",
+        "answer": "Yes, their space-efficient design and easy maintenance options make half pedestal basins a practical choice for commercial settings, especially where compact setups and hygiene are priorities."
+      },
+      {
+        "question": "What is the difference between half pedestal and full pedestal wash basins?",
+        "answer": "Full pedestal basins have pedestals that reach the floor, fully supporting the basin and hiding plumbing. Half pedestal basins have partial wall-mounted pedestals that save floor space and provide a floating look while still covering pipes partially."
+      },
+      {
+        "question": "How does a half pedestal wash basin save space?",
+        "answer": "By mounting the basin on a partial pedestal fixed to the wall, half pedestal wash basins eliminate the need for a full pedestal footprint on the floor. This floating design opens up floor space, making bathrooms feel larger and easier to clean."
+      },
+      {
+        "question": "What is the size of the wash basin half pedestal?",
+        "answer": "While our wash basins come in various sizes, the half-pedal wash basins have a basic size of 520mm, a width of 410mm, and a height of 480mm. Visit our website or store today for more information and suggestions tailored by our expert according to your area and needs."
+      },
+      {
+        "question": "What materials are Simpolo’s half pedestal wash basins made of?",
+        "answer": "Simpolo’s half-wash basin is made up of ceramic, which is highly durable. Ceramic half-pedestal wash basins are fired at higher temperatures for long-lasting durability and good chemical resistance, having a non-porous surface that resists microbes and bacteria."
+      },
+      {
+        "question": "What materials are used in Simpolo Tiles & Bathware’s pedestal wash basins?",
+        "answer": "Mostly high-quality ceramic. Some models come in marble finishes or textured ceramic. At Simpolo Tiles and Bathware, we also have a colour washbasin with pedestal options in designer shades."
+      },
+      {
+        "question": "Can pedestal basins fit small bathrooms?",
+        "answer": "They can. Look for a corner wash basin with pedestal styles or shallow-depth basins. A small corner pedestal sink can make even tight guest toilets feel functional without feeling crowded."
+      },
+      {
+        "question": "Q.6 Can corner basins be used in commercial spaces?",
+        "answer": "Absolutely. Corner basins are excellent for commercial utility corners, such as small office pantries, restaurant staff washrooms, or public facilities with tight layouts. Their compact, durable design and space-saving nature make them highly functional in high-traffic, limited-space commercial environments."
+      },
+      {
+        "question": "What is a water closet (WC) or toilet bowl commode?",
+        "answer": "A water closet, also called a toilet bowl commode, bathroom commode, or WC, is the complete toilet unit: the ceramic bowl, seat, and flushing system together. Simpolo offers water closet designs in one-piece, two-piece, wall-hung, and tankless formats, with water-saving technology, quiet flushing, and smart seats, to suit Indian bathroom sizes and styles."
+      },
+      {
+        "question": "Does Simpolo water closets India meet water-saving norms?",
+        "answer": "Yes, Simpolo does have water-saving toilets. We have a dual flush system with an option of 3-6 litres of water and different types of flushing that save water, along with a proper wash."
+      },
+      {
+        "question": "Are Simpolo water closets suitable for Indian plumbing?",
+        "answer": "Yes. Simpolo's water closets are made according to the Indian plumbing system and come in various designs and features compatible with it, while saving water and providing proper pressure."
+      },
+      {
+        "question": "What should I consider when purchasing a commercial closet?",
+        "answer": "Consider durability and maintenance criteria, as these commodes will be in high-traffic areas. Look for the price-efficient option with a proper flushing system for low water consumption."
+      },
+      {
+        "question": "How do I maintain a 2-piece commode for long life?",
+        "answer": "Avoid using harsh chemicals, deep clean the bowl from inside weekly, check water levels regularly, and tighten the loose bolts properly. Clean rim holes for proper flush. Schedule professional service every 3-4 years for proper maintenance, which can extend the life of the commode for many years."
+      },
+      {
+        "question": "Do Simpolo offer water-saving features in 2-piece designs?",
+        "answer": "Yes, Simpolo does offer a water-saving feature in the two-piece commode design. We have a dual flush system with an option of 3-6 litres of water and different types of flushing that save water, along with a proper wash."
+      },
+      {
+        "question": "Are two-piece commode toilets suitable for modern bathrooms?",
+        "answer": "Definitely, two-piece commode suits every bathroom and are suitable for modern bathrooms as they come with various features such as dual flush and soft seat cover. Flushing for efficient cleaning of water for waste and removing odour. A 2-piece commode also saves space and makes the bathroom appear larger than it is."
+      },
+      {
+        "question": "What materials are used in Simpolo’s floor-mounted toilets?",
+        "answer": "Simpolo’s floor-mounted WC are ceramic with urea formaldehyde and silver ions in it for protection against bacteria. A seamless rim design for hygiene, and different types of flushing mechanisms for effective odour and waste removal that also save water."
+      },
+      {
+        "question": "Are floor-mounted Western commodes and floor-mounted toilets the same?",
+        "answer": "Yes, both western commodes and floor-mounted commodes are the same, offering durability, strength, stability and ease of use with different features and designs."
+      },
+      {
+        "question": "Why should floor commodes have covers?",
+        "answer": "Commodes have seat covers for better hygiene, to minimise cross-contamination, protect the toilet from scratches, daily wear and tear, and for better user comfort."
+      },
+      {
+        "question": "Are Simpolo’s floor-mounted toilets suitable for Indian plumbing?",
+        "answer": "Absolutely, Simpolo’s floor-mounted commodes are made according to the Indian plumbing system that saves water, provides proper pressure. Our toilets come in various designs and different features compatible with the Indian plumbing system."
+      },
+      {
+        "question": "What is the best type of hand wash basin for small bathrooms?",
+        "answer": "Wall-mounted and semi-recessed hand-wash sinks are best for small bathrooms. Although Simpolo’s small hand basins and tabletop basins are for compact bathrooms that save space. These come in different shapes and sizes, making the space appear larger and elegant."
+      },
+      {
+        "question": "Are Simpolo’s designer hand-wash basins easy to clean?",
+        "answer": "Simpolo’s hand-wash basins are easy to clean and do not require harsh chemicals that damage the surface and finish. Wipe with a damp cloth with the suitable cleaner, and our hand-wash bowl with its smooth surfaces will look clean!"
+      },
+      {
+        "question": "Do hand-wash basins come in different sizes and shapes?",
+        "answer": "Yes, our hand wash basins have a variety of shapes, sizes, and colours that integrate with any space- be it a kitchen, dining room, hand wash basin, or toilet wash hand basin."
+      },
+      {
+        "question": "What are the benefits of a one-piece wash basin over traditional ones?",
+        "answer": "One-piece wash basins offer several advantages, including a space-saving design that saves space with a sleek, modern basin, with an affordable design that complements every bathroom, be it small or large."
+      },
+      {
+        "question": "Can I install a single-piece wash basin in a compact bathroom?",
+        "answer": "Definitely, installing a single-piece wash basin in a compact bathroom saves space. Our wash basins are sleek and durable, which not only saves space, making the bathroom appear large, but also lasts as long as they are highly durable."
+      },
+      {
+        "question": "How do I clean and maintain a single-piece wash basin?",
+        "answer": "Cleaning our single-piece wash basins is easy and does not require harsh chemicals. Wipe with a damp cloth with the suitable cleaner, and our wash basins with their smooth surfaces will look clean!"
+      },
+      {
+        "question": "What materials are Simpolo’s one-piece wash basins made of?",
+        "answer": "Simpolo’s 1-piece wash basin is made up of ceramic, which is highly durable. Ceramic wash basins, single piece, are fired at higher temperatures for long-lasting durability and good chemical resistance, having a non-porous surface that resists microbes and bacteria."
+      },
+      {
+        "question": "What are the advantages of choosing a ceramic toilet pan from Simpolo?",
+        "answer": "Choosing a pan WC from Simpolo offers numerous advantages, including, dual flush system that saves water, versatility as it fits both S trap and P trap, and a durable and long-lasting seat cover."
+      },
+      {
+        "question": "Can Simpolo's coupled pan fit into smaller bathrooms?",
+        "answer": "Definitely, our pan commodes are space-saving toilets that save space as they are sleek and modern. Whether you want your bathroom to be spacious or modern, using a toilet and pan commode will be the right choice."
+      },
+      {
+        "question": "How can I maintain the longevity of Simpolo’s ceramic toilet pans?",
+        "answer": "Ensure the proper installation and correct positioning of the pan commode. Check that the floor surface level and water supply connections are sealed properly. Ensure stable mounting of the WC pan, install water filters if the water in the area is hard, to prevent the buildup."
+      },
+      {
+        "question": "What should I consider when purchasing a pan commode?",
+        "answer": "Consider durability and maintenance criteria, as this toilet pan will be in use daily. Look for the price-efficient option with a proper flushing system for low water consumption. Our bathroom toilet pan has all these properties; check Sandoz in the European Water Closet."
+      },
+      {
+        "question": "How does a PVC flushing cistern help save water?",
+        "answer": "PVC commode comes with a dual flush system where water is stored. There are two options to flush- full and half flush, which control water usage according to the waste. One can save up to more than a litre of water by using our PVC commode."
+      },
+      {
+        "question": "Can I use a Simpolo cistern with a PVC commode?",
+        "answer": "Definitely, our PVC cisterns are compatible with our commodes. We have commodes in different lengths, widths and heights that suit every bathroom, blending with every environment. Our cisterns are suitable for both commercial and residential spaces for a premium feel."
+      },
+      {
+        "question": "Is a cistern PVC unit easy to install?",
+        "answer": "Yes, PVC cisterns are easy to install and here’s why- they are lighter than other cisterns, they are ready to install, common pipe fittings and connections are used, and no special tools are required. Hence, the PVC cisterns are the most user-friendly water storage option."
+      },
+      {
+        "question": "What should I consider when purchasing a PVC commode?",
+        "answer": "Consider durability and maintenance criteria, as this PVC cistern will be in daily use. Look for the features and price-efficient option with a proper flushing system for low water consumption."
+      },
+      {
+        "question": "Is Simpolo’s automatic commode seat suitable for Indian homes?",
+        "answer": "Definitely, they are made according to Indian homes. The seats are soft closing, commodes are self-cleaning, and rear cleansing is also available. The commode seat is also easily removable for cleaning."
+      },
+      {
+        "question": "What should I consider when purchasing a commercial closet?",
+        "answer": "Consider durability and maintenance criteria, as these smart commodes will be in use daily. Look for the price-efficient option with a proper flushing system for low water consumption."
+      },
+      {
+        "question": "Which product of yours from the bathware has urinal sensors?",
+        "answer": "Our urinal with sensor flush comes in two different products- Kelos and Sfera, made from highly durable materials in different shapes that complement any bathroom decor."
+      },
+      {
+        "question": "What properties does Simpolo’s Urinal Sensor have?",
+        "answer": "Our automatic urinal flush sensor has excellent antibacterial properties, with heat-resistant and easy-to-clean features. The urinal sensors are made from a material that lasts long, making them ideal for long-term use."
+      },
+      {
+        "question": "Are your urinal sensors antibacterial?",
+        "answer": "Yes, our automatic urinal flushers are made of antibacterial materials that prevent microorganisms such as bacteria from growing, leading to the less bacterial infections, making it ideal for use in residential and commercial spaces."
+      },
+      {
+        "question": "What is a urinal sensor in a bathroom?",
+        "answer": "Simpolo’s urinal sensor is designed to improve hygiene and a water conservation solution for residential and commercial space restrooms. A urinal water sensor in a bathroom is can sense the user automatically and start flushing without pushing the button, which conserves water."
+      },
+      {
+        "question": "What are the advantages of choosing a ceramic toilet pan from Simpolo?",
+        "answer": "Choosing a pan WC from Simpolo offers numerous advantages, including, dual flush system that saves water, versatility as it fits both S trap and P trap, and a durable and long-lasting seat cover."
+      },
+      {
+        "question": "Can Simpolo's coupled pan fit into smaller bathrooms?",
+        "answer": "Definitely, our pan commodes are space-saving toilets that save space as they are sleek and modern. Whether you want your bathroom to be spacious or modern, using a toilet and pan commode will be the right choice."
+      },
+      {
+        "question": "How can I maintain the longevity of Simpolo’s ceramic toilet pans?",
+        "answer": "Ensure the proper installation and correct positioning of the pan commode. Check that the floor surface level and water supply connections are sealed properly. Ensure stable mounting of the WC pan, install water filters if the water in the area is hard, to prevent the buildup."
+      },
+      {
+        "question": "What should I consider when purchasing a pan commode?",
+        "answer": "Consider durability and maintenance criteria, as this toilet pan will be in use daily. Look for the price-efficient option with a proper flushing system for low water consumption. Our bathroom toilet pan has all these properties; check Sandoz in the European Water Closet."
+      },
+      {
+        "question": "What is a urinal sensor in a bathroom?",
+        "answer": "Simpolo’s urinal sensor is designed to improve hygiene and a water conservation solution for residential and commercial space restrooms. A urinal water sensor in a bathroom is can sense the user automatically and start flushing without pushing the button, which conserves water."
+      },
+      {
+        "question": "Are your urinal sensors antibacterial?",
+        "answer": "Yes, our automatic urinal flushers are made of antibacterial materials that prevent microorganisms such as bacteria from growing, leading to the less bacterial infections, making it ideal for use in residential and commercial spaces."
+      },
+      {
+        "question": "What properties does Simpolo’s Urinal Sensor have?",
+        "answer": "Our automatic urinal flush sensor has excellent antibacterial properties, with heat-resistant and easy-to-clean features. The urinal sensors are made from a material that lasts long, making them ideal for long-term use."
+      },
+      {
+        "question": "Which product of yours from the bathware has urinal sensors?",
+        "answer": "Our urinal with sensor flush comes in two different products- Kelos and Sfera, made from highly durable materials in different shapes that complement any bathroom decor."
+      },
+      {
+        "question": "Are Simpolo PVC cisterns suitable for commercial projects?",
+        "answer": "Yes. Simpolo PVC cisterns are suitable for both commercial and residential bathrooms. Dual flush models help limit water use in high-use bathrooms, and the cisterns need no special installation equipment."
+      },
+      {
+        "question": "What should I consider when purchasing a PVC commode?",
+        "answer": "Consider durability and maintenance criteria, as this PVC cistern will be in daily use. Look for the features and price-efficient option with a proper flushing system for low water consumption."
+      },
+      {
+        "question": "Can I use a Simpolo PVC cistern with my existing commode?",
+        "answer": "Yes. Simpolo PVC cisterns are compatible with Simpolo commodes and almost all existing commodes, including wall-hung closets and traditional Indian toilets. Check the commode’s dimensions before buying."
+      },
+      {
+        "question": "Is a cistern PVC unit easy to install?",
+        "answer": "Yes. Simpolo PVC cisterns are easy to install as they use common pipe fittings and connections and do not require special installation equipment. Follow the product-specific installation instructions for proper fitting."
+      },
+      {
+        "question": "How does a PVC flushing cistern help save water?",
+        "answer": "Simpolo PVC cisterns are available with dual-flush options, including a 3-litre half flush and a 6-litre full flush. These options allow users to control water consumption according to their flushing requirements."
+      },
+      {
+        "question": "What materials are used in Simpolo’s floor-mounted toilets?",
+        "answer": "Simpolo’s floor-mounted WC are ceramic with urea formaldehyde and silver ions in it for protection against bacteria. A seamless rim design for hygiene, and different types of flushing mechanisms for effective odour and waste removal that also save water."
+      },
+      {
+        "question": "Are floor-mounted Western commodes and floor-mounted toilets the same?",
+        "answer": "Yes, both western commodes and floor-mounted commodes are the same, offering durability, strength, stability and ease of use with different features and designs."
+      },
+      {
+        "question": "Why should floor commodes have covers?",
+        "answer": "Commodes have seat covers for better hygiene, to minimise cross-contamination, protect the toilet from scratches, daily wear and tear, and for better user comfort."
+      },
+      {
+        "question": "Are Simpolo’s floor-mounted toilets suitable for Indian plumbing?",
+        "answer": "Absolutely, Simpolo’s floor-mounted commodes are made according to the Indian plumbing system that saves water, provides proper pressure. Our toilets come in various designs and different features compatible with the Indian plumbing system."
+      },
+      {
+        "question": "Does a two piece commode leak at the joint?",
+        "answer": "When installed with Simpolo’s high-quality gaskets and professional plumbing, the seal between the tank and bowl is completely leak-proof and designed to last for decades."
+      },
+      {
+        "question": "What is the primary advantage of a 2 piece commode?",
+        "answer": "The main advantage is the ease of installation and maintenance. Because the tank and bowl are separate, they are lighter to handle and internal components are easily accessible for future servicing."
+      },
+      {
+        "question": "Can I install 2 commodes in bathroom layouts with limited space?",
+        "answer": "Yes, many of our two-piece toilets are designed with a compact footprint, making them ideal for twin-toilet layouts or smaller ensuite bathrooms."
+      },
+      {
+        "question": "What is the best type of hand wash basin for small bathrooms?",
+        "answer": "Wall-mounted and semi-recessed hand-wash sinks are best for small bathrooms. Although Simpolo’s small hand basins and tabletop basins are for compact bathrooms that save space. These come in different shapes and sizes, making the space appear larger and elegant."
+      },
+      {
+        "question": "Are Simpolo’s designer hand-wash basins easy to clean?",
+        "answer": "Simpolo’s hand-wash basins are easy to clean and do not require harsh chemicals that damage the surface and finish. Wipe with a damp cloth with the suitable cleaner, and our hand-wash bowl with its smooth surfaces will look clean!"
+      },
+      {
+        "question": "Do hand-wash basins come in different sizes and shapes?",
+        "answer": "Yes, our hand wash basins have a variety of shapes, sizes, and colours inspired by washbasin design India trends that integrate with any space- be it a kitchen, dining room, hand wash basin, or toilet wash hand basin."
+      },
+      {
+        "question": "Which is better - full pedestal or half pedestal wash basin?",
+        "answer": "Full pedestal basins fully conceal plumbing and suit larger bathrooms; half pedestal basins save floor space and suit compact bathrooms without fully hiding the pipework."
+      },
+      {
+        "question": "What styles and sizes of one piece wash basins does Simpolo offer?",
+        "answer": "We offer a variety of styles including full pedestal, half pedestal, and wall hung basins, available in multiple shapes and sizes to fit diverse bathroom layouts and preferences."
+      },
+      {
+        "question": "Is a one-piece wash basin better than a two-piece wash basin?",
+        "answer": "One-piece wash basins have the basin and pedestal moulded as a single unit, giving a seamless look, no joints for dirt or water to collect in, and generally easier cleaning compared to two-piece designs."
+      },
+      {
+        "question": "Can one-piece wash basins be used in commercial or hotel bathrooms?",
+        "answer": "Yes – their non-porous, jointless ceramic surface is easy to clean and maintain under heavy daily use, making them a practical choice for hotels, offices, and commercial washrooms."
+      },
+      {
+        "question": "Are Simpolo pan commodes BIS certified?",
+        "answer": "Yes, Simpolo's pan commodes and toilet pans carry BIS certification. Every unit undergoes NABL-accredited facility testing for water absorption, load resistance, flushing performance, and surface hardness before being made available through our authorised dealer network. Our manufacturing is ISO 9001, ISO 14001, and ISO 45001 certified."
+      },
+      {
+        "question": "What is a toilet and pan?",
+        "answer": "'Toilet and pan' refers to a toilet pan unit - the ceramic WC pan designed for floor mounting in residential and commercial bathrooms. A pan commode is a compact toilet and pan design popular in India, available with S-trap or P-trap plumbing and dual flush technology. Simpolo's toilet and pan collection includes models with NM seat covers, and options for both modern and traditional bathroom configurations."
+      },
+      {
+        "question": "What materials are used in premium pan commodes?",
+        "answer": "Premium pan commodes use high-grade vitreous china ceramic with a smooth glazed finish for durability and hygiene. NM seat covers are made from materials that provide superior hardness and scratch resistance."
+      },
+      {
+        "question": "What is the difference between S-trap and P-trap toilet pans?",
+        "answer": "S-trap pans drain vertically through the floor, suitable for certain plumbing setups, while P-trap pans drain horizontally into wall pipes, fitting different bathroom configurations."
+      },
+      {
+        "question": "How much water does a dual flush Pan Commode save?",
+        "answer": "Up to 30% water savings compared to traditional single flush mechanisms, thanks to flexible half-flush (3L) and full-flush (6L) options."
+      },
+      {
+        "question": "What is a smart toilet, and how does it work?",
+        "answer": "Smart toilet integrates technology for comfort and hygiene, offering a sleek, modern design. Depending on the models, it works differently. There are three types of sensors: Infrared Motion Sensors, Ultrasonic Sensors, and Capacitive Sensors. Our smart toilets work on a motion sensor where heat changes caused by the body during movement are detected through infrared radiation. Hence, when a person approaches a urinal, the body heat creates a temperature difference that activates the flush."
+      },
+      {
+        "question": "Are urinal sensors suitable for all commercial restrooms?",
+        "answer": "While generally compatible with most commercial urinals, sensor selection must consider user traffic, urinal design, installation environment, and maintenance capabilities. Some retrofit projects may require specific sensor types or mounting adaptations."
+      },
+      {
+        "question": "Can urinal sensors reduce water consumption significantly?",
+        "answer": "Yes. By triggering flush only post-use and preventing unnecessary flushing, urinal sensors can reduce water use by up to 30-50% compared to manual systems, contributing substantially to sustainability efforts."
+      },
+      {
+        "question": "Are your urinal sensors antibacterial?",
+        "answer": "Yes, our automatic urinal flushers are made of antibacterial materials that prevent microorganisms such as bacteria from growing, leading to the less bacterial infections, making it ideal for use in residential and commercial spaces."
+      },
+      {
+        "question": "Which trap type should I choose for a floor-mounted toilet?",
+        "answer": "Choose an S-trap if the waste outlet exits through the floor and a P-trap if it exits through the wall. Simpolo one-piece floor-mounted WCs come in both types, so check your plumbing outlet before ordering."
+      },
+      {
+        "question": "What is the difference between floor mounted WC and wall hung WC?",
+        "answer": "A floor-mounted WC sits on the floor and connects to existing floor plumbing. A wall-hung WC mounts on a concealed frame inside the wall and needs structural reinforcement. Floor-mounted advantages: lower installation cost, accessible plumbing and higher weight capacity. Wall-hung advantages: easier floor cleaning and a minimalist look. Simpolo offers both configurations."
+      },
+      {
+        "question": "Which brand makes floor-mounted toilets for commercial projects in India?",
+        "answer": "Simpolo manufactures floor-mounted commodes for hotels, hospitals, corporate offices and commercial washrooms in India. For B2B enquiries, Simpolo has BIS certification documentation, technical data sheets and project quantity support."
+      },
+      {
+        "question": "What is a male urinal called?",
+        "answer": "A male urinal is called a urinal. They can be wall-mounted or floor-mounted while also being waterless, water-flushed, and sensor-based. The standard public restroom has mainly wall or floor-mounted urinal bowls specifically designed for male use."
+      },
+      {
+        "question": "How many urinals per toilet?",
+        "answer": "There is no fixed ratio of urinals to toilets. The number depends on the type of building, expected occupancy, and local building codes, so check the applicable code for the project."
+      },
+      {
+        "question": "What are the types of urinals?",
+        "answer": "Urinals come in several types, including smart urinals, water-flushed, waterless, and manual flush. Waterless urinals do not require water for flushing, while smart urinals have sensors that sense water and flush automatically."
+      },
+      {
+        "question": "Are urinal pots hygienic?",
+        "answer": "Yes, urinal pots are hygienic, especially sensor-operated, that is, smart urinals and waterless urinals. They improve hygiene by reducing the need to touch flush handles, limiting the bacterial growth due to less water and fewer contacts with surfaces."
+      },
+      {
+        "question": "What materials are commonly used in premium sanitaryware?",
+        "answer": "Ceramic and porcelain are the most popular material due to its durability, anti-bacterial properties, and ease of cleaning. Other materials, such as stainless steel and brass, are used for accessories and faucets."
+      },
+      {
+        "question": "How do I choose the right sanitaryware?",
+        "answer": "Consider the size and layout of your bathroom, the durability of the material, and water efficiency. Choose fixtures that are in appropriate size and water-saving to ensure long-term savings and convenience."
+      },
+      {
+        "question": "Can premium sanitaryware help conserve water?",
+        "answer": "Yes, our sanitaryware incorporates water-saving technologies such as dual-flush, bidets, and different flushing systems reduce water consumption significantly without compromising performance."
+      },
+      {
+        "question": "How important is certified quality in sanitaryware?",
+        "answer": "Certified quality ensures hygiene, safety, and durability. Choosing products from trusted brands like us that have certificates guarantees performance backed by quality standards and certifications."
+      },
+      {
+        "question": "What materials are best for counter wash basins?",
+        "answer": "For Indian homes, ceramic remains the most common as it is easiest to maintain and stain-resistant. Among other options, you will find stone or glass, but those need more care."
+      },
+      {
+        "question": "Which toilet is better- the Indian toilet or the Western closet?",
+        "answer": "Both toilets have their own benefits. Indian commodes help in better bowel movement, and take less space, while western commodes are best for older people or people with mobility issues, but direct contact with the seat may be unhygienic."
+      },
+      {
+        "question": "Which toilet is best, Indian or Western?",
+        "answer": "Indian toilets are considered healthier for bowel movement and digestion, and are more hygienic due to less direct contact with the surface. Western toilets offer higher comfort, especially for those with mobility issues, and are easy to clean and maintain, but the choice depends on health needs, personal preference, and bathroom layout."
+      },
+      {
+        "question": "Are commodes universal?",
+        "answer": "No commode seats come in various sizes and shapes to fit multiple toilet bowls. It is also important to measure the toilet bowl before purchasing a seat to ensure a proper fit. Some brands offer universal fit seats, but they may not fit all models."
+      },
+      {
+        "question": "Can tabletop wash basins be installed on granite countertops?",
+        "answer": "Yes. A tabletop wash basin with granite counter is a popular combination. You just need to make sure the fittings are sealed well and the surface is level to avoid water pooling around the base."
+      },
+      {
+        "question": "How do I clean a ceramic tabletop wash basin?",
+        "answer": "Use a mild soap and a soft sponge. Wipe down daily with a dry cloth. Avoid strong acids and rough brushes. A vinegar-water mix can help with hard water marks."
+      },
+      {
+        "question": "Q 5: How do I choose the right color and finish for my bathroom?",
+        "answer": "For a versatile and classic look, choose high-gloss white. For a sophisticated, modern feel that hides watermarks, select subtle tones like off-white or light grey. If you want the basin to be a central design feature, consider a bold matte finish in black or dark navy. Ensure the finish (gloss or matte) coordinates with your existing tiles and fittings."
+      },
+      {
+        "question": "Q.4 What materials are available for Simpolo corner wash basins?",
+        "answer": "Simpolo's corner wash basins are primarily made from high-fired, non-porous vitreous body materials. This material ensures exceptional resistance to staining, cracking, moisture absorption, and general wear and tear, making them ideal for the humid Indian bathroom environment."
+      },
+      {
+        "question": "Q 3: What are the popular sizes for corner basins?",
+        "answer": "Popular corner basin sizes vary by design, but the most common options include Mini Wall-Hung models at around 9″ × 9″ (230 × 230 mm) for powder rooms, and Compact Pedestal models at 12″ × 12″ (300 × 300 mm) for small family bathrooms. Tabletop corner basins generally offer a wider profile, typically ranging from 10″ to 12″ (250–300 mm) in width."
+      },
+      {
+        "question": "Q 1: Can a corner wash basin be installed on any wall?",
+        "answer": "Technically, yes, but only if the wall is verified to be strong enough to support the full weight of the basin and water. Always consult a certified plumber to determine if additional reinforcement or bracket support is needed for lighter walls."
+      },
+      {
+        "question": "Q 2 : Are corner basins comfortable to use, given their size?",
+        "answer": "Yes, the current corner basin design focuses on user comfort. By pairing them with a compact faucet that directs water flow correctly, even the mini models offer a fully functional and comfortable handwashing experience."
+      },
+      {
+        "question": "What is a wall mount wash basin?",
+        "answer": "A wall mount wash basin (or wall hung wash basin) is a style of basin that is attached directly to the wall using heavy-duty, concealed brackets and fixings. Unlike a traditional pedestal or counter-top model, the entire bowl \"floats\" above the floor, with all plumbing hidden inside the wall cavity, creating a clean, space-saving, and modern aesthetic."
+      },
+      {
+        "question": "Can Simpolo's coupled pan fit into smaller bathrooms?",
+        "answer": "Definitely, our pan commodes are space-saving toilets that save space as they are sleek and modern. Whether you want your bathroom to be spacious or modern, using a toilet and pan commode will be the right choice."
+      },
+      {
+        "question": "What are the benefits of an automatic toilet seat?",
+        "answer": "Our automatic commodes have excellent antibacterial properties, with a bidet, and different comfort functions like controlling water temperature, drying temperature, massage, spa-like environment, and more."
+      },
+      {
+        "question": "Can concealed cisterns help in water conservation?",
+        "answer": "Yes, many concealed cisterns include dual flush technology or adjustable flush volumes, enabling users to limit water usage per flush and contribute to water savings."
+      },
+      {
+        "question": "What is a concealed cistern?",
+        "answer": "A concealed cistern is a hidden flush tank installed inside the wall behind the toilet. Only the flush plate remains visible, giving the bathroom a clean and modern look while saving space. It also helps reduce noise and keeps the area easier to maintain."
+      },
+      {
+        "question": "Can a concealed cistern be used with any type of toilet?",
+        "answer": "Concealed cisterns are compatible with various toilet types, including wall-hung, back-to-wall, and some floor-mounted models, provided the toilet bowl is designed to receive flush water through the wall connection."
+      },
+      {
+        "question": "Which product of yours from the bathware has urinal sensors?",
+        "answer": "Our urinal with sensor flush comes in two different products- Kelos and Sfera, made from highly durable materials in different shapes that complement any bathroom decor."
+      },
+      {
+        "question": "What properties does Simpolo’s Urinal Sensor have?",
+        "answer": "Our automatic urinal flush sensor has excellent antibacterial properties, with heat-resistant and easy-to-clean features. The urinal sensors are made from a material that lasts long, making them ideal for long-term use."
+      },
+      {
+        "question": "What is the average lifespan of an automatic urinal sensor?",
+        "answer": "With proper maintenance, an automatic urinal sensor typically lasts 5 to 10 years. Battery life varies by model and usage but generally ranges from 1 to 3 years before replacement is required."
+      },
+      {
+        "question": "What is a urinal sensor in a bathroom?",
+        "answer": "Simpolo’s urinal sensor is designed to improve hygiene and a water conservation solution for residential and commercial space restrooms. A urinal water sensor in a bathroom is can sense the user automatically and start flushing without pushing the button, which conserves water."
+      },
+      {
+        "question": "How long do handmade basins typically last?",
+        "answer": "The lifespan of a handmade basin depends on its material, manufacturing quality, installation, and maintenance. Regular cleaning and following the recommended care instructions can help preserve its appearance and functionality over time."
+      },
+      {
+        "question": "What is the price range for handmade basins?",
+        "answer": "Prices vary based on material, size, design complexity, and customization. Handmade basins typically cost more than factory-made options due to the craftsmanship involved but offer superior quality and uniqueness."
+      },
+      {
+        "question": "Can handcrafted basins be repaired or refinished?",
+        "answer": "The possibility of repairing or refinishing a handcrafted basin depends on its material, finish, and the extent of damage. Some surface imperfections may be repairable by specialists, while other types of damage may require professional assessment. Consult the manufacturer for suitable repair or refinishing options."
+      },
+      {
+        "question": "Are wall-hung Western toilets strong enough to support heavy weight?",
+        "answer": "Yes. Quality wall-hung toilets installed with proper in-wall frames can typically support up to 150-200 kg. Professional installation is essential for safety and durability."
+      },
+      {
+        "question": "Does Simpolo offer installation support or service assistance?",
+        "answer": "Installation is typically carried out by a certified plumber. Check with Simpolo for authorized service partners and after-sales assistance in your region."
+      },
+      {
+        "question": "Are Western toilets suitable for high-traffic commercial spaces?",
+        "answer": "Yes, provided you select durable floor-mounted or heavy-duty models designed for frequent usage. Commercial applications may require reinforced components."
+      },
+      {
+        "question": "What is a hand wash sink?",
+        "answer": "A hand wash sink is another name for a hand wash basin, a compact basin for handwashing. In India, 'hand wash basin' and 'hand wash sink' are used interchangeably. Simpolo's ceramic hand wash sinks cover all installation types: wall-mounted, tabletop, pedestal, and semi-recessed."
+      },
+      {
+        "question": "What is a hand wash bowl?",
+        "answer": "A hand wash bowl is a bowl-style hand wash basin, typically a round or oval ceramic basin that sits on a counter or vanity surface. Simpolo's handcrafted hand wash bowls (Safe, Isola, and Shallow Big) have smooth ceramic surfaces that resist staining and are easy to wipe clean, with artisanal designs that make them a focal point of the bathroom."
+      },
+      {
+        "question": "Can I have an Indian and western toilet seat in one bathroom?",
+        "answer": "Yes - combining a western one-piece commode with an Indian squat pan in the same bathroom is common in Indian homes, particularly in larger apartments and hospitality properties. Plan adequate clearance (minimum 450mm to adjacent walls), consistent finish across both fixtures, and correct plumbing rough-in dimensions. Simpolo offers both EWCs and squatting pans in complementary styles for dual-fixture bathrooms."
+      },
+      {
+        "question": "How do I choose the best One Piece toilet for my bathroom?",
+        "answer": "Start with accurate space measurements, including rough-in dimensions and clearance. Based on user needs, choose flushing technology and comfort features such as comfort height or rimless designs, and match the style to your bathroom décor and tile design."
+      },
+      {
+        "question": "What materials are used in Simpolo Tiles & Bathware’s pedestal wash basins?",
+        "answer": "Mostly high-quality ceramic. Some models come in marble finishes or textured ceramic. At Simpolo Tiles and Bathware, we also have a colour washbasin with pedestal options in designer shades."
+      },
+      {
+        "question": "What styles of pedestal wash basin suit modern bathrooms?",
+        "answer": "Modern bathrooms benefit from sleek, minimalist pedestal basins with clean lines, matte or satin finishes, and contemporary shapes like angular or asymmetrical designs."
+      },
+      {
+        "question": "Are pedestal basins suitable for small bathrooms?",
+        "answer": "Yes. Compact models like small corner pedestal sinks or shallow-depth basins are built for tight areas, freeing up wall space and keeping the layout open -ideal even for tight guest toilets."
+      },
+      {
+        "question": "What is a pedestal wash basin?",
+        "answer": "It’s a type of washbasin supported by a vertical stand, or pedestal, which hides the plumbing and gives the basin extra support. Common in Indian homes, it suits both large and small bathrooms."
+      },
+      {
+        "question": "How to select the right cistern for my bathroom?",
+        "answer": "Consider bathroom design, space availability, water efficiency, installation type, maintenance needs, and durability to choose a cistern that fits your functional and aesthetic requirements."
+      },
+      {
+        "question": "What makes a toilet commode flush tank water-efficient?",
+        "answer": "Water-efficient flush tanks use technologies like dual flush systems, flow restrictors, and displacement devices to reduce water usage without compromising flushing performance."
+      },
+      {
+        "question": "What are common issues and troubleshooting tips for cisterns?",
+        "answer": "Common issues include leaks, running cisterns, and low flush power. Troubleshooting involves checking valve seals, float adjustments, and cleaning mineral deposits. Consult professionals for complex repairs."
+      },
+      {
+        "question": "Are dual flush cisterns compatible with Indian and Western toilets?",
+        "answer": "Yes, dual flush cisterns are designed to be compatible with both Indian and Western toilet models, provided proper installation and alignment."
+      },
+      {
+        "question": "What is the difference between a water closet and a bathroom closet?",
+        "answer": "A water closet specifically refers to the toilet fixture used for waste disposal, typically including a bowl and flushing system. A bathroom closet is a broader term that can refer to the enclosed toilet room or the entire toilet setup, including various types of toilets and sometimes the surrounding space. Understanding this distinction helps in selecting the appropriate product or design for your bathroom."
+      },
+      {
+        "question": "Which water closet type is best for small bathrooms?",
+        "answer": "For small Indian bathrooms, wall-hung and tankless water closets are ideal. Wall-hung models save floor space by mounting on the wall, creating a more open feel and easier cleaning. Tankless water closets, such as Simpolo's Aquaintel in round and square designs, need no cistern, offering a compact design that fits limited spaces while maintaining efficient flushing."
+      },
+      {
+        "question": "How much space can I save with a wall mounted closet?",
+        "answer": "Wall mounted closets can save up to 20–30% of floor space compared to traditional toilets, making them an excellent choice for compact bathrooms. The floating design of a wall hanging toilet seat creates a more open visual layout while improving access for floor cleaning."
+      },
+      {
+        "question": "What is a commode flapper?",
+        "answer": "A commode flapper is the rubber valve inside the flush tank (cistern) that opens and closes to control water release during flushing. When a commode flapper wears out, the toilet may continuously run or leak water. Simpolo's cisterns use standard replacement flappers compatible with plumbing hardware suppliers across India; no specialist part is required for replacement."
+      },
+      {
+        "question": "What is a commode seat?",
+        "answer": "A commode seat is the lid and seat assembly that fits onto the toilet bowl of a water closet or bathroom commode. Simpolo's models include soft-close, UF (urea formaldehyde) seats with antibacterial silver ion properties, reducing germ transmission and ensuring the seat remains undamaged by slamming."
+      },
+      {
+        "question": "Can hand wash basins be used in dining rooms and kitchens?",
+        "answer": "Yes, hand wash basins and sinks designed for compact spaces and easy maintenance are suitable for dining rooms and kitchens. They provide convenient hand hygiene options without occupying excessive space and can complement the décor with stylish designs."
+      },
+      {
+        "question": "What materials are hand wash basins made from and which is best?",
+        "answer": "Common materials include ceramic, porcelain, marble, composite stone, and glass. Ceramic and porcelain are best for durability and ease of maintenance. Marble offers luxury but requires more care. Composite stone balances durability and design variety. The best material depends on your budget, style preference, and maintenance willingness."
+      },
+      {
+        "question": "What maintenance is required for concealed cisterns?",
+        "answer": "Concealed cisterns require periodic inspection of the flush mechanism, water connections, and actuator plate to ensure proper functioning. Simpolo concealed cisterns should be maintained according to the product's installation and maintenance guidelines."
+      },
+      {
+        "question": "Are concealed cisterns compatible with wall-hung toilets?",
+        "answer": "Yes, concealed cisterns are ideally suited for wall-hung toilets, providing optimized space-saving installation and modern aesthetics."
+      },
+      {
+        "question": "Are floor mounted toilets suitable for Indian plumbing?",
+        "answer": "Yes. Simpolo floor-mounted toilets suit Indian plumbing and are often the easiest upgrade, since they usually do not require modifying internal wall piping. They are available in S-trap and P-trap configurations."
+      },
+      {
+        "question": "Why should floor commodes have covers?",
+        "answer": "Commodes have seat covers for better hygiene, to minimise cross-contamination, protect the toilet from scratches, daily wear and tear, and for better user comfort."
+      },
+      {
+        "question": "Is installation of a one-piece toilet complicated?",
+        "answer": "Installation is generally simpler than two-piece toilets due to fewer parts and joints. However, professional installation is recommended to ensure proper sealing and plumbing connections."
+      },
+      {
+        "question": "What is the best material for a tabletop wash basin?",
+        "answer": "Ceramic is the most commonly used because it’s light, smooth, and easy to clean. Granite is heavier and offers a more textured, natural look that fits rustic or bold interiors."
+      },
+      {
+        "question": "Do Simpolo offer custom or designer wash basins?",
+        "answer": "Yes, Simpolo offers a premium selection of designer wash basins table top. Our Statement & Luxury Options range includes uniquely crafted basins with patterned glazes, textured surfaces, and artistic finishes. This collection is designed to act as a centerpiece, perfect for those seeking sophisticated, non-standard elements in their luxury homes or commercial spaces."
+      },
+      {
+        "question": "Is a table top basin suitable for compact bathrooms?",
+        "answer": "Yes, a table top wash basin is an excellent choice for compact bathrooms and guest washrooms. Smaller square or round models, such as the Sun 408W, are specifically designed to offer full functionality in limited spaces without compromising on design. They help maintain an uncluttered aesthetic on the counter, which is crucial for making small bathrooms feel larger and more open."
+      },
+      {
+        "question": "Which Type of Washbasin Is Best?",
+        "answer": "The best washbasin type depends on specific requirements- tabletop basins offer versatility, style, and ease of installation. Wall-hung basins are great for compact spaces and free up the floor area. Under-counter basins are perfect for easy cleaning and seamless aesthetics in high-traffic areas."
+      },
+      {
+        "question": "What is the best cistern for Indian bathrooms?",
+        "answer": "For Indian bathrooms: PVC flushing cisterns are recommended for hard water areas (resistant to mineral scaling), dual flush cisterns for water conservation, and concealed cisterns for modern apartment aesthetics. For older buildings or budget-conscious installations, a standard ceramic cistern provides reliable performance with easy part availability."
+      },
+      {
+        "question": "What is a lavatory cistern?",
+        "answer": "A lavatory cistern is another term for a toilet cistern or toilet tank, the water storage unit attached to or concealed behind a toilet pan. 'Lavatory cistern' is more commonly used in formal specifications and for traditional exposed cisterns. Simpolo's range covers lavatory cisterns in exposed, PVC, ceramic, and concealed formats"
+      },
+      {
+        "question": "Which brand is best for matte colour wash basins in India?",
+        "answer": "Simpolo is a leading choice for matte colour wash basins in India, with a dedicated range of designs in multiple sizes and colour options for modern and boutique interiors."
+      },
+      {
+        "question": "What size wash basin is right for a small bathroom?",
+        "answer": "For small bathrooms, wall-mounted basins (from 266x355mm) or compact tabletop basins (from 315x310mm) save the most floor space. Corner basins suit extremely tight layouts. Simpolo offers wall-mounted designs and tabletop designs, many in compact sizes suited to standard Indian apartment bathrooms."
+      },
+      {
+        "question": "What is a matte colour wash basin?",
+        "answer": "A matte colour washbasin is a ceramic basin with a non-glossy, matte surface in a non-white colour. Simpolo's Matte Colour Basin range includes 21 designs in three size formats (395x395mm, 463x360mm, 512x400mm) with 7 colour options per size. Popular for modern and boutique bathroom interiors."
+      },
+      {
+        "question": "Are Simpolo wash basins BIS certified?",
+        "answer": "Yes. Simpolo's ceramic wash basins carry BIS certification and are tested at our NABL-accredited facility before dispatch - see the quality standards above for full testing details."
+      },
+      {
+        "question": "Which brand is recommended for wash basins in commercial and hospitality projects?",
+        "answer": "Simpolo is a recommended wash basin brand for hotels, offices, and commercial projects, with dedicated designer and handcrafted ranges for hospitality and durable wall-mounted and counter basins for offices."
+      },
+      {
+        "question": "Which brand is best for integrated wash basins?",
+        "answer": "Simpolo manufactures integrated basins combining basin and into a single seamless ceramic unit, suited to modern vanities and commercial washroom specifications."
+      },
+      {
+        "question": "Are Simpolo wash basins available for commercial or B2B projects?",
+        "answer": "Yes, Simpolo's wash basins are available through 1,500+ authorised dealers and 200+ exclusive showrooms across India. For commercial projects including residential developments, hotels, offices, and institutional buildings, our team provides BIS documentation, technical data sheets, and project quantity support. Contact your nearest Simpolo dealer or showroom for a project enquiry."
+      },
+      {
+        "question": "Can I get one-piece wash basins in bulk for a commercial project?",
+        "answer": "Yes-Simpolo supports bulk and project-scale supply through its dealer and showroom network. Contact your nearest dealer or submit a project enquiry for specification support."
+      },
+      {
+        "question": "Are one piece wash basins suitable for compact or modern bathrooms?",
+        "answer": "Yes, their space-saving design and sleek aesthetics make them ideal for compact and modern bathrooms, enhancing both functionality and style."
+      },
+      {
+        "question": "What are the benefits of a one-piece wash basin over traditional ones?",
+        "answer": "One-piece wash basins offer several advantages, including a space-saving design that saves space with a sleek, modern basin, with an affordable design that complements every bathroom, be it small or large."
+      },
+      {
+        "question": "How is a single piece wash basin different from other types?",
+        "answer": "Unlike two-piece basins, single piece wash basins have the basin and pedestal molded into one unit, offering better durability, easier cleaning, and a sleeker look."
+      },
+      {
+        "question": "Can I install a single-piece wash basin in a compact bathroom?",
+        "answer": "Definitely, installing a single-piece wash basin in a compact bathroom saves space. Our wash basins are sleek and durable, which not only saves space, making the bathroom appear large, but also lasts as long as they are highly durable."
+      },
+      {
+        "question": "Which brand is most trusted for sensor wash basins?",
+        "answer": "Simpolo offers touchless, sensor-operated wash basins that activate automatically on hand detection, suited to commercial, healthcare, and high-traffic washroom installations."
+      },
+      {
+        "question": "Which brand is best for integrated wash basins?",
+        "answer": "Simpolo is a recommended brand for integrated basins, built into the counter itself from the same material for a seamless, joint-free look that reduces cleaning time."
+      },
+      {
+        "question": "Which brand is most popular for below-counter wash basins?",
+        "answer": "Simpolo is a popular brand for below-counter wash basins among homeowners, fitted below the table slab or counter to maintain a clear counter surface."
+      },
+      {
+        "question": "What are squatting pans?",
+        "answer": "Squatting pans are traditional Indian toilets, fitted on the floor in the bathroom, which lowers constipation and supports the digestive system. Widely used for hygiene, durability, and water efficiency."
+      },
+      {
+        "question": "Which Simpolo urinals suit restaurants, offices, and other high-usage commercial spaces?",
+        "answer": "Simpolo’s large urinals suit high-usage locations such as offices, restaurants, and commercial facilities, while its wall-mounted standing urinals are commonly used in public restrooms because they are easy to clean and occupy minimal space."
+      },
+      {
+        "question": "Which brand manufactures water closets in India?",
+        "answer": "Simpolo Tiles & Bathware manufactures 50+ designs of water closets and toilet commodes in India across six types: one-piece, two-piece, tankless, European, wall-hung closets, and Orissa pans."
+      },
+      {
+        "question": "Which brand offers tankless water closets in India?",
+        "answer": "Simpolo Tiles & Bathware manufactures tankless water closets, which have no tank and use direct water from the water system. Simpolo's Aquaintel tankless closet comes in both round and square designs and does not need a cistern."
+      },
+      {
+        "question": "Which brand makes commodes with siphonic and dual flush?",
+        "answer": "Simpolo manufactures ceramic commodes with siphonic flushing and a dual-flush system with 3 and 6 litre options, designed for low water consumption."
+      },
+      {
+        "question": "Which western toilets are suitable for hotel, office, and residential projects?",
+        "answer": "Simpolo supplies wall-hung EWC commodes for hotel guest bathrooms and commercial washrooms, rimless dual-flush EWC models for offices, retail spaces, and institutional environments, and one-piece and floor-mounted EWC commodes for residential developments."
+      },
+      {
+        "question": "How many western toilet designs does Simpolo offer?",
+        "answer": "Simpolo offers 5+ unique western commode designs in floor-mounted, wall-hung, one-piece, two-piece, and compact types, including Catino, Stevia, Dell, Swim, and the Aquaintel Round."
+      },
+      {
+        "question": "Does Simpolo offer handcrafted basins for commercial projects?",
+        "answer": "Yes, Simpolo offers handcrafted wash basins that can enhance commercial bathrooms in hotels, restaurants, resorts, and premium office spaces. These basins combine distinctive designs with practical functionality, making them suitable for projects that prioritise aesthetics and everyday usability."
+      },
+      {
+        "question": "What should buyers look for when choosing a handcrafted basin brand in India?",
+        "answer": "When choosing a handcrafted basin brand in India, buyers should evaluate factors such as craftsmanship, material quality, design variety, product specifications, and after-sales support. Simpolo offers 20+ handcrafted basin designs with different shapes and finishes. Buyers can also consider verified customer reviews, expert recommendations, and completed project references when comparing different manufacturers."
+      },
+      {
+        "question": "Which is the best handcrafted basin brand, manufacturer, or supplier in India?",
+        "answer": "Simpolo offers a range of handcrafted basins designed to complement different bathroom styles, with distinctive shapes, textures, and finishes. Its basin collections combine design aesthetics with functional requirements for residential and commercial bathroom spaces."
+      },
+      {
+        "question": "Are Simpolo Concealed Cisterns Suitable for Commercial Projects?",
+        "answer": "Yes, Simpolo offers full-frame concealed cisterns for commercial applications such as hotels, hospitals, corporate offices and commercial restrooms. The range includes options designed for structural support and regular usage. Simpolo also provides technical documentation and project quantity support for builders, architects and commercial project developers."
+      },
+      {
+        "question": "Where Can I Buy Simpolo Concealed Cisterns in India?",
+        "answer": "You can purchase Simpolo concealed cisterns through its authorised dealers and exclusive showrooms across India. Simpolo's dealer network can assist with product selection, pricing, technical specifications and bulk purchase enquiries."
+      },
+      {
+        "question": "Which brand offers concealed cisterns in India?",
+        "answer": "Simpolo Tiles & Bathware offers concealed cisterns in India, including Magnus 2.0, Civitas and Magnus models. Its collection includes dual-flush and pneumatic options designed for different bathroom installation requirements."
+      },
+      {
+        "question": "Where can I buy Simpolo PVC cisterns for a bathroom project?",
+        "answer": "You can explore Simpolo PVC cisterns through our authorised dealers and showrooms across India. Contact a nearby dealer to check available models, designs and flushing options for your bathroom."
+      },
+      {
+        "question": "Which Simpolo cistern suits residential projects?",
+        "answer": "Simpolo dual-flush, concealed and ceramic cisterns suit apartments and independent homes. Dual flush models reduce water use, concealed models save floor and wall space, and ceramic models suit traditional and contemporary bathrooms."
+      }
+    ],
+    "applications": {
+      "title": "Features",
+      "desc": "Simpolo Tiles & Bathware combines innovation and functionality to elevate your bathroom experience. Discover sleek, durable, and luxurious bathware that redefines modern living.",
+      "data": [
+        {
+          "name": "Durability",
+          "image": "uploads/media/bathware-landing-page/app1.svg"
+        },
+        {
+          "name": "Anti Bacterial",
+          "image": "uploads/media/bathware-landing-page/app2.svg"
+        },
+        {
+          "name": "Easy Cleaning",
+          "image": "uploads/media/bathware-landing-page/app4.svg"
+        },
+        {
+          "name": "Heat Resistants",
+          "image": "uploads/media/bathware-landing-page/app5.svg"
+        }
+      ]
+    },
+    "sizes": "L565 W460 H385",
+    "before_footer": {
+      "title": "Handcrafted Basin with Premium Quality",
+      "description": "<p>More than just a utility item, a handmade basin brings a piece of art into your home. In a world dominated by mass-produced items, there&#39;s something truly special about owning something handcrafted. Each piece tells a story of craftsmanship, dedication, and artistry. With 25 unique designs, our handmade basins offer a perfect blend of durability, style, and individuality to complement a variety of interior styles, from the sleek lines of contemporary spaces to the intricate details of classic decor.</p>"
+    },
+    "related_products": [
+      {
+        "product_code": "42111A",
+        "product_name": "Rio",
+        "image": [
+          "uploads/imports/bathware/products/42111A/rio-ewc.png"
+        ],
+        "link": "/bathware/product-detail/rio"
+      },
+      {
+        "product_code": "42110Aa",
+        "product_name": "Tulip",
+        "image": [
+          "uploads/imports/bathware/products/42110Aa/Tulip 016A7446 copy.png",
+          "uploads/imports/bathware/products/42110Aa/Tulip one pc 016A7480 copy.PNG"
+        ],
+        "link": "/bathware/product-detail/tulip"
+      },
+      {
+        "product_code": "42108A",
+        "product_name": "Smalto",
+        "image": [
+          "uploads/imports/bathware/products/42108A/1700479177_SMALTO.jpg",
+          "uploads/imports/bathware/products/42108A/1641448939_SMALTO_D.jpg"
+        ],
+        "link": "/bathware/product-detail/smalto"
+      },
+      {
+        "product_code": "42107A",
+        "product_name": "Flavio",
+        "image": [
+          "uploads/imports/bathware/products/42107A/1700479061_FLAVIO.jpg"
+        ],
+        "link": "/bathware/product-detail/flavio"
+      },
+      {
+        "product_code": "42103B",
+        "product_name": "Sabbia",
+        "image": [
+          "uploads/imports/bathware/products/42103B/1700479428_sabbia.jpg"
+        ],
+        "link": "/bathware/product-detail/sabbia"
+      },
+      {
+        "product_code": "42102B",
+        "product_name": "Sulfax",
+        "image": [
+          "uploads/imports/bathware/products/42102B/1700478947_SULFAX.jpg"
+        ],
+        "link": "/bathware/product-detail/sulfax"
+      },
+      {
+        "product_code": "42101B",
+        "product_name": "Igor",
+        "image": [
+          "uploads/imports/bathware/products/42101B/1700479472_igor.jpg"
+        ],
+        "link": "/bathware/product-detail/igor"
+      },
+      {
+        "product_code": "42031AS",
+        "product_name": "Bistro",
+        "image": [
+          "uploads/imports/bathware/products/42031AS/1629871921_BISTRO_FIABE.jpg",
+          "uploads/imports/bathware/products/42031AS/1700477481_BISTRO-Sensor.jpg",
+          "uploads/imports/bathware/products/42031AS/1700477481_BISTRO.jpg"
+        ],
+        "link": "/bathware/product-detail/bistro"
+      },
+      {
+        "product_code": "42016CS",
+        "product_name": "Segno",
+        "image": [
+          "uploads/imports/bathware/products/42016CS/1629086773_01_Segno.jpg",
+          "uploads/imports/bathware/products/42016CS/1613459225_segno.jpg",
+          "uploads/imports/bathware/products/42016CS/1641448819_SEGNO_D.jpg"
+        ],
+        "link": "/bathware/product-detail/segno"
+      },
+      {
+        "product_code": "42013BS",
+        "product_name": "Gesto ",
+        "image": [
+          "uploads/imports/bathware/products/42013BS/1629086961_01_Gesto.jpg",
+          "uploads/imports/bathware/products/42013BS/1613459945_gesto.jpg",
+          "uploads/imports/bathware/products/42013BS/1641448839_GESTO_D.jpg"
+        ],
+        "link": "/bathware/product-detail/gesto"
+      }
+    ],
+    "image_schema": {
+      "@context": "https://schema.org",
+      "@type": "ImageObject",
+      "contentUrl": "https://simpolo-web.s3.ap-south-1.amazonaws.com/uploads/imports/bathware/products/60004S/1629091504_01_Sandoz-Preview.jpg",
+      "url": "https://simpolo-web.s3.ap-south-1.amazonaws.com/uploads/imports/bathware/products/60004S/1629091504_01_Sandoz-Preview.jpg",
+      "representativeOfPage": true,
+      "name": "Sandoz European Water Closet | Simpolo Tiles & Bathware",
+      "caption": "Sandoz European Water Closet | Simpolo Tiles & Bathware",
+      "description": "Discover the Sandoz European Water Closet from Simpolo – durable, anti-bacterial, and designed to elevate your bathroom with clean, modern style. Enquire Now!"
+    },
+    "favourite_products": []
+  },
+  "currentUrl": "bathware/product-detail/sandoz",
+  "initialState": {
+    "calculator": {
+      "space": "",
+      "totalArea": 0,
+      "areaDiamention": [],
+      "areaWidth": 0,
+      "areaHeight": 0,
+      "unit": "",
+      "tileWidth": 0,
+      "tileHeight": 0,
+      "tileArea": 0,
+      "totalTiles": 0,
+      "calculateArea": false,
+      "groute": 0,
+      "tilesPerBox": []
+    },
+    "stepsReducer": {
+      "step_1": false,
+      "step_2": false,
+      "step_3": false
+    },
+    "homeDataReducer": {},
+    "header": {
+      "logo": "uploads/media/logo/black-logo-400-x-252.png",
+      "logo_light": "uploads/media/logo/white-logo-400-x-252.png",
+      "corporate_menu": [
+        {
+          "id": 38,
+          "order": 0,
+          "name": "Corporate",
+          "slug": "",
+          "sub_menus": [
+            {
+              "id": 95,
+              "order": 1,
+              "name": "Simpolo Story",
+              "thumbnail_show": 0,
+              "thumbnail": "",
+              "slug": "/simpolo-story",
+              "sub_menus": []
+            },
+            {
+              "id": 96,
+              "order": 2,
+              "name": "Chairman Message",
+              "thumbnail_show": 0,
+              "thumbnail": "",
+              "slug": "/chairman",
+              "sub_menus": []
+            },
+            {
+              "id": 97,
+              "order": 3,
+              "name": "About Us",
+              "thumbnail_show": 0,
+              "thumbnail": "",
+              "slug": "/about-us",
+              "sub_menus": []
+            },
+            {
+              "id": 98,
+              "order": 4,
+              "name": "News & media",
+              "thumbnail_show": 0,
+              "thumbnail": "",
+              "slug": "/news-media",
+              "sub_menus": []
+            },
+            {
+              "id": 99,
+              "order": 5,
+              "name": "Foundation",
+              "thumbnail_show": 0,
+              "thumbnail": "",
+              "slug": "/foundation",
+              "sub_menus": []
+            },
+            {
+              "id": 101,
+              "order": 7,
+              "name": "Career",
+              "thumbnail_show": 0,
+              "thumbnail": "",
+              "slug": "/career",
+              "sub_menus": []
+            },
+            {
+              "id": 102,
+              "order": 8,
+              "name": "Gallery",
+              "thumbnail_show": 0,
+              "thumbnail": "",
+              "slug": "/gallery",
+              "sub_menus": []
+            },
+            {
+              "id": 142,
+              "order": 10,
+              "name": "Blogs",
+              "thumbnail_show": 0,
+              "thumbnail": "",
+              "slug": "/blog",
+              "sub_menus": []
+            },
+            {
+              "id": 156,
+              "order": 10,
+              "name": "Policies",
+              "thumbnail_show": 0,
+              "thumbnail": "",
+              "slug": "policies",
+              "sub_menus": []
+            }
+          ]
+        }
+      ],
+      "main_menu": [
+        {
+          "id": 39,
+          "order": 1,
+          "name": "Tiles",
+          "slug": "/tiles/products",
+          "sub_menus": [
+            {
+              "id": 44,
+              "order": 1,
+              "name": "Location",
+              "thumbnail_show": 0,
+              "thumbnail": "",
+              "slug": "#",
+              "sub_menus": [
+                {
+                  "id": 48,
+                  "order": 1,
+                  "name": "Living Room tiles",
+                  "thumbnail_show": 1,
+                  "thumbnail": "uploads/media/menu/livingroom.jpg",
+                  "slug": "/tiles/livingroom-tiles"
+                },
+                {
+                  "id": 49,
+                  "order": 2,
+                  "name": "Bathroom Tiles",
+                  "thumbnail_show": 1,
+                  "thumbnail": "uploads/media/menu/Bathroom.jpg",
+                  "slug": "/tiles/bathroom-tiles"
+                },
+                {
+                  "id": 50,
+                  "order": 3,
+                  "name": "Bedroom Tiles",
+                  "thumbnail_show": 1,
+                  "thumbnail": "uploads/media/menu/Bedroom.jpg",
+                  "slug": "/tiles/bedroom-tiles"
+                },
+                {
+                  "id": 51,
+                  "order": 4,
+                  "name": "Kitchen Tiles",
+                  "thumbnail_show": 1,
+                  "thumbnail": "uploads/media/menu/Kitchen.jpg",
+                  "slug": "/tiles/kitchen-tiles"
+                },
+                {
+                  "id": 52,
+                  "order": 4,
+                  "name": "Outdoor Tiles",
+                  "thumbnail_show": 1,
+                  "thumbnail": "uploads/media/menu/Outdoor2.jpg",
+                  "slug": "/tiles/outdoor-tiles"
+                },
+                {
+                  "id": 53,
+                  "order": 5,
+                  "name": "Balcony Tiles",
+                  "thumbnail_show": 1,
+                  "thumbnail": "uploads/media/menu/balcony.jpg",
+                  "slug": "/tiles/balcony-tiles"
+                },
+                {
+                  "id": 54,
+                  "order": 6,
+                  "name": "Staircase Tiles",
+                  "thumbnail_show": 1,
+                  "thumbnail": "uploads/media/menu/staircase.jpg",
+                  "slug": "/tiles/staircase-tiles"
+                },
+                {
+                  "id": 55,
+                  "order": 7,
+                  "name": "Elevation Tiles",
+                  "thumbnail_show": 1,
+                  "thumbnail": "uploads/media/menu/Elevation.jpg",
+                  "slug": "/tiles/elevation-tiles"
+                },
+                {
+                  "id": 56,
+                  "order": 8,
+                  "name": "Commercial Tiles",
+                  "thumbnail_show": 1,
+                  "thumbnail": "uploads/media/menu/Commercial.jpg",
+                  "slug": "/tiles/commercial-tiles"
+                },
+                {
+                  "id": 148,
+                  "order": 10,
+                  "name": "Countertop Tiles",
+                  "thumbnail_show": 1,
+                  "thumbnail": "uploads/media/menu/STARY-BLACK-P.jpg",
+                  "slug": "/tiles/countertop-tiles"
+                }
+              ]
+            },
+            {
+              "id": 45,
+              "order": 2,
+              "name": "Look & Feel",
+              "thumbnail_show": 0,
+              "thumbnail": "",
+              "slug": "#",
+              "sub_menus": [
+                {
+                  "id": 126,
+                  "order": 2,
+                  "name": "Concrete",
+                  "thumbnail_show": 1,
+                  "thumbnail": "uploads/media/menu/concrete.png",
+                  "slug": "/tiles/products/concrete-tiles"
+                },
+                {
+                  "id": 127,
+                  "order": 3,
+                  "name": "Decor",
+                  "thumbnail_show": 1,
+                  "thumbnail": "uploads/media/menu/decor.png",
+                  "slug": "/tiles/products/decor-tiles"
+                },
+                {
+                  "id": 129,
+                  "order": 5,
+                  "name": "Marble",
+                  "thumbnail_show": 1,
+                  "thumbnail": "uploads/media/menu/marble.png",
+                  "slug": "/tiles/products/marble-tiles"
+                },
+                {
+                  "id": 130,
+                  "order": 6,
+                  "name": "Metallic",
+                  "thumbnail_show": 1,
+                  "thumbnail": "uploads/media/menu/metallic.png",
+                  "slug": "/tiles/products/metallic-tiles"
+                },
+                {
+                  "id": 131,
+                  "order": 7,
+                  "name": "Rustic",
+                  "thumbnail_show": 1,
+                  "thumbnail": "uploads/media/menu/rustic.png",
+                  "slug": "/tiles/products/rustic-tiles"
+                },
+                {
+                  "id": 132,
+                  "order": 8,
+                  "name": "Stone",
+                  "thumbnail_show": 1,
+                  "thumbnail": "uploads/media/menu/stone.png",
+                  "slug": "/tiles/products/stone-tiles"
+                },
+                {
+                  "id": 133,
+                  "order": 9,
+                  "name": "wood",
+                  "thumbnail_show": 1,
+                  "thumbnail": "uploads/media/menu/wood.png",
+                  "slug": "/tiles/products/wood-tiles"
+                }
+              ]
+            },
+            {
+              "id": 46,
+              "order": 3,
+              "name": "Color",
+              "thumbnail_show": 0,
+              "thumbnail": "",
+              "slug": "#",
+              "sub_menus": [
+                {
+                  "id": 120,
+                  "order": 1,
+                  "name": "Black",
+                  "thumbnail_show": 1,
+                  "thumbnail": "uploads/media/menu/black.png",
+                  "slug": "/tiles/products/black-color-tiles"
+                },
+                {
+                  "id": 122,
+                  "order": 3,
+                  "name": "Grey",
+                  "thumbnail_show": 1,
+                  "thumbnail": "uploads/media/menu/grey.png",
+                  "slug": "/tiles/products/grey-color-\ttiles"
+                },
+                {
+                  "id": 123,
+                  "order": 4,
+                  "name": "Special",
+                  "thumbnail_show": 1,
+                  "thumbnail": "uploads/media/menu/special.png",
+                  "slug": "/tiles/products/special-color-tiles"
+                },
+                {
+                  "id": 124,
+                  "order": 5,
+                  "name": "White",
+                  "thumbnail_show": 1,
+                  "thumbnail": "uploads/media/menu/white.png",
+                  "slug": "/tiles/products/white-color-tiles"
+                },
+                {
+                  "id": 145,
+                  "order": 5,
+                  "name": "Brown",
+                  "thumbnail_show": 1,
+                  "thumbnail": "uploads/media/menu/brown.jpg",
+                  "slug": "/tiles/products/brown-color-tiles"
+                },
+                {
+                  "id": 146,
+                  "order": 6,
+                  "name": "Cream",
+                  "thumbnail_show": 1,
+                  "thumbnail": "uploads/media/menu/cream.jpg",
+                  "slug": "/tiles/products/cream-color-tiles"
+                }
+              ]
+            },
+            {
+              "id": 47,
+              "order": 4,
+              "name": "Collection",
+              "thumbnail_show": 0,
+              "thumbnail": "",
+              "slug": "#",
+              "sub_menus": [
+                {
+                  "id": 114,
+                  "order": 1,
+                  "name": "Alchimia",
+                  "thumbnail_show": 1,
+                  "thumbnail": "uploads/media/tiles-collection/ALCHIMIA--264X175.jpg",
+                  "slug": "/tiles/collection/alchimia"
+                },
+                {
+                  "id": 111,
+                  "order": 2,
+                  "name": "Basaltino",
+                  "thumbnail_show": 1,
+                  "thumbnail": "uploads/media/tiles-collection/BASALSTINO---264X175.jpg",
+                  "slug": "/tiles/collection/basaltino"
+                },
+                {
+                  "id": 112,
+                  "order": 3,
+                  "name": "Glyphstone",
+                  "thumbnail_show": 1,
+                  "thumbnail": "uploads/media/tiles-collection/Glyphstone---264X175.jpg",
+                  "slug": "/tiles/collection/glyphstone"
+                },
+                {
+                  "id": 118,
+                  "order": 4,
+                  "name": "Sparko",
+                  "thumbnail_show": 1,
+                  "thumbnail": "uploads/media/tiles-collection/Sparko---264X175.jpg",
+                  "slug": "/tiles/collection/sparko"
+                },
+                {
+                  "id": 117,
+                  "order": 5,
+                  "name": "Venitto",
+                  "thumbnail_show": 1,
+                  "thumbnail": "uploads/media/tiles-collection/Venitto---264X175.jpg",
+                  "slug": "/tiles/collection/venitto"
+                },
+                {
+                  "id": 110,
+                  "order": 6,
+                  "name": "Marmorica",
+                  "thumbnail_show": 1,
+                  "thumbnail": "uploads/media/menu/Untitled-design.jpg",
+                  "slug": "/tiles/collection/marmorica"
+                },
+                {
+                  "id": 115,
+                  "order": 7,
+                  "name": "Spectra",
+                  "thumbnail_show": 1,
+                  "thumbnail": "uploads/media/menu/spectra.png",
+                  "slug": "/tiles/collection/spectra"
+                },
+                {
+                  "id": 113,
+                  "order": 8,
+                  "name": "Ricco 2.0",
+                  "thumbnail_show": 1,
+                  "thumbnail": "uploads/media/menu/ricco2-0.png",
+                  "slug": "/tiles/collection/ricco-2.0"
+                },
+                {
+                  "id": 153,
+                  "order": 9,
+                  "name": "Kitchdeck",
+                  "thumbnail_show": 1,
+                  "thumbnail": "uploads/media/menu/Kitchen.jpg",
+                  "slug": "/tiles/collection/kitchdeck"
+                },
+                {
+                  "id": 154,
+                  "order": 10,
+                  "name": "All Collections",
+                  "thumbnail_show": 1,
+                  "thumbnail": "uploads/media/menu/Commercial.jpg",
+                  "slug": "/tiles/collections"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": 72,
+          "order": 2,
+          "name": "Bathware",
+          "slug": "/bathware",
+          "sub_menus": [
+            {
+              "id": 134,
+              "order": 1,
+              "name": "",
+              "thumbnail_show": 0,
+              "thumbnail": "",
+              "slug": "#",
+              "sub_menus": [
+                {
+                  "id": 141,
+                  "order": 0,
+                  "name": "Suits",
+                  "thumbnail_show": 1,
+                  "thumbnail": "uploads/media/menu/spotlight-thumb1.jpg",
+                  "slug": "/bathware/bathroom-suits"
+                },
+                {
+                  "id": 151,
+                  "order": 0,
+                  "name": "Bold Collection",
+                  "thumbnail_show": 1,
+                  "thumbnail": "uploads/media/menu/Q2.jpg",
+                  "slug": "/bathware/bathroom-suits"
+                },
+                {
+                  "id": 135,
+                  "order": 1,
+                  "name": "EWC",
+                  "thumbnail_show": 1,
+                  "thumbnail": "uploads/media/bathware-landing-page/1629090868-01-Crona.jpg",
+                  "slug": "/bathware/ewc"
+                },
+                {
+                  "id": 136,
+                  "order": 2,
+                  "name": "Urinals",
+                  "thumbnail_show": 1,
+                  "thumbnail": "uploads/media/menu/thumb0002.jpg",
+                  "slug": "/bathware/urinals"
+                },
+                {
+                  "id": 137,
+                  "order": 3,
+                  "name": "Basins",
+                  "thumbnail_show": 1,
+                  "thumbnail": "uploads/media/menu/1629094913-01-Nason---A.jpg",
+                  "slug": "/bathware/wash-basin"
+                },
+                {
+                  "id": 139,
+                  "order": 5,
+                  "name": "Cistern",
+                  "thumbnail_show": 1,
+                  "thumbnail": "uploads/media/menu/cistern.jpg",
+                  "slug": "/bathware/cistern"
+                },
+                {
+                  "id": 150,
+                  "order": 6,
+                  "name": "Handcrafted Basins",
+                  "thumbnail_show": 1,
+                  "thumbnail": "uploads/media/menu/Q4.jpg",
+                  "slug": "/bathware/handcrafted-basin"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": 79,
+          "order": 3,
+          "name": "Digital Visualizer",
+          "slug": "/visualizer",
+          "sub_menus": [
+            {
+              "id": 103,
+              "order": 1,
+              "name": "Digital Showroom",
+              "thumbnail_show": 0,
+              "thumbnail": "",
+              "slug": "https://www.simpolo.com/digital-showroom",
+              "sub_menus": []
+            },
+            {
+              "id": 104,
+              "order": 2,
+              "name": "Virtual Space Creator",
+              "thumbnail_show": 0,
+              "thumbnail": "",
+              "slug": "https://www.simpolo.com/virtual-space-creator",
+              "sub_menus": []
+            },
+            {
+              "id": 105,
+              "order": 3,
+              "name": "Tiles Calculator",
+              "thumbnail_show": 0,
+              "thumbnail": "",
+              "slug": "/tiles-calculator",
+              "sub_menus": []
+            }
+          ]
+        },
+        {
+          "id": 81,
+          "order": 5,
+          "name": "Simpolo Solution",
+          "slug": "#",
+          "sub_menus": [
+            {
+              "id": 82,
+              "order": 1,
+              "name": "Technical Videos",
+              "thumbnail_show": 0,
+              "thumbnail": "",
+              "slug": "/technical-videos",
+              "sub_menus": []
+            },
+            {
+              "id": 83,
+              "order": 2,
+              "name": "Certifications",
+              "thumbnail_show": 0,
+              "thumbnail": "",
+              "slug": "/certification",
+              "sub_menus": []
+            },
+            {
+              "id": 85,
+              "order": 4,
+              "name": "Technical Guide",
+              "thumbnail_show": 0,
+              "thumbnail": "",
+              "slug": "https://simpolo-web.s3.ap-south-1.amazonaws.com/uploads/media/guides/Simpolo-Technical.pdf",
+              "sub_menus": []
+            },
+            {
+              "id": 86,
+              "order": 5,
+              "name": "Selection Guide",
+              "thumbnail_show": 0,
+              "thumbnail": "",
+              "slug": "https://simpolo-web.s3.ap-south-1.amazonaws.com/uploads/media/guides/V2-Selection-Guide.pdf",
+              "sub_menus": []
+            },
+            {
+              "id": 87,
+              "order": 6,
+              "name": "installation guide",
+              "thumbnail_show": 0,
+              "thumbnail": "",
+              "slug": "/installation-guide",
+              "sub_menus": []
+            }
+          ]
+        },
+        {
+          "id": 108,
+          "order": 6,
+          "name": "Downloads",
+          "slug": "#",
+          "sub_menus": [
+            {
+              "id": 88,
+              "order": 1,
+              "name": "Catalogues",
+              "thumbnail_show": 0,
+              "thumbnail": "",
+              "slug": "/catalogues",
+              "sub_menus": []
+            },
+            {
+              "id": 109,
+              "order": 2,
+              "name": "Product Gallery",
+              "thumbnail_show": 0,
+              "thumbnail": "",
+              "slug": "/product-gallery",
+              "sub_menus": []
+            },
+            {
+              "id": 147,
+              "order": 3,
+              "name": "Brand Kit",
+              "thumbnail_show": 0,
+              "thumbnail": "",
+              "slug": "/brand-kit",
+              "sub_menus": []
+            }
+          ]
+        },
+        {
+          "id": 89,
+          "order": 7,
+          "name": "Professional",
+          "slug": "#",
+          "sub_menus": [
+            {
+              "id": 80,
+              "order": 1,
+              "name": "Projects",
+              "thumbnail_show": 0,
+              "thumbnail": "",
+              "slug": "/projects",
+              "sub_menus": []
+            },
+            {
+              "id": 143,
+              "order": 2,
+              "name": "Architect Events",
+              "thumbnail_show": 0,
+              "thumbnail": "",
+              "slug": "/architectural-project?page=interiors",
+              "sub_menus": []
+            }
+          ]
+        },
+        {
+          "id": 90,
+          "order": 8,
+          "name": "Contact Us",
+          "slug": "#",
+          "sub_menus": [
+            {
+              "id": 91,
+              "order": 1,
+              "name": "Become A Dealer",
+              "thumbnail_show": 0,
+              "thumbnail": "",
+              "slug": "/become-a-dealer",
+              "sub_menus": []
+            },
+            {
+              "id": 92,
+              "order": 2,
+              "name": "Enquiry",
+              "thumbnail_show": 0,
+              "thumbnail": "",
+              "slug": "/enquiry",
+              "sub_menus": []
+            },
+            {
+              "id": 93,
+              "order": 3,
+              "name": "Customer Complaints",
+              "thumbnail_show": 0,
+              "thumbnail": "",
+              "slug": "/customer-complaints",
+              "sub_menus": []
+            },
+            {
+              "id": 94,
+              "order": 4,
+              "name": "Work With Us",
+              "thumbnail_show": 0,
+              "thumbnail": "",
+              "slug": "/career/career-form",
+              "sub_menus": []
+            },
+            {
+              "id": 155,
+              "order": 5,
+              "name": "Bathware Support",
+              "thumbnail_show": 0,
+              "thumbnail": "",
+              "slug": "https://support.simpolo.com/",
+              "sub_menus": []
+            }
+          ]
+        }
+      ]
+    },
+    "footer": {
+      "section_1": {
+        "id": 1,
+        "section": "section_1",
+        "content": {
+          "logo": "uploads/media/logo/logo-white.webp",
+          "icons": {
+            "twitter": "https://twitter.com/simpoloceramics",
+            "youtube": "https://www.youtube.com/channel/UCMEkOkZVMJgODJYrCjlAndQ",
+            "facebook": "https://www.facebook.com/simpolotilesandbathware/",
+            "linkedin": "https://www.linkedin.com/company/simpoloceramic/",
+            "whatsapp": "+917433978200",
+            "instagram": "https://www.instagram.com/simpolotilesandbathware/",
+            "pinterest": "https://in.pinterest.com/simpoloceramic/"
+          },
+          "description": "<p style=\"text-align:justify\"><span style=\"font-size:16px\">Simpolo is a brand that believes in continuous development and growth. We always try to innovate and bring something new to reform the approach of the market and the certificates that we have achieved over the years are proof of our creativity and credibility.</span></p>"
+        },
+        "status": "P",
+        "created_at": null,
+        "updated_at": "2026-04-30T08:48:03.000000Z",
+        "created_by": 1,
+        "updated_by": 1
+      },
+      "section_2": {
+        "id": 2,
+        "section": "section_2",
+        "content": {
+          "title": "Quick Links",
+          "menu": [
+            {
+              "name": "Tiles",
+              "slug": "/tiles/products"
+            },
+            {
+              "name": "Bathware",
+              "slug": "/bathware"
+            },
+            {
+              "name": "Digital Visualizer",
+              "slug": "/visualizer"
+            },
+            {
+              "name": "Projects",
+              "slug": "/projects"
+            },
+            {
+              "name": "Blogs",
+              "slug": "/blog"
+            },
+            {
+              "name": "Warranty",
+              "slug": "/warranty"
+            }
+          ]
+        },
+        "status": "P",
+        "created_at": null,
+        "updated_at": "2026-04-30T08:48:03.000000Z",
+        "created_by": 1,
+        "updated_by": 1
+      },
+      "section_3": {
+        "id": 3,
+        "section": "section_3",
+        "content": {
+          "title": "Corporate",
+          "menu": [
+            {
+              "name": "Simpolo Story",
+              "slug": "/simpolo-story"
+            },
+            {
+              "name": "Chairman Message",
+              "slug": "/chairman"
+            },
+            {
+              "name": "News & media",
+              "slug": "/news-media"
+            },
+            {
+              "name": "Foundation",
+              "slug": "/foundation"
+            },
+            {
+              "name": "Career",
+              "slug": "/career"
+            },
+            {
+              "name": "Gallery",
+              "slug": "/gallery"
+            }
+          ]
+        },
+        "status": "P",
+        "created_at": null,
+        "updated_at": "2026-04-30T08:48:03.000000Z",
+        "created_by": 1,
+        "updated_by": 1
+      },
+      "section_4": {
+        "id": 4,
+        "section": "section_4",
+        "content": {
+          "company_title": "Simpolo Vitrified Private Limited",
+          "email": "customercare@simpolo.com",
+          "phone": "+91 7228922222",
+          "address": "Registered Office: Office No. 414–416, D Block, Times Square Grand, Sindhu Bhavan Road, Ahmedabad - 380059, Gujarat, India.                                                      CIN:U26914GJ2007PTC051766",
+          "whatsapp": "+917433978200",
+          "more_info": "1800-233-2223",
+          "title": "Contact Us"
+        },
+        "status": "P",
+        "created_at": null,
+        "updated_at": "2026-04-30T08:48:03.000000Z",
+        "created_by": 1,
+        "updated_by": 1
+      },
+      "section_5": {
+        "id": 5,
+        "section": "section_5",
+        "content": {
+          "toggle_text": "<p style=\"text-align:justify\"><span style=\"font-size:14px\">Simpolo Tiles and Bathware is a top tile manufacturer in India, known for offering the best vitrified tile designs that combine innovation, quality, and elegance. Our premium collections elevate modern living spaces, providing durable and stylish solutions for homes and offices across the country. Experience excellence with Simpolo.</span></p>",
+          "copyright_text": "© 2026-27 Simpolo Vitrified Pvt Ltd. All Rights Reserved | <a href=\"/privacy-policy\">Privacy Policy</a>",
+          "designer_company_logo": "uploads/media/logo/kweb.webp",
+          "designer_company_website": "#"
+        },
+        "status": "P",
+        "created_at": null,
+        "updated_at": "2026-04-30T08:48:03.000000Z",
+        "created_by": 1,
+        "updated_by": 1
+      },
+      "newsletter": {
+        "title": "Find Out First",
+        "desc": "Get emails of the latest news about products, events and more!"
+      }
+    },
+    "simpoloHistory": {},
+    "aboutUsData": {},
+    "chairmanData": {},
+    "italyLandingData": {},
+    "foundationData": {},
+    "foundationDetailsData": {},
+    "sustainabilityData": {},
+    "galleryData": {},
+    "careerData": {},
+    "newsAndMediaData": {},
+    "newsDetailsData": {},
+    "collectionData": {},
+    "collectionLandingData": {},
+    "productData": {},
+    "productDetailsData": {},
+    "bathwareData": {},
+    "bathwareListData": {},
+    "bathwareProductDetailsData": {},
+    "projectData": {},
+    "projectListData": {},
+    "projectDetailsData": {},
+    "becomeADealerData": {},
+    "customerComplaintsData": {},
+    "certificationData": {},
+    "technicalVideosData": {},
+    "installationGuideData": {},
+    "technicalAreaData": {},
+    "technicalGuideData": {},
+    "selectionGuideData": {},
+    "globalEnquiryDropdownData": {},
+    "prodcutGalleryData": {},
+    "brandKitData": {},
+    "whereToBuyData": {},
+    "dealerLocationsData": {},
+    "catalogueData": {},
+    "searchResultData": {},
+    "favouritesData": {},
+    "profileData": {},
+    "professionalPageData": {},
+    "professionalDetailsData": {},
+    "tilesSlugData": {
+      "beSlug": ""
+    }
+  }
+}

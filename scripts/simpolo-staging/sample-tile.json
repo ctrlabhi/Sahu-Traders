@@ -1,0 +1,1347 @@
+{
+  "productDetailsUrl": "https://www.simpolo.com/product-detail/spectra-salt",
+  "productData": {
+    "id": 1,
+    "collection_id": 2,
+    "sub_collection_id": 0,
+    "product_code": "INMATA10294",
+    "collection_name": "SPECTRA",
+    "subcollection_name": "",
+    "product_name": "SPECTRA SALT",
+    "description": "Elevate your interiors and space with this stunning SPECTRA SALT to make your home or office classy",
+    "catalogue": null,
+    "application_description": "Simpolo Tiles offers cutting-edge designs with unmatched durability, creating stylish and modern spaces. Our premium quality tiles ensure timeless elegance for both residential and commercial interiors.",
+    "inner_image": null,
+    "living_room_image": null,
+    "bathware_image": null,
+    "kitchen_image": null,
+    "balcony_image": null,
+    "elevation_image": null,
+    "office_institute_image": null,
+    "commercial_public_image": null,
+    "staircase_image": null,
+    "technical_guide": "uploads/media/guides/Simpolo-Technical.pdf",
+    "selection_guide": "uploads/media/guides/V2-Selection-Guide.pdf",
+    "installation_guide": "uploads/media/guides/Simpolo-Installation.pdf",
+    "width": "1200",
+    "height": "2780",
+    "size": "1200x2780, 1200x2400, 1200x1800, 1200x1200, 198x198",
+    "thickness": "6 mm, 9 mm, 9 mm, 9 mm, 8.5 mm",
+    "finish": "Matt",
+    "classification_of_surface": null,
+    "feature_of_surface": "-",
+    "color": "White",
+    "look_n_feel": "Concrete",
+    "pattern": "Random",
+    "worktop": null,
+    "indoor_outdoor": "Indoor",
+    "type_of_body": "Color Body",
+    "moh_value": null,
+    "r_value": null,
+    "pei_value": null,
+    "tiles_per_box": "1, 1, 2, 2, 18",
+    "area_per_piece": null,
+    "area_per_box": "35.90, 30.92, 46.37, 31, 7.6",
+    "created_at": "2024-12-11T12:10:02.000000Z",
+    "updated_at": "2026-05-29T07:03:23.000000Z",
+    "created_by": 4,
+    "updated_by": 4,
+    "status": 1,
+    "faces": [],
+    "view_link": "https://smartcode.simpolotiles.com/zYYKlcnL8?fc=0",
+    "design": "Y",
+    "label": "New",
+    "locations": "livingroom, bathroom, kitchen, balcony, bedroom , elevation",
+    "features": [
+      {
+        "image": "uploads/media/icon/Heat-Fire-Resistant.svg",
+        "name": "Heat and Fire Resistant"
+      },
+      {
+        "image": "uploads/media/applications/Lowest-Maintenance.png",
+        "name": "Lowest Maintenance"
+      },
+      {
+        "image": "uploads/media/applications/Frost-Resistance.png",
+        "name": "Frost Resistant"
+      }
+    ],
+    "texture_image": "",
+    "mosaic_image": "",
+    "application": "wall, floor",
+    "surface": "SCS",
+    "slug": "spectra-salt",
+    "collection_slug": "spectra",
+    "meta_title": "Spectra Salt White Concrete Tiles for Wall and Floor | Simpolo Tiles & Bathware",
+    "meta_description": "Get SPECTRA SALT White tiles with a Concrete feel in Matt finishes at Simpolo.com. Perfect for living room, kitchen, bathroom & more. Enquire now!",
+    "collection_link": "/tiles/collection/spectra",
+    "collection_logo": "",
+    "location_links": [
+      {
+        "title": "Livingroom Tiles",
+        "link": "/tiles/livingroom-tiles"
+      },
+      {
+        "title": "Bathroom Tiles",
+        "link": "/tiles/bathroom-tiles"
+      },
+      {
+        "title": "Kitchen Tiles",
+        "link": "/tiles/kitchen-tiles"
+      },
+      {
+        "title": "Balcony Tiles",
+        "link": "/tiles/balcony-tiles"
+      },
+      {
+        "title": "Bedroom Tiles",
+        "link": "/tiles/bedroom-tiles"
+      },
+      {
+        "title": "Elevation Tiles",
+        "link": "/tiles/elevation-tiles"
+      }
+    ],
+    "application_links": [
+      {
+        "title": "Wall Tiles",
+        "link": "/tiles/wall-tiles"
+      },
+      {
+        "title": "Floor Tiles",
+        "link": "/tiles/floor-tiles"
+      }
+    ],
+    "categories": [
+      {
+        "imgSrc": "uploads/media/icon/sizes.svg",
+        "title": "Sizes",
+        "data": [
+          {
+            "title": "1200x2780",
+            "url": ""
+          },
+          {
+            "title": "1200x2400",
+            "url": ""
+          },
+          {
+            "title": "1200x1800",
+            "url": ""
+          },
+          {
+            "title": "1200x1200",
+            "url": ""
+          },
+          {
+            "title": "198x198",
+            "url": ""
+          }
+        ]
+      },
+      {
+        "imgSrc": "uploads/media/icon/thickness.svg",
+        "title": "Thicknesses",
+        "data": [
+          {
+            "title": "6 mm",
+            "url": ""
+          },
+          {
+            "title": "9 mm",
+            "url": ""
+          },
+          {
+            "title": "9 mm",
+            "url": ""
+          },
+          {
+            "title": "9 mm",
+            "url": ""
+          },
+          {
+            "title": "8.5 mm",
+            "url": ""
+          }
+        ]
+      },
+      {
+        "imgSrc": "uploads/media/icon/colors.svg",
+        "title": "Colors",
+        "data": [
+          {
+            "title": "White",
+            "url": "/tiles/products/white-color-tiles"
+          }
+        ]
+      },
+      {
+        "imgSrc": "uploads/media/icon/finishes.svg",
+        "title": "Finishes",
+        "data": [
+          {
+            "title": "Matt",
+            "url": ""
+          }
+        ]
+      },
+      {
+        "imgSrc": "uploads/media/icon/surface.svg",
+        "title": "Look & Feel",
+        "data": [
+          {
+            "title": "Concrete",
+            "url": "/tiles/products/concrete-tiles"
+          }
+        ]
+      }
+    ],
+    "gallery": [
+      {
+        "image": "uploads/imports/tiles/products/INMATA10294/Berry-&-Salt-P.jpg"
+      },
+      {
+        "image": "uploads/imports/tiles/products/INMATA10294/SPECTRA-SALT_1200x1200.jpg"
+      },
+      {
+        "image": "uploads/imports/tiles/products/INMATA10294/SPECTRA-SALT_1200x1800.jpg"
+      },
+      {
+        "image": "uploads/imports/tiles/products/INMATA10294/SPECTRA-SALT_1200x2400.jpg"
+      },
+      {
+        "image": "uploads/imports/tiles/products/INMATA10294/SPECTRA-SALT_1200x2780.jpg"
+      },
+      {
+        "image": "uploads/imports/tiles/products/INMATA10294/SPECTRA-SALT_600x1200.jpg"
+      },
+      {
+        "image": "uploads/imports/tiles/products/INMATA10294/04_Spectra-Salt_198x198-mm.jpg"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What type of tiles are best for a living room?",
+        "answer": "The best tiles for a living room depend on your style and needs. Porcelain and ceramic tiles are popular for their durability and variety of designs. Our Spectra, Ricco 2.0, and Imperro Collections offer a wide range of options from contemporary to classic, ensuring you find the perfect match for your living space."
+      },
+      {
+        "question": "Are SIMPOLO tiles suitable for high-traffic areas like the living room?",
+        "answer": "Yes, SIMPOLO tiles are designed to withstand high-traffic areas. Our tiles are made from high-quality materials that are durable and resistant to wear and tear, making them ideal for busy living rooms."
+      }
+    ],
+    "related_products": [
+      {
+        "slug": "spectra-mustard",
+        "product_code": "INMATB10294",
+        "product_name": "SPECTRA MUSTARD",
+        "image": "uploads/imports/tiles/products/INMATB10294/SPECTRA-MUSTARD_1200x1200.jpg"
+      },
+      {
+        "slug": "spectra-peanut",
+        "product_code": "INMATA90294",
+        "product_name": "SPECTRA PEANUT",
+        "image": "uploads/imports/tiles/products/INMATA90294/SPECTRA-PEANUT_1200x1200.jpg"
+      },
+      {
+        "slug": "spectra-tango",
+        "product_code": "INMATA80294",
+        "product_name": "SPECTRA TANGO",
+        "image": "uploads/imports/tiles/products/INMATA80294/SPECTRA-TANGO_1200x1200.jpg"
+      },
+      {
+        "slug": "spectra-cumin",
+        "product_code": "INMATA60294",
+        "product_name": "SPECTRA CUMIN",
+        "image": "uploads/imports/tiles/products/INMATA60294/SPECTRA CUMIN F2.jpg"
+      },
+      {
+        "slug": "spectra-berry",
+        "product_code": "INMATA70294",
+        "product_name": "SPECTRA BERRY",
+        "image": "uploads/imports/tiles/products/INMATA70294/SPECTRA-BERRY_1200x1200.jpg"
+      },
+      {
+        "slug": "spectra-cheese",
+        "product_code": "INMATA40294",
+        "product_name": "SPECTRA CHEESE",
+        "image": "uploads/imports/tiles/products/INMATA40294/SPECTRA-CHEESE_1200x1200.jpg"
+      },
+      {
+        "slug": "spectra-chilli",
+        "product_code": "INMATA20294",
+        "product_name": "SPECTRA CHILLI",
+        "image": "uploads/imports/tiles/products/INMATA20294/SPECTRA-CHILLI_1200x1200.jpg"
+      },
+      {
+        "slug": "spectra-mushroom",
+        "product_code": "INMATA30294",
+        "product_name": "SPECTRA MUSHROOM",
+        "image": "uploads/imports/tiles/products/INMATA30294/SPECTRA-MUSHROOM_1200x1200.jpg"
+      },
+      {
+        "slug": "spectra-herbs",
+        "product_code": "INMATB00294",
+        "product_name": "SPECTRA HERBS",
+        "image": "uploads/imports/tiles/products/INMATB00294/SPECTRA-HERBS_1200x1200.jpg"
+      },
+      {
+        "slug": "spectra-pepper",
+        "product_code": "INMATA50294",
+        "product_name": "SPECTRA PEPPER",
+        "image": "uploads/imports/tiles/products/INMATA50294/SPECTRA-PEPPER_1200x1200.jpg"
+      }
+    ],
+    "related_collections": [
+      {
+        "title": "SUPRA",
+        "image": "uploads/imports/tiles/collections/SUPRA/Supra.jpg"
+      },
+      {
+        "title": "TERRA DURO",
+        "image": "uploads/imports/tiles/collections/TERRA%20DURO/TerraDuro.jpg"
+      },
+      {
+        "title": "TERRAZZO",
+        "image": "uploads/imports/tiles/collections/TERRAZZO/Terrazzo.jpg"
+      },
+      {
+        "title": "TINY TILES",
+        "image": "uploads/imports/tiles/collections/TINY%20TILES/Tinny-tiles-design.jpg"
+      },
+      {
+        "title": "VARIANCE",
+        "image": "uploads/imports/tiles/collections/VARIANCE/Variance.jpg"
+      },
+      {
+        "title": "ALTAGLOSS",
+        "image": "uploads/imports/tiles/collections/ALTAGLOSS/01_Amazonite—Preview.jpg"
+      },
+      {
+        "title": "COURTYARD",
+        "image": "uploads/imports/tiles/collections/COURTYARD/Courtyard.jpg"
+      },
+      {
+        "title": "FENSO",
+        "image": "uploads/imports/tiles/collections/FENSO/Fenso.jpg"
+      },
+      {
+        "title": "IMPATTO",
+        "image": "uploads/imports/tiles/collections/IMPATTO/MARKSTONE-SLATE-P-01.jpg"
+      },
+      {
+        "title": "IMPERO",
+        "image": "uploads/imports/tiles/collections/IMPERO/Impero.jpg"
+      }
+    ],
+    "before_footer": {
+      "title": "Elevating Spaces with Innovation and Style",
+      "description": "<p>Simpolo Tiles is synonymous with innovation, quality, and exceptional design, delivering tiles that elevate any space. Crafted with precision, our tiles are renowned for their durability and versatility, making them perfect for both residential and commercial projects. Whether you&rsquo;re transforming a modern living room, revamping a chic kitchen, or adding sophistication to a bathroom, Simpolo&rsquo;s wide collection of floor and wall tiles offers a range of sizes, textures, and colors that suit every style and need. Our designs vary from polished tiles that reflect contemporary luxury to matte finishes that provide subtle elegance, ensuring there&rsquo;s something for every taste. Simpolo Tiles are not only visually appealing but also built to last, combining beauty with functionality. Committed to sustainability, we continue to innovate while ensuring that our tiles are environmentally conscious and durable. With Simpolo&rsquo;s premium collection, you can bring any vision to life, creating timeless, stylish interiors.</p>"
+    },
+    "packagings": [
+      {
+        "product_name": "SPECTRA SALT",
+        "size": "1200x2780",
+        "actual_size": "",
+        "thickness": "6 mm",
+        "tiles_per_box": "1",
+        "area_per_box": "35.90"
+      },
+      {
+        "product_name": "SPECTRA SALT",
+        "size": "1200x2400",
+        "actual_size": "",
+        "thickness": "9 mm",
+        "tiles_per_box": "1",
+        "area_per_box": "30.92"
+      },
+      {
+        "product_name": "SPECTRA SALT",
+        "size": "1200x1800",
+        "actual_size": "",
+        "thickness": "9 mm",
+        "tiles_per_box": "2",
+        "area_per_box": "46.37"
+      },
+      {
+        "product_name": "SPECTRA SALT",
+        "size": "1200x1200",
+        "actual_size": "",
+        "thickness": "9 mm",
+        "tiles_per_box": "2",
+        "area_per_box": "31"
+      },
+      {
+        "product_name": "SPECTRA SALT",
+        "size": "198x198",
+        "actual_size": "",
+        "thickness": "8.5 mm",
+        "tiles_per_box": "18",
+        "area_per_box": "7.6"
+      }
+    ],
+    "image_schema": null,
+    "favourite_products": [],
+    "mosaics": [],
+    "images": [
+      {
+        "id": 87145,
+        "product_id": 1,
+        "image": "uploads/imports/tiles/products/INMATA10294/Berry-&-Salt-P.jpg",
+        "type": "gallery",
+        "created_at": "2026-09-02T08:42:37.000000Z",
+        "updated_at": "2026-09-02T08:42:37.000000Z",
+        "created_by": 4,
+        "updated_by": 4
+      },
+      {
+        "id": 87146,
+        "product_id": 1,
+        "image": "uploads/imports/tiles/products/INMATA10294/SPECTRA-SALT_1200x1200.jpg",
+        "type": "gallery",
+        "created_at": "2026-09-02T08:42:37.000000Z",
+        "updated_at": "2026-09-02T08:42:37.000000Z",
+        "created_by": 4,
+        "updated_by": 4
+      },
+      {
+        "id": 87147,
+        "product_id": 1,
+        "image": "uploads/imports/tiles/products/INMATA10294/SPECTRA-SALT_1200x1800.jpg",
+        "type": "gallery",
+        "created_at": "2026-09-02T08:42:37.000000Z",
+        "updated_at": "2026-09-02T08:42:37.000000Z",
+        "created_by": 4,
+        "updated_by": 4
+      },
+      {
+        "id": 87148,
+        "product_id": 1,
+        "image": "uploads/imports/tiles/products/INMATA10294/SPECTRA-SALT_1200x2400.jpg",
+        "type": "gallery",
+        "created_at": "2026-09-02T08:42:37.000000Z",
+        "updated_at": "2026-09-02T08:42:37.000000Z",
+        "created_by": 4,
+        "updated_by": 4
+      },
+      {
+        "id": 87149,
+        "product_id": 1,
+        "image": "uploads/imports/tiles/products/INMATA10294/SPECTRA-SALT_1200x2780.jpg",
+        "type": "gallery",
+        "created_at": "2026-09-02T08:42:37.000000Z",
+        "updated_at": "2026-09-02T08:42:37.000000Z",
+        "created_by": 4,
+        "updated_by": 4
+      },
+      {
+        "id": 87150,
+        "product_id": 1,
+        "image": "uploads/imports/tiles/products/INMATA10294/SPECTRA-SALT_600x1200.jpg",
+        "type": "gallery",
+        "created_at": "2026-09-02T08:42:37.000000Z",
+        "updated_at": "2026-09-02T08:42:37.000000Z",
+        "created_by": 4,
+        "updated_by": 4
+      },
+      {
+        "id": 87151,
+        "product_id": 1,
+        "image": "uploads/imports/tiles/products/INMATA10294/04_Spectra-Salt_198x198-mm.jpg",
+        "type": "gallery",
+        "created_at": "2026-09-02T08:42:37.000000Z",
+        "updated_at": "2026-09-02T08:42:37.000000Z",
+        "created_by": 4,
+        "updated_by": 4
+      }
+    ]
+  },
+  "currentUrl": "/product-detail/spectra-salt",
+  "initialState": {
+    "calculator": {
+      "space": "",
+      "totalArea": 0,
+      "areaDiamention": [],
+      "areaWidth": 0,
+      "areaHeight": 0,
+      "unit": "",
+      "tileWidth": 0,
+      "tileHeight": 0,
+      "tileArea": 0,
+      "totalTiles": 0,
+      "calculateArea": false,
+      "groute": 0,
+      "tilesPerBox": []
+    },
+    "stepsReducer": {
+      "step_1": false,
+      "step_2": false,
+      "step_3": false
+    },
+    "homeDataReducer": {},
+    "header": {
+      "logo": "uploads/media/logo/black-logo-400-x-252.png",
+      "logo_light": "uploads/media/logo/white-logo-400-x-252.png",
+      "corporate_menu": [
+        {
+          "id": 38,
+          "order": 0,
+          "name": "Corporate",
+          "slug": "",
+          "sub_menus": [
+            {
+              "id": 95,
+              "order": 1,
+              "name": "Simpolo Story",
+              "thumbnail_show": 0,
+              "thumbnail": "",
+              "slug": "/simpolo-story",
+              "sub_menus": []
+            },
+            {
+              "id": 96,
+              "order": 2,
+              "name": "Chairman Message",
+              "thumbnail_show": 0,
+              "thumbnail": "",
+              "slug": "/chairman",
+              "sub_menus": []
+            },
+            {
+              "id": 97,
+              "order": 3,
+              "name": "About Us",
+              "thumbnail_show": 0,
+              "thumbnail": "",
+              "slug": "/about-us",
+              "sub_menus": []
+            },
+            {
+              "id": 98,
+              "order": 4,
+              "name": "News & media",
+              "thumbnail_show": 0,
+              "thumbnail": "",
+              "slug": "/news-media",
+              "sub_menus": []
+            },
+            {
+              "id": 99,
+              "order": 5,
+              "name": "Foundation",
+              "thumbnail_show": 0,
+              "thumbnail": "",
+              "slug": "/foundation",
+              "sub_menus": []
+            },
+            {
+              "id": 101,
+              "order": 7,
+              "name": "Career",
+              "thumbnail_show": 0,
+              "thumbnail": "",
+              "slug": "/career",
+              "sub_menus": []
+            },
+            {
+              "id": 102,
+              "order": 8,
+              "name": "Gallery",
+              "thumbnail_show": 0,
+              "thumbnail": "",
+              "slug": "/gallery",
+              "sub_menus": []
+            },
+            {
+              "id": 142,
+              "order": 10,
+              "name": "Blogs",
+              "thumbnail_show": 0,
+              "thumbnail": "",
+              "slug": "/blog",
+              "sub_menus": []
+            },
+            {
+              "id": 156,
+              "order": 10,
+              "name": "Policies",
+              "thumbnail_show": 0,
+              "thumbnail": "",
+              "slug": "policies",
+              "sub_menus": []
+            }
+          ]
+        }
+      ],
+      "main_menu": [
+        {
+          "id": 39,
+          "order": 1,
+          "name": "Tiles",
+          "slug": "/tiles/products",
+          "sub_menus": [
+            {
+              "id": 44,
+              "order": 1,
+              "name": "Location",
+              "thumbnail_show": 0,
+              "thumbnail": "",
+              "slug": "#",
+              "sub_menus": [
+                {
+                  "id": 48,
+                  "order": 1,
+                  "name": "Living Room tiles",
+                  "thumbnail_show": 1,
+                  "thumbnail": "uploads/media/menu/livingroom.jpg",
+                  "slug": "/tiles/livingroom-tiles"
+                },
+                {
+                  "id": 49,
+                  "order": 2,
+                  "name": "Bathroom Tiles",
+                  "thumbnail_show": 1,
+                  "thumbnail": "uploads/media/menu/Bathroom.jpg",
+                  "slug": "/tiles/bathroom-tiles"
+                },
+                {
+                  "id": 50,
+                  "order": 3,
+                  "name": "Bedroom Tiles",
+                  "thumbnail_show": 1,
+                  "thumbnail": "uploads/media/menu/Bedroom.jpg",
+                  "slug": "/tiles/bedroom-tiles"
+                },
+                {
+                  "id": 51,
+                  "order": 4,
+                  "name": "Kitchen Tiles",
+                  "thumbnail_show": 1,
+                  "thumbnail": "uploads/media/menu/Kitchen.jpg",
+                  "slug": "/tiles/kitchen-tiles"
+                },
+                {
+                  "id": 52,
+                  "order": 4,
+                  "name": "Outdoor Tiles",
+                  "thumbnail_show": 1,
+                  "thumbnail": "uploads/media/menu/Outdoor2.jpg",
+                  "slug": "/tiles/outdoor-tiles"
+                },
+                {
+                  "id": 53,
+                  "order": 5,
+                  "name": "Balcony Tiles",
+                  "thumbnail_show": 1,
+                  "thumbnail": "uploads/media/menu/balcony.jpg",
+                  "slug": "/tiles/balcony-tiles"
+                },
+                {
+                  "id": 54,
+                  "order": 6,
+                  "name": "Staircase Tiles",
+                  "thumbnail_show": 1,
+                  "thumbnail": "uploads/media/menu/staircase.jpg",
+                  "slug": "/tiles/staircase-tiles"
+                },
+                {
+                  "id": 55,
+                  "order": 7,
+                  "name": "Elevation Tiles",
+                  "thumbnail_show": 1,
+                  "thumbnail": "uploads/media/menu/Elevation.jpg",
+                  "slug": "/tiles/elevation-tiles"
+                },
+                {
+                  "id": 56,
+                  "order": 8,
+                  "name": "Commercial Tiles",
+                  "thumbnail_show": 1,
+                  "thumbnail": "uploads/media/menu/Commercial.jpg",
+                  "slug": "/tiles/commercial-tiles"
+                },
+                {
+                  "id": 148,
+                  "order": 10,
+                  "name": "Countertop Tiles",
+                  "thumbnail_show": 1,
+                  "thumbnail": "uploads/media/menu/STARY-BLACK-P.jpg",
+                  "slug": "/tiles/countertop-tiles"
+                }
+              ]
+            },
+            {
+              "id": 45,
+              "order": 2,
+              "name": "Look & Feel",
+              "thumbnail_show": 0,
+              "thumbnail": "",
+              "slug": "#",
+              "sub_menus": [
+                {
+                  "id": 126,
+                  "order": 2,
+                  "name": "Concrete",
+                  "thumbnail_show": 1,
+                  "thumbnail": "uploads/media/menu/concrete.png",
+                  "slug": "/tiles/products/concrete-tiles"
+                },
+                {
+                  "id": 127,
+                  "order": 3,
+                  "name": "Decor",
+                  "thumbnail_show": 1,
+                  "thumbnail": "uploads/media/menu/decor.png",
+                  "slug": "/tiles/products/decor-tiles"
+                },
+                {
+                  "id": 129,
+                  "order": 5,
+                  "name": "Marble",
+                  "thumbnail_show": 1,
+                  "thumbnail": "uploads/media/menu/marble.png",
+                  "slug": "/tiles/products/marble-tiles"
+                },
+                {
+                  "id": 130,
+                  "order": 6,
+                  "name": "Metallic",
+                  "thumbnail_show": 1,
+                  "thumbnail": "uploads/media/menu/metallic.png",
+                  "slug": "/tiles/products/metallic-tiles"
+                },
+                {
+                  "id": 131,
+                  "order": 7,
+                  "name": "Rustic",
+                  "thumbnail_show": 1,
+                  "thumbnail": "uploads/media/menu/rustic.png",
+                  "slug": "/tiles/products/rustic-tiles"
+                },
+                {
+                  "id": 132,
+                  "order": 8,
+                  "name": "Stone",
+                  "thumbnail_show": 1,
+                  "thumbnail": "uploads/media/menu/stone.png",
+                  "slug": "/tiles/products/stone-tiles"
+                },
+                {
+                  "id": 133,
+                  "order": 9,
+                  "name": "wood",
+                  "thumbnail_show": 1,
+                  "thumbnail": "uploads/media/menu/wood.png",
+                  "slug": "/tiles/products/wood-tiles"
+                }
+              ]
+            },
+            {
+              "id": 46,
+              "order": 3,
+              "name": "Color",
+              "thumbnail_show": 0,
+              "thumbnail": "",
+              "slug": "#",
+              "sub_menus": [
+                {
+                  "id": 120,
+                  "order": 1,
+                  "name": "Black",
+                  "thumbnail_show": 1,
+                  "thumbnail": "uploads/media/menu/black.png",
+                  "slug": "/tiles/products/black-color-tiles"
+                },
+                {
+                  "id": 122,
+                  "order": 3,
+                  "name": "Grey",
+                  "thumbnail_show": 1,
+                  "thumbnail": "uploads/media/menu/grey.png",
+                  "slug": "/tiles/products/grey-color-\ttiles"
+                },
+                {
+                  "id": 123,
+                  "order": 4,
+                  "name": "Special",
+                  "thumbnail_show": 1,
+                  "thumbnail": "uploads/media/menu/special.png",
+                  "slug": "/tiles/products/special-color-tiles"
+                },
+                {
+                  "id": 124,
+                  "order": 5,
+                  "name": "White",
+                  "thumbnail_show": 1,
+                  "thumbnail": "uploads/media/menu/white.png",
+                  "slug": "/tiles/products/white-color-tiles"
+                },
+                {
+                  "id": 145,
+                  "order": 5,
+                  "name": "Brown",
+                  "thumbnail_show": 1,
+                  "thumbnail": "uploads/media/menu/brown.jpg",
+                  "slug": "/tiles/products/brown-color-tiles"
+                },
+                {
+                  "id": 146,
+                  "order": 6,
+                  "name": "Cream",
+                  "thumbnail_show": 1,
+                  "thumbnail": "uploads/media/menu/cream.jpg",
+                  "slug": "/tiles/products/cream-color-tiles"
+                }
+              ]
+            },
+            {
+              "id": 47,
+              "order": 4,
+              "name": "Collection",
+              "thumbnail_show": 0,
+              "thumbnail": "",
+              "slug": "#",
+              "sub_menus": [
+                {
+                  "id": 114,
+                  "order": 1,
+                  "name": "Alchimia",
+                  "thumbnail_show": 1,
+                  "thumbnail": "uploads/media/tiles-collection/ALCHIMIA--264X175.jpg",
+                  "slug": "/tiles/collection/alchimia"
+                },
+                {
+                  "id": 111,
+                  "order": 2,
+                  "name": "Basaltino",
+                  "thumbnail_show": 1,
+                  "thumbnail": "uploads/media/tiles-collection/BASALSTINO---264X175.jpg",
+                  "slug": "/tiles/collection/basaltino"
+                },
+                {
+                  "id": 112,
+                  "order": 3,
+                  "name": "Glyphstone",
+                  "thumbnail_show": 1,
+                  "thumbnail": "uploads/media/tiles-collection/Glyphstone---264X175.jpg",
+                  "slug": "/tiles/collection/glyphstone"
+                },
+                {
+                  "id": 118,
+                  "order": 4,
+                  "name": "Sparko",
+                  "thumbnail_show": 1,
+                  "thumbnail": "uploads/media/tiles-collection/Sparko---264X175.jpg",
+                  "slug": "/tiles/collection/sparko"
+                },
+                {
+                  "id": 117,
+                  "order": 5,
+                  "name": "Venitto",
+                  "thumbnail_show": 1,
+                  "thumbnail": "uploads/media/tiles-collection/Venitto---264X175.jpg",
+                  "slug": "/tiles/collection/venitto"
+                },
+                {
+                  "id": 110,
+                  "order": 6,
+                  "name": "Marmorica",
+                  "thumbnail_show": 1,
+                  "thumbnail": "uploads/media/menu/Untitled-design.jpg",
+                  "slug": "/tiles/collection/marmorica"
+                },
+                {
+                  "id": 115,
+                  "order": 7,
+                  "name": "Spectra",
+                  "thumbnail_show": 1,
+                  "thumbnail": "uploads/media/menu/spectra.png",
+                  "slug": "/tiles/collection/spectra"
+                },
+                {
+                  "id": 113,
+                  "order": 8,
+                  "name": "Ricco 2.0",
+                  "thumbnail_show": 1,
+                  "thumbnail": "uploads/media/menu/ricco2-0.png",
+                  "slug": "/tiles/collection/ricco-2.0"
+                },
+                {
+                  "id": 153,
+                  "order": 9,
+                  "name": "Kitchdeck",
+                  "thumbnail_show": 1,
+                  "thumbnail": "uploads/media/menu/Kitchen.jpg",
+                  "slug": "/tiles/collection/kitchdeck"
+                },
+                {
+                  "id": 154,
+                  "order": 10,
+                  "name": "All Collections",
+                  "thumbnail_show": 1,
+                  "thumbnail": "uploads/media/menu/Commercial.jpg",
+                  "slug": "/tiles/collections"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": 72,
+          "order": 2,
+          "name": "Bathware",
+          "slug": "/bathware",
+          "sub_menus": [
+            {
+              "id": 134,
+              "order": 1,
+              "name": "",
+              "thumbnail_show": 0,
+              "thumbnail": "",
+              "slug": "#",
+              "sub_menus": [
+                {
+                  "id": 141,
+                  "order": 0,
+                  "name": "Suits",
+                  "thumbnail_show": 1,
+                  "thumbnail": "uploads/media/menu/spotlight-thumb1.jpg",
+                  "slug": "/bathware/bathroom-suits"
+                },
+                {
+                  "id": 151,
+                  "order": 0,
+                  "name": "Bold Collection",
+                  "thumbnail_show": 1,
+                  "thumbnail": "uploads/media/menu/Q2.jpg",
+                  "slug": "/bathware/bathroom-suits"
+                },
+                {
+                  "id": 135,
+                  "order": 1,
+                  "name": "EWC",
+                  "thumbnail_show": 1,
+                  "thumbnail": "uploads/media/bathware-landing-page/1629090868-01-Crona.jpg",
+                  "slug": "/bathware/ewc"
+                },
+                {
+                  "id": 136,
+                  "order": 2,
+                  "name": "Urinals",
+                  "thumbnail_show": 1,
+                  "thumbnail": "uploads/media/menu/thumb0002.jpg",
+                  "slug": "/bathware/urinals"
+                },
+                {
+                  "id": 137,
+                  "order": 3,
+                  "name": "Basins",
+                  "thumbnail_show": 1,
+                  "thumbnail": "uploads/media/menu/1629094913-01-Nason---A.jpg",
+                  "slug": "/bathware/wash-basin"
+                },
+                {
+                  "id": 139,
+                  "order": 5,
+                  "name": "Cistern",
+                  "thumbnail_show": 1,
+                  "thumbnail": "uploads/media/menu/cistern.jpg",
+                  "slug": "/bathware/cistern"
+                },
+                {
+                  "id": 150,
+                  "order": 6,
+                  "name": "Handcrafted Basins",
+                  "thumbnail_show": 1,
+                  "thumbnail": "uploads/media/menu/Q4.jpg",
+                  "slug": "/bathware/handcrafted-basin"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": 79,
+          "order": 3,
+          "name": "Digital Visualizer",
+          "slug": "/visualizer",
+          "sub_menus": [
+            {
+              "id": 103,
+              "order": 1,
+              "name": "Digital Showroom",
+              "thumbnail_show": 0,
+              "thumbnail": "",
+              "slug": "https://www.simpolo.com/digital-showroom",
+              "sub_menus": []
+            },
+            {
+              "id": 104,
+              "order": 2,
+              "name": "Virtual Space Creator",
+              "thumbnail_show": 0,
+              "thumbnail": "",
+              "slug": "https://www.simpolo.com/virtual-space-creator",
+              "sub_menus": []
+            },
+            {
+              "id": 105,
+              "order": 3,
+              "name": "Tiles Calculator",
+              "thumbnail_show": 0,
+              "thumbnail": "",
+              "slug": "/tiles-calculator",
+              "sub_menus": []
+            }
+          ]
+        },
+        {
+          "id": 81,
+          "order": 5,
+          "name": "Simpolo Solution",
+          "slug": "#",
+          "sub_menus": [
+            {
+              "id": 82,
+              "order": 1,
+              "name": "Technical Videos",
+              "thumbnail_show": 0,
+              "thumbnail": "",
+              "slug": "/technical-videos",
+              "sub_menus": []
+            },
+            {
+              "id": 83,
+              "order": 2,
+              "name": "Certifications",
+              "thumbnail_show": 0,
+              "thumbnail": "",
+              "slug": "/certification",
+              "sub_menus": []
+            },
+            {
+              "id": 85,
+              "order": 4,
+              "name": "Technical Guide",
+              "thumbnail_show": 0,
+              "thumbnail": "",
+              "slug": "https://simpolo-web.s3.ap-south-1.amazonaws.com/uploads/media/guides/Simpolo-Technical.pdf",
+              "sub_menus": []
+            },
+            {
+              "id": 86,
+              "order": 5,
+              "name": "Selection Guide",
+              "thumbnail_show": 0,
+              "thumbnail": "",
+              "slug": "https://simpolo-web.s3.ap-south-1.amazonaws.com/uploads/media/guides/V2-Selection-Guide.pdf",
+              "sub_menus": []
+            },
+            {
+              "id": 87,
+              "order": 6,
+              "name": "installation guide",
+              "thumbnail_show": 0,
+              "thumbnail": "",
+              "slug": "/installation-guide",
+              "sub_menus": []
+            }
+          ]
+        },
+        {
+          "id": 108,
+          "order": 6,
+          "name": "Downloads",
+          "slug": "#",
+          "sub_menus": [
+            {
+              "id": 88,
+              "order": 1,
+              "name": "Catalogues",
+              "thumbnail_show": 0,
+              "thumbnail": "",
+              "slug": "/catalogues",
+              "sub_menus": []
+            },
+            {
+              "id": 109,
+              "order": 2,
+              "name": "Product Gallery",
+              "thumbnail_show": 0,
+              "thumbnail": "",
+              "slug": "/product-gallery",
+              "sub_menus": []
+            },
+            {
+              "id": 147,
+              "order": 3,
+              "name": "Brand Kit",
+              "thumbnail_show": 0,
+              "thumbnail": "",
+              "slug": "/brand-kit",
+              "sub_menus": []
+            }
+          ]
+        },
+        {
+          "id": 89,
+          "order": 7,
+          "name": "Professional",
+          "slug": "#",
+          "sub_menus": [
+            {
+              "id": 80,
+              "order": 1,
+              "name": "Projects",
+              "thumbnail_show": 0,
+              "thumbnail": "",
+              "slug": "/projects",
+              "sub_menus": []
+            },
+            {
+              "id": 143,
+              "order": 2,
+              "name": "Architect Events",
+              "thumbnail_show": 0,
+              "thumbnail": "",
+              "slug": "/architectural-project?page=interiors",
+              "sub_menus": []
+            }
+          ]
+        },
+        {
+          "id": 90,
+          "order": 8,
+          "name": "Contact Us",
+          "slug": "#",
+          "sub_menus": [
+            {
+              "id": 91,
+              "order": 1,
+              "name": "Become A Dealer",
+              "thumbnail_show": 0,
+              "thumbnail": "",
+              "slug": "/become-a-dealer",
+              "sub_menus": []
+            },
+            {
+              "id": 92,
+              "order": 2,
+              "name": "Enquiry",
+              "thumbnail_show": 0,
+              "thumbnail": "",
+              "slug": "/enquiry",
+              "sub_menus": []
+            },
+            {
+              "id": 93,
+              "order": 3,
+              "name": "Customer Complaints",
+              "thumbnail_show": 0,
+              "thumbnail": "",
+              "slug": "/customer-complaints",
+              "sub_menus": []
+            },
+            {
+              "id": 94,
+              "order": 4,
+              "name": "Work With Us",
+              "thumbnail_show": 0,
+              "thumbnail": "",
+              "slug": "/career/career-form",
+              "sub_menus": []
+            },
+            {
+              "id": 155,
+              "order": 5,
+              "name": "Bathware Support",
+              "thumbnail_show": 0,
+              "thumbnail": "",
+              "slug": "https://support.simpolo.com/",
+              "sub_menus": []
+            }
+          ]
+        }
+      ]
+    },
+    "footer": {
+      "section_1": {
+        "id": 1,
+        "section": "section_1",
+        "content": {
+          "logo": "uploads/media/logo/logo-white.webp",
+          "icons": {
+            "twitter": "https://twitter.com/simpoloceramics",
+            "youtube": "https://www.youtube.com/channel/UCMEkOkZVMJgODJYrCjlAndQ",
+            "facebook": "https://www.facebook.com/simpolotilesandbathware/",
+            "linkedin": "https://www.linkedin.com/company/simpoloceramic/",
+            "whatsapp": "+917433978200",
+            "instagram": "https://www.instagram.com/simpolotilesandbathware/",
+            "pinterest": "https://in.pinterest.com/simpoloceramic/"
+          },
+          "description": "<p style=\"text-align:justify\"><span style=\"font-size:16px\">Simpolo is a brand that believes in continuous development and growth. We always try to innovate and bring something new to reform the approach of the market and the certificates that we have achieved over the years are proof of our creativity and credibility.</span></p>"
+        },
+        "status": "P",
+        "created_at": null,
+        "updated_at": "2026-04-30T08:48:03.000000Z",
+        "created_by": 1,
+        "updated_by": 1
+      },
+      "section_2": {
+        "id": 2,
+        "section": "section_2",
+        "content": {
+          "title": "Quick Links",
+          "menu": [
+            {
+              "name": "Tiles",
+              "slug": "/tiles/products"
+            },
+            {
+              "name": "Bathware",
+              "slug": "/bathware"
+            },
+            {
+              "name": "Digital Visualizer",
+              "slug": "/visualizer"
+            },
+            {
+              "name": "Projects",
+              "slug": "/projects"
+            },
+            {
+              "name": "Blogs",
+              "slug": "/blog"
+            },
+            {
+              "name": "Warranty",
+              "slug": "/warranty"
+            }
+          ]
+        },
+        "status": "P",
+        "created_at": null,
+        "updated_at": "2026-04-30T08:48:03.000000Z",
+        "created_by": 1,
+        "updated_by": 1
+      },
+      "section_3": {
+        "id": 3,
+        "section": "section_3",
+        "content": {
+          "title": "Corporate",
+          "menu": [
+            {
+              "name": "Simpolo Story",
+              "slug": "/simpolo-story"
+            },
+            {
+              "name": "Chairman Message",
+              "slug": "/chairman"
+            },
+            {
+              "name": "News & media",
+              "slug": "/news-media"
+            },
+            {
+              "name": "Foundation",
+              "slug": "/foundation"
+            },
+            {
+              "name": "Career",
+              "slug": "/career"
+            },
+            {
+              "name": "Gallery",
+              "slug": "/gallery"
+            }
+          ]
+        },
+        "status": "P",
+        "created_at": null,
+        "updated_at": "2026-04-30T08:48:03.000000Z",
+        "created_by": 1,
+        "updated_by": 1
+      },
+      "section_4": {
+        "id": 4,
+        "section": "section_4",
+        "content": {
+          "company_title": "Simpolo Vitrified Private Limited",
+          "email": "customercare@simpolo.com",
+          "phone": "+91 7228922222",
+          "address": "Registered Office: Office No. 414–416, D Block, Times Square Grand, Sindhu Bhavan Road, Ahmedabad - 380059, Gujarat, India.                                                      CIN:U26914GJ2007PTC051766",
+          "whatsapp": "+917433978200",
+          "more_info": "1800-233-2223",
+          "title": "Contact Us"
+        },
+        "status": "P",
+        "created_at": null,
+        "updated_at": "2026-04-30T08:48:03.000000Z",
+        "created_by": 1,
+        "updated_by": 1
+      },
+      "section_5": {
+        "id": 5,
+        "section": "section_5",
+        "content": {
+          "toggle_text": "<p style=\"text-align:justify\"><span style=\"font-size:14px\">Simpolo Tiles and Bathware is a top tile manufacturer in India, known for offering the best vitrified tile designs that combine innovation, quality, and elegance. Our premium collections elevate modern living spaces, providing durable and stylish solutions for homes and offices across the country. Experience excellence with Simpolo.</span></p>",
+          "copyright_text": "© 2026-27 Simpolo Vitrified Pvt Ltd. All Rights Reserved | <a href=\"/privacy-policy\">Privacy Policy</a>",
+          "designer_company_logo": "uploads/media/logo/kweb.webp",
+          "designer_company_website": "#"
+        },
+        "status": "P",
+        "created_at": null,
+        "updated_at": "2026-04-30T08:48:03.000000Z",
+        "created_by": 1,
+        "updated_by": 1
+      },
+      "newsletter": {
+        "title": "Find Out First",
+        "desc": "Get emails of the latest news about products, events and more!"
+      }
+    },
+    "simpoloHistory": {},
+    "aboutUsData": {},
+    "chairmanData": {},
+    "italyLandingData": {},
+    "foundationData": {},
+    "foundationDetailsData": {},
+    "sustainabilityData": {},
+    "galleryData": {},
+    "careerData": {},
+    "newsAndMediaData": {},
+    "newsDetailsData": {},
+    "collectionData": {},
+    "collectionLandingData": {},
+    "productData": {},
+    "productDetailsData": {},
+    "bathwareData": {},
+    "bathwareListData": {},
+    "bathwareProductDetailsData": {},
+    "projectData": {},
+    "projectListData": {},
+    "projectDetailsData": {},
+    "becomeADealerData": {},
+    "customerComplaintsData": {},
+    "certificationData": {},
+    "technicalVideosData": {},
+    "installationGuideData": {},
+    "technicalAreaData": {},
+    "technicalGuideData": {},
+    "selectionGuideData": {},
+    "globalEnquiryDropdownData": {},
+    "prodcutGalleryData": {},
+    "brandKitData": {},
+    "whereToBuyData": {},
+    "dealerLocationsData": {},
+    "catalogueData": {},
+    "searchResultData": {},
+    "favouritesData": {},
+    "profileData": {},
+    "professionalPageData": {},
+    "professionalDetailsData": {},
+    "tilesSlugData": {
+      "beSlug": ""
+    }
+  }
+}

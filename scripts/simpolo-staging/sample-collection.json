@@ -1,0 +1,1765 @@
+{
+  "data": {
+    "banner_image": "uploads/imports/tiles/collections/SPECTRA/1spectra.png",
+    "mobile_banner": "uploads/imports/tiles/collections/SPECTRA/1spectra.png",
+    "title": "SPECTRA",
+    "slug": "spectra",
+    "meta_title": "SPECTRA Tiles Collection for Modern Interiors | Simpolo",
+    "meta_description": "Discover Simpolo’s SPECTRA Collection : durable, antibacterial tiles in unique colors, finishes, material and sizes. Perfect for timeless elegance and high-traffic spaces.",
+    "catalogue": null,
+    "sub_collections": [
+      {
+        "image": "uploads/hotspot_images/Herbs---Tango-P.jpg",
+        "name": "Spectra Herbs & Tango",
+        "link": "#",
+        "products": [],
+        "type": "products",
+        "hotspots": [
+          {
+            "id": 4,
+            "slug": "spectra-tango",
+            "product_code": "INMATA80294",
+            "name": "SPECTRA TANGO",
+            "description": "Concrete",
+            "link": "product_detail/spectra-tango",
+            "x_coordinate": "48.67",
+            "y_coordinate": "52.67"
+          },
+          {
+            "id": 10,
+            "slug": "spectra-herbs",
+            "product_code": "INMATB00294",
+            "name": "SPECTRA HERBS",
+            "description": "Concrete",
+            "link": "product_detail/spectra-herbs",
+            "x_coordinate": "27.42",
+            "y_coordinate": "80.78"
+          },
+          {
+            "id": 29,
+            "slug": "brk-spectra-herbs",
+            "product_code": "INMATB002B5",
+            "name": "BRK-SPECTRA HERBS ",
+            "description": "Concrete",
+            "link": "product_detail/brk-spectra-herbs",
+            "x_coordinate": "79.67",
+            "y_coordinate": "58.67"
+          },
+          {
+            "id": 38,
+            "slug": "folk-origin",
+            "product_code": "INMATW402B2",
+            "name": "FOLK ORIGIN",
+            "description": "Decor",
+            "link": "product_detail/folk-origin",
+            "x_coordinate": "87.33",
+            "y_coordinate": "93.89"
+          }
+        ]
+      },
+      {
+        "image": "uploads/hotspot_images/Berry---Salt-P.jpg",
+        "name": "Spectra Berry & Salt",
+        "link": "#",
+        "products": [],
+        "type": "products",
+        "hotspots": [
+          {
+            "id": 6,
+            "slug": "spectra-berry",
+            "product_code": "INMATA70294",
+            "name": "SPECTRA BERRY",
+            "description": "Concrete",
+            "link": "product_detail/spectra-berry",
+            "x_coordinate": "75.25",
+            "y_coordinate": "66.89"
+          },
+          {
+            "id": 1,
+            "slug": "spectra-salt",
+            "product_code": "INMATA10294",
+            "name": "SPECTRA SALT",
+            "description": "Concrete",
+            "link": "product_detail/spectra-salt",
+            "x_coordinate": "54.92",
+            "y_coordinate": "42.67"
+          },
+          {
+            "id": 37,
+            "slug": "folk-diamond",
+            "product_code": "INMATW702B2",
+            "name": "FOLK DIAMOND",
+            "description": "Decor",
+            "link": "product_detail/folk-diamond",
+            "x_coordinate": "60.92",
+            "y_coordinate": "84.33"
+          }
+        ]
+      },
+      {
+        "image": "uploads/hotspot_images/Mushroom---Cheese.jpg",
+        "name": "Spectra Cheese & Mushroom",
+        "link": "#",
+        "products": [],
+        "type": "products",
+        "hotspots": [
+          {
+            "id": 19,
+            "slug": "spectra-cheese-mount-texture",
+            "product_code": "INCOYF102A2",
+            "name": "SPECTRA CHEESE MOUNT TEXTURE",
+            "description": "Decor",
+            "link": "product_detail/spectra-cheese-mount-texture",
+            "x_coordinate": "37.16",
+            "y_coordinate": "19.64"
+          },
+          {
+            "id": 9,
+            "slug": "spectra-mushroom",
+            "product_code": "INMATA30294",
+            "name": "SPECTRA MUSHROOM",
+            "description": "Concrete",
+            "link": "product_detail/spectra-mushroom",
+            "x_coordinate": "40.94",
+            "y_coordinate": "89.26"
+          },
+          {
+            "id": 19,
+            "slug": "spectra-cheese-mount-texture",
+            "product_code": "INCOYF102A2",
+            "name": "SPECTRA CHEESE MOUNT TEXTURE",
+            "description": "Decor",
+            "link": "product_detail/spectra-cheese-mount-texture",
+            "x_coordinate": "57.00",
+            "y_coordinate": "55.33"
+          }
+        ]
+      },
+      {
+        "image": "uploads/hotspot_images/Cheese---Berry-P.jpg",
+        "name": "Spectra Cheese & Berry",
+        "link": "#",
+        "products": [],
+        "type": "products",
+        "hotspots": [
+          {
+            "id": 6,
+            "slug": "spectra-berry",
+            "product_code": "INMATA70294",
+            "name": "SPECTRA BERRY",
+            "description": "Concrete",
+            "link": "product_detail/spectra-berry",
+            "x_coordinate": "24.50",
+            "y_coordinate": "48.56"
+          },
+          {
+            "id": 7,
+            "slug": "spectra-cheese",
+            "product_code": "INMATA40294",
+            "name": "SPECTRA CHEESE",
+            "description": "Concrete",
+            "link": "product_detail/spectra-cheese",
+            "x_coordinate": "47.00",
+            "y_coordinate": "92.33"
+          },
+          {
+            "id": 25,
+            "slug": "brk-spectra-berry",
+            "product_code": "INMATA702B5",
+            "name": "BRK-SPECTRA BERRY ",
+            "description": "Concrete",
+            "link": "product_detail/brk-spectra-berry",
+            "x_coordinate": "75.00",
+            "y_coordinate": "81.22"
+          },
+          {
+            "id": 43,
+            "slug": "motif-berry",
+            "product_code": "INMATV602B2",
+            "name": "MOTIF BERRY ",
+            "description": "Decor",
+            "link": "product_detail/motif-berry",
+            "x_coordinate": "49.92",
+            "y_coordinate": "34.33"
+          }
+        ]
+      },
+      {
+        "image": "uploads/hotspot_images/Chilli--Cheese---Pepper.jpg",
+        "name": "Spectra Pepper & Chilli & Cheese",
+        "link": "#",
+        "products": [],
+        "type": "products",
+        "hotspots": [
+          {
+            "id": 7,
+            "slug": "spectra-cheese",
+            "product_code": "INMATA40294",
+            "name": "SPECTRA CHEESE",
+            "description": "Concrete",
+            "link": "product_detail/spectra-cheese",
+            "x_coordinate": "37.56",
+            "y_coordinate": "90.50"
+          },
+          {
+            "id": 8,
+            "slug": "spectra-chilli",
+            "product_code": "INMATA20294",
+            "name": "SPECTRA CHILLI",
+            "description": "Concrete",
+            "link": "product_detail/spectra-chilli",
+            "x_coordinate": "41.53",
+            "y_coordinate": "41.89"
+          },
+          {
+            "id": 33,
+            "slug": "brk-spectra-pepper",
+            "product_code": "INMATA502B5",
+            "name": "BRK-SPECTRA PEPPER ",
+            "description": "Concrete",
+            "link": "product_detail/brk-spectra-pepper",
+            "x_coordinate": "58.83",
+            "y_coordinate": "70.26"
+          },
+          {
+            "id": 44,
+            "slug": "motif-chilli",
+            "product_code": "INMATV102B2",
+            "name": "MOTIF CHILLI ",
+            "description": "Decor",
+            "link": "product_detail/motif-chilli",
+            "x_coordinate": "57.82",
+            "y_coordinate": "29.80"
+          }
+        ]
+      },
+      {
+        "image": "uploads/hotspot_images/Wine--Cheese---Mushroom.jpg",
+        "name": "Spectra Wine & Cheese & Mushroom",
+        "link": "#",
+        "products": [],
+        "type": "products",
+        "hotspots": [
+          {
+            "id": 9,
+            "slug": "spectra-mushroom",
+            "product_code": "INMATA30294",
+            "name": "SPECTRA MUSHROOM",
+            "description": "Concrete",
+            "link": "product_detail/spectra-mushroom",
+            "x_coordinate": "64.98",
+            "y_coordinate": "31.77"
+          },
+          {
+            "id": 7,
+            "slug": "spectra-cheese",
+            "product_code": "INMATA40294",
+            "name": "SPECTRA CHEESE",
+            "description": "Concrete",
+            "link": "product_detail/spectra-cheese",
+            "x_coordinate": "63.19",
+            "y_coordinate": "90.79"
+          },
+          {
+            "id": 36,
+            "slug": "brk-spectra-wine",
+            "product_code": "INMATB202B5",
+            "name": "BRK-SPECTRA WINE ",
+            "description": "Concrete",
+            "link": "product_detail/brk-spectra-wine",
+            "x_coordinate": "20.26",
+            "y_coordinate": "79.27"
+          },
+          {
+            "id": 12,
+            "slug": "spectra-wine",
+            "product_code": "INCOTB20236",
+            "name": "SPECTRA WINE",
+            "description": "Concrete",
+            "link": "product_detail/spectra-wine",
+            "x_coordinate": "34.78",
+            "y_coordinate": "35.99"
+          }
+        ]
+      },
+      {
+        "image": "uploads/hotspot_images/Peanut---Mustard.jpg",
+        "name": "Spectra Mushroom & Peanut & Mustard",
+        "link": "#",
+        "products": [],
+        "type": "products",
+        "hotspots": [
+          {
+            "id": 2,
+            "slug": "spectra-mustard",
+            "product_code": "INMATB10294",
+            "name": "SPECTRA MUSTARD",
+            "description": "Concrete",
+            "link": "product_detail/spectra-mustard",
+            "x_coordinate": "27.04",
+            "y_coordinate": "41.32"
+          },
+          {
+            "id": 9,
+            "slug": "spectra-mushroom",
+            "product_code": "INMATA30294",
+            "name": "SPECTRA MUSHROOM",
+            "description": "Concrete",
+            "link": "product_detail/spectra-mushroom",
+            "x_coordinate": "85.44",
+            "y_coordinate": "36.53"
+          },
+          {
+            "id": 32,
+            "slug": "brk-spectra-peanut",
+            "product_code": "INMATA902B5",
+            "name": "BRK-SPECTRA PEANUT ",
+            "description": "Concrete",
+            "link": "product_detail/brk-spectra-peanut",
+            "x_coordinate": "56.23",
+            "y_coordinate": "89.56"
+          }
+        ]
+      },
+      {
+        "image": "uploads/hotspot_images/Atelier-G.jpeg",
+        "name": "Spectra Tango & Mustard",
+        "link": "#",
+        "products": [],
+        "type": "products",
+        "hotspots": [
+          {
+            "id": 14,
+            "slug": "spectra-mustard-fence-texture",
+            "product_code": "INCOYF502A2",
+            "name": "SPECTRA MUSTARD FENCE TEXTURE",
+            "description": "Decor",
+            "link": "product_detail/spectra-mustard-fence-texture",
+            "x_coordinate": "66.58",
+            "y_coordinate": "21.87"
+          },
+          {
+            "id": 4,
+            "slug": "spectra-tango",
+            "product_code": "INMATA80294",
+            "name": "SPECTRA TANGO",
+            "description": "Concrete",
+            "link": "product_detail/spectra-tango",
+            "x_coordinate": "38.96",
+            "y_coordinate": "92.40"
+          },
+          {
+            "id": 8,
+            "slug": "spectra-chilli",
+            "product_code": "INMATA20294",
+            "name": "SPECTRA CHILLI",
+            "description": "Concrete",
+            "link": "product_detail/spectra-chilli",
+            "x_coordinate": "32.98",
+            "y_coordinate": "35.98"
+          },
+          {
+            "id": 3,
+            "slug": "spectra-peanut",
+            "product_code": "INMATA90294",
+            "name": "SPECTRA PEANUT",
+            "description": "Concrete",
+            "link": "product_detail/spectra-peanut",
+            "x_coordinate": "11.00",
+            "y_coordinate": "50.49"
+          }
+        ]
+      }
+    ],
+    "colors": [
+      {
+        "slug": "spectra-salt",
+        "product_code": "INMATA10294",
+        "image": "uploads/imports/tiles/products/INMATA10294/SPECTRA-SALT_1200x1200.jpg",
+        "name": "SPECTRA SALT",
+        "link": "product_detail/spectra-salt"
+      },
+      {
+        "slug": "spectra-mustard",
+        "product_code": "INMATB10294",
+        "image": "uploads/imports/tiles/products/INMATB10294/SPECTRA-MUSTARD_1200x1200.jpg",
+        "name": "SPECTRA MUSTARD",
+        "link": "product_detail/spectra-mustard"
+      },
+      {
+        "slug": "spectra-peanut",
+        "product_code": "INMATA90294",
+        "image": "uploads/imports/tiles/products/INMATA90294/SPECTRA-PEANUT_1200x1200.jpg",
+        "name": "SPECTRA PEANUT",
+        "link": "product_detail/spectra-peanut"
+      },
+      {
+        "slug": "spectra-tango",
+        "product_code": "INMATA80294",
+        "image": "uploads/imports/tiles/products/INMATA80294/SPECTRA-TANGO_1200x1200.jpg",
+        "name": "SPECTRA TANGO",
+        "link": "product_detail/spectra-tango"
+      },
+      {
+        "slug": "spectra-cumin",
+        "product_code": "INMATA60294",
+        "image": "uploads/imports/tiles/products/INMATA60294/SPECTRA CUMIN F2.jpg",
+        "name": "SPECTRA CUMIN",
+        "link": "product_detail/spectra-cumin"
+      },
+      {
+        "slug": "spectra-berry",
+        "product_code": "INMATA70294",
+        "image": "uploads/imports/tiles/products/INMATA70294/SPECTRA-BERRY_1200x1200.jpg",
+        "name": "SPECTRA BERRY",
+        "link": "product_detail/spectra-berry"
+      },
+      {
+        "slug": "spectra-cheese",
+        "product_code": "INMATA40294",
+        "image": "uploads/imports/tiles/products/INMATA40294/SPECTRA-CHEESE_1200x1200.jpg",
+        "name": "SPECTRA CHEESE",
+        "link": "product_detail/spectra-cheese"
+      },
+      {
+        "slug": "spectra-chilli",
+        "product_code": "INMATA20294",
+        "image": "uploads/imports/tiles/products/INMATA20294/SPECTRA-CHILLI_1200x1200.jpg",
+        "name": "SPECTRA CHILLI",
+        "link": "product_detail/spectra-chilli"
+      },
+      {
+        "slug": "spectra-mushroom",
+        "product_code": "INMATA30294",
+        "image": "uploads/imports/tiles/products/INMATA30294/SPECTRA-MUSHROOM_1200x1200.jpg",
+        "name": "SPECTRA MUSHROOM",
+        "link": "product_detail/spectra-mushroom"
+      },
+      {
+        "slug": "spectra-herbs",
+        "product_code": "INMATB00294",
+        "image": "uploads/imports/tiles/products/INMATB00294/SPECTRA-HERBS_1200x1200.jpg",
+        "name": "SPECTRA HERBS",
+        "link": "product_detail/spectra-herbs"
+      },
+      {
+        "slug": "spectra-pepper",
+        "product_code": "INMATA50294",
+        "image": "uploads/imports/tiles/products/INMATA50294/SPECTRA-PEPPER_1200x1200.jpg",
+        "name": "SPECTRA PEPPER",
+        "link": "product_detail/spectra-pepper"
+      },
+      {
+        "slug": "spectra-wine",
+        "product_code": "INCOTB20236",
+        "image": "uploads/imports/tiles/products/INCOTB20236/SPECTRA-WINE_1200x1200.jpg",
+        "name": "SPECTRA WINE",
+        "link": "product_detail/spectra-wine"
+      }
+    ],
+    "features": [
+      {
+        "image": "uploads/media/icon/Heat-Fire-Resistant.svg",
+        "name": "Heat and Fire Resistant"
+      },
+      {
+        "image": "uploads/media/applications/Lowest-Maintenance.png",
+        "name": "Lowest Maintenance"
+      },
+      {
+        "image": "uploads/media/applications/Frost-Resistance.png",
+        "name": "Frost Resistant"
+      }
+    ],
+    "sizes": [],
+    "mosaics": [
+      {
+        "product_code": "INMATW702B2",
+        "slug": "folk-diamond",
+        "name": "FOLK DIAMOND",
+        "image": "uploads/imports/tiles/products/INMATW702B2/02_Folk-Diamond-Base_198x198-mm.jpg",
+        "link": "product_detail/folk-diamond"
+      },
+      {
+        "product_code": "INMATW402B2",
+        "slug": "folk-origin",
+        "name": "FOLK ORIGIN",
+        "image": "uploads/imports/tiles/products/INMATW402B2/02_Folk-Origin-Base_198x198-mm.jpg",
+        "link": "product_detail/folk-origin"
+      },
+      {
+        "product_code": "INMATW102B2",
+        "slug": "folk-stars",
+        "name": "FOLK STARS",
+        "image": "uploads/imports/tiles/products/INMATW102B2/02_Folk-Stars-Base_198x198-mm.jpg",
+        "link": "product_detail/folk-stars"
+      },
+      {
+        "product_code": "INMATV802B2",
+        "slug": "messa-cheese",
+        "name": "MESSA CHEESE",
+        "image": "uploads/imports/tiles/products/INMATV802B2/03_Messa-Cheese_198x198-mm.jpg",
+        "link": "product_detail/messa-cheese"
+      },
+      {
+        "product_code": "INMATV902B2",
+        "slug": "messa-peanut",
+        "name": "MESSA PEANUT ",
+        "image": "uploads/imports/tiles/products/INMATV902B2/02_Messa-Peanut_198x198-mm.jpg",
+        "link": "product_detail/messa-peanut"
+      },
+      {
+        "product_code": "INMATW002B2",
+        "slug": "messa-salt",
+        "name": "MESSA SALT ",
+        "image": "uploads/imports/tiles/products/INMATW002B2/04_Messa-Salt_198x198-mm.jpg",
+        "link": "product_detail/messa-salt"
+      },
+      {
+        "product_code": "INMATV602B2",
+        "slug": "motif-berry",
+        "name": "MOTIF BERRY ",
+        "image": "uploads/imports/tiles/products/INMATV602B2/08_Motif-Berry_198x198-mm.jpg",
+        "link": "product_detail/motif-berry"
+      },
+      {
+        "product_code": "INMATV102B2",
+        "slug": "motif-chilli",
+        "name": "MOTIF CHILLI ",
+        "image": "uploads/imports/tiles/products/INMATV102B2/02_Motif-Chilli_198x198-mm.jpg",
+        "link": "product_detail/motif-chilli"
+      },
+      {
+        "product_code": "INMATV402B2",
+        "slug": "motif-herbs",
+        "name": "MOTIF HERBS ",
+        "image": "uploads/imports/tiles/products/INMATV402B2/03_Motif-Herbs_198x198-mm.jpg",
+        "link": "product_detail/motif-herbs"
+      },
+      {
+        "product_code": "INMATV502B2",
+        "slug": "motif-mustard",
+        "name": "MOTIF MUSTARD ",
+        "image": "uploads/imports/tiles/products/INMATV502B2/04_Motif-Mustard_198x198-mm.jpg",
+        "link": "product_detail/motif-mustard"
+      },
+      {
+        "product_code": "INMATV302B2",
+        "slug": "motif-pepper",
+        "name": "MOTIF PEPPER ",
+        "image": "uploads/imports/tiles/products/INMATV302B2/05_-Motif-Pepper_198x198-mm.jpg",
+        "link": "product_detail/motif-pepper"
+      },
+      {
+        "product_code": "INMATV702B2",
+        "slug": "motif-tango",
+        "name": "MOTIF TANGO ",
+        "image": "uploads/imports/tiles/products/INMATV702B2/06_Motif-Tango_198x198-mm.jpg",
+        "link": "product_detail/motif-tango"
+      },
+      {
+        "product_code": "INMATV202B2",
+        "slug": "motif-wine",
+        "name": "MOTIF WINE ",
+        "image": "uploads/imports/tiles/products/INMATV202B2/07_Motif-Wine_198x198-mm.jpg",
+        "link": "product_detail/motif-wine"
+      }
+    ],
+    "finishes": [
+      {
+        "image": "image",
+        "name": "Matt"
+      }
+    ],
+    "textures": [
+      {
+        "product_code": "INCOYF802A2",
+        "slug": "spectra-salt-mount-texture",
+        "name": "SPECTRA SALT MOUNT TEXTURE",
+        "image": "uploads/imports/tiles/products/INCOYF802A2/INCOYF802A2.jpg",
+        "link": "product_detail/spectra-salt-mount-texture"
+      },
+      {
+        "product_code": "INCOYF502A2",
+        "slug": "spectra-mustard-fence-texture",
+        "name": "SPECTRA MUSTARD FENCE TEXTURE",
+        "image": "uploads/imports/tiles/products/INCOYF502A2/INCOYF502A2.jpg",
+        "link": "product_detail/spectra-mustard-fence-texture"
+      },
+      {
+        "product_code": "INCOYF602A2",
+        "slug": "spectra-peanut-fence-texture",
+        "name": "SPECTRA PEANUT FENCE TEXTURE",
+        "image": "uploads/imports/tiles/products/INCOYF602A2/INCOYF602A2.jpg",
+        "link": "product_detail/spectra-peanut-fence-texture"
+      },
+      {
+        "product_code": "INCOYF902A2",
+        "slug": "spectra-tango-fence-texture",
+        "name": "SPECTRA TANGO FENCE TEXTURE",
+        "image": "uploads/imports/tiles/products/INCOYF902A2/INCOYF902A2.jpg",
+        "link": "product_detail/spectra-tango-fence-texture"
+      },
+      {
+        "product_code": "INCOYF302A2",
+        "slug": "spectra-cumin-fence-texture",
+        "name": "SPECTRA CUMIN FENCE TEXTURE",
+        "image": "uploads/imports/tiles/products/INCOYF302A2/INCOYF302A2.jpg",
+        "link": "product_detail/spectra-cumin-fence-texture"
+      },
+      {
+        "product_code": "INCOYF002A2",
+        "slug": "spectra-berry-mount-texture",
+        "name": "SPECTRA BERRY MOUNT TEXTURE",
+        "image": "uploads/imports/tiles/products/INCOYF002A2/INCOYF002A2.jpg",
+        "link": "product_detail/spectra-berry-mount-texture"
+      },
+      {
+        "product_code": "INCOYF102A2",
+        "slug": "spectra-cheese-mount-texture",
+        "name": "SPECTRA CHEESE MOUNT TEXTURE",
+        "image": "uploads/imports/tiles/products/INCOYF102A2/INCOYF102A2.jpg",
+        "link": "product_detail/spectra-cheese-mount-texture"
+      },
+      {
+        "product_code": "INCOYF202A2",
+        "slug": "spectra-chilli-fence-texture",
+        "name": "SPECTRA CHILLI FENCE TEXTURE",
+        "image": "uploads/imports/tiles/products/INCOYF202A2/INCOYF202A2.jpg",
+        "link": "product_detail/spectra-chilli-fence-texture"
+      },
+      {
+        "product_code": "INCOYG102A2",
+        "slug": "spectra-mushroom-mount-texture",
+        "name": "SPECTRA MUSHROOM MOUNT TEXTURE",
+        "image": "uploads/imports/tiles/products/INCOYG102A2/INCOYG102A2.jpg",
+        "link": "product_detail/spectra-mushroom-mount-texture"
+      },
+      {
+        "product_code": "INCOYF402A2",
+        "slug": "spectra-herbs-mount-texture",
+        "name": "SPECTRA HERBS MOUNT TEXTURE",
+        "image": "uploads/imports/tiles/products/INCOYF402A2/INCOYF402A2.jpg",
+        "link": "product_detail/spectra-herbs-mount-texture"
+      },
+      {
+        "product_code": "INCOYF702A2",
+        "slug": "spectra-pepper-mount-texture",
+        "name": "SPECTRA PEPPER MOUNT TEXTURE",
+        "image": "uploads/imports/tiles/products/INCOYF702A2/INCOYF702A2.jpg",
+        "link": "product_detail/spectra-pepper-mount-texture"
+      },
+      {
+        "product_code": "INCOYG002A2",
+        "slug": "spectra-wine-fence-texture",
+        "name": "SPECTRA WINE FENCE TEXTURE",
+        "image": "uploads/imports/tiles/products/INCOYG002A2/INCOYG002A2.jpg",
+        "link": "product_detail/spectra-wine-fence-texture"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What type of tiles are best for a living room?",
+        "answer": "The best tiles for a living room depend on your style and needs. Porcelain and ceramic tiles are popular for their durability and variety of designs. Our Spectra, Ricco 2.0, and Imperro Collections offer a wide range of options from contemporary to classic, ensuring you find the perfect match for your living space."
+      },
+      {
+        "question": "Are SIMPOLO tiles suitable for high-traffic areas like the living room?",
+        "answer": "Yes, SIMPOLO tiles are designed to withstand high-traffic areas. Our tiles are made from high-quality materials that are durable and resistant to wear and tear, making them ideal for busy living rooms."
+      }
+    ],
+    "featured_collections": [
+      {
+        "thumbnail_image": "uploads/imports/tiles/collections/SPECTRA/Spectra.jpg",
+        "title": "SPECTRA",
+        "info": "The Spectra collection offers a sophisticated and modern look for its vibrant colors, perfect for cr...",
+        "counts": [
+          {
+            "title": "Color",
+            "count": 12
+          },
+          {
+            "title": "Finish",
+            "count": 1
+          },
+          {
+            "title": "Texture",
+            "count": 2
+          }
+        ],
+        "link": "/tiles/collection/spectra"
+      },
+      {
+        "thumbnail_image": "uploads/imports/tiles/collections/IMPATTO/MARKSTONE-SLATE-P-01.jpg",
+        "title": "IMPATTO",
+        "info": "The Impatto collection offers versatile tiles that enhance both living room and outdoor tiles. Avail...",
+        "counts": [
+          {
+            "title": "Color",
+            "count": 68
+          },
+          {
+            "title": "Finish",
+            "count": 2
+          },
+          {
+            "title": "Texture",
+            "count": 6
+          }
+        ],
+        "link": "/tiles/collection/impatto"
+      },
+      {
+        "thumbnail_image": "uploads/imports/tiles/collections/IMPERO/Impero.jpg",
+        "title": "IMPERO",
+        "info": "The Impero collection offers a refined and premium look for large spaces such as living room and com...",
+        "counts": [
+          {
+            "title": "Color",
+            "count": 16
+          },
+          {
+            "title": "Finish",
+            "count": 1
+          }
+        ],
+        "link": "/tiles/collection/impero"
+      },
+      {
+        "thumbnail_image": "uploads/imports/tiles/collections/OTTIMO/Ottimo.jpg",
+        "title": "OTTIMO",
+        "info": "The Ottimo collection adds a refined and elegant touch to your home or office. Available in sizes li...",
+        "counts": [
+          {
+            "title": "Color",
+            "count": 22
+          },
+          {
+            "title": "Finish",
+            "count": 2
+          }
+        ],
+        "link": "/tiles/collection/ottimo"
+      },
+      {
+        "thumbnail_image": "uploads/imports/tiles/collections/RICCO%202.0/Ricco2.0.jpg",
+        "title": "RICCO 2.0",
+        "info": "The Ricco 2.0 collection offers a luxurious and modern design that enhances your home or office. Ava...",
+        "counts": [
+          {
+            "title": "Color",
+            "count": 18
+          },
+          {
+            "title": "Finish",
+            "count": 1
+          }
+        ],
+        "link": "/tiles/collection/ricco-2.0"
+      }
+    ],
+    "projects": {
+      "button_text": "View All",
+      "button_link": "projects",
+      "recent_projects": [
+        {
+          "title": "Reen Resorts  Where  Kerala's Nature and Luxury  Find Their Perfect Balance",
+          "banner": "uploads/media/project/001-REEN-RESORTS.jpg",
+          "slug": "reen-resorts-where-keralas-nature-and-luxury-find-their-perfect-balance",
+          "button_text": "Read More"
+        },
+        {
+          "title": "Spectra Unfolded: A Journey Through Color & Craft at Kesari Tours Pvt. Ltd., Mumbai",
+          "banner": "uploads/media/project/EE-JNP0561-FS-Kesari-Project.jpg",
+          "slug": "spectra-unfolded-a-journey-through-color-craft-at-kesari-tours-pvt-ltd-mumbai",
+          "button_text": "Read More"
+        },
+        {
+          "title": "Inspired by the purity of a lotus and shaped by thoughtful design, this space stands as a gentle dialogue between nature’s calm rhythm and the soulful craftsmanship of architecture",
+          "banner": "uploads/media/project/01-Nativ-hands.jpg",
+          "slug": "lotus-inspired-architecture-project-kochi-native-hands",
+          "button_text": "Read More"
+        },
+        {
+          "title": "Bringing Tulum to Goa: A Sun-Kissed Beachside Escape by Studio Tilt",
+          "banner": "uploads/media/project/11-Laval-Areosa.jpg",
+          "slug": "bringing-tulum-to-goa-a-sun-kissed-beachside-escape-by-studio-tilt",
+          "button_text": "Read More"
+        },
+        {
+          "title": "Kripa: A Home Where Architecture Breathes Freely, Nature Leads the Dialogue, and Every Space Finds Its Soul in Harmony.",
+          "banner": "uploads/media/project/02--Varandarappilly.jpg",
+          "slug": "kripa-a-home-where-architecture-breathes-freely-nature-leads-the-dialogue-and-every-space-finds-its-soul-in-harmony",
+          "button_text": "Read More"
+        },
+        {
+          "title": "The House of Jyothi, Lucentt Architects",
+          "banner": "uploads/media/project/11-Manjunath-photos.jpg",
+          "slug": "the-house-of-jyothi-lucentt-architects",
+          "button_text": "Read More"
+        },
+        {
+          "title": "Base Eleven Convention Centre: An Architectural Dialogue Between Innovation and Cultural Sensibility",
+          "banner": "uploads/media/project/29-Base-eleven.jpg",
+          "slug": "base-eleven-convention-centre-an-architectural-dialogue-between-innovation-and-cultural-sensibility",
+          "button_text": "Read More"
+        },
+        {
+          "title": "Onaya Showroom, Calcutta – A Fusion of Tradition, Craft, and Contemporary Design",
+          "banner": "uploads/media/project/onaya-project-dwg-architect-01.jpg",
+          "slug": "onaya-showroom-calcutta-a-fusion-of-tradition-craft-and-contemporary-design",
+          "button_text": "Read More"
+        },
+        {
+          "title": "Crafting Timeless Elegance Innovation Spaces With Simpolo",
+          "banner": "uploads/media/project/04.jpg",
+          "slug": "crafting-timeless-elegance-innovation-spaces-with-simpolo-1",
+          "button_text": "Read More"
+        },
+        {
+          "title": "Spirit of modern architecture : Nate Panache",
+          "banner": "uploads/media/project/22.jpg",
+          "slug": "spirit-of-modern-architecture-nate-panache",
+          "button_text": "Read More"
+        },
+        {
+          "title": "Bringing your vision to life with timeless elegance, unmatched durability, and versatile design solutions for extraordinary spaces.",
+          "banner": "uploads/media/project/DSC09514--1-.jpg",
+          "slug": "bringing-your-vision-to-life-with-timeless-elegance-unmatched-durability-and-versatile-design-solutions-for-extraordinary-spaces",
+          "button_text": "Read More"
+        },
+        {
+          "title": "Transforming spaces with enduring style, where elegance meets everyday resilience.",
+          "banner": "uploads/media/project/1--1-.jpg",
+          "slug": "transforming-spaces-with-enduring-style-where-elegance-meets-everyday-resilience",
+          "button_text": "Read More"
+        },
+        {
+          "title": "Where Timeless Elegance Meets Innovative Spaces",
+          "banner": "uploads/media/project/TK2L9796-HDR-1.jpg",
+          "slug": "where-timeless-elegance-meets-innovative-spaces",
+          "button_text": "Read More"
+        },
+        {
+          "title": "Crafting Timeless Elegance Innovation Spaces With Simpolo - Mudbricks - Kerala",
+          "banner": "uploads/media/project/01-.jpg",
+          "slug": "crafting-timeless-elegance-innovation-spaces-with-simpolo-mudbricks-kerala",
+          "button_text": "Read More"
+        },
+        {
+          "title": "An abode for a family but also a sanctuary for memories",
+          "banner": "uploads/media/project/458117107-929327622572529-5018373609456420779-n.jpg",
+          "slug": "an-abode-for-a-family-but-also-a-sanctuary-for-memories",
+          "button_text": "Read More"
+        },
+        {
+          "title": "Ahmedabad Airport - Adani Group",
+          "banner": "uploads/media/project/DSC04426.jpg",
+          "slug": "ahmedabad-airport-adani-group",
+          "button_text": "Read More"
+        }
+      ]
+    },
+    "before_footer": {
+      "title": "SPECTRA",
+      "description": "The Spectra collection offers a sophisticated and modern look for its vibrant colors, perfect for creating elegant <a href=\"https://www.simpolo.com/tiles/livingroom-tiles\">living rooms</a>. Available in sizes like 1200 x 2780 with a sleek Matt finish, this collection is ideal for both residential and commercial spaces. It provides durability and is highly suitable for <a href=\"https://www.simpolo.com/tiles/commercial-tiles\">commercial tiles</a> due to its strength. The tiles are heat and fire resistant, ensuring long-lasting performance in high-temperature environments. Additionally, they are UV resistant, making them perfect for all weather conditions. With the lowest maintenance requirements, the Spectra collection ensures both style and functionality for any space."
+    }
+  },
+  "error": false,
+  "currentUrl": "/tiles/collection/spectra",
+  "bannerSize": {
+    "width": 3840,
+    "height": 1436
+  },
+  "mobileBannerSize": {
+    "width": 3840,
+    "height": 1436
+  },
+  "initialState": {
+    "calculator": {
+      "space": "",
+      "totalArea": 0,
+      "areaDiamention": [],
+      "areaWidth": 0,
+      "areaHeight": 0,
+      "unit": "",
+      "tileWidth": 0,
+      "tileHeight": 0,
+      "tileArea": 0,
+      "totalTiles": 0,
+      "calculateArea": false,
+      "groute": 0,
+      "tilesPerBox": []
+    },
+    "stepsReducer": {
+      "step_1": false,
+      "step_2": false,
+      "step_3": false
+    },
+    "homeDataReducer": {},
+    "header": {
+      "logo": "uploads/media/logo/black-logo-400-x-252.png",
+      "logo_light": "uploads/media/logo/white-logo-400-x-252.png",
+      "corporate_menu": [
+        {
+          "id": 38,
+          "order": 0,
+          "name": "Corporate",
+          "slug": "",
+          "sub_menus": [
+            {
+              "id": 95,
+              "order": 1,
+              "name": "Simpolo Story",
+              "thumbnail_show": 0,
+              "thumbnail": "",
+              "slug": "/simpolo-story",
+              "sub_menus": []
+            },
+            {
+              "id": 96,
+              "order": 2,
+              "name": "Chairman Message",
+              "thumbnail_show": 0,
+              "thumbnail": "",
+              "slug": "/chairman",
+              "sub_menus": []
+            },
+            {
+              "id": 97,
+              "order": 3,
+              "name": "About Us",
+              "thumbnail_show": 0,
+              "thumbnail": "",
+              "slug": "/about-us",
+              "sub_menus": []
+            },
+            {
+              "id": 98,
+              "order": 4,
+              "name": "News & media",
+              "thumbnail_show": 0,
+              "thumbnail": "",
+              "slug": "/news-media",
+              "sub_menus": []
+            },
+            {
+              "id": 99,
+              "order": 5,
+              "name": "Foundation",
+              "thumbnail_show": 0,
+              "thumbnail": "",
+              "slug": "/foundation",
+              "sub_menus": []
+            },
+            {
+              "id": 101,
+              "order": 7,
+              "name": "Career",
+              "thumbnail_show": 0,
+              "thumbnail": "",
+              "slug": "/career",
+              "sub_menus": []
+            },
+            {
+              "id": 102,
+              "order": 8,
+              "name": "Gallery",
+              "thumbnail_show": 0,
+              "thumbnail": "",
+              "slug": "/gallery",
+              "sub_menus": []
+            },
+            {
+              "id": 142,
+              "order": 10,
+              "name": "Blogs",
+              "thumbnail_show": 0,
+              "thumbnail": "",
+              "slug": "/blog",
+              "sub_menus": []
+            },
+            {
+              "id": 156,
+              "order": 10,
+              "name": "Policies",
+              "thumbnail_show": 0,
+              "thumbnail": "",
+              "slug": "policies",
+              "sub_menus": []
+            }
+          ]
+        }
+      ],
+      "main_menu": [
+        {
+          "id": 39,
+          "order": 1,
+          "name": "Tiles",
+          "slug": "/tiles/products",
+          "sub_menus": [
+            {
+              "id": 44,
+              "order": 1,
+              "name": "Location",
+              "thumbnail_show": 0,
+              "thumbnail": "",
+              "slug": "#",
+              "sub_menus": [
+                {
+                  "id": 48,
+                  "order": 1,
+                  "name": "Living Room tiles",
+                  "thumbnail_show": 1,
+                  "thumbnail": "uploads/media/menu/livingroom.jpg",
+                  "slug": "/tiles/livingroom-tiles"
+                },
+                {
+                  "id": 49,
+                  "order": 2,
+                  "name": "Bathroom Tiles",
+                  "thumbnail_show": 1,
+                  "thumbnail": "uploads/media/menu/Bathroom.jpg",
+                  "slug": "/tiles/bathroom-tiles"
+                },
+                {
+                  "id": 50,
+                  "order": 3,
+                  "name": "Bedroom Tiles",
+                  "thumbnail_show": 1,
+                  "thumbnail": "uploads/media/menu/Bedroom.jpg",
+                  "slug": "/tiles/bedroom-tiles"
+                },
+                {
+                  "id": 51,
+                  "order": 4,
+                  "name": "Kitchen Tiles",
+                  "thumbnail_show": 1,
+                  "thumbnail": "uploads/media/menu/Kitchen.jpg",
+                  "slug": "/tiles/kitchen-tiles"
+                },
+                {
+                  "id": 52,
+                  "order": 4,
+                  "name": "Outdoor Tiles",
+                  "thumbnail_show": 1,
+                  "thumbnail": "uploads/media/menu/Outdoor2.jpg",
+                  "slug": "/tiles/outdoor-tiles"
+                },
+                {
+                  "id": 53,
+                  "order": 5,
+                  "name": "Balcony Tiles",
+                  "thumbnail_show": 1,
+                  "thumbnail": "uploads/media/menu/balcony.jpg",
+                  "slug": "/tiles/balcony-tiles"
+                },
+                {
+                  "id": 54,
+                  "order": 6,
+                  "name": "Staircase Tiles",
+                  "thumbnail_show": 1,
+                  "thumbnail": "uploads/media/menu/staircase.jpg",
+                  "slug": "/tiles/staircase-tiles"
+                },
+                {
+                  "id": 55,
+                  "order": 7,
+                  "name": "Elevation Tiles",
+                  "thumbnail_show": 1,
+                  "thumbnail": "uploads/media/menu/Elevation.jpg",
+                  "slug": "/tiles/elevation-tiles"
+                },
+                {
+                  "id": 56,
+                  "order": 8,
+                  "name": "Commercial Tiles",
+                  "thumbnail_show": 1,
+                  "thumbnail": "uploads/media/menu/Commercial.jpg",
+                  "slug": "/tiles/commercial-tiles"
+                },
+                {
+                  "id": 148,
+                  "order": 10,
+                  "name": "Countertop Tiles",
+                  "thumbnail_show": 1,
+                  "thumbnail": "uploads/media/menu/STARY-BLACK-P.jpg",
+                  "slug": "/tiles/countertop-tiles"
+                }
+              ]
+            },
+            {
+              "id": 45,
+              "order": 2,
+              "name": "Look & Feel",
+              "thumbnail_show": 0,
+              "thumbnail": "",
+              "slug": "#",
+              "sub_menus": [
+                {
+                  "id": 126,
+                  "order": 2,
+                  "name": "Concrete",
+                  "thumbnail_show": 1,
+                  "thumbnail": "uploads/media/menu/concrete.png",
+                  "slug": "/tiles/products/concrete-tiles"
+                },
+                {
+                  "id": 127,
+                  "order": 3,
+                  "name": "Decor",
+                  "thumbnail_show": 1,
+                  "thumbnail": "uploads/media/menu/decor.png",
+                  "slug": "/tiles/products/decor-tiles"
+                },
+                {
+                  "id": 129,
+                  "order": 5,
+                  "name": "Marble",
+                  "thumbnail_show": 1,
+                  "thumbnail": "uploads/media/menu/marble.png",
+                  "slug": "/tiles/products/marble-tiles"
+                },
+                {
+                  "id": 130,
+                  "order": 6,
+                  "name": "Metallic",
+                  "thumbnail_show": 1,
+                  "thumbnail": "uploads/media/menu/metallic.png",
+                  "slug": "/tiles/products/metallic-tiles"
+                },
+                {
+                  "id": 131,
+                  "order": 7,
+                  "name": "Rustic",
+                  "thumbnail_show": 1,
+                  "thumbnail": "uploads/media/menu/rustic.png",
+                  "slug": "/tiles/products/rustic-tiles"
+                },
+                {
+                  "id": 132,
+                  "order": 8,
+                  "name": "Stone",
+                  "thumbnail_show": 1,
+                  "thumbnail": "uploads/media/menu/stone.png",
+                  "slug": "/tiles/products/stone-tiles"
+                },
+                {
+                  "id": 133,
+                  "order": 9,
+                  "name": "wood",
+                  "thumbnail_show": 1,
+                  "thumbnail": "uploads/media/menu/wood.png",
+                  "slug": "/tiles/products/wood-tiles"
+                }
+              ]
+            },
+            {
+              "id": 46,
+              "order": 3,
+              "name": "Color",
+              "thumbnail_show": 0,
+              "thumbnail": "",
+              "slug": "#",
+              "sub_menus": [
+                {
+                  "id": 120,
+                  "order": 1,
+                  "name": "Black",
+                  "thumbnail_show": 1,
+                  "thumbnail": "uploads/media/menu/black.png",
+                  "slug": "/tiles/products/black-color-tiles"
+                },
+                {
+                  "id": 122,
+                  "order": 3,
+                  "name": "Grey",
+                  "thumbnail_show": 1,
+                  "thumbnail": "uploads/media/menu/grey.png",
+                  "slug": "/tiles/products/grey-color-\ttiles"
+                },
+                {
+                  "id": 123,
+                  "order": 4,
+                  "name": "Special",
+                  "thumbnail_show": 1,
+                  "thumbnail": "uploads/media/menu/special.png",
+                  "slug": "/tiles/products/special-color-tiles"
+                },
+                {
+                  "id": 124,
+                  "order": 5,
+                  "name": "White",
+                  "thumbnail_show": 1,
+                  "thumbnail": "uploads/media/menu/white.png",
+                  "slug": "/tiles/products/white-color-tiles"
+                },
+                {
+                  "id": 145,
+                  "order": 5,
+                  "name": "Brown",
+                  "thumbnail_show": 1,
+                  "thumbnail": "uploads/media/menu/brown.jpg",
+                  "slug": "/tiles/products/brown-color-tiles"
+                },
+                {
+                  "id": 146,
+                  "order": 6,
+                  "name": "Cream",
+                  "thumbnail_show": 1,
+                  "thumbnail": "uploads/media/menu/cream.jpg",
+                  "slug": "/tiles/products/cream-color-tiles"
+                }
+              ]
+            },
+            {
+              "id": 47,
+              "order": 4,
+              "name": "Collection",
+              "thumbnail_show": 0,
+              "thumbnail": "",
+              "slug": "#",
+              "sub_menus": [
+                {
+                  "id": 114,
+                  "order": 1,
+                  "name": "Alchimia",
+                  "thumbnail_show": 1,
+                  "thumbnail": "uploads/media/tiles-collection/ALCHIMIA--264X175.jpg",
+                  "slug": "/tiles/collection/alchimia"
+                },
+                {
+                  "id": 111,
+                  "order": 2,
+                  "name": "Basaltino",
+                  "thumbnail_show": 1,
+                  "thumbnail": "uploads/media/tiles-collection/BASALSTINO---264X175.jpg",
+                  "slug": "/tiles/collection/basaltino"
+                },
+                {
+                  "id": 112,
+                  "order": 3,
+                  "name": "Glyphstone",
+                  "thumbnail_show": 1,
+                  "thumbnail": "uploads/media/tiles-collection/Glyphstone---264X175.jpg",
+                  "slug": "/tiles/collection/glyphstone"
+                },
+                {
+                  "id": 118,
+                  "order": 4,
+                  "name": "Sparko",
+                  "thumbnail_show": 1,
+                  "thumbnail": "uploads/media/tiles-collection/Sparko---264X175.jpg",
+                  "slug": "/tiles/collection/sparko"
+                },
+                {
+                  "id": 117,
+                  "order": 5,
+                  "name": "Venitto",
+                  "thumbnail_show": 1,
+                  "thumbnail": "uploads/media/tiles-collection/Venitto---264X175.jpg",
+                  "slug": "/tiles/collection/venitto"
+                },
+                {
+                  "id": 110,
+                  "order": 6,
+                  "name": "Marmorica",
+                  "thumbnail_show": 1,
+                  "thumbnail": "uploads/media/menu/Untitled-design.jpg",
+                  "slug": "/tiles/collection/marmorica"
+                },
+                {
+                  "id": 115,
+                  "order": 7,
+                  "name": "Spectra",
+                  "thumbnail_show": 1,
+                  "thumbnail": "uploads/media/menu/spectra.png",
+                  "slug": "/tiles/collection/spectra"
+                },
+                {
+                  "id": 113,
+                  "order": 8,
+                  "name": "Ricco 2.0",
+                  "thumbnail_show": 1,
+                  "thumbnail": "uploads/media/menu/ricco2-0.png",
+                  "slug": "/tiles/collection/ricco-2.0"
+                },
+                {
+                  "id": 153,
+                  "order": 9,
+                  "name": "Kitchdeck",
+                  "thumbnail_show": 1,
+                  "thumbnail": "uploads/media/menu/Kitchen.jpg",
+                  "slug": "/tiles/collection/kitchdeck"
+                },
+                {
+                  "id": 154,
+                  "order": 10,
+                  "name": "All Collections",
+                  "thumbnail_show": 1,
+                  "thumbnail": "uploads/media/menu/Commercial.jpg",
+                  "slug": "/tiles/collections"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": 72,
+          "order": 2,
+          "name": "Bathware",
+          "slug": "/bathware",
+          "sub_menus": [
+            {
+              "id": 134,
+              "order": 1,
+              "name": "",
+              "thumbnail_show": 0,
+              "thumbnail": "",
+              "slug": "#",
+              "sub_menus": [
+                {
+                  "id": 141,
+                  "order": 0,
+                  "name": "Suits",
+                  "thumbnail_show": 1,
+                  "thumbnail": "uploads/media/menu/spotlight-thumb1.jpg",
+                  "slug": "/bathware/bathroom-suits"
+                },
+                {
+                  "id": 151,
+                  "order": 0,
+                  "name": "Bold Collection",
+                  "thumbnail_show": 1,
+                  "thumbnail": "uploads/media/menu/Q2.jpg",
+                  "slug": "/bathware/bathroom-suits"
+                },
+                {
+                  "id": 135,
+                  "order": 1,
+                  "name": "EWC",
+                  "thumbnail_show": 1,
+                  "thumbnail": "uploads/media/bathware-landing-page/1629090868-01-Crona.jpg",
+                  "slug": "/bathware/ewc"
+                },
+                {
+                  "id": 136,
+                  "order": 2,
+                  "name": "Urinals",
+                  "thumbnail_show": 1,
+                  "thumbnail": "uploads/media/menu/thumb0002.jpg",
+                  "slug": "/bathware/urinals"
+                },
+                {
+                  "id": 137,
+                  "order": 3,
+                  "name": "Basins",
+                  "thumbnail_show": 1,
+                  "thumbnail": "uploads/media/menu/1629094913-01-Nason---A.jpg",
+                  "slug": "/bathware/wash-basin"
+                },
+                {
+                  "id": 139,
+                  "order": 5,
+                  "name": "Cistern",
+                  "thumbnail_show": 1,
+                  "thumbnail": "uploads/media/menu/cistern.jpg",
+                  "slug": "/bathware/cistern"
+                },
+                {
+                  "id": 150,
+                  "order": 6,
+                  "name": "Handcrafted Basins",
+                  "thumbnail_show": 1,
+                  "thumbnail": "uploads/media/menu/Q4.jpg",
+                  "slug": "/bathware/handcrafted-basin"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": 79,
+          "order": 3,
+          "name": "Digital Visualizer",
+          "slug": "/visualizer",
+          "sub_menus": [
+            {
+              "id": 103,
+              "order": 1,
+              "name": "Digital Showroom",
+              "thumbnail_show": 0,
+              "thumbnail": "",
+              "slug": "https://www.simpolo.com/digital-showroom",
+              "sub_menus": []
+            },
+            {
+              "id": 104,
+              "order": 2,
+              "name": "Virtual Space Creator",
+              "thumbnail_show": 0,
+              "thumbnail": "",
+              "slug": "https://www.simpolo.com/virtual-space-creator",
+              "sub_menus": []
+            },
+            {
+              "id": 105,
+              "order": 3,
+              "name": "Tiles Calculator",
+              "thumbnail_show": 0,
+              "thumbnail": "",
+              "slug": "/tiles-calculator",
+              "sub_menus": []
+            }
+          ]
+        },
+        {
+          "id": 81,
+          "order": 5,
+          "name": "Simpolo Solution",
+          "slug": "#",
+          "sub_menus": [
+            {
+              "id": 82,
+              "order": 1,
+              "name": "Technical Videos",
+              "thumbnail_show": 0,
+              "thumbnail": "",
+              "slug": "/technical-videos",
+              "sub_menus": []
+            },
+            {
+              "id": 83,
+              "order": 2,
+              "name": "Certifications",
+              "thumbnail_show": 0,
+              "thumbnail": "",
+              "slug": "/certification",
+              "sub_menus": []
+            },
+            {
+              "id": 85,
+              "order": 4,
+              "name": "Technical Guide",
+              "thumbnail_show": 0,
+              "thumbnail": "",
+              "slug": "https://simpolo-web.s3.ap-south-1.amazonaws.com/uploads/media/guides/Simpolo-Technical.pdf",
+              "sub_menus": []
+            },
+            {
+              "id": 86,
+              "order": 5,
+              "name": "Selection Guide",
+              "thumbnail_show": 0,
+              "thumbnail": "",
+              "slug": "https://simpolo-web.s3.ap-south-1.amazonaws.com/uploads/media/guides/V2-Selection-Guide.pdf",
+              "sub_menus": []
+            },
+            {
+              "id": 87,
+              "order": 6,
+              "name": "installation guide",
+              "thumbnail_show": 0,
+              "thumbnail": "",
+              "slug": "/installation-guide",
+              "sub_menus": []
+            }
+          ]
+        },
+        {
+          "id": 108,
+          "order": 6,
+          "name": "Downloads",
+          "slug": "#",
+          "sub_menus": [
+            {
+              "id": 88,
+              "order": 1,
+              "name": "Catalogues",
+              "thumbnail_show": 0,
+              "thumbnail": "",
+              "slug": "/catalogues",
+              "sub_menus": []
+            },
+            {
+              "id": 109,
+              "order": 2,
+              "name": "Product Gallery",
+              "thumbnail_show": 0,
+              "thumbnail": "",
+              "slug": "/product-gallery",
+              "sub_menus": []
+            },
+            {
+              "id": 147,
+              "order": 3,
+              "name": "Brand Kit",
+              "thumbnail_show": 0,
+              "thumbnail": "",
+              "slug": "/brand-kit",
+              "sub_menus": []
+            }
+          ]
+        },
+        {
+          "id": 89,
+          "order": 7,
+          "name": "Professional",
+          "slug": "#",
+          "sub_menus": [
+            {
+              "id": 80,
+              "order": 1,
+              "name": "Projects",
+              "thumbnail_show": 0,
+              "thumbnail": "",
+              "slug": "/projects",
+              "sub_menus": []
+            },
+            {
+              "id": 143,
+              "order": 2,
+              "name": "Architect Events",
+              "thumbnail_show": 0,
+              "thumbnail": "",
+              "slug": "/architectural-project?page=interiors",
+              "sub_menus": []
+            }
+          ]
+        },
+        {
+          "id": 90,
+          "order": 8,
+          "name": "Contact Us",
+          "slug": "#",
+          "sub_menus": [
+            {
+              "id": 91,
+              "order": 1,
+              "name": "Become A Dealer",
+              "thumbnail_show": 0,
+              "thumbnail": "",
+              "slug": "/become-a-dealer",
+              "sub_menus": []
+            },
+            {
+              "id": 92,
+              "order": 2,
+              "name": "Enquiry",
+              "thumbnail_show": 0,
+              "thumbnail": "",
+              "slug": "/enquiry",
+              "sub_menus": []
+            },
+            {
+              "id": 93,
+              "order": 3,
+              "name": "Customer Complaints",
+              "thumbnail_show": 0,
+              "thumbnail": "",
+              "slug": "/customer-complaints",
+              "sub_menus": []
+            },
+            {
+              "id": 94,
+              "order": 4,
+              "name": "Work With Us",
+              "thumbnail_show": 0,
+              "thumbnail": "",
+              "slug": "/career/career-form",
+              "sub_menus": []
+            },
+            {
+              "id": 155,
+              "order": 5,
+              "name": "Bathware Support",
+              "thumbnail_show": 0,
+              "thumbnail": "",
+              "slug": "https://support.simpolo.com/",
+              "sub_menus": []
+            }
+          ]
+        }
+      ]
+    },
+    "footer": {
+      "section_1": {
+        "id": 1,
+        "section": "section_1",
+        "content": {
+          "logo": "uploads/media/logo/logo-white.webp",
+          "icons": {
+            "twitter": "https://twitter.com/simpoloceramics",
+            "youtube": "https://www.youtube.com/channel/UCMEkOkZVMJgODJYrCjlAndQ",
+            "facebook": "https://www.facebook.com/simpolotilesandbathware/",
+            "linkedin": "https://www.linkedin.com/company/simpoloceramic/",
+            "whatsapp": "+917433978200",
+            "instagram": "https://www.instagram.com/simpolotilesandbathware/",
+            "pinterest": "https://in.pinterest.com/simpoloceramic/"
+          },
+          "description": "<p style=\"text-align:justify\"><span style=\"font-size:16px\">Simpolo is a brand that believes in continuous development and growth. We always try to innovate and bring something new to reform the approach of the market and the certificates that we have achieved over the years are proof of our creativity and credibility.</span></p>"
+        },
+        "status": "P",
+        "created_at": null,
+        "updated_at": "2026-04-30T08:48:03.000000Z",
+        "created_by": 1,
+        "updated_by": 1
+      },
+      "section_2": {
+        "id": 2,
+        "section": "section_2",
+        "content": {
+          "title": "Quick Links",
+          "menu": [
+            {
+              "name": "Tiles",
+              "slug": "/tiles/products"
+            },
+            {
+              "name": "Bathware",
+              "slug": "/bathware"
+            },
+            {
+              "name": "Digital Visualizer",
+              "slug": "/visualizer"
+            },
+            {
+              "name": "Projects",
+              "slug": "/projects"
+            },
+            {
+              "name": "Blogs",
+              "slug": "/blog"
+            },
+            {
+              "name": "Warranty",
+              "slug": "/warranty"
+            }
+          ]
+        },
+        "status": "P",
+        "created_at": null,
+        "updated_at": "2026-04-30T08:48:03.000000Z",
+        "created_by": 1,
+        "updated_by": 1
+      },
+      "section_3": {
+        "id": 3,
+        "section": "section_3",
+        "content": {
+          "title": "Corporate",
+          "menu": [
+            {
+              "name": "Simpolo Story",
+              "slug": "/simpolo-story"
+            },
+            {
+              "name": "Chairman Message",
+              "slug": "/chairman"
+            },
+            {
+              "name": "News & media",
+              "slug": "/news-media"
+            },
+            {
+              "name": "Foundation",
+              "slug": "/foundation"
+            },
+            {
+              "name": "Career",
+              "slug": "/career"
+            },
+            {
+              "name": "Gallery",
+              "slug": "/gallery"
+            }
+          ]
+        },
+        "status": "P",
+        "created_at": null,
+        "updated_at": "2026-04-30T08:48:03.000000Z",
+        "created_by": 1,
+        "updated_by": 1
+      },
+      "section_4": {
+        "id": 4,
+        "section": "section_4",
+        "content": {
+          "company_title": "Simpolo Vitrified Private Limited",
+          "email": "customercare@simpolo.com",
+          "phone": "+91 7228922222",
+          "address": "Registered Office: Office No. 414–416, D Block, Times Square Grand, Sindhu Bhavan Road, Ahmedabad - 380059, Gujarat, India.                                                      CIN:U26914GJ2007PTC051766",
+          "whatsapp": "+917433978200",
+          "more_info": "1800-233-2223",
+          "title": "Contact Us"
+        },
+        "status": "P",
+        "created_at": null,
+        "updated_at": "2026-04-30T08:48:03.000000Z",
+        "created_by": 1,
+        "updated_by": 1
+      },
+      "section_5": {
+        "id": 5,
+        "section": "section_5",
+        "content": {
+          "toggle_text": "<p style=\"text-align:justify\"><span style=\"font-size:14px\">Simpolo Tiles and Bathware is a top tile manufacturer in India, known for offering the best vitrified tile designs that combine innovation, quality, and elegance. Our premium collections elevate modern living spaces, providing durable and stylish solutions for homes and offices across the country. Experience excellence with Simpolo.</span></p>",
+          "copyright_text": "© 2026-27 Simpolo Vitrified Pvt Ltd. All Rights Reserved | <a href=\"/privacy-policy\">Privacy Policy</a>",
+          "designer_company_logo": "uploads/media/logo/kweb.webp",
+          "designer_company_website": "#"
+        },
+        "status": "P",
+        "created_at": null,
+        "updated_at": "2026-04-30T08:48:03.000000Z",
+        "created_by": 1,
+        "updated_by": 1
+      },
+      "newsletter": {
+        "title": "Find Out First",
+        "desc": "Get emails of the latest news about products, events and more!"
+      }
+    },
+    "simpoloHistory": {},
+    "aboutUsData": {},
+    "chairmanData": {},
+    "italyLandingData": {},
+    "foundationData": {},
+    "foundationDetailsData": {},
+    "sustainabilityData": {},
+    "galleryData": {},
+    "careerData": {},
+    "newsAndMediaData": {},
+    "newsDetailsData": {},
+    "collectionData": {},
+    "collectionLandingData": {},
+    "productData": {},
+    "productDetailsData": {},
+    "bathwareData": {},
+    "bathwareListData": {},
+    "bathwareProductDetailsData": {},
+    "projectData": {},
+    "projectListData": {},
+    "projectDetailsData": {},
+    "becomeADealerData": {},
+    "customerComplaintsData": {},
+    "certificationData": {},
+    "technicalVideosData": {},
+    "installationGuideData": {},
+    "technicalAreaData": {},
+    "technicalGuideData": {},
+    "selectionGuideData": {},
+    "globalEnquiryDropdownData": {},
+    "prodcutGalleryData": {},
+    "brandKitData": {},
+    "whereToBuyData": {},
+    "dealerLocationsData": {},
+    "catalogueData": {},
+    "searchResultData": {},
+    "favouritesData": {},
+    "profileData": {},
+    "professionalPageData": {},
+    "professionalDetailsData": {},
+    "tilesSlugData": {
+      "beSlug": ""
+    }
+  }
+}

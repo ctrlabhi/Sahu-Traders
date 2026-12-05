@@ -35,6 +35,10 @@ document.addEventListener('DOMContentLoaded', async () => {
   let visibleLimit = ITEMS_PER_PAGE;
 
   const products = (await loadGlobalCatalog()).filter(item => !item.catalogueHidden);
+  products.forEach(item => {
+    item._searchText = [item.name, item.category, item.brand, item.subcategory, item.collection, item.modelCode, ...(item.searchKeywords || [])]
+      .filter(Boolean).join(' ').toLowerCase();
+  });
   const cementFilters = document.getElementById('cementFilters');
   const simpoloFilters = document.getElementById('simpoloFilters');
   const simpoloShowcaseBanner = document.getElementById('simpoloShowcaseBanner');
@@ -337,6 +341,7 @@ document.addEventListener('DOMContentLoaded', async () => {
     const isSimpolo = activeCategory === 'simpolo';
     simpoloFilters.hidden = !isSimpolo;
     simpoloShowcaseBanner.hidden = !isSimpolo;
+    dynamicSubfilters.classList.toggle('simpolo-subfilters-active', isSimpolo);
     if (!isSimpolo) return;
 
     const group = products.filter(item => isSimpoloProduct(item) && matchesSearch(item));
@@ -630,10 +635,9 @@ document.addEventListener('DOMContentLoaded', async () => {
   function matchesSearch(item) {
     const query = searchInput?.value.trim().toLowerCase();
     if (!query) return true;
-    const fields = [item.name, item.category, item.brand, item.subcategory, item.collection, item.modelCode, ...(item.searchKeywords || [])]
-      .filter(Boolean).map(value => value.toLowerCase());
-    if (item.cement) return query.split(/\s+/).every(term => fields.some(field => field.includes(term)));
-    return fields.some(field => field.includes(query));
+    const text = item._searchText || '';
+    if (item.cement) return query.split(/\s+/).every(term => text.includes(term));
+    return text.includes(query);
   }
 
   function getFilteredAndSortedProducts() {

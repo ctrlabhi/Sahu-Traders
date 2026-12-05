@@ -11,8 +11,8 @@ Verified 5 December 2026 using manufacturer publications and the local storefron
 | Related material rows in the Cement category | 2 |
 | Verified cement catalogue entries | 85 |
 | Cement and related materials visible in the Cement category | 87 |
-| Total website catalogue entries visible | 334 |
-| Total records in products.json, including legacy enquiries | 342 |
+| Total website catalogue entries visible | 2,193 |
+| Total records in products.json, including legacy enquiries | 2,201 |
 | Legacy cement records kept for existing links and carts | 8 |
 | Non-cement records audited | 249 |
 
@@ -22,17 +22,17 @@ The 249 non-cement records matched the original data, including both related che
 
 | Brand | Entries | Exact packshots | Contact for Price |
 | --- | ---: | ---: | ---: |
-| UltraTech | 6 | 0 | 5 |
+| UltraTech | 6 | 6 | 5 |
 | ACC | 11 | 4 | 10 |
-| Dalmia | 7 | 0 | 6 |
-| Birla White | 4 | 0 | 4 |
+| Dalmia | 7 | 7 | 6 |
+| Birla White | 4 | 4 | 4 |
 | Ambuja | 4 | 0 | 4 |
 | Bangur | 8 | 0 | 8 |
 | Nuvoco | 11 | 0 | 11 |
-| JK Cement | 7 | 1 | 7 |
-| JK Lakshmi | 9 | 5 | 9 |
+| JK Cement | 7 | 2 | 7 |
+| JK Lakshmi | 9 | 6 | 9 |
 | JSW Cement | 10 | 10 | 10 |
-| MP Birla Cement | 6 | 4 | 6 |
+| MP Birla Cement | 6 | 6 | 6 |
 | Ramco | 2 | 0 | 2 |
 
 New brand filters cover Birla White, Ambuja, Bangur, Nuvoco, JK Cement, JK Lakshmi, JSW Cement, MP Birla Cement, Ramco. The research also covered Wonder, Zuari and Penna. Wonder and Zuari publish genuine ranges, but the reviewed sources did not establish local supply for this catalogue. Penna was omitted because relevant current regional coverage and product-level evidence were insufficient.

@@ -1,0 +1,230 @@
+{
+  "https://www.bangurcement.com/product/bangur-magna": {
+    "status": 0,
+    "error": "Navigation timeout of 25000 ms exceeded"
+  },
+  "https://www.bangurcement.com/product/bangur-roofon": {
+    "status": 0,
+    "error": "Navigation timeout of 25000 ms exceeded"
+  },
+  "https://www.bangurcement.com/product/bangur-shree-jungrodhak": {
+    "status": 0,
+    "error": "Navigation timeout of 25000 ms exceeded"
+  },
+  "https://www.bangurcement.com/product/bangur-powermax": {
+    "status": 200,
+    "imgs": [
+      {
+        "src": "https://www.bangurcement.com/storage/01J7NRJT7WQRS801QM5NGSCNAE.png",
+        "alt": "01J7NRJT7WQRS801QM5NGSCNAE.png",
+        "w": 924,
+        "h": 328
+      },
+      {
+        "src": "https://www.bangurcement.com/storage/01J7NRKPB4EMFN0M0EFRV8RD89.png",
+        "alt": "01J7NRKPB4EMFN0M0EFRV8RD89.png",
+        "w": 179,
+        "h": 55
+      },
+      {
+        "src": "https://www.bangurcement.com/storage/01J7NRKPB4EMFN0M0EFRV8RD89.png",
+        "alt": "01J7NRKPB4EMFN0M0EFRV8RD89.png",
+        "w": 179,
+        "h": 55
+      },
+      {
+        "src": "https://www.bangurcement.com/storage/01J7NRJT7WQRS801QM5NGSCNAE.png",
+        "alt": "01J7NRJT7WQRS801QM5NGSCNAE.png",
+        "w": 924,
+        "h": 328
+      },
+      {
+        "src": "https://www.bangurcement.com/storage/01J7NRKPB4EMFN0M0EFRV8RD89.png",
+        "alt": "01J7NRKPB4EMFN0M0EFRV8RD89.png",
+        "w": 179,
+        "h": 55
+      },
+      {
+        "src": "https://www.bangurcement.com/storage/01J7NRJT7YRX298Y1ARAJR5SF8.png",
+        "alt": " 01J7NRJT7YRX298Y1ARAJR5SF8.png ",
+        "w": 454,
+        "h": 180
+      },
+      {
+        "src": "https://www.bangurcement.com/storage/products/advantage/01J6FVAYAWJ5F35H51Q6WR3HZ9.png",
+        "alt": "Advantages",
+        "w": 980,
+        "h": 1317
+      },
+      {
+        "src": "https://www.bangurcement.com/storage/01J6FVAEJ0ER197YXKS45WRQGY.png",
+        "alt": "Powerful Crack Resistance",
+        "w": 875,
+        "h": 1275
+      },
+      {
+        "src": "https://www.bangurcement.com/storage/01J6FSX2BEE81JBSRTB8BXWVGH.jpg",
+        "alt": "Multi-purpose Applications",
+        "w": 724,
+        "h": 932
+      },
+      {
+        "src": "https://www.bangurcement.com/storage/01J6FTCCNSS6FDQXS7DTJQGC7J.jpg",
+        "alt": "Plastering",
+        "w": 724,
+        "h": 932
+      },
+      {
+        "src": "https://www.bangurcement.com/storage/01J6FSGYYNK3JPSRABK9WAG6M1.jpg",
+        "alt": "Brickwork",
+        "w": 724,
+        "h": 932
+      },
+      {
+        "src": "https://www.bangurcement.com/storage/01J6FSGYYPGETZXAY8HCQ3552J.jpg",
+        "alt": "Flooring",
+        "w": 724,
+        "h": 932
+      }
+    ]
+  },
+  "https://www.bangurcement.com/product/bangur-rockstrong": {
+    "status": 200,
+    "imgs": [
+      {
+        "src": "https://www.bangurcement.com/storage/01J7NRJT7WQRS801QM5NGSCNAE.png",
+        "alt": "01J7NRJT7WQRS801QM5NGSCNAE.png",
+        "w": 924,
+        "h": 328
+      },
+      {
+        "src": "https://www.bangurcement.com/storage/01J7NRKPB4EMFN0M0EFRV8RD89.png",
+        "alt": "01J7NRKPB4EMFN0M0EFRV8RD89.png",
+        "w": 179,
+        "h": 55
+      },
+      {
+        "src": "https://www.bangurcement.com/storage/01J7NRKPB4EMFN0M0EFRV8RD89.png",
+        "alt": "01J7NRKPB4EMFN0M0EFRV8RD89.png",
+        "w": 179,
+        "h": 55
+      },
+      {
+        "src": "https://www.bangurcement.com/storage/01J7NRJT7WQRS801QM5NGSCNAE.png",
+        "alt": "01J7NRJT7WQRS801QM5NGSCNAE.png",
+        "w": 924,
+        "h": 328
+      },
+      {
+        "src": "https://www.bangurcement.com/storage/01J7NRKPB4EMFN0M0EFRV8RD89.png",
+        "alt": "01J7NRKPB4EMFN0M0EFRV8RD89.png",
+        "w": 179,
+        "h": 55
+      },
+      {
+        "src": "https://www.bangurcement.com/storage/01J7NRJT7YRX298Y1ARAJR5SF8.png",
+        "alt": " 01J7NRJT7YRX298Y1ARAJR5SF8.png ",
+        "w": 454,
+        "h": 180
+      },
+      {
+        "src": "https://www.bangurcement.com/storage/products/advantage/01J6FNHAVC3YZ7S5WYA7G1WT2X.png",
+        "alt": "Advantages",
+        "w": 980,
+        "h": 1317
+      },
+      {
+        "src": "https://www.bangurcement.com/storage/01J6FNGBFSTKZWHPA8Z50ZWAC9.png",
+        "alt": "Rock like Strength",
+        "w": 875,
+        "h": 1275
+      },
+      {
+        "src": "https://www.bangurcement.com/storage/01J6FMX9N403EK88QB8RZ738MF.jpg",
+        "alt": "Multi-purpose Applications",
+        "w": 724,
+        "h": 932
+      },
+      {
+        "src": "https://www.bangurcement.com/storage/01J6FMX9N7EGHKJWY6VS2TZPW4.jpg",
+        "alt": "Brickwork",
+        "w": 724,
+        "h": 932
+      },
+      {
+        "src": "https://www.bangurcement.com/storage/01J6FMX9N8WKJE5JFEC21V3XHY.jpg",
+        "alt": "Flooring",
+        "w": 724,
+        "h": 932
+      },
+      {
+        "src": "https://www.bangurcement.com/storage/products/01JMFEBNCEBP13REHNWG2NDY7W.png",
+        "alt": "Bangur Magna",
+        "w": 359,
+        "h": 518
+      }
+    ]
+  },
+  "https://www.bangurcement.com/product/bangur-marble": {
+    "status": 0,
+    "error": "Navigation timeout of 25000 ms exceeded"
+  },
+  "https://www.bangurcement.com/product/bangur-cement-opc": {
+    "status": 0,
+    "error": "Navigation timeout of 25000 ms exceeded"
+  },
+  "https://www.nuvoco.com/concrete/our-brands": {
+    "status": 0,
+    "error": "Navigation timeout of 25000 ms exceeded"
+  },
+  "https://www.birlawhite.com/en/products/white-cement": {
+    "status": 200,
+    "imgs": [
+      {
+        "src": "https://www.birlawhite.com/_next/image?url=https%3A%2F%2Fcms.birlawhite.com%2Fuploads%2FWeb_Banner_White_Cement_Mobile_1_bb32219b93.jpg&w=828&q=100",
+        "alt": "White Cement Means Brighter Walls!",
+        "w": 800,
+        "h": 1047
+      },
+      {
+        "src": "https://www.birlawhite.com/_next/image?url=https%3A%2F%2Fcms.birlawhite.com%2Fuploads%2FWeb_Banner_White_Cement_Desktop_1_a644275619.jpg&w=828&q=100",
+        "alt": "White Cement Means Brighter Walls!",
+        "w": 800,
+        "h": 333
+      },
+      {
+        "src": "https://www.birlawhite.com/_next/image?url=https%3A%2F%2Fcms.birlawhite.com%2Fuploads%2FWhite_Cement_Category_Mobile_840x1100_efdbf60fd5.jpg&w=828&q=100",
+        "alt": "Tired of dull walls? So are we",
+        "w": 800,
+        "h": 1047
+      },
+      {
+        "src": "https://www.birlawhite.com/_next/image?url=https%3A%2F%2Fcms.birlawhite.com%2Fuploads%2FWhite_Cement_Category_Desktop_1920x1080_75d38c869a.jpg&w=828&q=100",
+        "alt": "Tired of dull walls? So are we",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "https://www.birlawhite.com/_next/image?url=https%3A%2F%2Fcms.birlawhite.com%2Fuploads%2Fshutterstock_575394781_Desktop_7e6bbc743b.jpg&w=828&q=100",
+        "alt": "Slide 1",
+        "w": 800,
+        "h": 333
+      }
+    ]
+  },
+  "https://www.acclimited.com/products/cement": {
+    "status": 404,
+    "imgs": [
+      {
+        "src": "https://www.acclimited.com/assets/images/404.png",
+        "alt": "Page not found.",
+        "w": 1240,
+        "h": 800
+      }
+    ]
+  },
+  "https://www.ambujacement.com/products": {
+    "status": 410,
+    "imgs": []
+  }
+}
