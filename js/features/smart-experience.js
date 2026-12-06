@@ -124,7 +124,7 @@
             <div class="shortlist-items">
               ${savedItems.map(p => `
                 <div class="shortlist-row">
-                  <img src="${esc(p.thumbnail || p.images?.[0] || p.image || 'assets/images/products/photo-unavailable.svg')}" alt="" width="52" height="52">
+                  <img src="${esc(p.thumbnail || p.images?.[0] || p.image || '/assets/images/products/photo-unavailable.svg')}" alt="" width="52" height="52">
                   <div class="shortlist-info">
                     <a href="/product-details?id=${esc(p.id)}"><strong>${esc(p.name)}</strong></a>
                     <span>${p.price ? `₹${p.price.toLocaleString('en-IN')} / ${esc(p.unit)}` : 'Contact for Price'}</span>
@@ -285,7 +285,7 @@
         body = `<h3>Step 5 of 5: Matching Products (${matches.length})</h3>
           ${shown.length ? `<div class="finder-results">${shown.map(p => `
             <a href="/product-details?id=${esc(p.id)}" class="finder-result-item">
-              <img src="${esc(p.thumbnail || p.images?.[0] || p.image || 'assets/images/products/photo-unavailable.svg')}" alt="" width="56" height="56">
+              <img src="${esc(p.thumbnail || p.images?.[0] || p.image || '/assets/images/products/photo-unavailable.svg')}" alt="" width="56" height="56">
               <div><strong>${esc(p.name)}</strong><span>${p.price ? `₹${p.price}/${esc(p.unit)}` : 'Contact for Price'}</span></div>
             </a>
           `).join('')}</div>` : '<p>No exact matches found for this combination. Try skipping a preference or browsing the full category.</p>'}

@@ -155,7 +155,7 @@
       img.dataset.fallbackApplied = '1';
       img.classList.remove('img-skeleton');
       if (img.src && !img.src.includes('photo-unavailable.svg')) {
-        img.src = 'assets/images/products/photo-unavailable.svg';
+        img.src = '/assets/images/products/photo-unavailable.svg';
       }
     }, true);
   }

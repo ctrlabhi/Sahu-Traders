@@ -466,7 +466,7 @@ function initSearch() {
         }
         html += `<div class="search-group-label"><span>Matching Products (${allMatches.length})</span></div>`;
         html += matches.map(item => {
-          const thumb = item.thumbnail || (item.images && item.images[0]) || item.image || 'assets/images/products/photo-unavailable.svg';
+          const thumb = item.thumbnail || (item.images && item.images[0]) || item.image || '/assets/images/products/photo-unavailable.svg';
           const priceDisplay = item.price ? `₹${item.price.toLocaleString('en-IN')}/${item.unit}` : 'Contact for Price';
           return `
             <a class="search-suggestion-item" href="/product-details?id=${encodeURIComponent(item.id)}">
@@ -735,7 +735,7 @@ function initPrimaryNavigation() {
   document.body.append(backdrop);
   const header = document.createElement('div');
   header.className = 'mobile-close-btn';
-  header.innerHTML = '<img src="assets/images/branding/logo-inverse.svg" alt="Sahu Traders" width="170" height="34"><button type="button" aria-label="Close navigation"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 6l12 12M18 6 6 18"/></svg></button>';
+  header.innerHTML = '<img src="/assets/images/branding/logo-inverse.svg" alt="Sahu Traders" width="170" height="34"><button type="button" aria-label="Close navigation"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 6l12 12M18 6 6 18"/></svg></button>';
   panel.prepend(header);
 
   const list = panel.querySelector('.nav-list');
@@ -791,7 +791,7 @@ function initPrimaryNavigation() {
 let businessConfigRequest;
 
 function loadBusinessConfig() {
-  businessConfigRequest ??= fetch('data/business.json')
+  businessConfigRequest ??= fetch('/data/business.json')
     .then(response => response.ok ? response.json() : null)
     .catch(() => null);
   return businessConfigRequest;
