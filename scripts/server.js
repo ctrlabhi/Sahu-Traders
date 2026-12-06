@@ -3,6 +3,7 @@ const fs = require('fs');
 const path = require('path');
 
 const PORT = process.env.PORT || 8888;
+const ROOT = path.resolve(__dirname, '..');
 const MIME_TYPES = {
   '.html': 'text/html',
   '.css': 'text/css',
@@ -11,7 +12,9 @@ const MIME_TYPES = {
   '.png': 'image/png',
   '.jpg': 'image/jpeg',
   '.jpeg': 'image/jpeg',
+  '.avif': 'image/avif',
   '.webp': 'image/webp',
+  '.ico': 'image/x-icon',
   '.ttf': 'font/ttf',
   '.woff2': 'font/woff2',
   '.json': 'application/json',
@@ -20,16 +23,17 @@ const MIME_TYPES = {
 };
 
 const server = http.createServer((req, res) => {
-  let reqPath = req.url.split('?')[0];
+  const url = new URL(req.url, 'http://localhost');
+  let reqPath = url.pathname;
   if (reqPath === '/') reqPath = '/index.html';
-  if (reqPath === '/favicon.ico') reqPath = '/favicon.svg';
+  if (/^\/[a-z0-9-]+$/.test(reqPath)) reqPath += '.html';
 
-  const filePath = path.join(__dirname, '..', reqPath);
+  const filePath = path.join(ROOT, reqPath);
 
   fs.stat(filePath, (err, stats) => {
     if (err || !stats.isFile()) {
-      res.writeHead(404, { 'Content-Type': 'text/plain' });
-      res.end('404 Not Found: ' + reqPath);
+      res.writeHead(404, { 'Content-Type': 'text/html; charset=utf-8' });
+      fs.createReadStream(path.join(ROOT, '404.html')).pipe(res);
       return;
     }
 

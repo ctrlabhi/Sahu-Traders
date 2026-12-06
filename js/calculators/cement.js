@@ -55,7 +55,7 @@
           <div class="calc-btn-row">
             <button type="submit" class="calc-btn-primary">Calculate</button>
             <button type="button" class="calc-btn-secondary" id="ccReset">Reset</button>
-            <a href="products.html?category=cement" class="calc-btn-link">Browse Cement &rarr;</a>
+            <a href="/products?category=cement" class="calc-btn-link">Browse Cement &rarr;</a>
           </div>
         </form>
 

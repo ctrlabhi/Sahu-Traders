@@ -4,4 +4,4 @@ Disallow: /scripts/
 Disallow: /node_modules/
 Disallow: /data/*.json
 
-Sitemap: sitemap.xml
+Sitemap: https://sahutraders.co.in/sitemap.xml

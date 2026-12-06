@@ -15,6 +15,7 @@ function initShowroomViewer() {
   let current = 0;
   let opener;
   let touchStart;
+  let photoRequest = 0;
 
   function setZoom(zoomed) {
     stage.classList.toggle('is-zoomed', zoomed);
@@ -29,11 +30,28 @@ function initShowroomViewer() {
   function showPhoto(index) {
     current = (index + photos.length) % photos.length;
     const photo = photos[current];
+    const request = ++photoRequest;
+    const thumbnail = photo.querySelector('img');
     setZoom(false);
-    image.alt = photo.querySelector('img').alt;
-    image.src = photo.href;
-    caption.textContent = photo.querySelector('span') ? photo.querySelector('span').textContent : (photo.querySelector('img') ? photo.querySelector('img').alt : 'Showroom Photo');
+    image.alt = thumbnail.alt;
+    image.src = thumbnail.currentSrc || thumbnail.src;
+    caption.textContent = photo.querySelector('span')?.textContent || thumbnail.alt;
     counter.textContent = `${current + 1} / ${photos.length}`;
+    stage.setAttribute('aria-busy', 'true');
+    zoomButton.disabled = true;
+
+    const fullSize = new Image();
+    fullSize.src = photo.href;
+    fullSize.decode().then(() => {
+      if (request !== photoRequest) return;
+      image.src = fullSize.src;
+      zoomButton.disabled = false;
+    }).catch(() => {
+      if (request !== photoRequest) return;
+      if (image.complete && !image.naturalWidth) image.src = '/assets/images/products/photo-unavailable.svg';
+    }).finally(() => {
+      if (request === photoRequest) stage.removeAttribute('aria-busy');
+    });
   }
 
   function openViewer(photo, trigger) {
@@ -73,6 +91,8 @@ function initShowroomViewer() {
   });
 
   dialog.addEventListener('close', () => {
+    photoRequest++;
+    stage.removeAttribute('aria-busy');
     document.body.classList.remove('showroom-viewer-open');
     image.removeAttribute('src');
     touchStart = null;

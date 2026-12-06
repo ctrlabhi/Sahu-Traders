@@ -31,14 +31,14 @@ function buildIcoFromPng(pngBuf, size = 32) {
   console.log('Generated favicon-16x16.png, favicon-32x32.png, favicon.ico');
 
   const publicCanonicals = {
-    'index.html': 'https://sahutraders.netlify.app/',
-    'products.html': 'https://sahutraders.netlify.app/products.html',
-    'product-details.html': 'https://sahutraders.netlify.app/product-details.html',
-    'construction-calculators.html': 'https://sahutraders.netlify.app/construction-calculators.html',
-    'about.html': 'https://sahutraders.netlify.app/about.html',
-    'contact.html': 'https://sahutraders.netlify.app/contact.html',
-    'bulk-enquiry.html': 'https://sahutraders.netlify.app/bulk-enquiry.html',
-    'enquiry.html': 'https://sahutraders.netlify.app/enquiry.html'
+    'index.html': 'https://sahutraders.co.in/',
+    'products.html': 'https://sahutraders.co.in/products',
+    'product-details.html': 'https://sahutraders.co.in/product-details',
+    'construction-calculators.html': 'https://sahutraders.co.in/construction-calculators',
+    'about.html': 'https://sahutraders.co.in/about',
+    'contact.html': 'https://sahutraders.co.in/contact',
+    'bulk-enquiry.html': 'https://sahutraders.co.in/bulk-enquiry',
+    'enquiry.html': 'https://sahutraders.co.in/enquiry'
   };
 
   const iconBlock = `<link rel="icon" type="image/svg+xml" href="favicon.svg">

@@ -18,7 +18,7 @@ document.addEventListener('DOMContentLoaded', async () => {
         <svg style="width: 56px; height: 56px; stroke: #EF4444; margin: 0 auto 16px; display: block;" viewBox="0 0 24 24" fill="none" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
         <h2 style="color: #03122E; font-size: 1.5rem; margin-bottom: 8px;">Product Not Found</h2>
         <p style="margin: 8px 0 24px; color: #64748B; font-size: 0.95rem;">The material or tile item you requested (ID: <code>${escapeHtml(productId)}</code>) does not exist in our catalog or has been moved.</p>
-        <a href="products.html" class="hero-cta-btn" style="display: inline-flex;">Back to Product Catalogue</a>
+        <a href="/products" class="hero-cta-btn" style="display: inline-flex;">Back to Product Catalogue</a>
       </div>
     `;
     return;
@@ -26,6 +26,7 @@ document.addEventListener('DOMContentLoaded', async () => {
 
   // Update Page Title
   document.title = `${product.name} | Sahu Traders - Kothia, Samastipur`;
+  updatePageCanonical(`/product-details?id=${encodeURIComponent(product.id)}`);
   updatePrimaryNavigation(product.categorySlug);
   const hasPrice = product.price !== null && product.price !== undefined;
   const cement = product.cement;
@@ -210,12 +211,12 @@ document.addEventListener('DOMContentLoaded', async () => {
           <strong>Delivery across Bihar</strong>
           <p>Delivery charges depend on your quantity and location.</p>
           ${({
-            tiles: '<p style="margin-top:8px;"><a href="construction-calculators.html?tool=tiles" style="color:#FF7900;font-weight:700;">Calculate Tiles Requirement &rarr;</a></p>',
-            cement: '<p style="margin-top:8px;"><a href="construction-calculators.html?tool=cement" style="color:#FF7900;font-weight:700;">Calculate Cement Cost &rarr;</a></p>',
-            sand: '<p style="margin-top:8px;"><a href="construction-calculators.html?tool=sand" style="color:#FF7900;font-weight:700;">Calculate Sand Quantity &rarr;</a></p>',
-            aggregate: '<p style="margin-top:8px;"><a href="construction-calculators.html?tool=aggregate" style="color:#FF7900;font-weight:700;">Calculate Aggregate Quantity &rarr;</a></p>',
-            bricks: '<p style="margin-top:8px;"><a href="construction-calculators.html?tool=bricks" style="color:#FF7900;font-weight:700;">Calculate Bricks Requirement &rarr;</a></p>',
-            steel: '<p style="margin-top:8px;"><a href="construction-calculators.html?tool=steel" style="color:#FF7900;font-weight:700;">Calculate Steel Weight &rarr;</a></p>'
+            tiles: '<p style="margin-top:8px;"><a href="/construction-calculators?tool=tiles" style="color:#FF7900;font-weight:700;">Calculate Tiles Requirement &rarr;</a></p>',
+            cement: '<p style="margin-top:8px;"><a href="/construction-calculators?tool=cement" style="color:#FF7900;font-weight:700;">Calculate Cement Cost &rarr;</a></p>',
+            sand: '<p style="margin-top:8px;"><a href="/construction-calculators?tool=sand" style="color:#FF7900;font-weight:700;">Calculate Sand Quantity &rarr;</a></p>',
+            aggregate: '<p style="margin-top:8px;"><a href="/construction-calculators?tool=aggregate" style="color:#FF7900;font-weight:700;">Calculate Aggregate Quantity &rarr;</a></p>',
+            bricks: '<p style="margin-top:8px;"><a href="/construction-calculators?tool=bricks" style="color:#FF7900;font-weight:700;">Calculate Bricks Requirement &rarr;</a></p>',
+            steel: '<p style="margin-top:8px;"><a href="/construction-calculators?tool=steel" style="color:#FF7900;font-weight:700;">Calculate Steel Weight &rarr;</a></p>'
           })[product.categorySlug] || ''}
         </div>
       </div>

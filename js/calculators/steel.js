@@ -52,7 +52,7 @@
           <div class="calc-btn-row">
             <button type="submit" class="calc-btn-primary">Calculate</button>
             <button type="button" class="calc-btn-secondary" id="stcReset">Reset</button>
-            <a href="products.html?category=steel" class="calc-btn-link">Browse Steel &amp; TMT &rarr;</a>
+            <a href="/products?category=steel" class="calc-btn-link">Browse Steel &amp; TMT &rarr;</a>
           </div>
         </form>
 

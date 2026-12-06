@@ -8,7 +8,7 @@
   <link rel="icon" type="image/svg+xml" href="/favicon.svg">
   <link rel="stylesheet" href="/css/style.css">
   <link rel="stylesheet" href="/css/responsive.css">
-  <link rel="stylesheet" href="/css/premium.css">
+  <link rel="stylesheet" href="/css/premium.css?v=2">
   <link rel="stylesheet" href="/css/footer.css">
   <style>
     .err404-wrap { min-height: 70vh; display: flex; align-items: center; justify-content: center; padding: 48px 16px; background: #F5F7FA; }
@@ -29,12 +29,11 @@
     .err404-cats a { font-size: 0.82rem; padding: 6px 12px; background: #F1F5F9; color: #061A2B; border-radius: 999px; text-decoration: none; font-weight: 600; }
     .err404-cats a:hover { background: #FFF7ED; color: #C2410C; }
   </style>
-  <link rel="stylesheet" href="css/footer.css">
 </head>
 <body>
   <main class="err404-wrap">
     <div class="err404-card">
-      <a href="/index.html"><img src="/assets/images/branding/logo.svg" alt="Sahu Traders" width="210" height="42"></a>
+      <a href="/"><img src="/assets/images/branding/logo.svg" fetchpriority="high" alt="Sahu Traders" width="210" height="42"></a>
       <div style="margin-top: 18px;">
         <svg width="84" height="84" viewBox="0 0 24 24" fill="none" stroke="#FF7900" stroke-width="1.6" aria-hidden="true">
           <path d="M2 20h20"/><path d="M5 20V8l7-4 7 4v12"/><path d="M9 20v-5h6v5"/>
@@ -43,23 +42,23 @@
       <div class="err404-code">404</div>
       <h1>Looks Like This Page Is Under Construction</h1>
       <p>The page you are looking for could not be found. Search our catalogue or explore our building materials below.</p>
-      <form class="err404-search" action="/products.html" method="GET">
+      <form class="err404-search" action="/products" method="GET">
         <input type="text" name="search" placeholder="Search tiles, cement, sand, steel..." aria-label="Search building materials">
         <button type="submit">Search</button>
       </form>
       <div class="err404-actions">
-        <a href="/index.html" class="err404-btn err404-btn-navy">Back to Home</a>
-        <a href="/products.html" class="err404-btn err404-btn-orange">Browse Products</a>
-        <a href="/construction-calculators.html" class="err404-btn err404-btn-outline">Calculators</a>
-        <a href="/contact.html" class="err404-btn err404-btn-outline">Contact Sahu Traders</a>
+        <a href="/" class="err404-btn err404-btn-navy">Back to Home</a>
+        <a href="/products" class="err404-btn err404-btn-orange">Browse Products</a>
+        <a href="/construction-calculators" class="err404-btn err404-btn-outline">Calculators</a>
+        <a href="/contact" class="err404-btn err404-btn-outline">Contact Sahu Traders</a>
       </div>
       <div class="err404-cats">
-        <a href="/products.html?category=simpolo">Simpolo Tiles &amp; Bathware</a>
-        <a href="/products.html?category=cement">Cement</a>
-        <a href="/products.html?category=sand">Sand (Balu)</a>
-        <a href="/products.html?category=aggregate">Aggregate (Gitti)</a>
-        <a href="/products.html?category=bricks">Bricks &amp; Blocks</a>
-        <a href="/products.html?category=steel">Steel &amp; TMT</a>
+        <a href="/products?category=simpolo">Simpolo Tiles &amp; Bathware</a>
+        <a href="/products?category=cement">Cement</a>
+        <a href="/products?category=sand">Sand (Balu)</a>
+        <a href="/products?category=aggregate">Aggregate (Gitti)</a>
+        <a href="/products?category=bricks">Bricks &amp; Blocks</a>
+        <a href="/products?category=steel">Steel &amp; TMT</a>
       </div>
     </div>
   </main>
@@ -111,8 +110,8 @@
     <div class="footer-main">
       <div class="site-container footer-layout">
         <div class="footer-brand">
-          <a href="index.html" class="footer-logo" aria-label="Sahu Traders home">
-            <img src="assets/images/branding/logo-inverse.svg" alt="Sahu Traders – Building Materials &amp; Tiles"
+          <a href="/" class="footer-logo" aria-label="Sahu Traders home">
+            <img src="/assets/images/branding/logo-inverse.svg" alt="Sahu Traders – Building Materials &amp; Tiles"
               width="320" height="64" decoding="async">
           </a>
           <p class="footer-introduction">Your trusted partner for Tiles, Cement, Sand, Bricks, Steel, Plumbing,
@@ -138,7 +137,7 @@
               <span>Expert Guidance</span>
             </li>
             <li>
-              <a class="footer-highlight" href="about.html#showroom-gallery">
+              <a class="footer-highlight" href="/about#showroom-gallery">
                 <svg class="footer-icon" aria-hidden="true">
                   <use href="#footer-icon-shop" />
                 </svg>
@@ -158,19 +157,19 @@
             <ul class="footer-navigation" aria-label="Quick links">
               <li><svg class="footer-icon" aria-hidden="true">
                   <use href="#footer-icon-chevron" />
-                </svg><a href="index.html">Home</a></li>
+                </svg><a href="/">Home</a></li>
               <li><svg class="footer-icon" aria-hidden="true">
                   <use href="#footer-icon-chevron" />
-                </svg><a href="products.html">All Products</a></li>
+                </svg><a href="/products">All Products</a></li>
               <li><svg class="footer-icon" aria-hidden="true">
                   <use href="#footer-icon-chevron" />
-                </svg><a href="bulk-enquiry.html">Bulk Enquiry</a></li>
+                </svg><a href="/bulk-enquiry">Bulk Enquiry</a></li>
               <li><svg class="footer-icon" aria-hidden="true">
                   <use href="#footer-icon-chevron" />
-                </svg><a href="about.html">About Us</a></li>
+                </svg><a href="/about">About Us</a></li>
               <li><svg class="footer-icon" aria-hidden="true">
                   <use href="#footer-icon-chevron" />
-                </svg><a href="contact.html">Contact Us</a></li>
+                </svg><a href="/contact">Contact Us</a></li>
             </ul>
           </details>
         </div>
@@ -184,29 +183,29 @@
             <ul class="footer-navigation" aria-label="Product categories">
               <li><svg class="footer-icon" aria-hidden="true">
                   <use href="#footer-icon-chevron" />
-                </svg><a href="products.html?category=tiles">Tiles &amp; Wall Tiles</a></li>
+                </svg><a href="/products?category=tiles">Tiles &amp; Wall Tiles</a></li>
               <li><svg class="footer-icon" aria-hidden="true">
                   <use href="#footer-icon-chevron" />
-                </svg><a href="products.html?category=cement">Cement</a></li>
+                </svg><a href="/products?category=cement">Cement</a></li>
               <li>
                 <svg class="footer-icon" aria-hidden="true">
                   <use href="#footer-icon-chevron" />
                 </svg>
-                <span class="footer-category-pair"><a href="products.html?category=sand">Sand</a><span
-                    aria-hidden="true">&amp;</span><a href="products.html?category=aggregate">Aggregate</a></span>
+                <span class="footer-category-pair"><a href="/products?category=sand">Sand</a><span
+                    aria-hidden="true">&amp;</span><a href="/products?category=aggregate">Aggregate</a></span>
               </li>
               <li><svg class="footer-icon" aria-hidden="true">
                   <use href="#footer-icon-chevron" />
-                </svg><a href="products.html?category=bricks">Bricks &amp; Blocks</a></li>
+                </svg><a href="/products?category=bricks">Bricks &amp; Blocks</a></li>
               <li><svg class="footer-icon" aria-hidden="true">
                   <use href="#footer-icon-chevron" />
-                </svg><a href="products.html?category=steel">Steel &amp; TMT</a></li>
+                </svg><a href="/products?category=steel">Steel &amp; TMT</a></li>
               <li><svg class="footer-icon" aria-hidden="true">
                   <use href="#footer-icon-chevron" />
-                </svg><a href="products.html?category=plumbing">Plumbing &amp; Sanitary</a></li>
+                </svg><a href="/products?category=plumbing">Plumbing &amp; Sanitary</a></li>
               <li><svg class="footer-icon" aria-hidden="true">
                   <use href="#footer-icon-chevron" />
-                </svg><a href="products.html?category=electrical">Electrical Items</a></li>
+                </svg><a href="/products?category=electrical">Electrical Items</a></li>
             </ul>
           </details>
         </div>
@@ -290,7 +289,7 @@
           </span>
           <span class="footer-bar-sep" aria-hidden="true">|</span>
           <nav class="footer-site-links" aria-label="Footer support links">
-            <a href="contact.html">Help &amp; Support</a>
+            <a href="/contact">Help &amp; Support</a>
             <button type="button" class="smart-link-btn" style="color:#CBD5E1;font-size:0.82rem;margin-left:8px;" onclick="window.SahuPolish && window.SahuPolish.openFeedbackModal()">Website Feedback</button>
           </nav>
         </div>

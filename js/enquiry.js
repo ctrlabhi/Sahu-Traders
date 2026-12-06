@@ -54,7 +54,7 @@ document.addEventListener('DOMContentLoaded', () => {
     materialSelect.value = materialParam;
   } else if (typeParam && materialSelect) {
     if (typeParam === 'bulk') {
-      window.location.href = 'bulk-enquiry.html';
+      window.location.href = '/bulk-enquiry';
       return;
     } else if (typeParam === 'cement-sand') {
       materialSelect.value = 'River Sand (Fine Yellow Balu for Slab)';

@@ -67,7 +67,7 @@ pages.forEach(p => {
   <meta property="og:title" content="${p.title}">
   <meta property="og:description" content="${p.desc}">
   <meta property="og:type" content="website">
-  <meta property="og:image" content="assets/images/shop/optimized/sahu-traders-storefront.webp">
+  <meta property="og:image" content="https://sahutraders.co.in/assets/images/shop/optimized/sahu-traders-storefront.webp">
   <meta property="og:locale" content="en_IN">
   <meta name="twitter:card" content="summary_large_image">`;
     html = html.replace('</head>', `${ogBlock}\n</head>`);

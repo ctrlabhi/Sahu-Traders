@@ -89,7 +89,7 @@
           <div class="calc-btn-row">
             <button type="submit" class="calc-btn-primary">Calculate</button>
             <button type="button" class="calc-btn-secondary" id="acReset">Reset</button>
-            <a href="products.html?category=aggregate" class="calc-btn-link">Browse Aggregate &rarr;</a>
+            <a href="/products?category=aggregate" class="calc-btn-link">Browse Aggregate &rarr;</a>
           </div>
         </form>
 

@@ -17,7 +17,7 @@
   <meta property="og:description"
     content="Complete Building Material &amp; Tiles Solution in Kothia, Samastipur, Bihar. Genuine branded products with on-time delivery across Bihar.">
   <meta property="og:type" content="website">
-  <meta property="og:image" content="assets/images/shop/optimized/sahu-traders-storefront.webp">
+  <meta property="og:image" content="https://sahutraders.co.in/assets/images/shop/optimized/sahu-traders-storefront.webp">
   <meta property="og:locale" content="en_IN">
 
   <!-- Favicon -->
@@ -27,9 +27,9 @@
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
 
   <!-- Preload Critical Hero Asset -->
-  <link rel="preload" as="image" href="assets/images/shop/optimized/sahu-traders-storefront-768.webp"
-    imagesrcset="assets/images/shop/thumbnails/sahu-traders-storefront-360.webp 360w, assets/images/shop/optimized/sahu-traders-storefront-768.webp 768w"
-    imagesizes="(max-width: 767px) calc(100vw - 28px), (max-width: 1024px) 426px, 507px" fetchpriority="high">
+  <link rel="preload" as="image" type="image/avif"
+    imagesrcset="assets/images/shop/optimized/sahu-traders-storefront-400.avif 400w, assets/images/shop/optimized/sahu-traders-storefront-832.avif 832w, assets/images/shop/optimized/sahu-traders-storefront-1200.avif 1200w, assets/images/shop/optimized/sahu-traders-storefront-1600.avif 1600w"
+    imagesizes="(width < 768px) 100vw, min(57vw, 50.16rem)" fetchpriority="high">
 
   <!-- Stylesheets -->
   <link rel="stylesheet" href="css/style.css">
@@ -43,7 +43,8 @@
     "@type": "HomeGoodsStore",
     "name": "Sahu Traders",
     "description": "Building materials and tiles supplier in Kothia, Samastipur with showroom displays for tiles, bathroom fittings and sanitaryware.",
-    "image": "assets/images/shop/optimized/sahu-traders-storefront.webp",
+    "url": "https://sahutraders.co.in/",
+    "image": "https://sahutraders.co.in/assets/images/shop/optimized/sahu-traders-storefront.webp",
     "hasMap": "https://maps.app.goo.gl/7EXvJ3gmepK197v2A",
     "geo": {
       "@type": "GeoCoordinates",
@@ -76,10 +77,11 @@
     }
   }
   </script>
-  <link rel="stylesheet" href="css/premium.css">
-  <link rel="stylesheet" href="css/footer.css">
+  <link rel="stylesheet" href="css/premium.css?v=2">
+  <link rel="stylesheet" href="/css/footer.css">
   <link rel="stylesheet" href="css/visit-contact.css">
-  <link rel="canonical" href="https://sahutraders.netlify.app/">
+  <link rel="canonical" href="https://sahutraders.co.in/">
+  <meta property="og:url" content="https://sahutraders.co.in/">
   <link rel="stylesheet" href="css/smart-features.css">
   <link rel="stylesheet" href="css/print.css">
 </head>
@@ -151,14 +153,14 @@
   <header class="main-header">
     <div class="site-container header-inner">
       <!-- Left: Logo -->
-      <a href="index.html" class="brand-logo" aria-label="Sahu Traders Home">
-        <img src="assets/images/branding/logo.svg" alt="Sahu Traders - Building Materials &amp; Tiles" width="240"
+      <a href="/" class="brand-logo" aria-label="Sahu Traders Home">
+        <img src="assets/images/branding/logo.svg" fetchpriority="high" alt="Sahu Traders - Building Materials &amp; Tiles" width="240"
           height="48">
       </a>
 
       <!-- Center: Wide Search Bar -->
       <div class="header-search">
-        <form class="search-box" action="products.html" method="GET" role="search">
+        <form class="search-box" action="/products" method="GET" role="search">
           <input type="text" name="search" class="search-input" placeholder="Search building materials"
             aria-label="Search building materials">
           <button type="submit" class="search-btn" aria-label="Submit search">
@@ -191,7 +193,7 @@
         <span class="v-separator-dark" aria-hidden="true"></span>
 
         <!-- Enquiry Heart -->
-        <a href="enquiry.html" class="action-enquiry" aria-label="Go to Enquiry Form">
+        <a href="/enquiry" class="action-enquiry" aria-label="Go to Enquiry Form">
           <svg viewBox="0 0 24 24" fill="none" stroke="#FF7900" stroke-width="2">
             <path
               d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z" />
@@ -202,7 +204,7 @@
         <span class="v-separator-dark" aria-hidden="true"></span>
 
         <!-- Shopping / Enquiry Cart -->
-        <a href="cart.html" class="action-cart" aria-label="View Shopping Cart" title="Shopping Cart">
+        <a href="/cart" class="action-cart" aria-label="View Shopping Cart" title="Shopping Cart">
           <svg viewBox="0 0 24 24" fill="none" stroke="#03132C" stroke-width="2.2">
             <circle cx="9" cy="21" r="1" />
             <circle cx="20" cy="21" r="1" />
@@ -226,7 +228,7 @@
 
   <!-- Mobile Search Bar -->
   <div class="mobile-search-bar" id="mobile-material-search">
-    <form class="search-box" action="products.html" method="GET">
+    <form class="search-box" action="/products" method="GET">
       <input type="text" name="search" class="search-input" placeholder="Search building materials">
       <button type="submit" class="search-btn" aria-label="Submit Search"><svg viewBox="0 0 24 24" width="18"
           height="18" fill="none" stroke="currentColor" stroke-width="2.5">
@@ -243,90 +245,90 @@
     <div class="site-container">
       <ul class="nav-list">
         <li class="nav-item active">
-          <a href="index.html" class="nav-link home-active">
+          <a href="/" class="nav-link home-active">
             <svg viewBox="0 0 24 24"><path d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z"/></svg>
             <span>Home</span>
           </a>
         </li>
         <li class="nav-item has-dropdown">
-          <a href="products.html?category=tiles" class="nav-link">
+          <a href="/products?category=tiles" class="nav-link">
             <svg viewBox="0 0 24 24"><rect x="3" y="3" width="8" height="8" rx="1"/><rect x="13" y="3" width="8" height="8" rx="1"/><rect x="3" y="13" width="8" height="8" rx="1"/><rect x="13" y="13" width="8" height="8" rx="1"/></svg>
             <span>Tiles</span>
             <svg class="arrow-down" viewBox="0 0 24 24" fill="none" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg>
           </a>
           <ul class="dropdown-menu">
-            <li class="dropdown-item"><a href="products.html?category=simpolo">Simpolo Tiles &amp; Bathware</a></li>
-            <li class="dropdown-item"><a href="products.html?category=tiles">All Tiles &amp; Wall Tiles</a></li>
+            <li class="dropdown-item"><a href="/products?category=simpolo">Simpolo Tiles &amp; Bathware</a></li>
+            <li class="dropdown-item"><a href="/products?category=tiles">All Tiles &amp; Wall Tiles</a></li>
           </ul>
         </li>
         <li class="nav-item">
-          <a href="products.html?category=cement" class="nav-link">
+          <a href="/products?category=cement" class="nav-link">
             <svg viewBox="0 0 24 24"><path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-7 14c-2.76 0-5-2.24-5-5s2.24-5 5-5 5 2.24 5 5-2.24 5-5 5z"/></svg>
             <span>Cement</span>
           </a>
         </li>
         <li class="nav-item has-dropdown">
-          <a href="products.html?category=sand" class="nav-link">
+          <a href="/products?category=sand" class="nav-link">
             <svg viewBox="0 0 24 24"><path d="M12 3L2 19h20L12 3zm0 4.5l5.5 9h-11l5.5-9z"/></svg>
             <span>Sand &amp; Aggregate</span>
             <svg class="arrow-down" viewBox="0 0 24 24" fill="none" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg>
           </a>
           <ul class="dropdown-menu">
-            <li class="dropdown-item"><a href="products.html?category=sand">Sand (Balu)</a></li>
-            <li class="dropdown-item"><a href="products.html?category=aggregate">Aggregate (Gitti)</a></li>
+            <li class="dropdown-item"><a href="/products?category=sand">Sand (Balu)</a></li>
+            <li class="dropdown-item"><a href="/products?category=aggregate">Aggregate (Gitti)</a></li>
           </ul>
         </li>
         <li class="nav-item">
-          <a href="products.html?category=bricks" class="nav-link">
+          <a href="/products?category=bricks" class="nav-link">
             <svg viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="4" rx="1"/><rect x="2" y="10" width="9" height="4" rx="1"/><rect x="13" y="10" width="9" height="4" rx="1"/><rect x="2" y="16" width="20" height="4" rx="1"/></svg>
             <span>Bricks &amp; Blocks</span>
           </a>
         </li>
         <li class="nav-item">
-          <a href="products.html?category=steel" class="nav-link">
+          <a href="/products?category=steel" class="nav-link">
             <svg viewBox="0 0 24 24"><path d="M4 6h16v2H4zm0 5h16v2H4zm0 5h16v2H4z"/></svg>
             <span>Steel &amp; TMT</span>
           </a>
         </li>
         <li class="nav-item">
-          <a href="products.html?category=plumbing" class="nav-link">
+          <a href="/products?category=plumbing" class="nav-link">
             <svg viewBox="0 0 24 24"><path d="M18 10h-2V7a3 3 0 00-6 0v3H8a2 2 0 00-2 2v2a2 2 0 002 2h1v4h6v-4h1a2 2 0 002-2v-2a2 2 0 00-2-2zm-6-3a1 1 0 012 0v3h-2V7z"/></svg>
             <span>Plumbing</span>
           </a>
         </li>
         <li class="nav-item has-dropdown">
-          <a href="construction-calculators.html" class="nav-link">
+          <a href="/construction-calculators" class="nav-link">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="2" width="16" height="20" rx="2"/><line x1="8" y1="6" x2="16" y2="6"/><line x1="8" y1="11" x2="10" y2="11"/><line x1="14" y1="11" x2="16" y2="11"/><line x1="8" y1="15" x2="10" y2="15"/><line x1="14" y1="15" x2="16" y2="15"/></svg>
             <span>Calculators</span>
             <svg class="arrow-down" viewBox="0 0 24 24" fill="none" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg>
           </a>
           <ul class="dropdown-menu">
-            <li class="dropdown-item"><a href="construction-calculators.html?tool=tiles">Tiles Calculator</a></li>
-            <li class="dropdown-item"><a href="construction-calculators.html?tool=bricks">Bricks Calculator</a></li>
-            <li class="dropdown-item"><a href="construction-calculators.html?tool=cement">Cement Calculator</a></li>
-            <li class="dropdown-item"><a href="construction-calculators.html?tool=sand">Sand (Balu) Calculator</a></li>
-            <li class="dropdown-item"><a href="construction-calculators.html?tool=aggregate">Aggregate (Gitti) Calculator</a></li>
-            <li class="dropdown-item"><a href="construction-calculators.html?tool=steel">Steel (Sariya) Calculator</a></li>
-            <li class="dropdown-item"><a href="construction-calculators.html?tool=area">Area Calculator</a></li>
-            <li class="dropdown-item"><a href="construction-calculators.html?tool=converter">Unit Converter</a></li>
-            <li class="dropdown-item"><a href="construction-calculators.html?tool=budget">Material Budget Calculator</a></li>
+            <li class="dropdown-item"><a href="/construction-calculators?tool=tiles">Tiles Calculator</a></li>
+            <li class="dropdown-item"><a href="/construction-calculators?tool=bricks">Bricks Calculator</a></li>
+            <li class="dropdown-item"><a href="/construction-calculators?tool=cement">Cement Calculator</a></li>
+            <li class="dropdown-item"><a href="/construction-calculators?tool=sand">Sand (Balu) Calculator</a></li>
+            <li class="dropdown-item"><a href="/construction-calculators?tool=aggregate">Aggregate (Gitti) Calculator</a></li>
+            <li class="dropdown-item"><a href="/construction-calculators?tool=steel">Steel (Sariya) Calculator</a></li>
+            <li class="dropdown-item"><a href="/construction-calculators?tool=area">Area Calculator</a></li>
+            <li class="dropdown-item"><a href="/construction-calculators?tool=converter">Unit Converter</a></li>
+            <li class="dropdown-item"><a href="/construction-calculators?tool=budget">Material Budget Calculator</a></li>
           </ul>
         </li>
         <li class="nav-item">
-          <a href="bulk-enquiry.html" class="nav-link"><span>Bulk Order</span></a>
+          <a href="/bulk-enquiry" class="nav-link"><span>Bulk Order</span></a>
         </li>
         <li class="nav-item has-dropdown nav-align-right">
-          <a href="about.html" class="nav-link">
+          <a href="/about" class="nav-link">
             <span>About Us</span>
             <svg class="arrow-down" viewBox="0 0 24 24" fill="none" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg>
           </a>
           <ul class="dropdown-menu">
-            <li class="dropdown-item"><a href="about.html">About Sahu Traders</a></li>
-            <li class="dropdown-item"><a href="about.html#showroom-gallery">Showroom Gallery</a></li>
+            <li class="dropdown-item"><a href="/about">About Sahu Traders</a></li>
+            <li class="dropdown-item"><a href="/about#showroom-gallery">Showroom Gallery</a></li>
           </ul>
         </li>
         <li class="nav-item">
-          <a href="contact.html" class="nav-link"><span>Contact Us</span></a>
+          <a href="/contact" class="nav-link"><span>Contact Us</span></a>
         </li>
       </ul>
     </div>
@@ -391,7 +393,7 @@
               </div>
 
               <div class="hero-actions-row">
-                <a href="enquiry.html" class="hero-cta-btn">
+                <a href="/enquiry" class="hero-cta-btn">
                   <span>Enquire Now</span>
                   <svg viewBox="0 0 24 24">
                     <path d="M5 12h14M12 5l7 7-7 7" />
@@ -410,11 +412,16 @@
             <div class="hero-showcase-panel">
               <a href="#showroom-gallery" class="hero-storefront-anchor"
                 aria-label="Explore the Sahu Traders showroom gallery">
-                <img src="assets/images/shop/optimized/sahu-traders-storefront-768.webp"
-                  srcset="assets/images/shop/thumbnails/sahu-traders-storefront-360.webp 360w, assets/images/shop/optimized/sahu-traders-storefront-768.webp 768w, assets/images/shop/optimized/sahu-traders-storefront.webp 1600w"
-                  sizes="(max-width: 767px) 100vw, (max-width: 1440px) 56vw, 776px"
-                  alt="Sahu Traders Storefront - Simpolo Tiles &amp; Building Materials Showroom"
-                  class="hero-showcase-img" width="1600" height="930" fetchpriority="high">
+                <picture>
+                  <source type="image/avif"
+                    srcset="assets/images/shop/optimized/sahu-traders-storefront-400.avif 400w, assets/images/shop/optimized/sahu-traders-storefront-832.avif 832w, assets/images/shop/optimized/sahu-traders-storefront-1200.avif 1200w, assets/images/shop/optimized/sahu-traders-storefront-1600.avif 1600w"
+                    sizes="(width < 768px) 100vw, min(57vw, 50.16rem)">
+                  <img src="assets/images/shop/optimized/sahu-traders-storefront-768.webp"
+                    srcset="assets/images/shop/thumbnails/sahu-traders-storefront-360.webp 360w, assets/images/shop/optimized/sahu-traders-storefront-768.webp 768w, assets/images/shop/optimized/sahu-traders-storefront.webp 1600w"
+                    sizes="(width < 768px) 100vw, min(57vw, 50.16rem)"
+                    alt="Sahu Traders Storefront - Simpolo Tiles &amp; Building Materials Showroom"
+                    class="hero-showcase-img" width="1600" height="930" fetchpriority="high" decoding="async" data-pending>
+                </picture>
               </a>
             </div>
           </div>
@@ -430,7 +437,7 @@
               <p class="hero-subtitle">Tiles, Bathware, Cement &amp; Building Materials for Your Home and Construction
                 Needs</p>
               <div class="hero-actions-row">
-                <a href="enquiry.html" class="hero-cta-btn">Enquire Now</a>
+                <a href="/enquiry" class="hero-cta-btn">Enquire Now</a>
                 <a href="#showroom-visit" class="hero-cta-btn hero-cta-secondary">Visit Our Showroom</a>
               </div>
             </div>
@@ -453,7 +460,7 @@
               <p class="hero-subtitle">Tiles, Bathware, Cement &amp; Building Materials for Your Home and Construction
                 Needs</p>
               <div class="hero-actions-row">
-                <a href="enquiry.html" class="hero-cta-btn">Enquire Now</a>
+                <a href="/enquiry" class="hero-cta-btn">Enquire Now</a>
                 <a href="#showroom-visit" class="hero-cta-btn hero-cta-secondary">Visit Our Showroom</a>
               </div>
             </div>
@@ -499,7 +506,7 @@
                 </div>
               </div>
               <div class="hero-actions-row">
-                <a href="products.html?category=tiles" class="hero-cta-btn">
+                <a href="/products?category=tiles" class="hero-cta-btn">
                   <span>Explore Tiles</span>
                   <svg viewBox="0 0 24 24">
                     <path d="M5 12h14M12 5l7 7-7 7" />
@@ -546,7 +553,7 @@
                 </div>
               </div>
               <div class="hero-actions-row">
-                <a href="bulk-enquiry.html" class="hero-cta-btn">
+                <a href="/bulk-enquiry" class="hero-cta-btn">
                   <span>Order Bulk Site Supply</span>
                   <svg viewBox="0 0 24 24">
                     <path d="M5 12h14M12 5l7 7-7 7" />
@@ -587,7 +594,7 @@
                 </div>
               </div>
               <div class="hero-actions-row">
-                <a href="products.html?category=plumbing" class="hero-cta-btn">
+                <a href="/products?category=plumbing" class="hero-cta-btn">
                   <span>Explore Sanitaryware</span>
                   <svg viewBox="0 0 24 24">
                     <path d="M5 12h14M12 5l7 7-7 7" />
@@ -632,7 +639,7 @@
 
         <div class="categories-grid">
           <!-- 1. Tiles & Wall Tiles -->
-          <a href="products.html?category=tiles" class="category-card" aria-label="Category: Tiles & Wall Tiles">
+          <a href="/products?category=tiles" class="category-card" aria-label="Category: Tiles & Wall Tiles">
             <div class="category-img-wrap">
               <img src="assets/images/categories/cat-tiles.webp" alt="Tiles &amp; Wall Tiles" class="category-img"
                 width="300" height="240" loading="lazy">
@@ -641,7 +648,7 @@
           </a>
 
           <!-- 2. Cement -->
-          <a href="products.html?category=cement" class="category-card" aria-label="Category: Cement">
+          <a href="/products?category=cement" class="category-card" aria-label="Category: Cement">
             <div class="category-img-wrap">
               <img src="assets/images/categories/cat-cement.webp" alt="Cement" class="category-img" width="300"
                 height="240" loading="lazy">
@@ -650,7 +657,7 @@
           </a>
 
           <!-- 3. Sand (Balu) -->
-          <a href="products.html?category=sand" class="category-card" aria-label="Category: Sand (Balu)">
+          <a href="/products?category=sand" class="category-card" aria-label="Category: Sand (Balu)">
             <div class="category-img-wrap">
               <img src="assets/images/categories/cat-sand.webp" alt="Sand (Balu)" class="category-img" width="300"
                 height="240" loading="lazy">
@@ -659,7 +666,7 @@
           </a>
 
           <!-- 4. Aggregate (Gitti) -->
-          <a href="products.html?category=aggregate" class="category-card" aria-label="Category: Aggregate (Gitti)">
+          <a href="/products?category=aggregate" class="category-card" aria-label="Category: Aggregate (Gitti)">
             <div class="category-img-wrap">
               <img src="assets/images/categories/cat-aggregate.webp" alt="Aggregate (Gitti)" class="category-img"
                 width="300" height="240" loading="lazy">
@@ -668,7 +675,7 @@
           </a>
 
           <!-- 5. Bricks & Blocks -->
-          <a href="products.html?category=bricks" class="category-card" aria-label="Category: Bricks & Blocks">
+          <a href="/products?category=bricks" class="category-card" aria-label="Category: Bricks & Blocks">
             <div class="category-img-wrap">
               <img src="assets/images/categories/cat-bricks.webp" alt="Bricks &amp; Blocks" class="category-img"
                 width="300" height="240" loading="lazy">
@@ -677,7 +684,7 @@
           </a>
 
           <!-- 6. Steel & TMT Bar -->
-          <a href="products.html?category=steel" class="category-card" aria-label="Category: Steel & TMT Bar">
+          <a href="/products?category=steel" class="category-card" aria-label="Category: Steel & TMT Bar">
             <div class="category-img-wrap">
               <img src="assets/images/categories/cat-steel.webp" alt="Steel &amp; TMT Bar" class="category-img"
                 width="300" height="240" loading="lazy">
@@ -686,7 +693,7 @@
           </a>
 
           <!-- 7. Plumbing & Sanitary -->
-          <a href="products.html?category=plumbing" class="category-card" aria-label="Category: Plumbing & Sanitary">
+          <a href="/products?category=plumbing" class="category-card" aria-label="Category: Plumbing & Sanitary">
             <div class="category-img-wrap">
               <img src="assets/images/categories/cat-plumbing.webp" alt="Plumbing &amp; Sanitary" class="category-img"
                 width="300" height="240" loading="lazy">
@@ -695,7 +702,7 @@
           </a>
 
           <!-- 8. Electrical Items -->
-          <a href="products.html?category=electrical" class="category-card" aria-label="Category: Electrical Items">
+          <a href="/products?category=electrical" class="category-card" aria-label="Category: Electrical Items">
             <div class="category-img-wrap">
               <img src="assets/images/categories/cat-electrical.webp" alt="Electrical Items" class="category-img"
                 width="300" height="240" loading="lazy">
@@ -732,14 +739,14 @@
             <!-- 1. Simpolo Carrara Tile -->
             <div class="featured-product-card" data-product-id="tile-01">
               <div class="featured-card-badge">Simpolo</div>
-              <a href="product-details.html?id=tile-01" class="featured-card-img-wrap">
+              <a href="/product-details?id=tile-01" class="featured-card-img-wrap">
                 <img src="assets/images/products/tiles/tile-carrara-white.webp"
                   alt="Simpolo Carrara White Glazed Vitrified Tiles (600x1200mm)" class="featured-card-img"
                   loading="lazy">
               </a>
               <div class="featured-card-body">
                 <h3 class="featured-card-title">
-                  <a href="product-details.html?id=tile-01">Simpolo Carrara White Glazed Vitrified Tiles
+                  <a href="/product-details?id=tile-01">Simpolo Carrara White Glazed Vitrified Tiles
                     (600x1200mm)</a>
                 </h3>
                 <div class="featured-card-price-row">
@@ -774,13 +781,13 @@
             <!-- 2. UltraTech Cement -->
             <div class="featured-product-card" data-product-id="cement-01">
               <div class="featured-card-badge">UltraTech</div>
-              <a href="product-details.html?id=cement-01" class="featured-card-img-wrap">
+              <a href="/product-details?id=cement-01" class="featured-card-img-wrap">
                 <img src="assets/images/products/cement/ultratech/ultratech-super-50kg-thumb.webp" width="480"
                   height="380" alt="UltraTech Super Cement 50 kg bag" class="featured-card-img" loading="lazy">
               </a>
               <div class="featured-card-body">
                 <h3 class="featured-card-title">
-                  <a href="product-details.html?id=cement-01">UltraTech Super Cement</a>
+                  <a href="/product-details?id=cement-01">UltraTech Super Cement</a>
                 </h3>
                 <div class="featured-card-price-row">
                   <span class="featured-card-price">&#8377; 390 <span class="featured-card-unit">/ Bag</span></span>
@@ -814,14 +821,14 @@
             <!-- 3. 20mm Crushed Stone Aggregate -->
             <div class="featured-product-card" data-product-id="agg-01">
               <div class="featured-card-badge">20mm Aggregate</div>
-              <a href="product-details.html?id=agg-01" class="featured-card-img-wrap">
+              <a href="/product-details?id=agg-01" class="featured-card-img-wrap">
                 <img src="assets/images/products/aggregate/aggregate-20mm-blue-metal.webp"
                   alt="20mm Crushed Black Trap Stone Aggregate (Standard RCC Casting)" class="featured-card-img"
                   loading="lazy">
               </a>
               <div class="featured-card-body">
                 <h3 class="featured-card-title">
-                  <a href="product-details.html?id=agg-01">20mm Crushed Black Trap Stone Aggregate (Standard RCC
+                  <a href="/product-details?id=agg-01">20mm Crushed Black Trap Stone Aggregate (Standard RCC
                     Casting)</a>
                 </h3>
                 <div class="featured-card-price-row">
@@ -856,13 +863,13 @@
             <!-- 4. CP Pillar Cock -->
             <div class="featured-product-card" data-product-id="plumb-01">
               <div class="featured-card-badge">Bathroom Taps</div>
-              <a href="product-details.html?id=plumb-01" class="featured-card-img-wrap">
+              <a href="/product-details?id=plumb-01" class="featured-card-img-wrap">
                 <img src="assets/images/products/plumbing/taps/pillar-cock-tap.webp"
                   alt="Solid Brass Pillar Cock Chrome Tap (Quarter Turn)" class="featured-card-img" loading="lazy">
               </a>
               <div class="featured-card-body">
                 <h3 class="featured-card-title">
-                  <a href="product-details.html?id=plumb-01">Solid Brass Pillar Cock Chrome Tap (Quarter Turn)</a>
+                  <a href="/product-details?id=plumb-01">Solid Brass Pillar Cock Chrome Tap (Quarter Turn)</a>
                 </h3>
                 <div class="featured-card-price-row">
                   <span class="featured-card-price">&#8377; 650 <span class="featured-card-unit">/ Piece</span></span>
@@ -896,14 +903,14 @@
             <!-- 5. Western Commode -->
             <div class="featured-product-card" data-product-id="plumb-23">
               <div class="featured-card-badge">Toilets &amp; WC</div>
-              <a href="product-details.html?id=plumb-23" class="featured-card-img-wrap">
+              <a href="/product-details?id=plumb-23" class="featured-card-img-wrap">
                 <img src="assets/images/products/plumbing/toilets/western-commode-one-piece.webp"
                   alt="One-Piece Ceramic Western Commode S-Trap Syphonic Flush" class="featured-card-img"
                   loading="lazy">
               </a>
               <div class="featured-card-body">
                 <h3 class="featured-card-title">
-                  <a href="product-details.html?id=plumb-23">One-Piece Ceramic Western Commode S-Trap Syphonic Flush</a>
+                  <a href="/product-details?id=plumb-23">One-Piece Ceramic Western Commode S-Trap Syphonic Flush</a>
                 </h3>
                 <div class="featured-card-price-row">
                   <span class="featured-card-price">&#8377; 6,500 <span class="featured-card-unit">/ Piece</span></span>
@@ -937,14 +944,14 @@
             <!-- 6. Copper Wire -->
             <div class="featured-product-card" data-product-id="elec-17">
               <div class="featured-card-badge">Wires &amp; Cables</div>
-              <a href="product-details.html?id=elec-17" class="featured-card-img-wrap">
+              <a href="/product-details?id=elec-17" class="featured-card-img-wrap">
                 <img src="assets/images/products/electrical/wires/copper-wire-coil-red.webp"
                   alt="1.5 Sq. mm FR-LSH Copper Electrical Wire (90m Box, Socket)" class="featured-card-img"
                   loading="lazy">
               </a>
               <div class="featured-card-body">
                 <h3 class="featured-card-title">
-                  <a href="product-details.html?id=elec-17">1.5 Sq. mm FR-LSH Copper Electrical Wire (90m Box,
+                  <a href="/product-details?id=elec-17">1.5 Sq. mm FR-LSH Copper Electrical Wire (90m Box,
                     Socket)</a>
                 </h3>
                 <div class="featured-card-price-row">
@@ -992,7 +999,7 @@
        ======================================================================== -->
     <section class="promo-banners-section" aria-label="Promotional banners">
       <div class="site-container promo-grid-v2">
-        <a href="products.html?category=cement" class="promo-banner-card promo-cement">
+        <a href="/products?category=cement" class="promo-banner-card promo-cement">
           <div class="promo-copy">
             <h2>Premium Cement</h2>
             <p>Strong Foundations. Reliable Construction.</p>
@@ -1003,7 +1010,7 @@
             sizes="(max-width: 767px) 48vw, 330px" width="900" height="600"
             alt="Cement bags for strong foundations and reliable construction" loading="lazy" decoding="async">
         </a>
-        <a href="products.html?category=simpolo" class="promo-banner-card promo-simpolo">
+        <a href="/products?category=simpolo" class="promo-banner-card promo-simpolo">
           <div class="promo-copy">
             <p class="promo-brand">Simpolo <small>Tiles &amp; Bathware</small></p>
             <h2>Premium Tiles Collection</h2>
@@ -1282,7 +1289,7 @@
               alt="Steel coils and cartons of tiles in the warehouse" class="showroom-strip-img" width="1280"
               height="960" loading="lazy" decoding="async">
           </a>
-          <a href="about.html#showroom-gallery" class="showroom-strip-card showroom-view-all-card"
+          <a href="/about#showroom-gallery" class="showroom-strip-card showroom-view-all-card"
             aria-label="View All 27 Photos">
             <div class="showroom-view-all-inner">
               <svg viewBox="0 0 24 24">
@@ -1313,7 +1320,7 @@
 
         <ul class="brands-strip-inner">
           <li>
-            <a class="brand-item" href="products.html?category=simpolo" aria-label="Browse Simpolo tiles">
+            <a class="brand-item" href="/products?category=simpolo" aria-label="Browse Simpolo tiles">
               <img src="assets/images/brands/featured-simpolo.webp" alt="Simpolo" class="brand-logo-img" width="397"
                 height="250" loading="lazy" decoding="async">
               <span class="brand-category">
@@ -1325,7 +1332,7 @@
             </a>
           </li>
           <li>
-            <a class="brand-item" href="products.html?category=cement&amp;brand=UltraTech"
+            <a class="brand-item" href="/products?category=cement&amp;brand=UltraTech"
               aria-label="Browse UltraTech cement">
               <img src="assets/images/brands/featured-ultratech.webp" alt="UltraTech" class="brand-logo-img" width="440"
                 height="248" loading="lazy" decoding="async">
@@ -1338,7 +1345,7 @@
             </a>
           </li>
           <li>
-            <a class="brand-item" href="products.html?category=cement&amp;brand=ACC" aria-label="Browse ACC cement">
+            <a class="brand-item" href="/products?category=cement&amp;brand=ACC" aria-label="Browse ACC cement">
               <img src="assets/images/brands/featured-acc.webp" alt="ACC" class="brand-logo-img" width="440"
                 height="151" loading="lazy" decoding="async">
               <span class="brand-category">
@@ -1350,7 +1357,7 @@
             </a>
           </li>
           <li>
-            <a class="brand-item" href="products.html?category=cement&amp;brand=Dalmia"
+            <a class="brand-item" href="/products?category=cement&amp;brand=Dalmia"
               aria-label="Browse Dalmia cement">
               <img src="assets/images/brands/featured-dalmia.webp" alt="Dalmia Cement"
                 class="brand-logo-img brand-logo-on-dark" width="440" height="224" loading="lazy" decoding="async">
@@ -1668,8 +1675,8 @@
     <div class="footer-main">
       <div class="site-container footer-layout">
         <div class="footer-brand">
-          <a href="index.html" class="footer-logo" aria-label="Sahu Traders home">
-            <img src="assets/images/branding/logo-inverse.svg" alt="Sahu Traders – Building Materials &amp; Tiles"
+          <a href="/" class="footer-logo" aria-label="Sahu Traders home">
+            <img src="/assets/images/branding/logo-inverse.svg" alt="Sahu Traders – Building Materials &amp; Tiles"
               width="320" height="64" decoding="async">
           </a>
           <p class="footer-introduction">Your trusted partner for Tiles, Cement, Sand, Bricks, Steel, Plumbing,
@@ -1695,7 +1702,7 @@
               <span>Expert Guidance</span>
             </li>
             <li>
-              <a class="footer-highlight" href="about.html#showroom-gallery">
+              <a class="footer-highlight" href="/about#showroom-gallery">
                 <svg class="footer-icon" aria-hidden="true">
                   <use href="#footer-icon-shop" />
                 </svg>
@@ -1715,19 +1722,19 @@
             <ul class="footer-navigation" aria-label="Quick links">
               <li><svg class="footer-icon" aria-hidden="true">
                   <use href="#footer-icon-chevron" />
-                </svg><a href="index.html">Home</a></li>
+                </svg><a href="/">Home</a></li>
               <li><svg class="footer-icon" aria-hidden="true">
                   <use href="#footer-icon-chevron" />
-                </svg><a href="products.html">All Products</a></li>
+                </svg><a href="/products">All Products</a></li>
               <li><svg class="footer-icon" aria-hidden="true">
                   <use href="#footer-icon-chevron" />
-                </svg><a href="bulk-enquiry.html">Bulk Enquiry</a></li>
+                </svg><a href="/bulk-enquiry">Bulk Enquiry</a></li>
               <li><svg class="footer-icon" aria-hidden="true">
                   <use href="#footer-icon-chevron" />
-                </svg><a href="about.html">About Us</a></li>
+                </svg><a href="/about">About Us</a></li>
               <li><svg class="footer-icon" aria-hidden="true">
                   <use href="#footer-icon-chevron" />
-                </svg><a href="contact.html">Contact Us</a></li>
+                </svg><a href="/contact">Contact Us</a></li>
             </ul>
           </details>
         </div>
@@ -1741,29 +1748,29 @@
             <ul class="footer-navigation" aria-label="Product categories">
               <li><svg class="footer-icon" aria-hidden="true">
                   <use href="#footer-icon-chevron" />
-                </svg><a href="products.html?category=tiles">Tiles &amp; Wall Tiles</a></li>
+                </svg><a href="/products?category=tiles">Tiles &amp; Wall Tiles</a></li>
               <li><svg class="footer-icon" aria-hidden="true">
                   <use href="#footer-icon-chevron" />
-                </svg><a href="products.html?category=cement">Cement</a></li>
+                </svg><a href="/products?category=cement">Cement</a></li>
               <li>
                 <svg class="footer-icon" aria-hidden="true">
                   <use href="#footer-icon-chevron" />
                 </svg>
-                <span class="footer-category-pair"><a href="products.html?category=sand">Sand</a><span
-                    aria-hidden="true">&amp;</span><a href="products.html?category=aggregate">Aggregate</a></span>
+                <span class="footer-category-pair"><a href="/products?category=sand">Sand</a><span
+                    aria-hidden="true">&amp;</span><a href="/products?category=aggregate">Aggregate</a></span>
               </li>
               <li><svg class="footer-icon" aria-hidden="true">
                   <use href="#footer-icon-chevron" />
-                </svg><a href="products.html?category=bricks">Bricks &amp; Blocks</a></li>
+                </svg><a href="/products?category=bricks">Bricks &amp; Blocks</a></li>
               <li><svg class="footer-icon" aria-hidden="true">
                   <use href="#footer-icon-chevron" />
-                </svg><a href="products.html?category=steel">Steel &amp; TMT</a></li>
+                </svg><a href="/products?category=steel">Steel &amp; TMT</a></li>
               <li><svg class="footer-icon" aria-hidden="true">
                   <use href="#footer-icon-chevron" />
-                </svg><a href="products.html?category=plumbing">Plumbing &amp; Sanitary</a></li>
+                </svg><a href="/products?category=plumbing">Plumbing &amp; Sanitary</a></li>
               <li><svg class="footer-icon" aria-hidden="true">
                   <use href="#footer-icon-chevron" />
-                </svg><a href="products.html?category=electrical">Electrical Items</a></li>
+                </svg><a href="/products?category=electrical">Electrical Items</a></li>
             </ul>
           </details>
         </div>
@@ -1847,7 +1854,7 @@
           </span>
           <span class="footer-bar-sep" aria-hidden="true">|</span>
           <nav class="footer-site-links" aria-label="Footer support links">
-            <a href="contact.html">Help &amp; Support</a>
+            <a href="/contact">Help &amp; Support</a>
             <button type="button" class="smart-link-btn" style="color:#CBD5E1;font-size:0.82rem;margin-left:8px;" onclick="window.SahuPolish && window.SahuPolish.openFeedbackModal()">Website Feedback</button>
           </nav>
         </div>
@@ -1857,10 +1864,10 @@
   </footer>
 
   <!-- Scripts -->
-  <script src="js/main.js" defer></script>
-  <script src="js/showroom.js" defer></script>
+  <script src="js/main.js?v=2" defer></script>
+  <script src="js/showroom.js?v=2" defer></script>
   <script src="js/features/smart-search.js" defer></script>
-  <script src="js/features/smart-experience.js" defer></script>
+  <script src="js/features/smart-experience.js?v=2" defer></script>
   <script src="js/ui/polish.js" defer></script>
 </body>
 

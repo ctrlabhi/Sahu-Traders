@@ -1,73 +1,67 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://sahutraders.netlify.app/</loc>
+    <loc>https://sahutraders.co.in/</loc>
     <lastmod>2026-12-05</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://sahutraders.netlify.app/products.html</loc>
+    <loc>https://sahutraders.co.in/products</loc>
     <lastmod>2026-12-05</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://sahutraders.netlify.app/products.html?category=simpolo</loc>
+    <loc>https://sahutraders.co.in/products?category=simpolo</loc>
     <lastmod>2026-12-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://sahutraders.netlify.app/construction-calculators.html</loc>
+    <loc>https://sahutraders.co.in/construction-calculators</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://sahutraders.netlify.app/products.html?category=tiles</loc>
+    <loc>https://sahutraders.co.in/products?category=tiles</loc>
     <lastmod>2026-12-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://sahutraders.netlify.app/products.html?category=cement</loc>
+    <loc>https://sahutraders.co.in/products?category=cement</loc>
     <lastmod>2026-12-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://sahutraders.netlify.app/products.html?category=plumbing</loc>
+    <loc>https://sahutraders.co.in/products?category=plumbing</loc>
     <lastmod>2026-12-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://sahutraders.netlify.app/product-details.html</loc>
+    <loc>https://sahutraders.co.in/bulk-enquiry</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sahutraders.co.in/about</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sahutraders.co.in/enquiry</loc>
     <lastmod>2026-12-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://sahutraders.netlify.app/bulk-enquiry.html</loc>
-    <lastmod>2026-12-05</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://sahutraders.netlify.app/about.html</loc>
-    <lastmod>2026-12-05</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://sahutraders.netlify.app/enquiry.html</loc>
-    <lastmod>2026-12-05</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://sahutraders.netlify.app/contact.html</loc>
+    <loc>https://sahutraders.co.in/contact</loc>
     <lastmod>2026-12-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>

@@ -16,7 +16,7 @@ for (const file of fs.readdirSync(root, { withFileTypes: true })) {
   const location = path.join(root, file.name);
   const original = fs.readFileSync(location, 'utf8');
   const newline = original.includes('\r\n') ? '\r\n' : '\n';
-  const stylesheet = '<link rel="stylesheet" href="css/footer.css">';
+  const stylesheet = '<link rel="stylesheet" href="/css/footer.css">';
   if (!footerPattern.test(original) || !original.includes('</head>')) {
     throw new Error(`Cannot find the footer and page head in ${file.name}.`);
   }

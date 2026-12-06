@@ -34,7 +34,7 @@ function renderProductCard(item) {
   return `
     <article class="product-item-card${item.cement ? ' cement-product-card' : ''}${isSimpolo ? ' simpolo-product-card' : ''}" data-id="${item.id}" data-unit="${escapeHtml(unit)}">
       <div class="product-item-thumb">
-        <a href="product-details.html?id=${item.id}" aria-label="View details for ${escapeHtml(item.name)}">
+        <a href="/product-details?id=${item.id}" aria-label="View details for ${escapeHtml(item.name)}">
           ${item.cement && !hasCementPhoto ? cementPhotoFallback() : `<img src="${thumb}" alt="" ${item.imageWidth ? `width="${item.imageWidth}" height="${item.imageHeight}"` : ''} loading="lazy" decoding="async"${hasCementPhoto ? ' data-cement-photo' : ''}>`}
         </a>
         ${item.cement ? '' : `<span class="product-badge">${escapeHtml(productCardBadge(item))}</span>`}
@@ -47,7 +47,7 @@ function renderProductCard(item) {
           <p class="product-image-note">${productImageNote(thumb, item)}</p>
           <span class="product-cat-label">${escapeHtml(categoryLabel)}</span>`}
         <h3 class="product-item-title">
-          <a href="product-details.html?id=${item.id}">${escapeHtml(item.name)}</a>
+          <a href="/product-details?id=${item.id}">${escapeHtml(item.name)}</a>
         </h3>
         ${item.cement ? `<p class="cement-card-pack">${escapeHtml([
           categoryLabel, item.cement.grade && `Grade ${item.cement.grade}`, item.cement.packLabel
@@ -85,7 +85,7 @@ function renderProductCard(item) {
             <span>Buy Now</span>
           </button>
         </div>
-        <a href="product-details.html?id=${item.id}" class="product-card-details-link">
+        <a href="/product-details?id=${item.id}" class="product-card-details-link">
           Product Details &rarr;
         </a>
       </div>

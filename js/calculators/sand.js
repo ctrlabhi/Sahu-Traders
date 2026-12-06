@@ -89,7 +89,7 @@
           <div class="calc-btn-row">
             <button type="submit" class="calc-btn-primary">Calculate</button>
             <button type="button" class="calc-btn-secondary" id="scReset">Reset</button>
-            <a href="products.html?category=sand" class="calc-btn-link">Browse Sand (Balu) &rarr;</a>
+            <a href="/products?category=sand" class="calc-btn-link">Browse Sand (Balu) &rarr;</a>
           </div>
         </form>
 

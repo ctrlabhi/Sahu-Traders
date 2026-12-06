@@ -39,7 +39,8 @@ document.addEventListener('DOMContentLoaded', async () => {
     window.SahuSmartSearch.loadAliases();
     window.SahuSmartSearch.prepareIndex(products);
   }
-  const shortlistIds = (new URLSearchParams(window.location.search).get('shortlist') || '').split(',').map(s => s.trim()).filter(Boolean);
+  const shortlist = new URLSearchParams(location.search).get('shortlist');
+  const shortlistIds = (shortlist || '').split(',').map(s => s.trim()).filter(Boolean);
   const didYouMeanBar = document.getElementById('didYouMeanBar');
   const activeFilterChips = document.getElementById('activeFilterChips');
   const discoverSection = document.getElementById('discoverSection');
@@ -483,6 +484,7 @@ document.addEventListener('DOMContentLoaded', async () => {
   // URL Synchronization and History State Management
   function syncUrlWithState() {
     const params = new URLSearchParams();
+    if (shortlistIds.length) params.set('shortlist', shortlist);
     if (activeCategory && activeCategory !== 'all') {
       params.set('category', activeCategory);
     }
@@ -511,16 +513,20 @@ document.addEventListener('DOMContentLoaded', async () => {
       params.set('sort', currentSort);
     }
     const newQuery = params.toString();
-    const newUrl = window.location.pathname + (newQuery ? `?${newQuery}` : '');
-    try {
-      window.history.pushState({ category: activeCategory, sub: activeSubfilter, search: currentSearch, sort: currentSort }, '', newUrl);
-    } catch (e) {}
+    const newUrl = '/products' + (newQuery ? `?${newQuery}` : '') + location.hash;
+    if (newUrl !== location.pathname + location.search + location.hash) {
+      history.pushState(null, '', newUrl);
+    }
 
     updatePrimaryNavigation(activeCategory);
     updatePageHeaderTitle();
   }
 
   function updatePageHeaderTitle() {
+    const categoryButton = [...filterBtns].find(button => button.dataset.category === activeCategory);
+    updatePageCanonical(categoryButton && activeCategory !== 'all'
+      ? `/products?category=${encodeURIComponent(activeCategory)}`
+      : '/products');
     const sectionTitleEl = document.querySelector('.section-title');
     if (sectionTitleEl) {
       if (activeCategory === 'simpolo') {
@@ -530,8 +536,7 @@ document.addEventListener('DOMContentLoaded', async () => {
         sectionTitleEl.textContent = 'Cement Catalogue';
         document.title = 'Cement Catalogue | Sahu Traders';
       } else if (activeCategory !== 'all') {
-        const catBtn = Array.from(filterBtns).find(b => b.dataset.category === activeCategory);
-        const catName = catBtn ? catBtn.querySelector('span')?.textContent : activeCategory;
+        const catName = categoryButton?.querySelector('span')?.textContent || activeCategory;
         sectionTitleEl.textContent = `${catName} Catalogue & Rates`;
         document.title = `${catName} | Sahu Traders - Kothia, Samastipur`;
       } else {
@@ -831,7 +836,7 @@ document.addEventListener('DOMContentLoaded', async () => {
           <p style="color: #64748B; font-size: 0.9rem; margin-bottom: 18px;">Try adjusting your search or filters, browse all categories, or request this product directly from Sahu Traders.</p>
           <div style="display:flex;gap:10px;justify-content:center;flex-wrap:wrap;">
             <button type="button" class="smart-btn-navy" id="emptyClearBtn">Clear Filters</button>
-            <a href="products.html" class="smart-btn-outline">Browse All Products</a>
+            <a href="/products" class="smart-btn-outline">Browse All Products</a>
             <a href="https://wa.me/919430047804?text=${encodeURIComponent(waQuery)}" target="_blank" rel="noopener noreferrer" class="smart-btn-wa">Request This Product on WhatsApp</a>
           </div>
         </div>

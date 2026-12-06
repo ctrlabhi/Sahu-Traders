@@ -110,7 +110,8 @@
     function renderModal() {
       const savedIds = getSavedIds();
       const savedItems = savedIds.map(id => catalog.find(p => p.id === id)).filter(Boolean);
-      const shareUrl = `${window.location.origin}${window.location.pathname.replace(/[^/]*$/, 'products.html')}?shortlist=${encodeURIComponent(savedIds.slice(0, 25).join(','))}`;
+      const shareUrl = new URL('/products', location.origin);
+      shareUrl.searchParams.set('shortlist', savedIds.slice(0, 25).join(','));
       const listText = savedItems.map((p, i) => `${i + 1}. ${p.name} (${p.price ? `₹${p.price}/${p.unit}` : 'Contact for Price'})`).join('\n');
 
       modal.innerHTML = `
@@ -125,7 +126,7 @@
                 <div class="shortlist-row">
                   <img src="${esc(p.thumbnail || p.images?.[0] || p.image || 'assets/images/products/photo-unavailable.svg')}" alt="" width="52" height="52">
                   <div class="shortlist-info">
-                    <a href="product-details.html?id=${esc(p.id)}"><strong>${esc(p.name)}</strong></a>
+                    <a href="/product-details?id=${esc(p.id)}"><strong>${esc(p.name)}</strong></a>
                     <span>${p.price ? `₹${p.price.toLocaleString('en-IN')} / ${esc(p.unit)}` : 'Contact for Price'}</span>
                   </div>
                   <div class="shortlist-row-actions">
@@ -146,7 +147,7 @@
             <div class="smart-empty-state">
               <p><strong>No Saved Products Yet</strong></p>
               <p>Tap the heart icon on any product to save it here for quick comparison or sharing.</p>
-              <a href="products.html" class="smart-btn-primary">Explore Products</a>
+              <a href="/products" class="smart-btn-primary">Explore Products</a>
             </div>
           `}
           <div class="shortlist-io-box">
@@ -171,7 +172,7 @@
         savedItems.forEach(p => CartManager.addItem(p.id, p.minimumQuantity || 1));
       });
       modal.querySelector('#slCopyLink')?.addEventListener('click', () => {
-        if (navigator.clipboard) navigator.clipboard.writeText(shareUrl);
+        if (navigator.clipboard) navigator.clipboard.writeText(shareUrl.href);
         if (typeof showToast === 'function') showToast('Shareable shortlist link copied.');
       });
       modal.querySelector('#slCopyList')?.addEventListener('click', () => {
@@ -283,12 +284,12 @@
         const shown = matches.slice(0, 6);
         body = `<h3>Step 5 of 5: Matching Products (${matches.length})</h3>
           ${shown.length ? `<div class="finder-results">${shown.map(p => `
-            <a href="product-details.html?id=${esc(p.id)}" class="finder-result-item">
+            <a href="/product-details?id=${esc(p.id)}" class="finder-result-item">
               <img src="${esc(p.thumbnail || p.images?.[0] || p.image || 'assets/images/products/photo-unavailable.svg')}" alt="" width="56" height="56">
               <div><strong>${esc(p.name)}</strong><span>${p.price ? `₹${p.price}/${esc(p.unit)}` : 'Contact for Price'}</span></div>
             </a>
           `).join('')}</div>` : '<p>No exact matches found for this combination. Try skipping a preference or browsing the full category.</p>'}
-          <div style="margin-top:12px;"><a href="products.html${state.category ? `?category=${encodeURIComponent(state.category)}` : ''}" class="smart-btn-primary">Browse Matching Products &rarr;</a></div>`;
+          <div style="margin-top:12px;"><a href="/products${state.category ? `?category=${encodeURIComponent(state.category)}` : ''}" class="smart-btn-primary">Browse Matching Products &rarr;</a></div>`;
       }
 
       modal.innerHTML = `

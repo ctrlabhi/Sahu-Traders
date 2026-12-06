@@ -122,7 +122,7 @@
           <div class="calc-btn-row">
             <button type="submit" class="calc-btn-primary">Calculate</button>
             <button type="button" class="calc-btn-secondary" id="bcReset">Reset</button>
-            <a href="products.html?category=bricks" class="calc-btn-link">Browse Bricks &amp; Blocks &rarr;</a>
+            <a href="/products?category=bricks" class="calc-btn-link">Browse Bricks &amp; Blocks &rarr;</a>
           </div>
         </form>
 

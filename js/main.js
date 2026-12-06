@@ -44,6 +44,19 @@ function productImageNote(image, product) {
   return image?.includes('/products/tiles/tile-') ? 'Illustrative tile sample' : 'Representative image';
 }
 
+document.addEventListener('error', event => {
+  const image = event.target;
+  if (!(image instanceof HTMLImageElement) || image.hasAttribute('data-cement-photo')) return;
+  const failed = new URL(image.currentSrc || image.src, location.href);
+  const fallback = '/assets/images/products/photo-unavailable.svg';
+  if (failed.origin !== location.origin || !failed.pathname.startsWith('/assets/images/products/') || failed.pathname === fallback) return;
+  image.removeAttribute('srcset');
+  image.src = fallback;
+  const note = image.closest('.product-item-card')?.querySelector('.product-image-note')
+    || (image.id === 'mainGalleryImg' ? document.getElementById('galleryImageNote') : null);
+  if (note) note.textContent = productImageNote(fallback);
+}, true);
+
 const DECIMAL_UNITS = new Set(['ton', 'kg', 'sq. ft.', 'cft', 'meter']);
 
 function isDecimalUnit(unit) {
@@ -157,7 +170,7 @@ const CartManager = {
     } catch (e) {
       console.error('Error saving Buy Now item', e);
     }
-    window.location.href = 'checkout.html?mode=buynow';
+    window.location.href = '/checkout?mode=buynow';
   },
 
   removeItem(productId) {
@@ -213,7 +226,7 @@ function showToast(message, showViewCart = false) {
   toast.innerHTML = `
     <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#FF7800" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
     <span>${escapeHtml(message)}</span>
-    ${showViewCart ? '<a href="cart.html" class="toast-cart-link">View Cart</a>' : ''}
+    ${showViewCart ? '<a href="/cart" class="toast-cart-link">View Cart</a>' : ''}
   `;
   toast.classList.add('show');
   clearTimeout(toast._timer);
@@ -239,39 +252,57 @@ function initHeroSlider() {
   let paused = motion.matches;
   let hovering = false;
   let touchStart;
+  let pending = false;
+  let selection = 0;
+  const slideImages = new Map();
 
-  function hydrateSlide(idx) {
-    const slide = slides[(idx + slides.length) % slides.length];
-    if (!slide) return;
-    slide.querySelectorAll('img[data-src]').forEach(img => {
-      if (img.dataset.srcset) {
-        img.srcset = img.dataset.srcset;
-        img.removeAttribute('data-srcset');
+  function prepareSlide(index) {
+    if (slideImages.has(index)) return slideImages.get(index);
+    const image = slides[index].querySelector('.hero-showcase-img');
+    if (image.dataset.srcset) image.srcset = image.dataset.srcset;
+    if (image.dataset.src) image.src = image.dataset.src;
+
+    const ready = image.decode().catch(async () => {
+      const source = image.closest('picture')?.querySelector('source');
+      if (source) {
+        image.removeAttribute('srcset');
+        source.remove();
+        try {
+          await image.decode();
+          return;
+        } catch {}
       }
-      img.src = img.dataset.src;
-      img.removeAttribute('data-src');
-    });
+      image.removeAttribute('srcset');
+      image.src = '/assets/images/products/photo-unavailable.svg';
+      await image.decode().catch(() => { image.hidden = true; });
+    }).finally(() => image.removeAttribute('data-pending'));
+    slideImages.set(index, ready);
+    return ready;
   }
 
   function schedule() {
     clearTimeout(timer);
-    if (paused || document.hidden) return;
+    if (paused || pending || hovering || document.hidden || slider.contains(document.activeElement)) return;
     timer = setTimeout(() => show(current + 1), 4500);
   }
 
-  function show(index) {
-    current = (index + slides.length) % slides.length;
-    hydrateSlide(current);
-    hydrateSlide(current + 1);
+  async function show(index) {
+    const request = ++selection;
+    const target = (index + slides.length) % slides.length;
+    pending = true;
+    clearTimeout(timer);
+    await prepareSlide(target);
+    if (request !== selection) return;
+    pending = false;
+    current = target;
     slides.forEach((slide, i) => slide.classList.toggle('active', i === current));
     dots.forEach((dot, i) => {
       dot.classList.toggle('active', i === current);
       dot.setAttribute('aria-current', String(i === current));
     });
     schedule();
+    if (!paused) prepareSlide((current + 1) % slides.length);
   }
-
-  setTimeout(() => hydrateSlide(1), 2200);
 
   function setPaused(value) {
     paused = value;
@@ -346,10 +377,10 @@ function initSearch() {
         html += `<div class="search-group-label"><span>Recent Searches${!histEnabled ? ' (Paused)' : ''}</span><span><button type="button" class="search-group-action" data-toggle-history>${histEnabled ? 'Pause History' : 'Enable History'}</button>${recents.length ? ' · <button type="button" class="search-group-action" data-clear-history>Clear All</button>' : ''}</span></div>`;
       }
       if (recents.length) {
-        html += `<div class="search-chip-row">${recents.map(q => `<span class="search-quick-chip"><a href="products.html?search=${encodeURIComponent(q)}" style="color:inherit;text-decoration:none;">${escapeHtml(q)}</a><button type="button" class="search-chip-rm" data-rm-recent="${escapeHtml(q)}" aria-label="Remove">✕</button></span>`).join('')}</div>`;
+        html += `<div class="search-chip-row">${recents.map(q => `<span class="search-quick-chip"><a href="/products?search=${encodeURIComponent(q)}" style="color:inherit;text-decoration:none;">${escapeHtml(q)}</a><button type="button" class="search-chip-rm" data-rm-recent="${escapeHtml(q)}" aria-label="Remove">✕</button></span>`).join('')}</div>`;
       }
       html += `<div class="search-group-label"><span>Popular Categories &amp; Materials</span></div>`;
-      html += `<div class="search-chip-row">${POPULAR_SEARCHES.map(q => `<a href="products.html?search=${encodeURIComponent(q)}" class="search-quick-chip">${escapeHtml(q)}</a>`).join('')}</div>`;
+      html += `<div class="search-chip-row">${POPULAR_SEARCHES.map(q => `<a href="/products?search=${encodeURIComponent(q)}" class="search-quick-chip">${escapeHtml(q)}</a>`).join('')}</div>`;
       dropdown.innerHTML = html;
       dropdown.classList.add('active');
     }
@@ -408,9 +439,9 @@ function initSearch() {
           dropdown.innerHTML = `
             <div style="padding: 14px; text-align: center; color: #64748B; font-size: 0.85rem;">
               No exact match for "<strong>${escapeHtml(rawQuery)}</strong>".
-              ${didYouMean ? `<div style="margin-top:6px;">Did you mean <a href="products.html?search=${encodeURIComponent(didYouMean)}" style="color:#FF7900;font-weight:700;">"${escapeHtml(didYouMean)}"</a>?</div>` : ''}
+              ${didYouMean ? `<div style="margin-top:6px;">Did you mean <a href="/products?search=${encodeURIComponent(didYouMean)}" style="color:#FF7900;font-weight:700;">"${escapeHtml(didYouMean)}"</a>?</div>` : ''}
             </div>
-            <a class="search-view-all-link" href="products.html?search=${encodeURIComponent(rawQuery)}">Search in Full Catalogue &rarr;</a>
+            <a class="search-view-all-link" href="/products?search=${encodeURIComponent(rawQuery)}">Search in Full Catalogue &rarr;</a>
           `;
           dropdown.classList.add('active');
           return;
@@ -422,8 +453,8 @@ function initSearch() {
         let html = '';
         if (catMatches.length || brandMatches.length) {
           html += `<div class="search-group-label"><span>Categories &amp; Brands</span></div><div class="search-chip-row">`;
-          catMatches.forEach(c => { html += `<a class="search-quick-chip" href="products.html?search=${encodeURIComponent(c)}">${escapeHtml(c)}</a>`; });
-          brandMatches.forEach(b => { html += `<a class="search-quick-chip" href="products.html?brand=${encodeURIComponent(b)}">${escapeHtml(b)}</a>`; });
+          catMatches.forEach(c => { html += `<a class="search-quick-chip" href="/products?search=${encodeURIComponent(c)}">${escapeHtml(c)}</a>`; });
+          brandMatches.forEach(b => { html += `<a class="search-quick-chip" href="/products?brand=${encodeURIComponent(b)}">${escapeHtml(b)}</a>`; });
           html += `</div>`;
         }
         html += `<div class="search-group-label"><span>Matching Products (${allMatches.length})</span></div>`;
@@ -431,7 +462,7 @@ function initSearch() {
           const thumb = item.thumbnail || (item.images && item.images[0]) || item.image || 'assets/images/products/photo-unavailable.svg';
           const priceDisplay = item.price ? `₹${item.price.toLocaleString('en-IN')}/${item.unit}` : 'Contact for Price';
           return `
-            <a class="search-suggestion-item" href="product-details.html?id=${encodeURIComponent(item.id)}">
+            <a class="search-suggestion-item" href="/product-details?id=${encodeURIComponent(item.id)}">
               <img src="${thumb}" alt="" width="44" height="44" class="search-suggestion-img">
               <div class="search-suggestion-info">
                 <div class="search-suggestion-name">${highlightMatch(item.name, rawQuery)}</div>
@@ -440,7 +471,7 @@ function initSearch() {
             </a>
           `;
         }).join('');
-        html += `<a class="search-view-all-link" href="products.html?search=${encodeURIComponent(rawQuery)}">View All ${allMatches.length} Results &rarr;</a>`;
+        html += `<a class="search-view-all-link" href="/products?search=${encodeURIComponent(rawQuery)}">View All ${allMatches.length} Results &rarr;</a>`;
 
         dropdown.innerHTML = html;
         dropdown.classList.add('active');
@@ -463,7 +494,7 @@ function initSearch() {
       if (e) e.preventDefault();
       const query = input.value.trim();
       if (query) {
-        window.location.href = `products.html?search=${encodeURIComponent(query)}`;
+        window.location.href = `/products?search=${encodeURIComponent(query)}`;
       }
     };
 
@@ -540,15 +571,33 @@ function connectDrawer({ panel, opener, closer, backdrop, breakpoint, openClass,
   return close;
 }
 
+function sitePagePath(path) {
+  if (path === '/index.html') return '/';
+  return path.replace(/\.html$/, '');
+}
+
+function normalizeLegacyPageUrl() {
+  const { pathname, search, hash } = location;
+  if (!/^\/(?:index|about|bulk-enquiry|cart|checkout|construction-calculators|contact|enquiry|product-details|products)\.html$/.test(pathname)) return;
+  history.replaceState(history.state, '', sitePagePath(pathname) + search + hash);
+}
+
+function updatePageCanonical(path) {
+  const canonical = document.querySelector('link[rel="canonical"]');
+  if (!canonical) return;
+  canonical.href = new URL(path, canonical.href).href;
+  document.querySelector('meta[property="og:url"]')?.setAttribute('content', canonical.href);
+}
+
 function updatePrimaryNavigation(category) {
   const nav = document.getElementById('main-navigation');
   if (!nav) return;
 
-  const page = location.pathname.split('/').at(-1) || 'index.html';
-  const isCatalogue = page === 'products.html';
+  const page = sitePagePath(location.pathname);
+  const isCatalogue = page === '/products';
   const currentCategory = category ?? (isCatalogue ? new URLSearchParams(location.search).get('category') || 'all' : '');
   const parentCategory = ({ simpolo: 'tiles', aggregate: 'sand' })[currentCategory] || currentCategory;
-  const showroom = page === 'about.html' && location.hash === '#showroom-gallery';
+  const showroom = page === '/about' && location.hash === '#showroom-gallery';
   const categories = nav.querySelector('.mobile-nav-categories');
 
   function markCurrent(link, current) {
@@ -559,7 +608,7 @@ function updatePrimaryNavigation(category) {
   for (const link of nav.querySelectorAll('.nav-list > .nav-item > .nav-link, .nav-link-group > .nav-link')) {
     const url = new URL(link.href);
     const linkCategory = url.searchParams.get('category');
-    const linkPage = url.pathname.split('/').at(-1);
+    const linkPage = sitePagePath(url.pathname);
     let current;
     if (linkCategory && linkCategory === parentCategory) {
       current = isCatalogue && linkCategory === currentCategory ? 'page' : 'location';
@@ -571,10 +620,10 @@ function updatePrimaryNavigation(category) {
 
   for (const link of nav.querySelectorAll('.dropdown-menu a, .mobile-nav-categories a')) {
     const url = new URL(link.href);
-    const linkPage = url.pathname.split('/').at(-1);
+    const linkPage = sitePagePath(url.pathname);
     const linkCategory = url.searchParams.get('category') || 'all';
-    const isCategory = linkPage === 'products.html' && currentCategory === linkCategory;
-    const isAbout = linkPage === 'about.html' && page === 'about.html' && url.hash === location.hash;
+    const isCategory = linkPage === '/products' && currentCategory === linkCategory;
+    const isAbout = linkPage === '/about' && page === '/about' && url.hash === location.hash;
     markCurrent(link, isCategory ? (isCatalogue ? 'page' : 'location') : (isAbout ? 'page' : ''));
   }
 
@@ -587,15 +636,9 @@ function updatePrimaryNavigation(category) {
 function initNavigationDropdowns(list) {
   const desktop = matchMedia('(width >= 1024px)');
   const dropdowns = [
-    ['tiles', 'products.html?category=tiles', 'Tiles options', [
-      ['products.html?category=tiles', 'All Tiles'], ['products.html?category=simpolo', 'Simpolo Tiles']
-    ]],
-    ['aggregates', 'products.html?category=sand', 'Sand and aggregate options', [
-      ['products.html?category=sand', 'Sand (Balu)'], ['products.html?category=aggregate', 'Aggregate (Gitti)']
-    ]],
-    ['about', 'about.html', 'About Sahu Traders options', [
-      ['about.html', 'About Sahu Traders'], ['about.html#showroom-gallery', 'Showroom Gallery']
-    ]]
+    ['tiles', '/products?category=tiles', 'Tiles options'],
+    ['aggregates', '/products?category=sand', 'Sand and aggregate options'],
+    ['about', '/about', 'About Sahu Traders options']
   ];
   let active;
   let hoverTimeout;
@@ -603,6 +646,7 @@ function initNavigationDropdowns(list) {
   function close() {
     clearTimeout(hoverTimeout);
     if (!active) return;
+    active.item.classList.remove('dropdown-open');
     active.menu.hidden = true;
     active.button.setAttribute('aria-expanded', 'false');
     active = undefined;
@@ -611,24 +655,31 @@ function initNavigationDropdowns(list) {
   function open(dropdown, manual) {
     if (!desktop.matches) return;
     close();
+    dropdown.item.classList.add('dropdown-open');
     dropdown.menu.hidden = false;
     dropdown.button.setAttribute('aria-expanded', 'true');
     active = { ...dropdown, manual };
   }
 
-  for (const [id, href, label, links] of dropdowns) {
+  for (const [id, href, label] of dropdowns) {
     const link = list.querySelector(`:scope > .nav-item > a[href="${href}"]`);
     if (!link) continue;
     const item = link.parentElement;
+    const menu = item.querySelector('.dropdown-menu');
+    if (!menu) continue;
+    menu.id = `nav-${id}`;
+    menu.hidden = true;
     const group = document.createElement('div');
     group.className = 'nav-link-group';
     link.replaceWith(group);
     group.append(link);
-    group.insertAdjacentHTML('beforeend', `<button class="nav-disclosure" type="button" aria-label="${label}" aria-expanded="false" aria-controls="nav-${id}"><span aria-hidden="true"></span></button>`);
-    item.insertAdjacentHTML('beforeend', `<ul class="dropdown-menu" id="nav-${id}" hidden>${links.map(([url, title]) =>
-      `<li class="dropdown-item"><a href="${url}">${title}</a></li>`).join('')}</ul>`);
+    group.insertAdjacentHTML('beforeend', `<button class="nav-disclosure" type="button" aria-label="${label}" aria-expanded="false" aria-controls="nav-${id}"></button>`);
     const button = group.querySelector('button');
-    const menu = item.querySelector('.dropdown-menu');
+    const caret = link.querySelector('.arrow-down');
+    if (caret) {
+      caret.setAttribute('aria-hidden', 'true');
+      button.append(caret);
+    }
     const dropdown = { item, button, menu };
 
     item.addEventListener('pointerenter', event => {
@@ -683,7 +734,7 @@ function initPrimaryNavigation() {
   const list = panel.querySelector('.nav-list');
   const categoryGroup = document.createElement('li');
   categoryGroup.className = 'nav-item mobile-only-nav';
-  categoryGroup.innerHTML = '<details class="mobile-nav-categories"><summary>Product Categories</summary><ul><li><a class="nav-link" href="products.html">All Materials</a></li><li><a class="nav-link" href="products.html?category=simpolo">Simpolo Tiles</a></li></ul></details>';
+  categoryGroup.innerHTML = '<details class="mobile-nav-categories"><summary>Product Categories</summary><ul><li><a class="nav-link" href="/products">All Materials</a></li><li><a class="nav-link" href="/products?category=simpolo">Simpolo Tiles</a></li></ul></details>';
   const categoryList = categoryGroup.querySelector('ul');
   list.querySelectorAll(':scope > .nav-item > a[href*="category="]').forEach(link => {
     const navItem = link.closest('.nav-item');
@@ -699,14 +750,14 @@ function initPrimaryNavigation() {
     item.append(copy);
     categoryList.append(item);
     if (category === 'sand') {
-      categoryList.insertAdjacentHTML('beforeend', '<li><a class="nav-link" href="products.html?category=aggregate">Aggregate (Gitti)</a></li>');
+      categoryList.insertAdjacentHTML('beforeend', '<li><a class="nav-link" href="/products?category=aggregate">Aggregate (Gitti)</a></li>');
     }
   });
   list.firstElementChild.after(categoryGroup);
-  list.insertAdjacentHTML('beforeend', '<li class="nav-item mobile-only-nav"><a class="nav-link" href="about.html#showroom-gallery">Showroom</a></li><li class="nav-item mobile-only-nav"><a class="nav-link" href="enquiry.html">Send an Enquiry</a></li>');
+  list.insertAdjacentHTML('beforeend', '<li class="nav-item mobile-only-nav"><a class="nav-link" href="/about#showroom-gallery">Showroom</a></li><li class="nav-item mobile-only-nav"><a class="nav-link" href="/enquiry">Send an Enquiry</a></li>');
   initNavigationDropdowns(list);
   updatePrimaryNavigation();
-  if (location.pathname.endsWith('/about.html')) {
+  if (sitePagePath(location.pathname) === '/about') {
     window.addEventListener('hashchange', () => updatePrimaryNavigation());
   }
 
@@ -933,12 +984,13 @@ function initSiteFooter() {
 
 // Initialize on DOMContentLoaded
 document.addEventListener('DOMContentLoaded', async () => {
+  normalizeLegacyPageUrl();
+  initHeroSlider();
   initSiteFooter();
   initPrimaryNavigation();
   initLiveClock();
   initBusinessLocation();
   CartManager.updateBadge();
-  initHeroSlider();
   initSearch();
   if (document.getElementById('featuredProductsGrid')) {
     await loadFeaturedCatalog();

@@ -157,7 +157,7 @@
             <button type="submit" class="calc-btn-primary">Calculate</button>
             <button type="button" class="calc-btn-secondary" id="tcReset">Reset</button>
             <button type="button" class="calc-btn-outline" id="tcAddRoom">+ Add Room to Multi-Room List</button>
-            <a href="products.html?category=tiles" class="calc-btn-link">Browse Tiles &rarr;</a>
+            <a href="/products?category=tiles" class="calc-btn-link">Browse Tiles &rarr;</a>
           </div>
         </form>
 
