@@ -9,7 +9,7 @@ let catalogRequest;
 let featuredRequest;
 
 function loadGlobalCatalog() {
-  catalogRequest ??= fetch('data/products.json')
+  catalogRequest ??= fetch('/data/products.json')
     .then(response => {
       if (!response.ok) throw new Error(`Catalogue HTTP ${response.status}`);
       return response.json();
@@ -24,7 +24,7 @@ function loadGlobalCatalog() {
 
 function loadFeaturedCatalog() {
   if (GLOBAL_CATALOG.length > 0) return Promise.resolve(GLOBAL_CATALOG);
-  featuredRequest ??= fetch('data/featured-products.json')
+  featuredRequest ??= fetch('/data/featured-products.json')
     .then(response => {
       if (!response.ok) throw new Error(`Featured HTTP ${response.status}`);
       return response.json();
@@ -466,10 +466,11 @@ function initSearch() {
         }
         html += `<div class="search-group-label"><span>Matching Products (${allMatches.length})</span></div>`;
         html += matches.map(item => {
-          const thumb = item.thumbnail || (item.images && item.images[0]) || item.image || '/assets/images/products/photo-unavailable.svg';
+          let thumb = item.thumbnail || (item.images && item.images[0]) || item.image || '/assets/images/products/photo-unavailable.svg';
+          if (thumb && !thumb.startsWith('/') && !thumb.startsWith('http') && !thumb.startsWith('data:')) thumb = '/' + thumb;
           const priceDisplay = item.price ? `₹${item.price.toLocaleString('en-IN')}/${item.unit}` : 'Contact for Price';
           return `
-            <a class="search-suggestion-item" href="/product-details?id=${encodeURIComponent(item.id)}">
+            <a class="search-suggestion-item" href="/product-details.html?id=${encodeURIComponent(item.id)}">
               <img src="${thumb}" alt="" width="44" height="44" class="search-suggestion-img">
               <div class="search-suggestion-info">
                 <div class="search-suggestion-name">${highlightMatch(item.name, rawQuery)}</div>
@@ -584,6 +585,7 @@ function sitePagePath(path) {
 }
 
 function normalizeLegacyPageUrl() {
+  if (/^(127\.0\.0\.1|localhost)$/i.test(location.hostname)) return;
   const { pathname, search, hash } = location;
   if (!/^\/(?:index|about|bulk-enquiry|cart|checkout|construction-calculators|contact|enquiry|product-details|products)\.html$/.test(pathname)) return;
   history.replaceState(history.state, '', sitePagePath(pathname) + search + hash);
@@ -930,12 +932,13 @@ function initFeaturedProducts() {
     const priceTag = card.querySelector('.featured-card-indicative');
     const body = card.querySelector('.featured-card-body');
     const note = document.createElement('p');
-    const subtotal = document.createElement('p');
     const initialQuantity = product.minimumQuantity || 1;
     const hasPrice = product.price != null;
 
     card.querySelector('.featured-card-title a').textContent = product.name;
-    image.src = product.thumbnail || product.images?.[0] || product.image;
+    let imgSrc = product.thumbnail || product.images?.[0] || product.image;
+    if (imgSrc && !imgSrc.startsWith('/') && !imgSrc.startsWith('http') && !imgSrc.startsWith('data:')) imgSrc = '/' + imgSrc;
+    image.src = imgSrc;
     image.alt = '';
     image.closest('a').setAttribute('aria-label', `View ${product.name}`);
     badge.textContent = product.brandStatus === 'confirmed' ? product.brand : (product.subcategory || product.category);
@@ -945,30 +948,40 @@ function initFeaturedProducts() {
     note.className = 'product-image-note';
     note.textContent = productImageNote(image.getAttribute('src'), product);
     body.prepend(note);
-    subtotal.className = 'card-subtotal-text';
-    subtotal.hidden = !hasPrice;
-    body.insertBefore(subtotal, card.querySelector('.featured-card-qty-row'));
-    input.value = initialQuantity;
 
-    function updateSubtotal() {
-      if (hasPrice) subtotal.textContent = `Est. subtotal ₹ ${(product.price * normalizeQuantity(input.value, initialQuantity, product.unit)).toLocaleString('en-IN')}`;
-    }
-    function setQuantity(value) {
-      input.value = normalizeQuantity(value, initialQuantity, product.unit);
+    card.style.cursor = 'pointer';
+    card.addEventListener('click', e => {
+      if (e.target.closest('a, button, input')) return;
+      window.location.href = `/product-details.html?id=${encodeURIComponent(productId)}`;
+    });
+
+    if (minusBtn && plusBtn && input && addBtn) {
+      const subtotal = document.createElement('p');
+      subtotal.className = 'card-subtotal-text';
+      subtotal.hidden = !hasPrice;
+      body.insertBefore(subtotal, card.querySelector('.featured-card-qty-row'));
+      input.value = initialQuantity;
+
+      const updateSubtotal = () => {
+        if (hasPrice) subtotal.textContent = `Est. subtotal ₹ ${(product.price * normalizeQuantity(input.value, initialQuantity, product.unit)).toLocaleString('en-IN')}`;
+      };
+      const setQuantity = value => {
+        input.value = normalizeQuantity(value, initialQuantity, product.unit);
+        updateSubtotal();
+      };
       updateSubtotal();
-    }
-    updateSubtotal();
 
-    const stepDelta = isDecimalUnit(product.unit) && String(product.unit).toLowerCase() === 'ton' ? 0.5 : 1;
-    minusBtn.addEventListener('click', () => setQuantity(normalizeQuantity(input.value, initialQuantity, product.unit) - stepDelta));
-    plusBtn.addEventListener('click', () => setQuantity(normalizeQuantity(input.value, initialQuantity, product.unit) + stepDelta));
-    input.addEventListener('input', updateSubtotal);
-    input.addEventListener('change', () => setQuantity(input.value));
-    addBtn.addEventListener('click', () => CartManager.addItem(productId, normalizeQuantity(input.value, initialQuantity, product.unit)));
+      const stepDelta = isDecimalUnit(product.unit) && String(product.unit).toLowerCase() === 'ton' ? 0.5 : 1;
+      minusBtn.addEventListener('click', () => setQuantity(normalizeQuantity(input.value, initialQuantity, product.unit) - stepDelta));
+      plusBtn.addEventListener('click', () => setQuantity(normalizeQuantity(input.value, initialQuantity, product.unit) + stepDelta));
+      input.addEventListener('input', updateSubtotal);
+      input.addEventListener('change', () => setQuantity(input.value));
+      addBtn.addEventListener('click', () => CartManager.addItem(productId, normalizeQuantity(input.value, initialQuantity, product.unit)));
 
-    let buyNowBtn = card.querySelector('.featured-buy-now-btn');
-    if (buyNowBtn) {
-      buyNowBtn.addEventListener('click', () => CartManager.buyNow(productId, normalizeQuantity(input.value, initialQuantity, product.unit)));
+      const buyNowBtn = card.querySelector('.featured-buy-now-btn');
+      if (buyNowBtn) {
+        buyNowBtn.addEventListener('click', () => CartManager.buyNow(productId, normalizeQuantity(input.value, initialQuantity, product.unit)));
+      }
     }
   });
 }
@@ -999,7 +1012,7 @@ document.addEventListener('DOMContentLoaded', async () => {
   initBusinessLocation();
   CartManager.updateBadge();
   initSearch();
-  if (document.getElementById('featuredProductsGrid')) {
+  if (document.getElementById('featuredProductsGrid') || document.getElementById('featuredCarouselTrack')) {
     await loadFeaturedCatalog();
     initFeaturedProducts();
   }

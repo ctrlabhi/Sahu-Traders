@@ -69,9 +69,10 @@ document.addEventListener('DOMContentLoaded', async () => {
   const initialSubtotal = hasPrice ? product.price * initialQty : null;
   const isSimpolo = product.brand?.toLowerCase() === 'simpolo';
   const fallbackImg = product.imageProvenance === 'Model Photo Unavailable'
-    ? 'assets/images/products/photo-unavailable.svg'
-    : 'assets/images/categories/cat-tiles.webp';
-  const gallery = cement && !hasPackshot ? [] : (product.images?.length ? product.images : [product.image || fallbackImg]);
+    ? '/assets/images/products/photo-unavailable.svg'
+    : '/assets/images/categories/cat-tiles.webp';
+  const gallery = (cement && !hasPackshot ? [] : (product.images?.length ? product.images : [product.image || fallbackImg]))
+    .map(u => (u && !u.startsWith('/') && !u.startsWith('http') && !u.startsWith('data:')) ? '/' + u : u);
   const hasZoom = gallery.length > 0 && product.imageProvenance !== 'Model Photo Unavailable';
   const sizesList = Array.isArray(product.sizes) ? product.sizes : [];
   const finishesList = Array.isArray(product.finishes) ? product.finishes : [];

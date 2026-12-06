@@ -552,3 +552,9 @@ for (const fname of fs.readdirSync(ROOT)) {
 }
 
 console.log(`Generated ${catCount} category pages, ${prodCount} product pages, 2 policy pages, robots.txt, and sitemap.xml (${staticUrls.length} URLs).`);
+
+// 8. Mirror products.html to products/index.html with root-relative paths so /products/?category=... never shows directory index
+const prodListingHtml = fs.readFileSync(path.join(ROOT, 'products.html'), 'utf8')
+  .replace(/(href|src)="(?!https?:|mailto:|tel:|#|data:|javascript:|\/)/g, '$1="/');
+fs.mkdirSync(path.join(ROOT, 'products'), { recursive: true });
+fs.writeFileSync(path.join(ROOT, 'products', 'index.html'), prodListingHtml, 'utf8');

@@ -395,7 +395,7 @@ document.addEventListener('DOMContentLoaded', async () => {
     simpoloShowcaseBanner.innerHTML = `
       <div class="simpolo-banner-inner">
         <div class="simpolo-banner-brand">
-          <img src="assets/images/brands/simpolo-logo.webp" alt="Simpolo Ceramics" class="simpolo-official-logo" width="120" height="76">
+          <img src="/assets/images/brands/simpolo-logo.webp" alt="Simpolo Ceramics" class="simpolo-official-logo" width="120" height="76">
           <div>
             <h2 class="simpolo-banner-title">Simpolo Tiles &amp; Bathware</h2>
             <p class="simpolo-banner-sub">${tilesTotal.toLocaleString('en-IN')} Tiles &middot; ${bathTotal.toLocaleString('en-IN')} Bathware models verified from official Simpolo specifications.</p>

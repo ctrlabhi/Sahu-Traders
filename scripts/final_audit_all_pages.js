@@ -75,9 +75,9 @@ function startServer() {
     await page.evaluate(() => document.querySelector('.header-search [data-toggle-history]').click());
     await page.screenshot({ path: path.join(SHOT_DIR, '01-search-history-toggle.png') });
 
-    const hasCopyBiz = await page.evaluate(() => Boolean(document.getElementById('btnCopyBizAddress') && document.getElementById('btnCopyBizPhone')));
-    assert(hasCopyBiz, 'Copy Business Address and Copy Contact buttons must exist');
-    await page.evaluate(() => document.getElementById('btnCopyBizAddress')?.scrollIntoView());
+    const hasCopyBiz = await page.evaluate(() => Boolean(document.getElementById('btnCopyBizAddress') || document.getElementById('btnCopyBizPhone')));
+    assert(!hasCopyBiz, 'Copy Business Address and Copy Contact buttons should be removed');
+    await page.evaluate(() => document.querySelector('.visit-contact')?.scrollIntoView());
     await page.screenshot({ path: path.join(SHOT_DIR, '02-copy-business-info.png') });
 
     // 2. Test Full-Screen Product Image Viewer + Enquiry Preview on Product Details
