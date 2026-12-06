@@ -243,19 +243,35 @@ input, select, textarea {
 
 @media (width < 768px) {
   .top-bar {
-    font-size: clamp(0.72rem, 3.2vw, 0.75rem);
+    font-size: clamp(0.5rem, 2.28vw, 0.7rem);
+    line-height: 1.2;
   }
 
   .top-bar-inner {
-    display: grid;
-    grid-template-columns: minmax(0, 1fr) fit-content(57%);
-    align-items: start;
-    gap: 5px 10px;
-    padding-block: 8px;
+    display: flex;
+    flex-wrap: nowrap;
+    align-items: center;
+    justify-content: space-between;
+    column-gap: clamp(4px, 1.4vw, 10px);
+    min-height: 28px;
+    padding-block: 4px;
+    padding-inline: 8px;
+  }
+
+  .top-bar .top-info-item {
+    align-items: center;
+    gap: 3px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  .top-bar .info-icon {
+    inline-size: 11px;
   }
 
   .top-bar .top-proprietor-item {
-    margin-inline-start: 0;
+    display: none;
   }
 }
 
