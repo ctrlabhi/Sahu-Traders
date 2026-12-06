@@ -2,6 +2,7 @@ User-agent: *
 Allow: /
 Disallow: /scripts/
 Disallow: /node_modules/
-Disallow: /data/*.json
+Disallow: /review-screenshots/
+Disallow: /sahu-traders/
 
 Sitemap: https://sahutraders.co.in/sitemap.xml

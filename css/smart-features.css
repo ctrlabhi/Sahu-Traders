@@ -369,3 +369,11 @@
 .sgv-nav.next { right: 12px; }
 .cement-zoom-trigger { overflow: hidden; }
 .cement-zoom-trigger img { transition: transform 0.18s ease; }
+
+/* CLS Prevention for Dynamic Mount Containers */
+#productsGrid { min-height: 640px; }
+#productDetailsWrapper { min-height: 540px; }
+#calcSelectorGrid { min-height: 220px; }
+#cartContentArea { min-height: 440px; }
+.checkout-main-section { min-height: 500px; }
+.calc-workspace-section { min-height: 480px; }

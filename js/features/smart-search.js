@@ -33,16 +33,20 @@
   ];
 
   let aliasMap = { ...DEFAULT_ALIASES };
+  let aliasPromise = null;
+  const indexedSet = typeof WeakSet === 'function' ? new WeakSet() : null;
 
   function loadAliases() {
+    if (aliasPromise) return aliasPromise;
     if (typeof fetch !== 'function') return Promise.resolve(aliasMap);
-    return fetch('data/search-aliases.json')
+    aliasPromise = fetch('/data/search-aliases.json')
       .then(r => (r.ok ? r.json() : null))
       .then(d => {
         if (d && d.aliases) aliasMap = { ...DEFAULT_ALIASES, ...d.aliases };
         return aliasMap;
       })
       .catch(() => aliasMap);
+    return aliasPromise;
   }
 
   function normalizeText(str) {
@@ -114,29 +118,33 @@
     return suggestion.charAt(0).toUpperCase() + suggestion.slice(1);
   }
 
+  function indexOne(p) {
+    if (p._ss || (indexedSet && indexedSet.has(p))) return p;
+    const specsStr = p.specifications ? Object.values(p.specifications).join(' ') : '';
+    p._ss = {
+      name: normalizeText(p.name),
+      id: normalizeText(p.id),
+      model: normalizeText(p.modelCode),
+      brand: normalizeText(p.brand),
+      cat: normalizeText(`${p.category || ''} ${p.subcategory || ''}`),
+      col: normalizeText(p.collection),
+      full: normalizeText([
+        p.name, p.id, p.modelCode, p.brand, p.category, p.subcategory,
+        p.collection, p.description, specsStr,
+        ...(p.sizes || []), ...(p.colors || []), ...(p.finishes || []),
+        ...(p.applications || []), ...(p.searchKeywords || [])
+      ].filter(Boolean).join(' '))
+    };
+    if (indexedSet) indexedSet.add(p);
+    return p;
+  }
+
   function prepareIndex(products) {
-    return (products || []).map(p => {
-      const specsStr = p.specifications ? Object.values(p.specifications).join(' ') : '';
-      p._ss = {
-        name: normalizeText(p.name),
-        id: normalizeText(p.id),
-        model: normalizeText(p.modelCode),
-        brand: normalizeText(p.brand),
-        cat: normalizeText(`${p.category || ''} ${p.subcategory || ''}`),
-        col: normalizeText(p.collection),
-        full: normalizeText([
-          p.name, p.id, p.modelCode, p.brand, p.category, p.subcategory,
-          p.collection, p.description, specsStr,
-          ...(p.sizes || []), ...(p.colors || []), ...(p.finishes || []),
-          ...(p.applications || []), ...(p.searchKeywords || [])
-        ].filter(Boolean).join(' '))
-      };
-      return p;
-    });
+    return (products || []).map(indexOne);
   }
 
   function scoreProduct(p, queryInfo) {
-    const ss = p._ss || prepareIndex([p])[0]._ss;
+    const ss = (p._ss || indexOne(p)._ss);
     const { norm, rawTokens, expanded } = queryInfo;
     if (!norm) return 1;
 

@@ -395,7 +395,7 @@ export async function generateOrderPdf({
   const qrY = y - 2;
   const qr = qrcode(0, 'M');
   const cementOrder = summary.items.some(item => item.cement);
-  qr.addData(cementOrder ? 'tel:+919430047804' : 'https://sahutraders.netlify.app/');
+  qr.addData(cementOrder ? 'tel:+919430047804' : 'https://sahutraders.co.in/');
   qr.make();
   const qrCount = qr.getModuleCount();
   const qrCell = qrSize / qrCount;
