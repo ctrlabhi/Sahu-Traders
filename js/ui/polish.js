@@ -56,7 +56,7 @@
     bar.style.cssText = 'display:flex;gap:8px;flex-wrap:wrap;margin-top:10px;';
     bar.innerHTML = `
       <button type="button" class="smart-btn-outline" id="btnCopyBizAddress">Copy Address</button>
-      <button type="button" class="smart-btn-outline" id="btnCopyBizPhone">Copy Contact (+91 94300 47804)</button>
+      <button type="button" class="smart-btn-outline" id="btnCopyBizPhone" aria-label="Copy Contact (+91 94300 47804)">Copy Number</button>
     `;
     target.appendChild(bar);
     bar.querySelector('#btnCopyBizAddress').addEventListener('click', () => copyText('Sahu Traders, Kothia, Samastipur, Bihar - 848122', 'Business address copied.'));
