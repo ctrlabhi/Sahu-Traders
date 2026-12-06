@@ -1,0 +1,41 @@
+{
+  "aliases": {
+    "balu": ["sand", "river sand", "fine sand", "coarse sand"],
+    "baloo": ["sand"],
+    "ret": ["sand"],
+    "reta": ["sand"],
+    "बालू": ["sand"],
+    "रेत": ["sand"],
+    "gitti": ["aggregate", "stone", "10mm", "20mm"],
+    "गिट्टी": ["aggregate"],
+    "sariya": ["steel", "tmt", "bar", "rebar"],
+    "saria": ["steel", "tmt", "bar"],
+    "सरिया": ["steel", "tmt"],
+    "eent": ["bricks", "brick", "clay brick", "fly ash"],
+    "int": ["bricks", "brick"],
+    "ईंट": ["bricks"],
+    "simant": ["cement"],
+    "सीमेंट": ["cement"],
+    "टाइल्स": ["tiles", "tile"],
+    "nal": ["tap", "taps", "faucet", "pillar cock", "bib cock", "mixer"],
+    "नल": ["tap", "taps", "faucet"],
+    "pipe": ["pvc", "cpvc", "upvc", "pipes", "plumbing"],
+    "पाइप": ["pipes", "plumbing"],
+    "taar": ["wire", "wires", "cable"],
+    "tar": ["wire", "wires", "cable"],
+    "तार": ["wire", "wires"],
+    "switch": ["switches", "modular switch", "socket"],
+    "स्विच": ["switches"],
+    "basin": ["wash basin", "bathware", "sanitary"],
+    "बेसिन": ["wash basin"],
+    "sink": ["kitchen sink", "basin"],
+    "marbal": ["marble", "tiles"],
+    "tuti": ["tap", "faucet", "plumbing"]
+  },
+  "correctionDictionary": [
+    "cement", "tiles", "simpolo", "ultratech", "ambuja", "dalmia", "bangur",
+    "nuvoco", "bricks", "sand", "aggregate", "steel", "plumbing", "sanitaryware",
+    "electrical", "jindal", "supreme", "havells", "polycab", "varmora", "bathware",
+    "vitrified", "marble", "bathroom", "kitchen", "floor", "wall", "basin", "closet"
+  ]
+}

@@ -35,10 +35,42 @@ document.addEventListener('DOMContentLoaded', async () => {
   let visibleLimit = ITEMS_PER_PAGE;
 
   const products = (await loadGlobalCatalog()).filter(item => !item.catalogueHidden);
-  products.forEach(item => {
-    item._searchText = [item.name, item.category, item.brand, item.subcategory, item.collection, item.modelCode, ...(item.searchKeywords || [])]
-      .filter(Boolean).join(' ').toLowerCase();
-  });
+  if (window.SahuSmartSearch) {
+    window.SahuSmartSearch.loadAliases();
+    window.SahuSmartSearch.prepareIndex(products);
+  }
+  const shortlistIds = (new URLSearchParams(window.location.search).get('shortlist') || '').split(',').map(s => s.trim()).filter(Boolean);
+  const didYouMeanBar = document.getElementById('didYouMeanBar');
+  const activeFilterChips = document.getElementById('activeFilterChips');
+  const discoverSection = document.getElementById('discoverSection');
+  const discoverGrid = document.getElementById('discoverGrid');
+  const btnExploreMore = document.getElementById('btnExploreMoreDesigns');
+  const seenDiscoverIds = new Set();
+
+  document.getElementById('btnOpenFinder')?.addEventListener('click', () => window.SahuSmartExp?.openProductFinder(products));
+  document.getElementById('btnOpenShortlist')?.addEventListener('click', () => window.SahuSmartExp?.openShortlistModal(products));
+  window.SahuSmartExp?.renderRecentlyViewedSection('recentlyViewedSection', products);
+
+  function renderDiscovery() {
+    if (!discoverSection || !discoverGrid) return;
+    const pool = products.filter(p => !seenDiscoverIds.has(p.id));
+    if (pool.length < 4) seenDiscoverIds.clear();
+    const source = products.filter(p => !seenDiscoverIds.has(p.id));
+    const picks = [];
+    for (let i = 0; i < 4 && source.length > 0; i++) {
+      const idx = Math.floor(Math.random() * source.length);
+      const item = source.splice(idx, 1)[0];
+      seenDiscoverIds.add(item.id);
+      picks.push(item);
+    }
+    if (!picks.length) return;
+    discoverSection.hidden = false;
+    discoverGrid.innerHTML = picks.map(renderProductCard).join('');
+    initProductCardControls(discoverGrid);
+    window.SahuSmartExp?.syncSavedButtons();
+  }
+  btnExploreMore?.addEventListener('click', renderDiscovery);
+  renderDiscovery();
   const cementFilters = document.getElementById('cementFilters');
   const simpoloFilters = document.getElementById('simpoloFilters');
   const simpoloShowcaseBanner = document.getElementById('simpoloShowcaseBanner');
@@ -277,6 +309,7 @@ document.addEventListener('DOMContentLoaded', async () => {
 
   function renderCementFilters() {
     cementFilters.hidden = activeCategory !== 'cement';
+    dynamicSubfilters.classList.toggle('cement-subfilters-active', !cementFilters.hidden);
     if (cementFilters.hidden) return;
     const group = products.filter(item => item.categorySlug === 'cement' && matchesSearch(item));
     const matches = group.filter(item => matchesCementFacets(item));
@@ -287,8 +320,8 @@ document.addEventListener('DOMContentLoaded', async () => {
     group.forEach(item => {
       if (!item.cement && item.subcategory) choices.set(item.subcategory, item.subcategory);
     });
-    subfilterTitle.textContent = 'Cement Filters';
-    subfilterHint.textContent = 'Confirm prices and availability with Sahu Traders.';
+    subfilterTitle.textContent = 'Cement type';
+    subfilterHint.textContent = '';
     subfilterPillsContainer.innerHTML = [...choices].map(([value, label]) => {
       const count = matches.filter(item => matchesCementType(item, value)).length;
       const selected = value === activeSubfilter;
@@ -297,7 +330,9 @@ document.addEventListener('DOMContentLoaded', async () => {
         data-sub="${escapeHtml(value)}" aria-pressed="${selected}">${escapeHtml(label)}
         <span class="pill-count">${count}</span></button>`;
     }).join('');
-    cementFilters.innerHTML = Object.entries(cementFacets).map(([key, facet]) => {
+    const advancedWasOpen = cementFilters.querySelector('details')?.open;
+    const activeAdvancedCount = Object.values(activeCementFacets).filter(Boolean).length;
+    const [brandField, ...advancedFields] = Object.entries(cementFacets).map(([key, facet]) => {
       const selected = cementFacetValue(key);
       const counts = new Map();
       for (const item of group) {
@@ -312,7 +347,13 @@ document.addEventListener('DOMContentLoaded', async () => {
         ${options.map(([value, count]) => `<option value="${escapeHtml(value)}"${value === selected ? ' selected' : ''}>
           ${escapeHtml(facet.format ? facet.format(value) : value)} (${count})</option>`).join('')}
         </select></label>`;
-    }).join('');
+    });
+    const advancedMarkup = advancedFields.join('');
+    cementFilters.innerHTML = `${brandField}${advancedMarkup ? `
+      <details class="cement-advanced-filters"${advancedWasOpen || activeAdvancedCount ? ' open' : ''}>
+        <summary>More filters${activeAdvancedCount ? ` (${activeAdvancedCount})` : ''}</summary>
+        <div class="cement-advanced-fields">${advancedMarkup}</div>
+      </details>` : ''}`;
     dynamicSubfilters.classList.add('active');
     if (focusedType) subfilterPillsContainer.querySelector(`[data-sub="${CSS.escape(focusedType)}"]`)?.focus();
     if (focusedFacet) cementFilters.querySelector(`[data-cement-facet="${CSS.escape(focusedFacet)}"]`)?.focus();
@@ -475,31 +516,8 @@ document.addEventListener('DOMContentLoaded', async () => {
       window.history.pushState({ category: activeCategory, sub: activeSubfilter, search: currentSearch, sort: currentSort }, '', newUrl);
     } catch (e) {}
 
-    updateTopNavActiveState();
+    updatePrimaryNavigation(activeCategory);
     updatePageHeaderTitle();
-  }
-
-  function updateTopNavActiveState() {
-    document.querySelectorAll('.main-nav .nav-item').forEach(item => {
-      item.classList.remove('active');
-      const link = item.querySelector('.nav-link');
-      if (link) {
-        link.classList.remove('home-active');
-        const href = link.getAttribute('href') || '';
-        if (activeCategory !== 'all' && href.includes(`category=${activeCategory}`)) {
-          item.classList.add('active');
-          link.classList.add('home-active');
-        } else if (activeCategory === 'all' && href === 'products.html') {
-          item.classList.add('active');
-          link.classList.add('home-active');
-        }
-      }
-    });
-    document.querySelectorAll('.mobile-nav-categories a').forEach(link => {
-      const category = new URL(link.href).searchParams.get('category') || 'all';
-      if (category === activeCategory) link.setAttribute('aria-current', 'page');
-      else link.removeAttribute('aria-current');
-    });
   }
 
   function updatePageHeaderTitle() {
@@ -508,6 +526,9 @@ document.addEventListener('DOMContentLoaded', async () => {
       if (activeCategory === 'simpolo') {
         sectionTitleEl.textContent = 'Simpolo Tiles & Bathware Collection';
         document.title = 'Simpolo Tiles & Bathware Collection | Sahu Traders';
+      } else if (activeCategory === 'cement') {
+        sectionTitleEl.textContent = 'Cement Catalogue';
+        document.title = 'Cement Catalogue | Sahu Traders';
       } else if (activeCategory !== 'all') {
         const catBtn = Array.from(filterBtns).find(b => b.dataset.category === activeCategory);
         const catName = catBtn ? catBtn.querySelector('span')?.textContent : activeCategory;
@@ -535,7 +556,7 @@ document.addEventListener('DOMContentLoaded', async () => {
     if (searchInput) searchInput.value = sq;
     visibleLimit = ITEMS_PER_PAGE;
     updateActiveCategoryNav();
-    updateTopNavActiveState();
+    updatePrimaryNavigation(activeCategory);
     updatePageHeaderTitle();
     renderProducts();
   });
@@ -587,9 +608,7 @@ document.addEventListener('DOMContentLoaded', async () => {
       syncUrlWithState();
       updateActiveCategoryNav();
       renderProducts();
-      if (window.innerWidth <= 900) {
-        closeFilterDrawer();
-      }
+      closeFilterDrawer();
     });
   });
 
@@ -607,7 +626,7 @@ document.addEventListener('DOMContentLoaded', async () => {
   if (btnLoadMore) {
     btnLoadMore.addEventListener('click', () => {
       visibleLimit += ITEMS_PER_PAGE;
-      renderProducts(false); // don't reset scroll
+      renderProducts({ append: true });
     });
   }
 
@@ -628,20 +647,59 @@ document.addEventListener('DOMContentLoaded', async () => {
 
   // Initial render with URL and navigation sync
   updateActiveCategoryNav();
-  updateTopNavActiveState();
+  updatePrimaryNavigation(activeCategory);
   updatePageHeaderTitle();
   renderProducts();
 
   function matchesSearch(item) {
-    const query = searchInput?.value.trim().toLowerCase();
+    const query = searchInput?.value.trim();
     if (!query) return true;
-    const text = item._searchText || '';
-    if (item.cement) return query.split(/\s+/).every(term => text.includes(term));
-    return text.includes(query);
+    if (window.SahuSmartSearch) {
+      const info = window.SahuSmartSearch.expandTokens(query);
+      return window.SahuSmartSearch.scoreProduct(item, info) > 0;
+    }
+    const q = query.toLowerCase();
+    return `${item.name} ${item.category} ${item.brand || ''} ${item.collection || ''} ${item.modelCode || ''}`.toLowerCase().includes(q);
+  }
+
+  function renderActiveFilterChips() {
+    if (!activeFilterChips) return;
+    const chips = [];
+    if (activeCategory && activeCategory !== 'all') chips.push({ label: `Category: ${activeCategory}`, clear: () => { activeCategory = 'all'; activeSubfilter = 'all'; } });
+    if (activeBrand) chips.push({ label: `Brand: ${activeBrand}`, clear: () => { activeBrand = ''; } });
+    if (activeCategory === 'simpolo' && activeSimpoloType !== 'all') chips.push({ label: `Type: ${activeSimpoloType}`, clear: () => { activeSimpoloType = 'all'; } });
+    if (activeCategory === 'simpolo') {
+      Object.entries(activeSimpoloFacets).forEach(([k, v]) => {
+        if (v) chips.push({ label: `${k}: ${v}`, clear: () => { activeSimpoloFacets[k] = ''; } });
+      });
+    }
+    if (searchInput?.value.trim()) {
+      chips.push({ label: `Search: "${searchInput.value.trim()}"`, clear: () => { searchInput.value = ''; } });
+    }
+    if (!chips.length) {
+      activeFilterChips.hidden = true;
+      activeFilterChips.innerHTML = '';
+      return;
+    }
+    activeFilterChips.hidden = false;
+    activeFilterChips.innerHTML = chips.map((c, idx) => `<span class="active-chip">${escapeHtml(c.label)} <button type="button" data-rm-chip="${idx}" aria-label="Remove filter">✕</button></span>`).join('') +
+      `<button type="button" class="smart-link-btn" id="btnClearAllChips">Clear All</button>`;
+    activeFilterChips.querySelectorAll('[data-rm-chip]').forEach(btn => {
+      btn.addEventListener('click', () => {
+        chips[Number(btn.dataset.rmChip)].clear();
+        visibleLimit = ITEMS_PER_PAGE;
+        syncUrlWithState();
+        updateActiveCategoryNav();
+        renderProducts();
+      });
+    });
+    activeFilterChips.querySelector('#btnClearAllChips')?.addEventListener('click', () => btnFilterReset?.click());
   }
 
   function getFilteredAndSortedProducts() {
-    let filtered = activeBrand ? products.filter(matchesBrand) : products;
+    let filtered = shortlistIds.length
+      ? products.filter(p => shortlistIds.includes(p.id))
+      : (activeBrand ? products.filter(matchesBrand) : products);
 
     if (activeCategory === 'simpolo') {
       filtered = filtered.filter(isSimpoloProduct);
@@ -657,7 +715,15 @@ document.addEventListener('DOMContentLoaded', async () => {
       filtered = filtered.filter(item => item.subcategory === activeSubfilter);
     }
 
-    filtered = filtered.filter(matchesSearch);
+    const query = searchInput?.value.trim();
+    if (query) {
+      if (window.SahuSmartSearch) {
+        filtered = window.SahuSmartSearch.searchProducts(filtered, query);
+        window.SahuSmartSearch.addRecentSearch(query);
+      } else {
+        filtered = filtered.filter(matchesSearch);
+      }
+    }
 
     // Sort products
     const sorted = [...filtered];
@@ -677,17 +743,41 @@ document.addEventListener('DOMContentLoaded', async () => {
       });
     } else if (currentSort === 'name-asc') {
       sorted.sort((a, b) => a.name.localeCompare(b.name));
+    } else if (currentSort === 'name-desc') {
+      sorted.sort((a, b) => b.name.localeCompare(a.name));
+    } else if (currentSort !== 'relevance' && activeCategory === 'cement') {
+      sorted.sort((a, b) => Number(b.cement?.photo === 'manufacturer') - Number(a.cement?.photo === 'manufacturer'));
     }
 
     return sorted;
   }
 
-  function renderProducts(shouldScrollToTop = true) {
+  function renderProducts({ append = false } = {}) {
     renderCementFilters();
     renderSimpoloFilters();
+    renderActiveFilterChips();
     const filtered = getFilteredAndSortedProducts();
     const totalCount = filtered.length;
     const currentSearch = searchInput ? searchInput.value.trim() : '';
+
+    if (didYouMeanBar) {
+      const suggestion = currentSearch && totalCount === 0 && window.SahuSmartSearch
+        ? window.SahuSmartSearch.suggestCorrection(currentSearch)
+        : null;
+      if (suggestion && suggestion.toLowerCase() !== currentSearch.toLowerCase()) {
+        didYouMeanBar.hidden = false;
+        didYouMeanBar.innerHTML = `Did you mean <button type="button" class="did-you-mean-btn" id="btnDidYouMean">${escapeHtml(suggestion)}</button>?`;
+        didYouMeanBar.querySelector('#btnDidYouMean').addEventListener('click', () => {
+          searchInput.value = suggestion;
+          visibleLimit = ITEMS_PER_PAGE;
+          syncUrlWithState();
+          renderProducts();
+        });
+      } else {
+        didYouMeanBar.hidden = true;
+        didYouMeanBar.innerHTML = '';
+      }
+    }
     if (showroomPreviews) {
       const category = activeCategory === 'simpolo' ? 'tiles' : activeCategory;
       showroomCollections.forEach(section => {
@@ -706,7 +796,10 @@ document.addEventListener('DOMContentLoaded', async () => {
 
     // Update status text
     if (statusEl) {
-      if (activeBrand) {
+      if (activeCategory === 'cement' && !currentSearch) {
+        const label = activeBrand || (activeSubfilter === 'all' ? '' : new Map(cementTypes).get(activeSubfilter) || activeSubfilter);
+        statusEl.textContent = `${totalCount} ${totalCount === 1 ? 'product' : 'products'}${label ? ` · ${label}` : ''}`;
+      } else if (activeBrand) {
         statusEl.textContent = `Showing ${activeBrand}${currentSearch ? ` results for “${currentSearch}”` : ''} (${totalCount} ${totalCount === 1 ? 'item' : 'items'})`;
       } else if (currentSearch) {
         statusEl.innerHTML = `Showing results for "<strong>${escapeHtml(currentSearch)}</strong>" (${totalCount} materials found)`;
@@ -728,22 +821,38 @@ document.addEventListener('DOMContentLoaded', async () => {
 
     // Empty state
     if (totalCount === 0) {
+      const waQuery = currentSearch
+        ? `Hello Sahu Traders, I searched for "${currentSearch}" on your website and could not find an exact match. Please help with availability.`
+        : 'Hello Sahu Traders, I am looking for building materials matching my project requirements.';
       grid.innerHTML = `
-        <div style="grid-column: 1 / -1; text-align: center; padding: 50px 20px; background: #FFF; border-radius: 12px; border: 1px solid #E2E8F0;">
+        <div style="grid-column: 1 / -1; text-align: center; padding: 48px 20px; background: #FFF; border-radius: 12px; border: 1px solid #E2E8F0;">
           <svg style="width: 48px; height: 48px; stroke: #FF7800; margin-bottom: 12px;" viewBox="0 0 24 24" fill="none" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/></svg>
-          <h3 style="color: #03122E; margin-bottom: 6px;">No Materials Found</h3>
-          <p style="color: #64748B; font-size: 0.9rem; margin-bottom: 16px;">We could not find any materials matching your criteria. Contact Sahu Traders directly for site supply across Bihar.</p>
-          <a href="https://wa.me/919430047804?text=Hello%20Sahu%20Traders,%20I%20am%20looking%20for%20building%20materials%20not%20listed%20on%20website." target="_blank" rel="noopener noreferrer" class="hero-cta-btn" style="display: inline-flex;">Ask on WhatsApp</a>
+          <h3 style="color: #03122E; margin-bottom: 6px;">We couldn't find an exact match.</h3>
+          <p style="color: #64748B; font-size: 0.9rem; margin-bottom: 18px;">Try adjusting your search or filters, browse all categories, or request this product directly from Sahu Traders.</p>
+          <div style="display:flex;gap:10px;justify-content:center;flex-wrap:wrap;">
+            <button type="button" class="smart-btn-navy" id="emptyClearBtn">Clear Filters</button>
+            <a href="products.html" class="smart-btn-outline">Browse All Products</a>
+            <a href="https://wa.me/919430047804?text=${encodeURIComponent(waQuery)}" target="_blank" rel="noopener noreferrer" class="smart-btn-wa">Request This Product on WhatsApp</a>
+          </div>
         </div>
       `;
+      grid.querySelector('#emptyClearBtn')?.addEventListener('click', () => btnFilterReset?.click());
       if (loadMoreContainer) loadMoreContainer.style.display = 'none';
       return;
     }
 
     // Slice to visible limit
-    const itemsToShow = filtered.slice(0, visibleLimit);
-
-    grid.innerHTML = itemsToShow.map(renderProductCard).join('');
+    const start = append ? grid.childElementCount : 0;
+    const cards = filtered.slice(start, visibleLimit).map(renderProductCard).join('');
+    if (append) {
+      grid.insertAdjacentHTML('beforeend', cards);
+      if (document.activeElement === btnLoadMore) {
+        grid.children[start]?.querySelector('.product-item-thumb a')?.focus();
+      }
+    } else {
+      grid.innerHTML = cards;
+    }
+    window.SahuSmartExp?.syncSavedButtons();
 
     // Update Load More visibility
     if (loadMoreContainer) {

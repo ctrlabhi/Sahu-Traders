@@ -26,7 +26,10 @@ document.addEventListener('DOMContentLoaded', async () => {
 
   // Update Page Title
   document.title = `${product.name} | Sahu Traders - Kothia, Samastipur`;
+  updatePrimaryNavigation(product.categorySlug);
   const hasPrice = product.price !== null && product.price !== undefined;
+  const cement = product.cement;
+  const hasPackshot = cement?.photo === 'manufacturer';
 
   // Inject Product Schema JSON-LD
   let schemaScript = document.getElementById('productSchemaJsonLd');
@@ -40,7 +43,7 @@ document.addEventListener('DOMContentLoaded', async () => {
     '@context': 'https://schema.org',
     '@type': 'Product',
     name: product.name,
-    image: product.image || (product.images && product.images[0]),
+    ...((!cement || hasPackshot) && { image: product.image || product.images?.[0] }),
     description: product.description || product.name,
     brand: {
       '@type': 'Brand',
@@ -67,25 +70,25 @@ document.addEventListener('DOMContentLoaded', async () => {
   const fallbackImg = product.imageProvenance === 'Model Photo Unavailable'
     ? 'assets/images/products/photo-unavailable.svg'
     : 'assets/images/categories/cat-tiles.webp';
-  const gallery = product.images?.length ? product.images : [product.image || fallbackImg];
-  const cement = product.cement;
-  const hasPackshot = cement?.photo === 'manufacturer';
+  const gallery = cement && !hasPackshot ? [] : (product.images?.length ? product.images : [product.image || fallbackImg]);
   const hasZoom = hasPackshot || (isSimpolo && product.imageProvenance !== 'Model Photo Unavailable');
   const sizesList = Array.isArray(product.sizes) ? product.sizes : [];
   const finishesList = Array.isArray(product.finishes) ? product.finishes : [];
   let selectedSize = sizesList[0] || '';
   let selectedFinish = finishesList[0] || '';
-  const picture = `<img id="mainGalleryImg" src="${gallery[0]}" alt="${escapeHtml(product.name)}"
-    ${product.imageWidth ? `width="${product.imageWidth}" height="${product.imageHeight}"` : ''} fetchpriority="high">`;
+  const picture = gallery.length ? `<img id="mainGalleryImg" src="${gallery[0]}" alt="${escapeHtml(product.name)}"
+    ${product.imageWidth ? `width="${product.imageWidth}" height="${product.imageHeight}"` : ''} fetchpriority="high">` : cementPhotoFallback();
+  const packshotSize = hasPackshot && product.imageHeight
+    ? ` style="--packshot-display-height: ${product.imageHeight * 2}px"` : '';
 
   wrapper.innerHTML = `
-    <div class="product-details-container">
+    <div class="product-details-container${cement ? ' cement-detail' : ''}">
       <!-- Left: Image Gallery -->
       <div class="gallery-column">
         <div class="gallery-main">
-          ${hasZoom ? `<button class="cement-zoom-trigger" type="button" aria-label="Enlarge product photo">${picture}</button>` : picture}
+          ${hasZoom ? `<button class="cement-zoom-trigger" type="button" aria-label="Enlarge product photo"${packshotSize}>${picture}</button>` : picture}
         </div>
-        <p class="product-image-note" id="galleryImageNote">${productImageNote(gallery[0], product)}</p>
+        <p class="product-image-note" id="galleryImageNote"${gallery.length ? '' : ' hidden'}>${gallery.length ? productImageNote(gallery[0], product) : ''}</p>
         <div class="gallery-thumbs" ${gallery.length < 2 ? 'hidden' : ''}>
           ${gallery.map((img, idx) => `
             <button type="button" class="gallery-thumb ${idx === 0 ? 'active' : ''}" data-src="${img}" aria-label="View image ${idx + 1}" aria-pressed="${idx === 0}">
@@ -206,6 +209,14 @@ document.addEventListener('DOMContentLoaded', async () => {
         <div class="details-delivery">
           <strong>Delivery across Bihar</strong>
           <p>Delivery charges depend on your quantity and location.</p>
+          ${({
+            tiles: '<p style="margin-top:8px;"><a href="construction-calculators.html?tool=tiles" style="color:#FF7900;font-weight:700;">Calculate Tiles Requirement &rarr;</a></p>',
+            cement: '<p style="margin-top:8px;"><a href="construction-calculators.html?tool=cement" style="color:#FF7900;font-weight:700;">Calculate Cement Cost &rarr;</a></p>',
+            sand: '<p style="margin-top:8px;"><a href="construction-calculators.html?tool=sand" style="color:#FF7900;font-weight:700;">Calculate Sand Quantity &rarr;</a></p>',
+            aggregate: '<p style="margin-top:8px;"><a href="construction-calculators.html?tool=aggregate" style="color:#FF7900;font-weight:700;">Calculate Aggregate Quantity &rarr;</a></p>',
+            bricks: '<p style="margin-top:8px;"><a href="construction-calculators.html?tool=bricks" style="color:#FF7900;font-weight:700;">Calculate Bricks Requirement &rarr;</a></p>',
+            steel: '<p style="margin-top:8px;"><a href="construction-calculators.html?tool=steel" style="color:#FF7900;font-weight:700;">Calculate Steel Weight &rarr;</a></p>'
+          })[product.categorySlug] || ''}
         </div>
       </div>
     </div>
@@ -274,7 +285,7 @@ document.addEventListener('DOMContentLoaded', async () => {
         ` : ''}` : ''}
     </div>
     ${hasZoom ? `
-      <dialog class="cement-packshot-dialog" aria-label="Enlarged product photo">
+      <dialog class="cement-packshot-dialog" aria-label="Enlarged product photo"${packshotSize}>
         <form method="dialog"><button type="submit">Close</button></form>
         <img alt="${escapeHtml(product.name)}">
       </dialog>` : ''}
@@ -295,10 +306,20 @@ document.addEventListener('DOMContentLoaded', async () => {
   });
   if (hasZoom) {
     const dialog = wrapper.querySelector('.cement-packshot-dialog');
-    wrapper.querySelector('.cement-zoom-trigger')?.addEventListener('click', () => {
+    const zoomTrigger = wrapper.querySelector('.cement-zoom-trigger');
+    zoomTrigger.addEventListener('click', () => {
       dialog.querySelector('img').src = mainImg.currentSrc;
       dialog.showModal();
     });
+    if (cement) {
+      const showFallback = () => {
+        zoomTrigger.insertAdjacentHTML('afterend', cementPhotoFallback());
+        zoomTrigger.remove();
+        document.getElementById('galleryImageNote').hidden = true;
+      };
+      if (mainImg.complete && !mainImg.naturalWidth) showFallback();
+      else mainImg.addEventListener('error', showFallback, { once: true });
+    }
   }
 
   wrapper.querySelectorAll('.variant-chips').forEach(group => {
@@ -395,5 +416,75 @@ document.addEventListener('DOMContentLoaded', async () => {
   if (relatedGrid && related.length) {
     relatedGrid.innerHTML = related.map(renderProductCard).join('');
     initProductCardControls(relatedGrid);
+  }
+
+  // Track Recently Viewed & Sync Saved Buttons
+  window.SahuSmartExp?.trackRecentlyViewed(product.id);
+  window.SahuSmartExp?.syncSavedButtons();
+
+  // Add Save, Copy Link, and Share controls in info column
+  const infoCol = wrapper.querySelector('.info-column');
+  if (infoCol) {
+    const shareBar = document.createElement('div');
+    shareBar.style.cssText = 'display:flex;gap:8px;flex-wrap:wrap;margin-top:12px;';
+    shareBar.innerHTML = `
+      <button type="button" class="smart-btn-outline" data-save-id="${escapeHtml(product.id)}">Save Product</button>
+      <button type="button" class="smart-btn-outline" id="btnCopyProductLink">Copy Product Link</button>
+      <button type="button" class="smart-btn-outline" id="btnShareProduct">Share</button>
+    `;
+    infoCol.appendChild(shareBar);
+    window.SahuSmartExp?.syncSavedButtons();
+    shareBar.querySelector('[data-save-id]').addEventListener('click', () => window.SahuSmartExp?.toggleSaved(product.id));
+    shareBar.querySelector('#btnCopyProductLink').addEventListener('click', () => {
+      if (navigator.clipboard) navigator.clipboard.writeText(window.location.href);
+      if (typeof showToast === 'function') showToast('Product link copied.');
+    });
+    shareBar.querySelector('#btnShareProduct').addEventListener('click', async () => {
+      if (navigator.share) {
+        try { await navigator.share({ title: product.name, url: window.location.href }); return; } catch {}
+      }
+      window.open(`https://wa.me/?text=${encodeURIComponent(`${product.name} - ${window.location.href}`)}`, '_blank', 'noopener,noreferrer');
+    });
+  }
+
+  // Smart Accessory Suggestions & Suggested Products Together
+  const accCategory = product.categorySlug === 'tiles' ? 'cement' : product.categorySlug === 'cement' ? 'sand' : product.categorySlug === 'plumbing' ? 'tiles' : 'electrical';
+  const accessories = products.filter(p => !p.catalogueHidden && p.categorySlug === accCategory && p.id !== product.id).slice(0, 3);
+  if (accessories.length && relatedGrid?.parentElement) {
+    const bundleWrap = document.createElement('section');
+    bundleWrap.className = 'bundle-box';
+    bundleWrap.id = 'suggestedTogetherSection';
+    bundleWrap.innerHTML = `
+      <h2 style="font-size:1.1rem;color:#061A2B;margin:0 0 4px;">Suggested Products Together</h2>
+      <p style="font-size:0.8rem;color:#64748B;margin:0 0 12px;">Related accessories &mdash; confirm compatibility with Sahu Traders before ordering.</p>
+      <div id="bundleItemsList">
+        ${accessories.map(a => `
+          <label class="bundle-item-row">
+            <input type="checkbox" checked data-bundle-id="${escapeHtml(a.id)}" data-bundle-qty="${a.minimumQuantity || 1}">
+            <span style="flex:1;"><strong>${escapeHtml(a.name)}</strong> (${a.minimumQuantity || 1} ${escapeHtml(a.unit || 'Unit')})</span>
+            <span style="font-weight:700;color:#061A2B;">${a.price ? `₹${a.price.toLocaleString('en-IN')}/${escapeHtml(a.unit)}` : 'Contact for Price'}</span>
+          </label>
+        `).join('')}
+      </div>
+      <div style="margin-top:12px;">
+        <button type="button" class="smart-btn-navy" id="btnAddBundleCart">Add Selected to Enquiry Cart</button>
+      </div>
+    `;
+    relatedGrid.parentElement.insertAdjacentElement('beforebegin', bundleWrap);
+    bundleWrap.querySelector('#btnAddBundleCart').addEventListener('click', () => {
+      const checked = [...bundleWrap.querySelectorAll('input[type="checkbox"]:checked')];
+      if (!checked.length) return;
+      checked.forEach(cb => CartManager.addItem(cb.dataset.bundleId, Number(cb.dataset.bundleQty) || 1));
+    });
+  }
+
+  // Recently Viewed Products section
+  if (relatedGrid?.parentElement) {
+    const rvSec = document.createElement('section');
+    rvSec.id = 'detailsRecentlyViewed';
+    rvSec.className = 'smart-extra-section';
+    rvSec.hidden = true;
+    relatedGrid.parentElement.insertAdjacentElement('afterend', rvSec);
+    window.SahuSmartExp?.renderRecentlyViewedSection('detailsRecentlyViewed', products, product.id);
   }
 });

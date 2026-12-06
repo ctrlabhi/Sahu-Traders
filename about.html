@@ -77,6 +77,8 @@
   <meta name="twitter:card" content="summary_large_image">
   <link rel="stylesheet" href="css/premium.css">
   <link rel="stylesheet" href="css/footer.css">
+  <link rel="stylesheet" href="css/smart-features.css">
+  <link rel="stylesheet" href="css/print.css">
 </head>
 <body>
   <a href="#main-content" class="skip-link">Skip to main content</a>
@@ -167,16 +169,16 @@
   <nav class="main-nav" id="main-navigation" aria-label="Primary navigation">
     <div class="site-container">
       <ul class="nav-list">
-        <li class="nav-item"><a href="index.html" class="nav-link"><svg viewBox="0 0 24 24"><path d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z"/></svg><span>Home</span></a></li>
+        <li class="nav-item"><a href="index.html" class="nav-link"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z"/></svg><span>Home</span></a></li>
         <li class="nav-item"><a href="products.html?category=tiles" class="nav-link"><span>Tiles</span></a></li>
         <li class="nav-item"><a href="products.html?category=cement" class="nav-link"><span>Cement</span></a></li>
         <li class="nav-item"><a href="products.html?category=sand" class="nav-link"><span>Sand &amp; Aggregate</span></a></li>
         <li class="nav-item"><a href="products.html?category=bricks" class="nav-link"><span>Bricks &amp; Blocks</span></a></li>
         <li class="nav-item"><a href="products.html?category=steel" class="nav-link"><span>Steel &amp; TMT</span></a></li>
-        <li class="nav-item"><a href="products.html?category=plumbing" class="nav-link"><span>Plumbing &amp; Sanitary</span></a></li>
-        <li class="nav-item"><a href="products.html?category=electrical" class="nav-link"><span>Electrical</span></a></li>
-        <li class="nav-item"><a href="bulk-enquiry.html" class="nav-link"><span>Bulk Order</span></a></li>
-        <li class="nav-item active"><a href="about.html" class="nav-link home-active"><span>About Us</span></a></li>
+        <li class="nav-item"><a href="products.html?category=plumbing" class="nav-link"><span>Plumbing</span></a></li>
+        <li class="nav-item"><a href="construction-calculators.html" class="nav-link"><span>Calculators</span></a></li>
+        <li class="nav-item"><a href="bulk-enquiry.html" class="nav-link nav-link-bulk"><span>Bulk Order</span></a></li>
+        <li class="nav-item"><a href="about.html" class="nav-link" aria-current="page"><span>About Us</span></a></li>
         <li class="nav-item"><a href="contact.html" class="nav-link"><span>Contact Us</span></a></li>
       </ul>
     </div>
@@ -197,7 +199,7 @@
         <div>
           <h2 style="font-size: 1.5rem; font-weight: 800; color: #08152D; margin-bottom: 12px;">Building Trust, Supplying Quality Across Bihar</h2>
           <p style="color: #475569; font-size: 0.95rem; line-height: 1.6; margin-bottom: 14px;">
-            Sahu Traders, established in Kothia, Samastipur, is one of the region's leading building materials and tiles dealers. Managed by Manoj &amp; Rahul, we specialize in high-grade residential and commercial construction supplies including Simpolo vitrified tiles, branded cement, river sand (balu), crushed stone aggregate (gitti), red kiln bricks, TMT reinforcement steel, sanitaryware and electrical items.
+            Sahu Traders, established in Kothia, Samastipur, is one of the region's leading building materials and tiles dealers. Managed by Manoj &amp; Rahul, we specialize in high-grade residential and commercial construction supplies including Simpolo vitrified tiles, branded cement, river sand (balu), crushed stone aggregate (gitti), red kiln bricks, TMT reinforcement steel, and sanitaryware.
           </p>
           <p style="color: #475569; font-size: 0.95rem; line-height: 1.6;">
             Serving individual home builders, contractors and commercial developers with direct site delivery across all 38 districts of Bihar.
@@ -507,8 +509,8 @@
             <img src="assets/images/branding/logo-inverse.svg" alt="Sahu Traders – Building Materials &amp; Tiles"
               width="320" height="64" decoding="async">
           </a>
-          <p class="footer-introduction">Your trusted partner for Tiles, Cement, Sand, Bricks, Steel, Plumbing,
-            Electrical and more in Kothia, Samastipur (Bihar).</p>
+          <p class="footer-introduction">Your trusted partner for Tiles, Cement, Sand, Bricks, Steel, Plumbing
+            and more in Kothia, Samastipur (Bihar).</p>
           <ul class="footer-highlights" aria-label="Sahu Traders services">
             <li class="footer-highlight">
               <svg class="footer-icon" aria-hidden="true">
@@ -596,9 +598,6 @@
               <li><svg class="footer-icon" aria-hidden="true">
                   <use href="#footer-icon-chevron" />
                 </svg><a href="products.html?category=plumbing">Plumbing &amp; Sanitary</a></li>
-              <li><svg class="footer-icon" aria-hidden="true">
-                  <use href="#footer-icon-chevron" />
-                </svg><a href="products.html?category=electrical">Electrical Items</a></li>
             </ul>
           </details>
         </div>
@@ -692,5 +691,8 @@
 
   <script src="js/main.js"></script>
   <script src="js/showroom.js"></script>
+  <script src="js/features/smart-search.js" defer></script>
+  <script src="js/features/smart-experience.js" defer></script>
+  <script src="js/ui/polish.js" defer></script>
 </body>
 </html>

@@ -328,57 +328,113 @@ function initSearch() {
       container.appendChild(dropdown);
     }
 
+    const POPULAR_SEARCHES = ['Simpolo Tiles', 'UltraTech Cement', 'River Sand', 'TMT Sariya', 'Wash Basin'];
+
+    function highlightMatch(text, query) {
+      const safe = escapeHtml(text);
+      const q = String(query || '').trim().replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+      if (!q || q.length < 2) return safe;
+      return safe.replace(new RegExp(`(${q})`, 'ig'), '<mark>$1</mark>');
+    }
+
+    function showEmptyFocusDropdown() {
+      const ss = window.SahuSmartSearch;
+      const recents = ss ? ss.getRecentSearches() : [];
+      let html = '';
+      if (recents.length) {
+        html += `<div class="search-group-label"><span>Recent Searches</span><button type="button" class="search-group-action" data-clear-history>Clear All</button></div>`;
+        html += `<div class="search-chip-row">${recents.map(q => `<span class="search-quick-chip"><a href="products.html?search=${encodeURIComponent(q)}" style="color:inherit;text-decoration:none;">${escapeHtml(q)}</a><button type="button" class="search-chip-rm" data-rm-recent="${escapeHtml(q)}" aria-label="Remove">✕</button></span>`).join('')}</div>`;
+      }
+      html += `<div class="search-group-label"><span>Popular Categories &amp; Materials</span></div>`;
+      html += `<div class="search-chip-row">${POPULAR_SEARCHES.map(q => `<a href="products.html?search=${encodeURIComponent(q)}" class="search-quick-chip">${escapeHtml(q)}</a>`).join('')}</div>`;
+      dropdown.innerHTML = html;
+      dropdown.classList.add('active');
+    }
+
+    dropdown.addEventListener('click', ev => {
+      const rmBtn = ev.target.closest('[data-rm-recent]');
+      if (rmBtn && window.SahuSmartSearch) {
+        ev.preventDefault();
+        window.SahuSmartSearch.removeRecentSearch(rmBtn.dataset.rmRecent);
+        showEmptyFocusDropdown();
+        return;
+      }
+      if (ev.target.closest('[data-clear-history]') && window.SahuSmartSearch) {
+        ev.preventDefault();
+        window.SahuSmartSearch.clearRecentSearches();
+        showEmptyFocusDropdown();
+      }
+    });
+
     let searchTimer;
     input.addEventListener('focus', () => {
       if (!catalogRequest) loadGlobalCatalog();
-    }, { once: true });
+      if (!input.value.trim()) showEmptyFocusDropdown();
+    });
 
     input.addEventListener('input', (e) => {
       clearTimeout(searchTimer);
       searchTimer = setTimeout(async () => {
-        const query = e.target.value.trim().toLowerCase();
+        const rawQuery = e.target.value.trim();
+        const query = rawQuery.toLowerCase();
         if (!query) {
-          dropdown.classList.remove('active');
-          dropdown.innerHTML = '';
+          showEmptyFocusDropdown();
           return;
         }
 
         if (!catalogRequest) await loadGlobalCatalog();
         const list = GLOBAL_CATALOG.length ? GLOBAL_CATALOG : [];
-        const matches = list.filter(item => !item.catalogueHidden && (
-          item.name.toLowerCase().includes(query) ||
-          item.category.toLowerCase().includes(query) ||
-          (item.collection && item.collection.toLowerCase().includes(query)) ||
-          (item.modelCode && item.modelCode.toLowerCase().includes(query)) ||
-          (item.searchKeywords && item.searchKeywords.some(k => k.toLowerCase().includes(query))) ||
-          (item.brand && item.brand.toLowerCase().includes(query))
-        )).slice(0, 6);
+        const ss = window.SahuSmartSearch;
+        const allMatches = ss
+          ? ss.searchProducts(list, rawQuery)
+          : list.filter(item => !item.catalogueHidden && (
+              item.name.toLowerCase().includes(query) ||
+              item.category.toLowerCase().includes(query) ||
+              (item.brand && item.brand.toLowerCase().includes(query))
+            ));
+        const matches = allMatches.slice(0, 6);
 
-      if (!matches.length) {
-        dropdown.innerHTML = `
-          <div style="padding: 14px; text-align: center; color: #64748B; font-size: 0.85rem;">
-            No materials found for "<strong>${escapeHtml(query)}</strong>"
-          </div>
-        `;
-        dropdown.classList.add('active');
-        return;
-      }
-
-      dropdown.innerHTML = matches.map(item => {
-        const thumb = (item.images && item.images[0]) ? item.images[0] : (item.image || 'assets/images/categories/cat-tiles.webp');
-        const priceDisplay = item.price ? `Rs. ${item.price}/${item.unit}` : 'Contact for Price';
-        return `
-          <a class="search-suggestion-item" href="product-details.html?id=${encodeURIComponent(item.id)}">
-            <img src="${thumb}" alt="" width="44" height="44" class="search-suggestion-img">
-            <div class="search-suggestion-info">
-              <div class="search-suggestion-name">${escapeHtml(item.name)}</div>
-              <div class="search-suggestion-category">${escapeHtml(item.category)} • ${priceDisplay}</div>
+        if (!matches.length) {
+          const didYouMean = ss ? ss.suggestCorrection(rawQuery) : null;
+          dropdown.innerHTML = `
+            <div style="padding: 14px; text-align: center; color: #64748B; font-size: 0.85rem;">
+              No exact match for "<strong>${escapeHtml(rawQuery)}</strong>".
+              ${didYouMean ? `<div style="margin-top:6px;">Did you mean <a href="products.html?search=${encodeURIComponent(didYouMean)}" style="color:#FF7900;font-weight:700;">"${escapeHtml(didYouMean)}"</a>?</div>` : ''}
             </div>
-          </a>
-        `;
-      }).join('');
+            <a class="search-view-all-link" href="products.html?search=${encodeURIComponent(rawQuery)}">Search in Full Catalogue &rarr;</a>
+          `;
+          dropdown.classList.add('active');
+          return;
+        }
 
-      dropdown.classList.add('active');
+        const catMatches = [...new Set(allMatches.slice(0, 30).map(m => m.category))].slice(0, 3);
+        const brandMatches = [...new Set(allMatches.slice(0, 30).map(m => m.brand).filter(Boolean))].slice(0, 3);
+
+        let html = '';
+        if (catMatches.length || brandMatches.length) {
+          html += `<div class="search-group-label"><span>Categories &amp; Brands</span></div><div class="search-chip-row">`;
+          catMatches.forEach(c => { html += `<a class="search-quick-chip" href="products.html?search=${encodeURIComponent(c)}">${escapeHtml(c)}</a>`; });
+          brandMatches.forEach(b => { html += `<a class="search-quick-chip" href="products.html?brand=${encodeURIComponent(b)}">${escapeHtml(b)}</a>`; });
+          html += `</div>`;
+        }
+        html += `<div class="search-group-label"><span>Matching Products (${allMatches.length})</span></div>`;
+        html += matches.map(item => {
+          const thumb = item.thumbnail || (item.images && item.images[0]) || item.image || 'assets/images/products/photo-unavailable.svg';
+          const priceDisplay = item.price ? `₹${item.price.toLocaleString('en-IN')}/${item.unit}` : 'Contact for Price';
+          return `
+            <a class="search-suggestion-item" href="product-details.html?id=${encodeURIComponent(item.id)}">
+              <img src="${thumb}" alt="" width="44" height="44" class="search-suggestion-img">
+              <div class="search-suggestion-info">
+                <div class="search-suggestion-name">${highlightMatch(item.name, rawQuery)}</div>
+                <div class="search-suggestion-category">${escapeHtml(item.brand || item.category)} &bull; ${priceDisplay}</div>
+              </div>
+            </a>
+          `;
+        }).join('');
+        html += `<a class="search-view-all-link" href="products.html?search=${encodeURIComponent(rawQuery)}">View All ${allMatches.length} Results &rarr;</a>`;
+
+        dropdown.innerHTML = html;
+        dropdown.classList.add('active');
       }, 120);
     });
 
@@ -475,7 +531,134 @@ function connectDrawer({ panel, opener, closer, backdrop, breakpoint, openClass,
   return close;
 }
 
-function initMobileMenu() {
+function updatePrimaryNavigation(category) {
+  const nav = document.getElementById('main-navigation');
+  if (!nav) return;
+
+  const page = location.pathname.split('/').at(-1) || 'index.html';
+  const isCatalogue = page === 'products.html';
+  const currentCategory = category ?? (isCatalogue ? new URLSearchParams(location.search).get('category') || 'all' : '');
+  const parentCategory = ({ simpolo: 'tiles', aggregate: 'sand' })[currentCategory] || currentCategory;
+  const showroom = page === 'about.html' && location.hash === '#showroom-gallery';
+  const categories = nav.querySelector('.mobile-nav-categories');
+
+  function markCurrent(link, current) {
+    if (current) link.setAttribute('aria-current', current);
+    else link.removeAttribute('aria-current');
+  }
+
+  for (const link of nav.querySelectorAll('.nav-list > .nav-item > .nav-link, .nav-link-group > .nav-link')) {
+    const url = new URL(link.href);
+    const linkCategory = url.searchParams.get('category');
+    const linkPage = url.pathname.split('/').at(-1);
+    let current;
+    if (linkCategory && linkCategory === parentCategory) {
+      current = isCatalogue && linkCategory === currentCategory ? 'page' : 'location';
+    } else if (!linkCategory && linkPage === page && (!url.hash || url.hash === location.hash)) {
+      current = showroom && !url.hash ? 'location' : 'page';
+    }
+    markCurrent(link, current);
+  }
+
+  for (const link of nav.querySelectorAll('.dropdown-menu a, .mobile-nav-categories a')) {
+    const url = new URL(link.href);
+    const linkPage = url.pathname.split('/').at(-1);
+    const linkCategory = url.searchParams.get('category') || 'all';
+    const isCategory = linkPage === 'products.html' && currentCategory === linkCategory;
+    const isAbout = linkPage === 'about.html' && page === 'about.html' && url.hash === location.hash;
+    markCurrent(link, isCategory ? (isCatalogue ? 'page' : 'location') : (isAbout ? 'page' : ''));
+  }
+
+  if (categories && categories.dataset.category !== currentCategory) {
+    categories.dataset.category = currentCategory;
+    categories.open = Boolean(categories.querySelector('[aria-current]'));
+  }
+}
+
+function initNavigationDropdowns(list) {
+  const desktop = matchMedia('(width >= 1024px)');
+  const dropdowns = [
+    ['tiles', 'products.html?category=tiles', 'Tiles options', [
+      ['products.html?category=tiles', 'All Tiles'], ['products.html?category=simpolo', 'Simpolo Tiles']
+    ]],
+    ['aggregates', 'products.html?category=sand', 'Sand and aggregate options', [
+      ['products.html?category=sand', 'Sand (Balu)'], ['products.html?category=aggregate', 'Aggregate (Gitti)']
+    ]],
+    ['about', 'about.html', 'About Sahu Traders options', [
+      ['about.html', 'About Sahu Traders'], ['about.html#showroom-gallery', 'Showroom Gallery']
+    ]]
+  ];
+  let active;
+  let hoverTimeout;
+
+  function close() {
+    clearTimeout(hoverTimeout);
+    if (!active) return;
+    active.menu.hidden = true;
+    active.button.setAttribute('aria-expanded', 'false');
+    active = undefined;
+  }
+
+  function open(dropdown, manual) {
+    if (!desktop.matches) return;
+    close();
+    dropdown.menu.hidden = false;
+    dropdown.button.setAttribute('aria-expanded', 'true');
+    active = { ...dropdown, manual };
+  }
+
+  for (const [id, href, label, links] of dropdowns) {
+    const link = list.querySelector(`:scope > .nav-item > a[href="${href}"]`);
+    if (!link) continue;
+    const item = link.parentElement;
+    const group = document.createElement('div');
+    group.className = 'nav-link-group';
+    link.replaceWith(group);
+    group.append(link);
+    group.insertAdjacentHTML('beforeend', `<button class="nav-disclosure" type="button" aria-label="${label}" aria-expanded="false" aria-controls="nav-${id}"><span aria-hidden="true"></span></button>`);
+    item.insertAdjacentHTML('beforeend', `<ul class="dropdown-menu" id="nav-${id}" hidden>${links.map(([url, title]) =>
+      `<li class="dropdown-item"><a href="${url}">${title}</a></li>`).join('')}</ul>`);
+    const button = group.querySelector('button');
+    const menu = item.querySelector('.dropdown-menu');
+    const dropdown = { item, button, menu };
+
+    item.addEventListener('pointerenter', event => {
+      clearTimeout(hoverTimeout);
+      if (event.pointerType === 'mouse' && active?.item !== item && !active?.manual) open(dropdown, false);
+    });
+    item.addEventListener('pointerleave', () => {
+      if (active?.item === item && !active.manual && !item.contains(document.activeElement)) {
+        hoverTimeout = setTimeout(close, 150);
+      }
+    });
+    item.addEventListener('focusout', event => {
+      if (active?.item === item && !item.contains(event.relatedTarget)) close();
+    });
+    button.addEventListener('click', () => {
+      if (active?.item === item && active.manual) close();
+      else open(dropdown, true);
+    });
+    button.addEventListener('keydown', event => {
+      if (event.key !== 'ArrowDown') return;
+      event.preventDefault();
+      open(dropdown, true);
+      menu.querySelector('a').focus();
+    });
+  }
+
+  desktop.addEventListener('change', close);
+  document.addEventListener('pointerdown', event => {
+    if (active && !active.item.contains(event.target)) close();
+  });
+  document.addEventListener('keydown', event => {
+    if (event.key !== 'Escape' || !active) return;
+    const { item, button } = active;
+    close();
+    if (item.contains(document.activeElement)) button.focus();
+  });
+}
+
+function initPrimaryNavigation() {
   const opener = document.querySelector('.mobile-menu-btn');
   const panel = document.querySelector('.main-nav');
   if (!opener || !panel) return;
@@ -506,21 +689,14 @@ function initMobileMenu() {
     categoryList.append(item);
     if (category === 'sand') {
       categoryList.insertAdjacentHTML('beforeend', '<li><a class="nav-link" href="products.html?category=aggregate">Aggregate (Gitti)</a></li>');
-      navItem.insertAdjacentHTML('beforeend', '<ul class="dropdown-menu"><li class="dropdown-item"><a href="products.html?category=sand">Sand (Balu)</a></li><li class="dropdown-item"><a href="products.html?category=aggregate">Aggregate (Gitti)</a></li></ul>');
-    } else if (category === 'tiles') {
-      navItem.insertAdjacentHTML('beforeend', '<ul class="dropdown-menu"><li class="dropdown-item"><a href="products.html?category=tiles">All Tiles</a></li><li class="dropdown-item"><a href="products.html?category=simpolo">Simpolo Tiles</a></li></ul>');
     }
   });
   list.firstElementChild.after(categoryGroup);
-  const selected = new URLSearchParams(location.search).get('category');
-  [...categoryList.querySelectorAll('a')].find(link => selected && new URL(link.href).searchParams.get('category') === selected)?.setAttribute('aria-current', 'page');
-  if (!list.querySelector('a[href*="showroom-gallery"]')) {
-    list.insertAdjacentHTML('beforeend', '<li class="nav-item mobile-only-nav"><a class="nav-link" href="about.html#showroom-gallery">Showroom</a></li>');
-  }
-  for (const [href, label] of [['about.html', 'About Us'], ['contact.html', 'Contact Us'], ['enquiry.html', 'Send an Enquiry']]) {
-    if (!list.querySelector(`a[href="${href}"]`)) {
-      list.insertAdjacentHTML('beforeend', `<li class="nav-item mobile-only-nav"><a class="nav-link" href="${href}">${label}</a></li>`);
-    }
+  list.insertAdjacentHTML('beforeend', '<li class="nav-item mobile-only-nav"><a class="nav-link" href="about.html#showroom-gallery">Showroom</a></li><li class="nav-item mobile-only-nav"><a class="nav-link" href="enquiry.html">Send an Enquiry</a></li>');
+  initNavigationDropdowns(list);
+  updatePrimaryNavigation();
+  if (location.pathname.endsWith('/about.html')) {
+    window.addEventListener('hashchange', () => updatePrimaryNavigation());
   }
 
   const actions = document.createElement('div');
@@ -747,7 +923,7 @@ function initSiteFooter() {
 // Initialize on DOMContentLoaded
 document.addEventListener('DOMContentLoaded', async () => {
   initSiteFooter();
-  initMobileMenu();
+  initPrimaryNavigation();
   initLiveClock();
   initBusinessLocation();
   CartManager.updateBadge();

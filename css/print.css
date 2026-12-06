@@ -1,0 +1,23 @@
+@media print {
+  @page { size: A4; margin: 12mm; }
+  .top-bar, .main-header, .mobile-search-bar, .main-nav,
+  .sahu-back-to-top, .sahu-offline-bar, .toast-notice,
+  .catalog-sidebar, .dynamic-subfilters, .catalog-toolbar,
+  .load-more-container, .site-footer, .btn-action-group,
+  .btn-save-product, .gallery-thumbs, .smart-modal {
+    display: none !important;
+  }
+  body { background: #FFFFFF !important; color: #000000 !important; font-size: 11pt; }
+  .print-brand-banner {
+    display: flex !important;
+    justify-content: space-between;
+    border-bottom: 2px solid #061A2B;
+    padding-bottom: 8px;
+    margin-bottom: 12px;
+  }
+  .product-details-container, .spec-table, table {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+}
+.print-brand-banner { display: none; }

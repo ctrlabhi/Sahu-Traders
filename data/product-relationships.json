@@ -1,0 +1,44 @@
+{
+  "accessories": {
+    "tiles": {
+      "label": "Related accessories — confirm compatibility",
+      "keywords": ["adhesive", "grout", "spacer", "tile"],
+      "fallbackCategory": "cement"
+    },
+    "plumbing": {
+      "label": "Related accessories — confirm compatibility",
+      "keywords": ["tap", "mixer", "pipe", "coupling", "basin", "cock"],
+      "fallbackCategory": "plumbing"
+    },
+    "electrical": {
+      "label": "Related accessories — confirm compatibility",
+      "keywords": ["switch", "socket", "wire", "mcb", "box"],
+      "fallbackCategory": "electrical"
+    },
+    "cement": {
+      "label": "Related construction essentials",
+      "keywords": ["sand", "aggregate", "tmt"],
+      "fallbackCategory": "sand"
+    }
+  },
+  "suggestedBundles": [
+    {
+      "id": "bathroom-essentials",
+      "title": "Suggested Products Together: Bathroom Essentials",
+      "categories": ["tiles", "plumbing"],
+      "limit": 3
+    },
+    {
+      "id": "masonry-basics",
+      "title": "Suggested Products Together: Masonry & Foundation Basics",
+      "categories": ["cement", "sand", "aggregate"],
+      "limit": 3
+    },
+    {
+      "id": "electrical-essentials",
+      "title": "Suggested Products Together: Electrical Wiring & Switches",
+      "categories": ["electrical"],
+      "limit": 3
+    }
+  ]
+}

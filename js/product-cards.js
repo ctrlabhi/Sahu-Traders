@@ -4,6 +4,13 @@ function productCardBadge(item) {
   return specs?.Grade || specs?.Material || specs?.Finish || specs?.Type || item.subcategory || item.category;
 }
 
+function cementPhotoFallback() {
+  return `<span class="cement-photo-fallback">
+    <img src="assets/images/products/photo-unavailable.svg" width="480" height="380" alt="">
+    <span>Product photo unavailable</span>
+  </span>`;
+}
+
 function renderProductCard(item) {
   const minQty = item.minimumQuantity || 1;
   const hasPrice = item.price !== null && item.price !== undefined;
@@ -13,6 +20,7 @@ function renderProductCard(item) {
   const unit = item.unit || 'Unit';
   const decimal = typeof isDecimalUnit === 'function' && isDecimalUnit(unit);
   const cementTypes = item.cement?.typeFilters;
+  const hasCementPhoto = item.cement?.photo === 'manufacturer';
   const categoryLabel = cementTypes?.length > 1
     ? cementTypes.map(type => type === 'Composite Cement' ? 'PCC' : type.replace(' Cement', '')).join(' / ')
     : item.subcategory || item.category;
@@ -27,18 +35,22 @@ function renderProductCard(item) {
     <article class="product-item-card${item.cement ? ' cement-product-card' : ''}${isSimpolo ? ' simpolo-product-card' : ''}" data-id="${item.id}" data-unit="${escapeHtml(unit)}">
       <div class="product-item-thumb">
         <a href="product-details.html?id=${item.id}" aria-label="View details for ${escapeHtml(item.name)}">
-          <img src="${thumb}" alt="" ${item.imageWidth ? `width="${item.imageWidth}" height="${item.imageHeight}"` : ''} loading="lazy" decoding="async">
+          ${item.cement && !hasCementPhoto ? cementPhotoFallback() : `<img src="${thumb}" alt="" ${item.imageWidth ? `width="${item.imageWidth}" height="${item.imageHeight}"` : ''} loading="lazy" decoding="async"${hasCementPhoto ? ' data-cement-photo' : ''}>`}
         </a>
-        <span class="product-badge">${escapeHtml(productCardBadge(item))}</span>
+        ${item.cement ? '' : `<span class="product-badge">${escapeHtml(productCardBadge(item))}</span>`}
+        <button type="button" class="btn-save-product" data-save-id="${escapeHtml(item.id)}" aria-label="Save ${escapeHtml(item.name)}" aria-pressed="false" title="Save Product">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg>
+        </button>
       </div>
       <div class="product-item-details">
-        <p class="product-image-note">${productImageNote(thumb, item)}</p>
-        <span class="product-cat-label">${escapeHtml(categoryLabel)}</span>
+        ${item.cement ? `<span class="cement-card-brand">${escapeHtml(item.brandStatus === 'confirmed' ? item.brand : 'Cement')}</span>` : `
+          <p class="product-image-note">${productImageNote(thumb, item)}</p>
+          <span class="product-cat-label">${escapeHtml(categoryLabel)}</span>`}
         <h3 class="product-item-title">
           <a href="product-details.html?id=${item.id}">${escapeHtml(item.name)}</a>
         </h3>
         ${item.cement ? `<p class="cement-card-pack">${escapeHtml([
-          item.cement.grade && `Grade ${item.cement.grade}`, item.cement.packLabel || 'Pack size on enquiry'
+          categoryLabel, item.cement.grade && `Grade ${item.cement.grade}`, item.cement.packLabel
         ].filter(Boolean).join(' · '))}</p>` : simpoloMeta ? `<p class="cement-card-pack">${escapeHtml(simpoloMeta)}</p>` : ''}
 
         <div class="product-price-row">
@@ -51,7 +63,7 @@ function renderProductCard(item) {
           <div class="card-subtotal-text">
             Est. subtotal ₹ ${initialSubtotal.toLocaleString('en-IN')}
           </div>
-        ` : item.cement ? '<p class="card-subtotal-text">Subtotal on enquiry</p>' : ''}
+        ` : ''}
 
         <div class="product-qty-row">
           <span class="product-qty-label">Qty</span>
@@ -82,6 +94,13 @@ function renderProductCard(item) {
 }
 
 function initProductCardControls(grid) {
+  grid.addEventListener('error', event => {
+    if (event.target.matches('img[data-cement-photo]')) {
+      event.target.insertAdjacentHTML('afterend', cementPhotoFallback());
+      event.target.remove();
+    }
+  }, true);
+
   function updateSubtotal(card, input) {
     const subtotal = card.querySelector('.card-subtotal-text');
     if (subtotal && input.dataset.unitPrice !== '') {
@@ -93,6 +112,11 @@ function initProductCardControls(grid) {
   }
 
   grid.addEventListener('click', event => {
+    const saveBtn = event.target.closest('.btn-save-product');
+    if (saveBtn && window.SahuSmartExp) {
+      window.SahuSmartExp.toggleSaved(saveBtn.dataset.saveId);
+      return;
+    }
     const action = event.target.closest('.qty-btn, .btn-add-cart, .btn-buy-now');
     if (!action) return;
     const card = action.closest('.product-item-card');
