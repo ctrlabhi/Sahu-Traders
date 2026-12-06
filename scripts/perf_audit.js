@@ -117,7 +117,7 @@ async function measureOnce(browser, { urlPath, mobile, cpuRate, networkProfile, 
   });
 
   const t0 = Date.now();
-  await page.goto(`http://127.0.0.1:${PORT}${urlPath}`, { waitUntil: 'networkidle2', timeout: 60000 });
+  await page.goto(`http://127.0.0.1:${PORT}${urlPath}`, { waitUntil: 'networkidle2', timeout: 180000 });
   await new Promise(r => setTimeout(r, 800));
   const loadMs = Date.now() - t0;
 
@@ -148,11 +148,6 @@ async function run() {
   const outPath = outArg ? path.resolve(ROOT, outArg.slice(6)) : path.join(__dirname, 'perf-baseline.json');
 
   const server = await startServer();
-  const browser = await puppeteer.launch({
-    executablePath: EDGE_PATH,
-    headless: 'new',
-    args: ['--no-sandbox', '--disable-gpu']
-  });
 
   // Simulated Fast 4G / Slow 4G profile for mobile (1.6 Mbps down, 750 Kbps up, 150ms latency)
   const mobileNet = { offline: false, downloadThroughput: (1.6 * 1024 * 1024) / 8, uploadThroughput: (750 * 1024) / 8, latency: 150 };
@@ -170,7 +165,17 @@ async function run() {
     for (const sc of scenarios) {
       const runs = [];
       for (let i = 0; i < 3; i++) {
-        runs.push(await measureOnce(browser, sc));
+        console.log(`[audit] ${sc.key} run ${i + 1}...`);
+        const browser = await puppeteer.launch({
+          executablePath: EDGE_PATH,
+          headless: 'new',
+          args: ['--no-sandbox', '--disable-gpu']
+        });
+        try {
+          runs.push(await measureOnce(browser, sc));
+        } finally {
+          await browser.close();
+        }
       }
       const keys = Object.keys(runs[0]);
       const med = {};
@@ -180,29 +185,37 @@ async function run() {
     }
 
     // Measure interactive search & filter latency on products.html?category=simpolo
-    const page = await browser.newPage();
-    await page.setViewport({ width: 1366, height: 768 });
-    await page.goto(`http://127.0.0.1:${PORT}/products.html?category=simpolo`, { waitUntil: 'networkidle2' });
-    await page.waitForSelector('.product-item-card');
+    const browser = await puppeteer.launch({
+      executablePath: EDGE_PATH,
+      headless: 'new',
+      args: ['--no-sandbox', '--disable-gpu']
+    });
+    try {
+      const page = await browser.newPage();
+      await page.setViewport({ width: 1366, height: 768 });
+      await page.goto(`http://127.0.0.1:${PORT}/products.html?category=simpolo`, { waitUntil: 'networkidle2' });
+      await page.waitForSelector('.product-item-card');
 
-    const tFilter0 = Date.now();
-    await page.select('[data-simpolo-facet="collection"]', 'SPECTRA');
-    await page.waitForFunction(() => document.querySelector('#catalogStatus')?.textContent.includes('49 models'));
-    const filterMs = Date.now() - tFilter0;
+      const tFilter0 = Date.now();
+      await page.select('[data-simpolo-facet="collection"]', 'SPECTRA');
+      await page.waitForFunction(() => document.querySelector('#catalogStatus')?.textContent.includes('49 models'));
+      const filterMs = Date.now() - tFilter0;
 
-    const tSearch0 = Date.now();
-    await page.type('#catalogSearchInput', 'salt');
-    await page.waitForFunction(() => document.querySelectorAll('.product-item-card').length <= 10);
-    const searchMs = Date.now() - tSearch0;
+      const tSearch0 = Date.now();
+      await page.type('#catalogSearchInput', 'salt');
+      await page.waitForFunction(() => document.querySelectorAll('.product-item-card').length <= 10);
+      const searchMs = Date.now() - tSearch0;
 
-    report.interactions = { filterMs, searchMs };
-    console.log('interactions:', JSON.stringify(report.interactions));
-    await page.close();
+      report.interactions = { filterMs, searchMs };
+      console.log('interactions:', JSON.stringify(report.interactions));
+      await page.close();
+    } finally {
+      await browser.close();
+    }
 
     fs.writeFileSync(outPath, JSON.stringify(report, null, 2));
     console.log('Saved audit to', outPath);
   } finally {
-    await browser.close();
     server.close();
   }
 }

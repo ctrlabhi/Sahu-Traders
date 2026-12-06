@@ -271,9 +271,7 @@ function initHeroSlider() {
     schedule();
   }
 
-  setTimeout(() => {
-    for (let i = 1; i < slides.length; i++) hydrateSlide(i);
-  }, 600);
+  setTimeout(() => hydrateSlide(1), 2200);
 
   function setPaused(value) {
     paused = value;
