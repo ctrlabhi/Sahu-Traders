@@ -261,6 +261,7 @@ ${cardsHtml}
   </section>
 </main>
 ${siteFooter}
+<script src="/js/utils/asset-loader.js" defer></script>
 <script src="/js/main.js" defer></script>
 <script src="/js/ui/polish.js" defer></script>
 <script src="/js/features/smart-search.js" defer></script>
@@ -409,6 +410,7 @@ document.querySelector('.btn-save-product')?.addEventListener('click', function 
   }
 });
 </script>
+<script src="/js/utils/asset-loader.js" defer></script>
 <script src="/js/main.js" defer></script>
 <script src="/js/ui/polish.js" defer></script>
 <script src="/js/features/smart-search.js" defer></script>
@@ -463,6 +465,7 @@ ${topBar}
   ${pg.body}
 </main>
 ${siteFooter}
+<script src="/js/utils/asset-loader.js" defer></script>
 <script src="/js/main.js" defer></script>
 <script src="/js/ui/polish.js" defer></script>
 <script src="/js/features/smart-search.js" defer></script>

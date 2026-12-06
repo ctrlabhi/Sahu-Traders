@@ -348,6 +348,9 @@ document.addEventListener('DOMContentLoaded', async () => {
         currentIdx = (currentIdx + delta + gallery.length) % gallery.length;
         zoomLevel = 1;
         imgEl.src = gallery[currentIdx];
+        if (window.SahuAssetLoader && gallery.length > 2) {
+          SahuAssetLoader.prepareImage(gallery[(currentIdx + 1) % gallery.length], { priority: 2 });
+        }
         viewerModal.querySelector('.sgv-counter').textContent = `${currentIdx + 1} / ${gallery.length}`;
         applyZoom();
       };

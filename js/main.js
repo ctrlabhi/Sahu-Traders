@@ -1016,4 +1016,16 @@ document.addEventListener('DOMContentLoaded', async () => {
     await loadFeaturedCatalog();
     initFeaturedProducts();
   }
+  if (window.SahuAssetLoader) {
+    SahuAssetLoader.observePrefetch(
+      document.querySelectorAll('.featured-brands-section, .showroom-gallery, .featured-carousel-track'),
+      section => [...section.querySelectorAll('img[data-src], img[src]')].slice(0, 8).map(img => img.dataset.src || img.getAttribute('src'))
+    );
+  }
 });
+
+if ('serviceWorker' in navigator) {
+  window.addEventListener('load', () => {
+    navigator.serviceWorker.register('/sw.js').catch(() => {});
+  });
+}
