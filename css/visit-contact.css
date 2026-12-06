@@ -477,23 +477,6 @@
     padding-inline: 7px;
   }
 
-  .visit-contact .sahu-copy-biz-bar {
-    grid-column: 1 / -1;
-    display: grid !important;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 8px;
-    width: 100%;
-    margin-top: 2px !important;
-  }
-
-  .visit-contact .sahu-copy-biz-bar .smart-btn-outline {
-    width: 100%;
-    min-height: 42px;
-    padding: 8px 10px;
-    text-align: center;
-    white-space: nowrap;
-  }
-
   .visit-contact .visit-review-link {
     margin-left: 37px;
   }

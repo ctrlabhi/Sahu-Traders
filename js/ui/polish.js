@@ -47,22 +47,6 @@
     }
   }
 
-  function initCopyBusinessInfo() {
-    const visit = document.querySelector('.visit-contact, .contact-info-card');
-    if (!visit || visit.querySelector('.sahu-copy-biz-bar')) return;
-    const target = visit.querySelector('.visit-actions, .contact-actions') || visit.querySelector('.visit-info, .contact-details') || visit;
-    const bar = document.createElement('div');
-    bar.className = 'sahu-copy-biz-bar';
-    bar.style.cssText = 'display:flex;gap:8px;flex-wrap:wrap;margin-top:10px;';
-    bar.innerHTML = `
-      <button type="button" class="smart-btn-outline" id="btnCopyBizAddress">Copy Address</button>
-      <button type="button" class="smart-btn-outline" id="btnCopyBizPhone" aria-label="Copy Contact (+91 94300 47804)">Copy Number</button>
-    `;
-    target.appendChild(bar);
-    bar.querySelector('#btnCopyBizAddress').addEventListener('click', () => copyText('Sahu Traders, Kothia, Samastipur, Bihar - 848122', 'Business address copied.'));
-    bar.querySelector('#btnCopyBizPhone').addEventListener('click', () => copyText('+91 94300 47804', 'Business contact number copied.'));
-  }
-
   function openEnquiryPreview({ title = 'WhatsApp Enquiry Preview', message = '', waUrl = '' }) {
     let modal = document.getElementById('sahuEnquiryPreviewModal');
     if (!modal) {
@@ -220,7 +204,6 @@
     initBackToTop();
     initImageFallback();
     initImageSkeletons();
-    initCopyBusinessInfo();
   });
 
   root.SahuPolish = { openFeedbackModal, openEnquiryPreview, copyText };
