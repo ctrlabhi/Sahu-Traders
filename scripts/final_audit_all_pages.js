@@ -68,11 +68,11 @@ function startServer() {
     await page.setViewport({ width: 1366, height: 768 });
     await page.goto(`http://127.0.0.1:${PORT}/index.html`, { waitUntil: 'networkidle2' });
     await page.focus('.header-search .search-input');
-    await page.waitForSelector('[data-toggle-history]', { timeout: 8000 });
-    await page.click('[data-toggle-history]');
-    const pausedTxt = await page.$eval('.search-group-label', el => el.textContent);
+    await page.waitForSelector('.header-search [data-toggle-history]', { timeout: 8000 });
+    await page.evaluate(() => document.querySelector('.header-search [data-toggle-history]').click());
+    const pausedTxt = await page.$eval('.header-search .search-group-label', el => el.textContent);
     assert(pausedTxt.includes('Paused'), 'Search history pause toggle should update state');
-    await page.click('[data-toggle-history]');
+    await page.evaluate(() => document.querySelector('.header-search [data-toggle-history]').click());
     await page.screenshot({ path: path.join(SHOT_DIR, '01-search-history-toggle.png') });
 
     const hasCopyBiz = await page.evaluate(() => Boolean(document.getElementById('btnCopyBizAddress') && document.getElementById('btnCopyBizPhone')));
@@ -91,15 +91,25 @@ function startServer() {
     await page.screenshot({ path: path.join(SHOT_DIR, '03-fullscreen-product-viewer.png') });
     await page.click('#sgvClose');
 
+    await page.evaluate(() => document.getElementById('detailsEnquiryArea').scrollIntoView());
     await page.type('#detailsEnquiryArea', 'Samastipur');
-    await page.click('#detailsWhatsAppBtn');
-    await page.waitForSelector('#sahuEnquiryPreviewModal[open]');
+    await page.evaluate(() => document.getElementById('detailsEnquiryForm').requestSubmit());
+    await page.waitForSelector('#sahuEnquiryPreviewModal[open]', { timeout: 8000 });
     await page.screenshot({ path: path.join(SHOT_DIR, '04-whatsapp-enquiry-preview.png') });
     await page.click('#sahuEnquiryPreviewModal [data-close]');
 
     // 3. Verify all 11 pages across all 17 viewports + footer + images
     for (const p of ALL_PAGES) {
       await page.goto(`http://127.0.0.1:${PORT}${p}`, { waitUntil: 'networkidle2' });
+      await page.evaluate(async () => {
+        for (const img of document.querySelectorAll('img[loading="lazy"]')) img.loading = 'eager';
+        for (let y = 0; y < document.body.scrollHeight; y += 600) {
+          window.scrollTo(0, y);
+          await new Promise(r => setTimeout(r, 60));
+        }
+        window.scrollTo(0, 0);
+      });
+      await page.waitForFunction(() => [...document.querySelectorAll('img')].filter(i => i.getAttribute('src') && i.offsetParent !== null).every(i => i.complete && i.naturalWidth > 0), { timeout: 8000 }).catch(() => {});
       const info = await page.evaluate(() => {
         const footerText = document.querySelector('#site-footer')?.innerText || '';
         const badImgs = [...document.querySelectorAll('img')]

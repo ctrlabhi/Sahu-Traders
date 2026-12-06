@@ -168,7 +168,7 @@ document.addEventListener('DOMContentLoaded', async () => {
           <div style="display: flex; align-items: center; gap: 12px;">
             <div class="qty-control" style="border-width: 1.5px;">
               <button type="button" class="qty-btn" id="detailsQtyMinus" aria-label="Decrease quantity">−</button>
-              <input type="number" class="qty-input" id="detailsQtyInput" inputmode="${isDecimalUnit(product.unit) ? 'decimal' : 'numeric'}" value="${initialQty}" min="${isDecimalUnit(product.unit) ? '0.01' : '1'}" max="99999" step="${isDecimalUnit(product.unit) ? '0.5' : '1'}">
+              <input type="number" class="qty-input" id="detailsQtyInput" inputmode="${isDecimalUnit(product.unit) ? 'decimal' : 'numeric'}" value="${initialQty}" min="${isDecimalUnit(product.unit) ? '0.01' : '1'}" max="99999" step="${isDecimalUnit(product.unit) ? 'any' : '1'}">
               <button type="button" class="qty-btn" id="detailsQtyPlus" aria-label="Increase quantity">+</button>
             </div>
             <span style="font-size: 0.85rem; color: #64748B; font-weight: 600;">${escapeHtml(product.unit)}</span>

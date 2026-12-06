@@ -69,7 +69,7 @@ function renderProductCard(item) {
           <span class="product-qty-label">Qty</span>
           <div class="qty-control">
             <button type="button" class="qty-btn minus" aria-label="Decrease quantity">−</button>
-            <input type="number" class="qty-input" value="${minQty}" min="${decimal ? '0.01' : '1'}" max="99999" step="${decimal ? '0.5' : '1'}" inputmode="${decimal ? 'decimal' : 'numeric'}" aria-label="Quantity in ${escapeHtml(unit)}" data-unit-price="${hasPrice ? item.price : ''}">
+            <input type="number" class="qty-input" value="${minQty}" min="${decimal ? '0.01' : '1'}" max="99999" step="${decimal ? 'any' : '1'}" inputmode="${decimal ? 'decimal' : 'numeric'}" aria-label="Quantity in ${escapeHtml(unit)}" data-unit-price="${hasPrice ? item.price : ''}">
             <button type="button" class="qty-btn plus" aria-label="Increase quantity">+</button>
           </div>
           <span class="product-unit">${escapeHtml(unit)}</span>
