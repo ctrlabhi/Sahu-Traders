@@ -83,14 +83,15 @@
 
 .site-footer .footer-logo {
   display: block;
-  width: min(84%, 292px);
-  margin: 0 auto 14px;
-  transform: translateX(9%);
+  width: min(100%, 292px);
+  margin: 0 0 14px;
 }
 
 .site-footer .footer-logo img {
+  display: block;
   width: 100%;
   height: auto;
+  aspect-ratio: 278 / 64;
 }
 
 .site-footer .footer-introduction {
@@ -404,9 +405,7 @@
   }
 
   .site-footer .footer-logo {
-    width: min(100%, 330px);
-    margin: 0 0 15px;
-    transform: none;
+    margin-block-end: 15px;
   }
 
   .site-footer .footer-highlights {
