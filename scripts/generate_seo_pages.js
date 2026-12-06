@@ -23,7 +23,7 @@ function toRootRelative(fragment) {
     .replace(/href="\/#([^"]*)"/g, 'href="/#$1"');
 }
 
-const topBar = toRootRelative(extractBetween(indexHtml, '<div class="top-info-bar"', '</header>') + '</header>');
+const topBar = toRootRelative(extractBetween(indexHtml, '<header class="top-bar"', '<main id="main-content">'));
 const siteFooter = toRootRelative(indexHtml.match(/<footer class="main-footer-v2[\s\S]*?<\/footer>/)?.[0] || '');
 
 function esc(s) {
@@ -161,6 +161,7 @@ function headShell({ title, desc, canonical, ogImage = OG_IMAGE, ogType = 'websi
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <link rel="stylesheet" href="/css/style.css">
   <link rel="stylesheet" href="/css/responsive.css">
+  <link rel="stylesheet" href="/css/premium.css?v=3">
   <link rel="stylesheet" href="/css/smart-features.css">
   <link rel="stylesheet" href="/css/footer.css">
 ${ldScripts}
@@ -264,6 +265,8 @@ ${siteFooter}
 <script src="/js/ui/polish.js" defer></script>
 <script src="/js/features/smart-search.js" defer></script>
 <script src="/js/features/smart-experience.js" defer></script>
+<script src="/js/features/smart-search.js" defer></script>
+<script src="/js/features/smart-experience.js" defer></script>
 </body>
 </html>`;
 
@@ -343,7 +346,8 @@ for (const p of products) {
 
   const waMsg = encodeURIComponent(`Hello Sahu Traders, I want to enquire about ${p.name} (ID: ${p.id}). Please share current availability and rate.`);
 
-  const html = `${headShell({ title, desc: rawDesc, canonical, ogImage: ogImg, ogType: 'product', jsonLd: [breadcrumbSchema, productSchema] })}
+  const isHidden = Boolean(p.catalogueHidden);
+  const html = `${headShell({ title, desc: rawDesc, canonical, ogImage: ogImg, ogType: 'product', noindex: isHidden, jsonLd: [breadcrumbSchema, productSchema] })}
 <body>
 ${topBar}
 <main id="main-content" class="container" style="padding:28px 16px 48px;">
@@ -362,6 +366,7 @@ ${topBar}
       ${p.description ? `<p style="margin:4px 0 0;color:#334155;line-height:1.55;">${esc(p.description)}</p>` : ''}
       <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:8px;">
         <button type="button" id="staticAddCartBtn" data-id="${esc(p.id)}" style="background:#061A2B;color:#fff;border:none;padding:11px 18px;border-radius:8px;font-weight:700;cursor:pointer;">Add to Enquiry Cart</button>
+        <button type="button" class="btn-save-product" data-save-id="${esc(p.id)}" aria-pressed="false" style="padding:10px 14px;border-radius:8px;border:1px solid #CBD5E1;background:#fff;color:#061A2B;font-weight:700;cursor:pointer;">Save</button>
         <a href="https://wa.me/919430047804?text=${waMsg}" target="_blank" rel="noopener noreferrer" style="background:#16A34A;color:#fff;padding:11px 18px;border-radius:8px;text-decoration:none;font-weight:700;">Enquire on WhatsApp</a>
         <a href="/product-details.html?id=${encodeURIComponent(p.id)}" style="background:#F1F5F9;color:#061A2B;padding:11px 16px;border-radius:8px;text-decoration:none;font-weight:700;">Variants &amp; Calculator</a>
       </div>
@@ -388,9 +393,26 @@ document.getElementById('staticAddCartBtn')?.addEventListener('click', function 
     if (typeof updateCartBadge === 'function') updateCartBadge();
   } catch (e) {}
 });
+document.querySelector('.btn-save-product')?.addEventListener('click', function () {
+  var id = this.getAttribute('data-save-id');
+  if (window.SahuSmartExperience && typeof window.SahuSmartExperience.toggleSaved === 'function') {
+    window.SahuSmartExperience.toggleSaved(id);
+  } else {
+    try {
+      var saved = JSON.parse(localStorage.getItem('sahu_saved_products') || '[]');
+      if (!Array.isArray(saved)) saved = [];
+      var idx = saved.indexOf(id);
+      if (idx >= 0) saved.splice(idx, 1); else saved.unshift(id);
+      localStorage.setItem('sahu_saved_products', JSON.stringify(saved));
+      this.classList.toggle('is-saved', idx < 0);
+    } catch (e) {}
+  }
+});
 </script>
 <script src="/js/main.js" defer></script>
 <script src="/js/ui/polish.js" defer></script>
+<script src="/js/features/smart-search.js" defer></script>
+<script src="/js/features/smart-experience.js" defer></script>
 </body>
 </html>`;
 
@@ -443,6 +465,8 @@ ${topBar}
 ${siteFooter}
 <script src="/js/main.js" defer></script>
 <script src="/js/ui/polish.js" defer></script>
+<script src="/js/features/smart-search.js" defer></script>
+<script src="/js/features/smart-experience.js" defer></script>
 </body>
 </html>`;
   fs.writeFileSync(path.join(ROOT, pg.file), html, 'utf8');
@@ -491,6 +515,7 @@ for (const cat of CATEGORIES) {
 }
 
 for (const p of products) {
+  if (p.catalogueHidden) continue;
   staticUrls.push({
     loc: `${ORIGIN}/products/${prodSlugs.get(p.id)}/`,
     lastmod: productsMtime,

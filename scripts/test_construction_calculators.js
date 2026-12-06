@@ -25,7 +25,8 @@ function startServer() {
   const server = http.createServer((req, res) => {
     const cleanUrl = (req.url || '/').split('?')[0];
     let relPath = decodeURIComponent(cleanUrl === '/' ? '/index.html' : cleanUrl);
-    const fullPath = path.join(ROOT, relPath);
+    let fullPath = path.join(ROOT, relPath);
+    if (!fs.existsSync(fullPath) && !path.extname(fullPath) && fs.existsSync(fullPath + '.html')) fullPath += '.html';
     if (!fullPath.startsWith(ROOT) || !fs.existsSync(fullPath) || fs.statSync(fullPath).isDirectory()) {
       res.writeHead(404);
       res.end('Not Found');
@@ -82,8 +83,8 @@ function runMathUnitTests() {
     await page.goto(`http://127.0.0.1:${PORT}/index.html`, { waitUntil: 'networkidle2' });
     const homeHasCalcSection = await page.$('.calc-home-section');
     assert.strictEqual(homeHasCalcSection, null, 'Homepage should not contain inline calculator cards section');
-    const calcNavHref = await page.$eval('.main-nav a[href="construction-calculators.html"]', el => el.getAttribute('href'));
-    assert.strictEqual(calcNavHref, 'construction-calculators.html');
+    const calcNavHref = await page.$eval('.main-nav a[href="/construction-calculators"], .main-nav a[href="construction-calculators.html"]', el => el.getAttribute('href'));
+    assert.ok(calcNavHref && calcNavHref.includes('construction-calculators'));
     await page.screenshot({ path: path.join(SHOT_DIR, '01-homepage-calculator-section-desktop.png') });
 
     await page.setViewport({ width: 390, height: 844, isMobile: true });
@@ -123,6 +124,7 @@ function runMathUnitTests() {
       ['budget', '13-material-budget-calculator.png']
     ];
     for (const [tool, file] of shots) {
+      await page.waitForSelector(`[data-tool="${tool}"]`);
       await page.click(`[data-tool="${tool}"]`);
       await new Promise(r => setTimeout(r, 200));
       if (tool === 'budget') {
