@@ -75,6 +75,10 @@ function normalizeQuantity(value, fallback = 1, unit = '') {
   return Math.max(1, Math.round(clamped));
 }
 
+function matchesCartLine(item, productId, variant = '') {
+  return item.id === productId && (item.variant || '') === variant;
+}
+
 // Enquiry Cart Management via localStorage
 const CartManager = {
   getCart() {
@@ -102,7 +106,7 @@ const CartManager = {
     const variantLabel = variant && (variant.size || variant.finish)
       ? [variant.size && `Size: ${variant.size}`, variant.finish && `Finish: ${variant.finish}`].filter(Boolean).join(' · ')
       : '';
-    const existingIndex = cart.findIndex(p => p.id === productId && (p.variant || '') === variantLabel);
+    const existingIndex = cart.findIndex(item => matchesCartLine(item, productId, variantLabel));
     const unit = item?.unit || cart[existingIndex]?.unit || 'Unit';
     const addQty = normalizeQuantity(quantity, 1, unit);
 
@@ -173,15 +177,18 @@ const CartManager = {
     window.location.href = '/checkout?mode=buynow';
   },
 
-  removeItem(productId) {
-    let cart = this.getCart();
-    cart = cart.filter(p => p.id !== productId);
+  findItem(productId, variant) {
+    return this.getCart().find(item => matchesCartLine(item, productId, variant));
+  },
+
+  removeItem(productId, variant) {
+    const cart = this.getCart().filter(item => !matchesCartLine(item, productId, variant));
     this.saveCart(cart);
   },
 
-  updateQuantity(productId, quantity) {
-    let cart = this.getCart();
-    const target = cart.find(p => p.id === productId);
+  updateQuantity(productId, quantity, variant) {
+    const cart = this.getCart();
+    const target = cart.find(item => matchesCartLine(item, productId, variant));
     if (target) {
       target.quantity = normalizeQuantity(quantity, target.quantity, target.unit);
       this.saveCart(cart);

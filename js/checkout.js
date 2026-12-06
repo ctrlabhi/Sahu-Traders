@@ -60,9 +60,12 @@ document.addEventListener('DOMContentLoaded', async () => {
     const cart = isBuyNow ? buyNowItems : CartManager.getCart();
     return cart.map(item => {
       const catItem = GLOBAL_CATALOG.find(p => p.id === item.id);
+      const name = catItem
+        ? (item.variant ? `${catItem.name} (${item.variant})` : catItem.name)
+        : item.name;
       return {
         ...item,
-        name: catItem?.name || item.name,
+        name,
         category: catItem?.category || item.category,
         brand: catItem?.brand || item.brand,
         cement: catItem?.cement,

@@ -121,7 +121,8 @@
     const sigItems = items.map(item => [
       item.id,
       normalizeOrderQuantity(item.quantity, 1, item.unit),
-      item.unit || ''
+      item.unit || '',
+      ...(item.variant ? [item.variant] : [])
     ].join(':')).join('|');
 
     const sigCustomer = [

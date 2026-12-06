@@ -514,8 +514,8 @@
     </div>
   </footer>
 
-  <script src="js/main.js?v=2"></script>
-  <script src="js/order-summary.js"></script>
+  <script src="js/main.js?v=3"></script>
+  <script src="js/order-summary.js?v=2"></script>
   <script>
     function renderCartPage() {
       const area = document.getElementById('cartContentArea');
@@ -547,7 +547,7 @@
         const stepDelta = isDecimal && String(item.unit).toLowerCase() === 'ton' ? 0.5 : 1;
 
         return `
-          <article class="cart-item-card" data-id="${escapeHtml(item.id)}">
+          <article class="cart-item-card" data-id="${escapeHtml(item.id)}" data-variant="${escapeHtml(item.variant || '')}">
             <a href="/product-details?id=${encodeURIComponent(item.id)}" class="cart-item-thumb-link" aria-label="View ${escapeHtml(item.name)}">
               <img src="${image}" alt="${escapeHtml(item.name)}" width="88" height="88" loading="lazy">
             </a>
@@ -564,15 +564,15 @@
               </div>
               <div class="cart-item-links">
                 <a href="/product-details?id=${encodeURIComponent(item.id)}" class="cart-view-link">View Product</a>
-                <button type="button" class="cart-remove-text-btn" onclick="removeItem('${escapeHtml(item.id)}')">Remove</button>
+                <button type="button" class="cart-remove-text-btn" onclick="removeItem(this)">Remove</button>
               </div>
             </div>
             <div class="cart-item-controls">
               <div class="cart-qty-wrap">
                 <div class="qty-control">
-                  <button type="button" class="qty-btn minus" aria-label="Decrease quantity of ${escapeHtml(item.name)}" onclick="stepItemQty('${escapeHtml(item.id)}', -${stepDelta}, this)">&minus;</button>
-                  <input type="number" class="qty-input" aria-label="Quantity in ${escapeHtml(item.unit)}" inputmode="${isDecimal ? 'decimal' : 'numeric'}" value="${qtyDisplay}" min="${minAttr}" max="99999" step="${stepAttr}" onchange="updateItemQty('${escapeHtml(item.id)}', this.value, this)">
-                  <button type="button" class="qty-btn plus" aria-label="Increase quantity of ${escapeHtml(item.name)}" onclick="stepItemQty('${escapeHtml(item.id)}', ${stepDelta}, this)">+</button>
+                  <button type="button" class="qty-btn minus" aria-label="Decrease quantity of ${escapeHtml(item.name)}" onclick="stepItemQty(-${stepDelta}, this)">&minus;</button>
+                  <input type="number" class="qty-input" aria-label="Quantity in ${escapeHtml(item.unit)}" inputmode="${isDecimal ? 'decimal' : 'numeric'}" value="${qtyDisplay}" min="${minAttr}" max="99999" step="${stepAttr}" onchange="updateItemQty(this.value, this)">
+                  <button type="button" class="qty-btn plus" aria-label="Increase quantity of ${escapeHtml(item.name)}" onclick="stepItemQty(${stepDelta}, this)">+</button>
                 </div>
                 <span class="cart-unit-badge">${escapeHtml(item.unit)}</span>
               </div>
@@ -637,9 +637,9 @@
       `;
     }
 
-    function stepItemQty(id, delta, trigger) {
-      const cart = CartManager.getCart();
-      const item = cart.find(p => p.id === id);
+    function stepItemQty(delta, trigger) {
+      const { id, variant } = trigger.closest('.cart-item-card').dataset;
+      const item = CartManager.findItem(id, variant);
       if (!item) return;
       const next = Math.round(((Number(item.quantity) || 1) + delta) * 100) / 100;
       const minAllowed = window.SahuOrder.isDecimalUnit(item.unit) ? 0.01 : 1;
@@ -647,28 +647,30 @@
         showToast('Minimum quantity is ' + minAllowed + ' ' + (item.unit || 'unit'));
         return;
       }
-      updateItemQty(id, next, trigger);
+      updateItemQty(next, trigger);
     }
 
-    function updateItemQty(id, qty, trigger) {
+    function updateItemQty(qty, trigger) {
       const parsed = Number(qty);
       if (!Number.isFinite(parsed) || parsed <= 0) {
         showToast('Please enter a valid quantity greater than zero');
         renderCartPage();
         return;
       }
+      const { id, variant } = trigger.closest('.cart-item-card').dataset;
       const restoreFocus = trigger === document.activeElement;
-      const controlIndex = trigger?.parentElement ? Array.from(trigger.parentElement.children).indexOf(trigger) : -1;
-      CartManager.updateQuantity(id, parsed);
+      const controlIndex = Array.from(trigger.parentElement.children).indexOf(trigger);
+      CartManager.updateQuantity(id, parsed, variant);
       renderCartPage();
       if (restoreFocus && controlIndex > -1) {
-        document.querySelector(`.cart-item-card[data-id="${CSS.escape(id)}"] .qty-control`)
+        document.querySelector(`.cart-item-card[data-id="${CSS.escape(id)}"][data-variant="${CSS.escape(variant)}"] .qty-control`)
           ?.children[controlIndex]?.focus({ preventScroll: true });
       }
     }
 
-    function removeItem(id) {
-      CartManager.removeItem(id);
+    function removeItem(trigger) {
+      const { id, variant } = trigger.closest('.cart-item-card').dataset;
+      CartManager.removeItem(id, variant);
       renderCartPage();
       showToast('Item removed from cart');
     }
