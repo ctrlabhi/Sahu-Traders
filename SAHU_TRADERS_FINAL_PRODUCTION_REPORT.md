@@ -77,3 +77,26 @@ Measured via headless Microsoft Edge + CDP Performance APIs (`scripts/perf-postl
 2. **Google Business Profile (`Simpolo Dealer - SAHU TRADERS`):**
    - Confirm Website URL (`https://sahutraders.co.in/`), Phone (`+91 94300 47804`), Address (`Kothia, Samastipur, Bihar`), Hours (`Mon–Sun: 8 AM – 10 PM`), primary category (`Tile store` / `Building materials supplier`), and genuine showroom photos.
 3. **Optional GA4 Analytics:** Currently disabled; only enable after creating a GA4 property (`G-XXXXXXXXXX`) and adding owner-approved tracking without transmitting PII.
+
+---
+
+## 6. Final Release & Live Production Deployment Verification
+
+- **Deployed Release Commit:** `fe55451` (`Final production optimization, technical SEO and GitHub Pages release`) pushed to `origin/master`
+- **GitHub Pages Status:** **LIVE** at `https://sahutraders.co.in/` (`www.sahutraders.co.in` → `301` → `https://sahutraders.co.in/`)
+- **Final Product Catalogue Count:** `2,137` records (`2,129` indexable static product pages + `8` `catalogueHidden` records marked `noindex, follow` and excluded from `sitemap.xml`)
+- **Final Category Count:** `7` genuine product categories (`Tiles & Wall Tiles`, `Cement`, `Sand (Balu)`, `Aggregate (Gitti)`, `Bricks & Blocks`, `Steel & TMT Bar`, `Plumbing & Sanitary`; Electrical was previously removed per owner request)
+- **Final Sitemap / Indexable URL Count:** `2,145` URLs (`9` core/policy + `7` category + `2,129` product pages)
+- **Rate-Limited Live Sitemap Crawl (`scripts/live-release-verification.json`):** `2,145 / 2,145` returned **HTTP 200 OK** (`0` non-200); missing route check returned **HTTP 404**.
+- **All 5 Local Regression Suites:** `verify_postlaunch_links.js`, `final_audit_all_pages.js`, `test_smart_premium_upgrade.js`, `test_order_system.js`, and `test_construction_calculators.js` all **PASSED** (exit code `0`).
+
+### Live Production Performance (`https://sahutraders.co.in/` — Edge/Chromium CDP)
+*Note: `lighthouse` CLI is not installed in this Windows environment; measurements below are live CDP Performance API benchmarks (mobile throttled to 1.6 Mbps / 150ms RTT / 4x CPU).*
+
+| Live URL | Device | FCP | LCP | CLS | TBT | Transferred |
+|---|---|---:|---:|---:|---:|---:|
+| `https://sahutraders.co.in/` | Mobile | 2840ms | 3044ms *(was 7052ms)* | 0 | 177ms | 398,678 B (37 reqs) |
+| `https://sahutraders.co.in/` | Desktop | 484ms | 568ms *(was 2744ms)* | 0 | 0ms | 681,632 B (49 reqs) |
+| `https://sahutraders.co.in/categories/tiles/` | Mobile | 2116ms | 2116ms | 0 | 81ms | 137,518 B (18 reqs) |
+| `https://sahutraders.co.in/construction-calculators` | Mobile | 1072ms | 1072ms | **0.0004** | 129ms | 265,395 B (29 reqs) |
+

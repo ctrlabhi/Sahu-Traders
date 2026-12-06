@@ -1,0 +1,78 @@
+{
+  "crawl": {
+    "total": 2145,
+    "ok200": 2145,
+    "non200": [],
+    "non200Count": 0
+  },
+  "notFound": {
+    "u": "https://sahutraders.co.in/non-existent-route-test-404",
+    "status": 404,
+    "loc": null
+  },
+  "livePerf": [
+    {
+      "url": "https://sahutraders.co.in/",
+      "mobile": true,
+      "fcp": 2840,
+      "lcp": 3044,
+      "cls": 0,
+      "tbt": 177,
+      "canonical": "https://sahutraders.co.in/",
+      "scriptMs": 102,
+      "loadMs": 5612,
+      "reqs": 37,
+      "bytes": 398678
+    },
+    {
+      "url": "https://sahutraders.co.in/",
+      "mobile": false,
+      "fcp": 484,
+      "lcp": 568,
+      "cls": 0,
+      "tbt": 0,
+      "canonical": "https://sahutraders.co.in/",
+      "scriptMs": 17,
+      "loadMs": 2006,
+      "reqs": 49,
+      "bytes": 681632
+    },
+    {
+      "url": "https://sahutraders.co.in/categories/tiles/",
+      "mobile": true,
+      "fcp": 2116,
+      "lcp": 2116,
+      "cls": 0,
+      "tbt": 81,
+      "canonical": "https://sahutraders.co.in/categories/tiles/",
+      "scriptMs": 95,
+      "loadMs": 4327,
+      "reqs": 18,
+      "bytes": 137518
+    },
+    {
+      "url": "https://sahutraders.co.in/construction-calculators",
+      "mobile": true,
+      "fcp": 1072,
+      "lcp": 1072,
+      "cls": 0.0004,
+      "tbt": 129,
+      "canonical": "https://sahutraders.co.in/construction-calculators",
+      "scriptMs": 107,
+      "loadMs": 3185,
+      "reqs": 29,
+      "bytes": 265395
+    }
+  ],
+  "funcChecks": {
+    "staticProduct": {
+      "title": "UltraTech Super Cement | UltraTech | Sahu Traders Samastipur",
+      "canonical": "https://sahutraders.co.in/products/ultratech-super-cement-cement-01/",
+      "cart": 1,
+      "saved": 1
+    },
+    "cartLoaded": true,
+    "mapUpdated": true,
+    "jsErrors": []
+  }
+}
