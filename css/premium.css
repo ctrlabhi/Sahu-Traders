@@ -54,9 +54,15 @@ main { min-width: 0; }
 .live-clock-badge { white-space: nowrap; }
 .top-bar-phone, .top-bar-phone:hover { color: var(--color-primary-navy); background: #ffa132; white-space: nowrap; flex-shrink: 0; }
 .main-header { padding: 0; background: white; }
-.header-inner { min-height: 76px; gap: clamp(10px, 2vw, 32px); }
+.header-inner { min-height: clamp(76px, 6vw, 88px); gap: clamp(10px, 2vw, 32px); }
 .brand-logo { min-width: 0; }
-.brand-logo img { width: clamp(170px, 17vw, 238px); height: auto; max-width: 100%; }
+.brand-logo img {
+  display: block;
+  width: clamp(218px, 21vw, 292px);
+  height: auto;
+  max-width: 100%;
+  aspect-ratio: 278 / 64;
+}
 .header-search { flex: 1; max-width: 650px; min-width: 0; }
 .search-box { border-radius: var(--radius-sm); min-height: var(--control-size); }
 .search-box:focus-within { outline: 2px solid var(--color-primary-orange); }
@@ -644,9 +650,9 @@ main { min-width: 0; }
   .top-bar-inner { min-height: 33px; padding-inline: var(--layout-gutter); }
   .top-location-item { min-height: 32px; max-width: none; font-size: .75rem; flex-shrink: 0; }
   .top-bar-phone { font-size: .72rem; padding-inline: 7px; }
-  .header-inner { min-height: 61px; }
-  .brand-logo { flex: 0 1 171px; }
-  .brand-logo img { width: 171px; height: auto; max-width: 100%; }
+  .header-inner { min-height: 64px; }
+  .brand-logo { flex: 0 1 226px; }
+  .brand-logo img { width: 100%; }
   .header-actions { gap: 1px; }
   .header-actions .mobile-menu-btn { width: 44px; padding: 0; }
   .mobile-search-bar { display: block; padding: 0 var(--layout-gutter) 9px; }
