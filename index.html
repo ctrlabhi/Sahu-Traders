@@ -22,6 +22,9 @@
 
   <!-- Favicon -->
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
 
   <!-- Preload Critical Hero Asset -->
   <link rel="preload" as="image" href="assets/images/shop/optimized/sahu-traders-storefront-768.webp"
@@ -76,6 +79,7 @@
   <link rel="stylesheet" href="css/premium.css">
   <link rel="stylesheet" href="css/footer.css">
   <link rel="stylesheet" href="css/visit-contact.css">
+  <link rel="canonical" href="https://sahutraders.netlify.app/">
 </head>
 
 <body>
@@ -171,10 +175,9 @@
           target="_blank" rel="noopener noreferrer" class="action-whatsapp"
           aria-label="Chat with Sahu Traders on WhatsApp">
           <div class="whatsapp-icon-wrap">
-            <svg viewBox="0 0 24 24">
-              <circle cx="12" cy="12" r="12" fill="#25D366" />
-              <path fill="#FFFFFF"
-                d="M17.5 14.4c-.2-.1-1.4-.7-1.6-.8-.2-.1-.4-.1-.5.1-.2.2-.6.8-.8.9-.1.2-.3.2-.5.1-.2-.1-.9-.3-1.8-1.1-.7-.6-1.1-1.3-1.3-1.6-.1-.2 0-.4.1-.5.1-.1.2-.2.3-.4.1-.1.1-.2.2-.4.1-.1 0-.3 0-.4-.1-.1-.5-1.3-.7-1.8-.2-.5-.4-.4-.5-.4h-.5c-.2 0-.5.1-.7.3-.3.3-1 1-1 2.4s1 2.8 1.2 3c.2.2 2 3.1 4.9 4.3.7.3 1.2.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.3-.7.3-1.3.2-1.4-.1-.1-.3-.2-.5-.3z" />
+            <svg viewBox="0 0 32 32" aria-hidden="true">
+              <circle cx="16" cy="16" r="16" fill="#25D366"/>
+              <path fill="#FFFFFF" fill-rule="evenodd" clip-rule="evenodd" d="M16 6.5c-5.24 0-9.5 4.25-9.5 9.5 0 1.84.52 3.55 1.43 5L6.7 25.5l4.64-1.22A9.45 9.45 0 0 0 16 25.5c5.24 0 9.5-4.25 9.5-9.5S21.24 6.5 16 6.5zm0 17.36a7.83 7.83 0 0 1-4-.1.1.1 0 0 0-.08 0l-2.74.72.73-2.67a.1.1 0 0 0-.01-.08A7.84 7.84 0 0 1 8.14 16c0-4.33 3.53-7.86 7.86-7.86 4.33 0 7.86 3.53 7.86 7.86 0 4.33-3.53 7.86-7.86 7.86zm4.31-5.88c-.24-.12-1.4-.69-1.62-.77-.22-.08-.38-.12-.54.12-.16.24-.62.77-.76.93-.14.16-.28.18-.52.06-.24-.12-1-.37-1.9-1.17-.7-.63-1.18-1.4-1.32-1.64-.14-.24-.01-.37.1-.49.11-.11.24-.28.36-.42.12-.14.16-.24.24-.4.08-.16.04-.3-.02-.42-.06-.12-.54-1.3-.74-1.78-.19-.47-.39-.4-.54-.41h-.46c-.16 0-.42.06-.64.3-.22.24-.84.82-.84 2s.86 2.32.98 2.48c.12.16 1.69 2.58 4.1 3.62.57.25 1.02.4 1.37.51.58.18 1.1.16 1.52.1.46-.07 1.4-.57 1.6-1.12.2-.55.2-1.02.14-1.12-.06-.1-.22-.16-.46-.28z"/>
             </svg>
           </div>
           <div class="whatsapp-text-wrap">
@@ -239,92 +242,89 @@
       <ul class="nav-list">
         <li class="nav-item active">
           <a href="index.html" class="nav-link home-active">
-            <svg viewBox="0 0 24 24">
-              <path d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z" />
-            </svg>
+            <svg viewBox="0 0 24 24"><path d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z"/></svg>
             <span>Home</span>
           </a>
         </li>
-        <li class="nav-item">
+        <li class="nav-item has-dropdown">
           <a href="products.html?category=tiles" class="nav-link">
-            <svg viewBox="0 0 24 24">
-              <rect x="3" y="3" width="8" height="8" rx="1" />
-              <rect x="13" y="3" width="8" height="8" rx="1" />
-              <rect x="3" y="13" width="8" height="8" rx="1" />
-              <rect x="13" y="13" width="8" height="8" rx="1" />
-            </svg>
+            <svg viewBox="0 0 24 24"><rect x="3" y="3" width="8" height="8" rx="1"/><rect x="13" y="3" width="8" height="8" rx="1"/><rect x="3" y="13" width="8" height="8" rx="1"/><rect x="13" y="13" width="8" height="8" rx="1"/></svg>
             <span>Tiles</span>
+            <svg class="arrow-down" viewBox="0 0 24 24" fill="none" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg>
           </a>
+          <ul class="dropdown-menu">
+            <li class="dropdown-item"><a href="products.html?category=simpolo">Simpolo Tiles &amp; Bathware</a></li>
+            <li class="dropdown-item"><a href="products.html?category=tiles">All Tiles &amp; Wall Tiles</a></li>
+          </ul>
         </li>
         <li class="nav-item">
           <a href="products.html?category=cement" class="nav-link">
-            <svg viewBox="0 0 24 24">
-              <path
-                d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-7 14c-2.76 0-5-2.24-5-5s2.24-5 5-5 5 2.24 5 5-2.24 5-5 5z" />
-            </svg>
+            <svg viewBox="0 0 24 24"><path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-7 14c-2.76 0-5-2.24-5-5s2.24-5 5-5 5 2.24 5 5-2.24 5-5 5z"/></svg>
             <span>Cement</span>
           </a>
         </li>
-        <li class="nav-item">
+        <li class="nav-item has-dropdown">
           <a href="products.html?category=sand" class="nav-link">
-            <svg viewBox="0 0 24 24">
-              <path d="M12 3L2 19h20L12 3zm0 4.5l5.5 9h-11l5.5-9z" />
-            </svg>
+            <svg viewBox="0 0 24 24"><path d="M12 3L2 19h20L12 3zm0 4.5l5.5 9h-11l5.5-9z"/></svg>
             <span>Sand &amp; Aggregate</span>
+            <svg class="arrow-down" viewBox="0 0 24 24" fill="none" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg>
           </a>
+          <ul class="dropdown-menu">
+            <li class="dropdown-item"><a href="products.html?category=sand">Sand (Balu)</a></li>
+            <li class="dropdown-item"><a href="products.html?category=aggregate">Aggregate (Gitti)</a></li>
+          </ul>
         </li>
         <li class="nav-item">
           <a href="products.html?category=bricks" class="nav-link">
-            <svg viewBox="0 0 24 24">
-              <rect x="2" y="4" width="20" height="4" rx="1" />
-              <rect x="2" y="10" width="9" height="4" rx="1" />
-              <rect x="13" y="10" width="9" height="4" rx="1" />
-              <rect x="2" y="16" width="20" height="4" rx="1" />
-            </svg>
+            <svg viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="4" rx="1"/><rect x="2" y="10" width="9" height="4" rx="1"/><rect x="13" y="10" width="9" height="4" rx="1"/><rect x="2" y="16" width="20" height="4" rx="1"/></svg>
             <span>Bricks &amp; Blocks</span>
           </a>
         </li>
         <li class="nav-item">
           <a href="products.html?category=steel" class="nav-link">
-            <svg viewBox="0 0 24 24">
-              <path d="M4 6h16v2H4zm0 5h16v2H4zm0 5h16v2H4z" />
-            </svg>
+            <svg viewBox="0 0 24 24"><path d="M4 6h16v2H4zm0 5h16v2H4zm0 5h16v2H4z"/></svg>
             <span>Steel &amp; TMT</span>
           </a>
         </li>
         <li class="nav-item">
           <a href="products.html?category=plumbing" class="nav-link">
-            <svg viewBox="0 0 24 24">
-              <path
-                d="M18 10h-2V7a3 3 0 00-6 0v3H8a2 2 0 00-2 2v2a2 2 0 002 2h1v4h6v-4h1a2 2 0 002-2v-2a2 2 0 00-2-2zm-6-3a1 1 0 012 0v3h-2V7z" />
-            </svg>
-            <span>Plumbing &amp; Sanitary</span>
+            <svg viewBox="0 0 24 24"><path d="M18 10h-2V7a3 3 0 00-6 0v3H8a2 2 0 00-2 2v2a2 2 0 002 2h1v4h6v-4h1a2 2 0 002-2v-2a2 2 0 00-2-2zm-6-3a1 1 0 012 0v3h-2V7z"/></svg>
+            <span>Plumbing</span>
           </a>
         </li>
-        <li class="nav-item">
-          <a href="products.html?category=electrical" class="nav-link">
-            <svg viewBox="0 0 24 24">
-              <rect x="4" y="4" width="16" height="16" rx="2" />
-              <circle cx="9" cy="12" r="1.5" />
-              <circle cx="15" cy="12" r="1.5" />
-            </svg>
-            <span>Electrical</span>
+        <li class="nav-item has-dropdown">
+          <a href="construction-calculators.html" class="nav-link">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="2" width="16" height="20" rx="2"/><line x1="8" y1="6" x2="16" y2="6"/><line x1="8" y1="11" x2="10" y2="11"/><line x1="14" y1="11" x2="16" y2="11"/><line x1="8" y1="15" x2="10" y2="15"/><line x1="14" y1="15" x2="16" y2="15"/></svg>
+            <span>Calculators</span>
+            <svg class="arrow-down" viewBox="0 0 24 24" fill="none" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg>
           </a>
+          <ul class="dropdown-menu">
+            <li class="dropdown-item"><a href="construction-calculators.html?tool=tiles">Tiles Calculator</a></li>
+            <li class="dropdown-item"><a href="construction-calculators.html?tool=bricks">Bricks Calculator</a></li>
+            <li class="dropdown-item"><a href="construction-calculators.html?tool=cement">Cement Calculator</a></li>
+            <li class="dropdown-item"><a href="construction-calculators.html?tool=sand">Sand (Balu) Calculator</a></li>
+            <li class="dropdown-item"><a href="construction-calculators.html?tool=aggregate">Aggregate (Gitti) Calculator</a></li>
+            <li class="dropdown-item"><a href="construction-calculators.html?tool=steel">Steel (Sariya) Calculator</a></li>
+            <li class="dropdown-item"><a href="construction-calculators.html?tool=area">Area Calculator</a></li>
+            <li class="dropdown-item"><a href="construction-calculators.html?tool=converter">Unit Converter</a></li>
+            <li class="dropdown-item"><a href="construction-calculators.html?tool=budget">Material Budget Calculator</a></li>
+          </ul>
         </li>
         <li class="nav-item">
-          <a href="bulk-enquiry.html" class="nav-link">
-            <span>Bulk Order</span>
-          </a>
+          <a href="bulk-enquiry.html" class="nav-link"><span>Bulk Order</span></a>
         </li>
-        <li class="nav-item">
+        <li class="nav-item has-dropdown nav-align-right">
           <a href="about.html" class="nav-link">
             <span>About Us</span>
+            <svg class="arrow-down" viewBox="0 0 24 24" fill="none" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg>
           </a>
+          <ul class="dropdown-menu">
+            <li class="dropdown-item"><a href="about.html">About Sahu Traders</a></li>
+            <li class="dropdown-item"><a href="about.html#showroom-gallery">Showroom Gallery</a></li>
+          </ul>
         </li>
         <li class="nav-item">
-          <a href="contact.html" class="nav-link">
-            <span>Contact Us</span>
-          </a>
+          <a href="contact.html" class="nav-link"><span>Contact Us</span></a>
         </li>
       </ul>
     </div>

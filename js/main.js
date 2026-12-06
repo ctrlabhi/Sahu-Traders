@@ -255,8 +255,8 @@ function initHeroSlider() {
 
   function schedule() {
     clearTimeout(timer);
-    if (paused || hovering || slider.contains(document.activeElement) || document.hidden) return;
-    timer = setTimeout(() => show(current + 1), current === 0 ? 12000 : 8000);
+    if (paused || document.hidden) return;
+    timer = setTimeout(() => show(current + 1), 4500);
   }
 
   function show(index) {
@@ -271,7 +271,9 @@ function initHeroSlider() {
     schedule();
   }
 
-  setTimeout(() => hydrateSlide(1), 2500);
+  setTimeout(() => {
+    for (let i = 1; i < slides.length; i++) hydrateSlide(i);
+  }, 600);
 
   function setPaused(value) {
     paused = value;
@@ -304,7 +306,7 @@ function initHeroSlider() {
     const dx = event.changedTouches[0].clientX - touchStart.clientX;
     const dy = event.changedTouches[0].clientY - touchStart.clientY;
     touchStart = null;
-    if (Math.abs(dx) > 50 && Math.abs(dx) > Math.abs(dy) * 1.5) show(current + (dx < 0 ? 1 : -1));
+    if (Math.abs(dx) > 35 && Math.abs(dx) > Math.abs(dy) * 1.2) show(current + (dx < 0 ? 1 : -1));
   }, { passive: true });
   slider.addEventListener('touchcancel', () => { touchStart = null; }, { passive: true });
   show(0);
@@ -676,14 +678,16 @@ function initPrimaryNavigation() {
   categoryGroup.className = 'nav-item mobile-only-nav';
   categoryGroup.innerHTML = '<details class="mobile-nav-categories"><summary>Product Categories</summary><ul><li><a class="nav-link" href="products.html">All Materials</a></li><li><a class="nav-link" href="products.html?category=simpolo">Simpolo Tiles</a></li></ul></details>';
   const categoryList = categoryGroup.querySelector('ul');
-  list.querySelectorAll('a[href*="category="]').forEach(link => {
+  list.querySelectorAll(':scope > .nav-item > a[href*="category="]').forEach(link => {
     const navItem = link.closest('.nav-item');
     navItem.classList.add('desktop-category');
     const item = document.createElement('li');
     const copy = link.cloneNode(true);
     const category = new URL(copy.href).searchParams.get('category');
     if (category === 'sand') {
-      copy.querySelector('span').textContent = 'Sand (Balu)';
+      const span = copy.querySelector('span');
+      if (span) span.textContent = 'Sand (Balu)';
+      else copy.textContent = 'Sand (Balu)';
     }
     item.append(copy);
     categoryList.append(item);
