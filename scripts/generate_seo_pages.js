@@ -20,6 +20,8 @@ function extractBetween(html, startMarker, endMarker) {
 function toRootRelative(fragment) {
   return fragment
     .replace(/(href|src)="(?!https?:|mailto:|tel:|#|data:|javascript:|\/)/g, '$1="/')
+    .replace(/((?:image|data-)?srcset)="([^"]*)"/g, (_, attribute, candidates) =>
+      attribute + '="' + candidates.replace(/(^|,\s*)(?=assets\/)/g, '$1/') + '"')
     .replace(/href="\/#([^"]*)"/g, 'href="/#$1"');
 }
 
@@ -237,10 +239,116 @@ for (const cat of CATEGORIES) {
       </article>`;
   }).join('\n');
 
-  const html = `${headShell({ title: cat.title, desc: cat.desc, canonical, jsonLd: [breadcrumb, itemList] })}
+  const isTilesCat = cat.slug === 'tiles';
+  const isCementCat = cat.slug === 'cement';
+  const isSandAggCat = cat.slug === 'sand' || cat.slug === 'aggregate';
+  const isBricksCat = cat.slug === 'bricks';
+  const isSteelCat = cat.slug === 'steel';
+  const isPlumbCat = cat.slug === 'plumbing';
+  const extraCatHead = isTilesCat ? '\n  <link rel="stylesheet" href="/css/tiles-redesign.css">' : (isCementCat || isSandAggCat || isBricksCat || isSteelCat || isPlumbCat) ? '\n  <link rel="stylesheet" href="/css/tiles-redesign.css">\n  <link rel="stylesheet" href="/css/cement-redesign.css">' : '';
+  const extraCatScripts = isTilesCat ? `
+<script src="/js/product-cards.js" defer></script>
+<script src="/js/features/tiles-redesign.js" defer></script>
+<script>
+document.addEventListener('DOMContentLoaded', async function () {
+  var m = document.getElementById('tilesShowcaseMount');
+  var fb = document.getElementById('catStaticContent');
+  if (!m || typeof loadGlobalCatalog !== 'function' || !window.SahuTilesRedesign) return;
+  try {
+    var all = await loadGlobalCatalog();
+    window.SahuTilesRedesign.initTilesShowcase(m, all);
+    m.hidden = false;
+    if (fb) fb.hidden = true;
+  } catch (e) {}
+});
+</script>` : isCementCat ? `
+<script src="/js/product-cards.js" defer></script>
+<script src="/js/features/cement-redesign.js" defer></script>
+<script>
+document.addEventListener('DOMContentLoaded', async function () {
+  var m = document.getElementById('cementShowcaseMount');
+  var fb = document.getElementById('catStaticContent');
+  if (!m || typeof loadGlobalCatalog !== 'function' || !window.SahuCementRedesign) return;
+  try {
+    var all = await loadGlobalCatalog();
+    window.SahuCementRedesign.initCementShowcase(m, all);
+    m.hidden = false;
+    if (fb) fb.hidden = true;
+  } catch (e) {}
+});
+</script>` : isSandAggCat ? `
+<script src="/js/product-cards.js" defer></script>
+<script src="/js/features/sand-aggregate-redesign.js" defer></script>
+<script>
+document.addEventListener('DOMContentLoaded', async function () {
+  var m = document.getElementById('sandShowcaseMount');
+  var fb = document.getElementById('catStaticContent');
+  if (!m || typeof loadGlobalCatalog !== 'function' || !window.SahuSandAggRedesign) return;
+  try {
+    var all = await loadGlobalCatalog();
+    window.SahuSandAggRedesign.initSandAggregateShowcase(m, all, '${cat.slug}');
+    m.hidden = false;
+    if (fb) fb.hidden = true;
+  } catch (e) {}
+});
+</script>` : isBricksCat ? `
+<script src="/js/product-cards.js" defer></script>
+<script src="/js/features/bricks-redesign.js" defer></script>
+<script>
+document.addEventListener('DOMContentLoaded', async function () {
+  var m = document.getElementById('bricksShowcaseMount');
+  var fb = document.getElementById('catStaticContent');
+  if (!m || typeof loadGlobalCatalog !== 'function' || !window.SahuBricksRedesign) return;
+  try {
+    var all = await loadGlobalCatalog();
+    window.SahuBricksRedesign.initBricksShowcase(m, all);
+    m.hidden = false;
+    if (fb) fb.hidden = true;
+  } catch (e) {}
+});
+</script>` : isSteelCat ? `
+<script src="/js/product-cards.js" defer></script>
+<script src="/js/features/steel-redesign.js" defer></script>
+<script>
+document.addEventListener('DOMContentLoaded', async function () {
+  var m = document.getElementById('steelShowcaseMount');
+  var fb = document.getElementById('catStaticContent');
+  if (!m || typeof loadGlobalCatalog !== 'function' || !window.SahuSteelRedesign) return;
+  try {
+    var all = await loadGlobalCatalog();
+    window.SahuSteelRedesign.initSteelShowcase(m, all);
+    m.hidden = false;
+    if (fb) fb.hidden = true;
+  } catch (e) {}
+});
+</script>` : isPlumbCat ? `
+<script src="/js/product-cards.js" defer></script>
+<script src="/js/features/plumbing-redesign.js" defer></script>
+<script>
+document.addEventListener('DOMContentLoaded', async function () {
+  var m = document.getElementById('plumbShowcaseMount');
+  var fb = document.getElementById('catStaticContent');
+  if (!m || typeof loadGlobalCatalog !== 'function' || !window.SahuPlumbingRedesign) return;
+  try {
+    var all = await loadGlobalCatalog();
+    window.SahuPlumbingRedesign.initPlumbingShowcase(m, all);
+    m.hidden = false;
+    if (fb) fb.hidden = true;
+  } catch (e) {}
+});
+</script>` : '';
+
+  const html = `${headShell({ title: cat.title, desc: cat.desc, canonical, jsonLd: [breadcrumb, itemList] }).replace('</head>', `${extraCatHead}\n</head>`)}
 <body>
 ${topBar}
 <main id="main-content" class="container" style="padding:28px 16px 48px;">
+  ${isTilesCat ? '<div id="tilesShowcaseMount" hidden></div>' : ''}
+  ${isCementCat ? '<div id="cementShowcaseMount" hidden></div>' : ''}
+  ${isSandAggCat ? '<div id="sandShowcaseMount" hidden></div>' : ''}
+  ${isBricksCat ? '<div id="bricksShowcaseMount" hidden></div>' : ''}
+  ${isSteelCat ? '<div id="steelShowcaseMount" hidden></div>' : ''}
+  ${isPlumbCat ? '<div id="plumbShowcaseMount" hidden></div>' : ''}
+  <div id="catStaticContent">
   <nav aria-label="Breadcrumb" style="font-size:0.85rem;margin-bottom:14px;color:#64748B;">
     <a href="/" style="color:#061A2B;">Home</a> &rsaquo; <a href="/products.html" style="color:#061A2B;">Products</a> &rsaquo; <span>${esc(cat.name)}</span>
   </nav>
@@ -259,15 +367,14 @@ ${cardsHtml}
     </div>
     ${items.length > featured.length ? `<div style="margin-top:24px;text-align:center;"><a href="${esc(cat.filterHref)}" style="display:inline-block;background:#061A2B;color:#fff;padding:12px 22px;border-radius:8px;text-decoration:none;font-weight:700;">Browse All ${items.length} ${esc(cat.name)} Products &rarr;</a></div>` : ''}
   </section>
+  </div>
 </main>
 ${siteFooter}
 <script src="/js/utils/asset-loader.js" defer></script>
 <script src="/js/main.js" defer></script>
 <script src="/js/ui/polish.js" defer></script>
 <script src="/js/features/smart-search.js" defer></script>
-<script src="/js/features/smart-experience.js" defer></script>
-<script src="/js/features/smart-search.js" defer></script>
-<script src="/js/features/smart-experience.js" defer></script>
+<script src="/js/features/smart-experience.js" defer></script>${extraCatScripts}
 </body>
 </html>`;
 
@@ -557,7 +664,6 @@ for (const fname of fs.readdirSync(ROOT)) {
 console.log(`Generated ${catCount} category pages, ${prodCount} product pages, 2 policy pages, robots.txt, and sitemap.xml (${staticUrls.length} URLs).`);
 
 // 8. Mirror products.html to products/index.html with root-relative paths so /products/?category=... never shows directory index
-const prodListingHtml = fs.readFileSync(path.join(ROOT, 'products.html'), 'utf8')
-  .replace(/(href|src)="(?!https?:|mailto:|tel:|#|data:|javascript:|\/)/g, '$1="/');
+const prodListingHtml = toRootRelative(fs.readFileSync(path.join(ROOT, 'products.html'), 'utf8'));
 fs.mkdirSync(path.join(ROOT, 'products'), { recursive: true });
 fs.writeFileSync(path.join(ROOT, 'products', 'index.html'), prodListingHtml, 'utf8');

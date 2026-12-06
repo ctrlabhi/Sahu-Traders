@@ -35,10 +35,7 @@ document.addEventListener('DOMContentLoaded', async () => {
   let visibleLimit = ITEMS_PER_PAGE;
 
   const products = (await loadGlobalCatalog()).filter(item => !item.catalogueHidden);
-  if (window.SahuSmartSearch) {
-    window.SahuSmartSearch.loadAliases();
-    window.SahuSmartSearch.prepareIndex(products);
-  }
+  window.SahuSmartSearch?.loadAliases();
   const shortlist = new URLSearchParams(location.search).get('shortlist');
   const shortlistIds = (shortlist || '').split(',').map(s => s.trim()).filter(Boolean);
   const didYouMeanBar = document.getElementById('didYouMeanBar');
@@ -758,6 +755,72 @@ document.addEventListener('DOMContentLoaded', async () => {
   }
 
   function renderProducts({ append = false } = {}) {
+    const tilesMount = document.getElementById('tilesShowcaseMount');
+    const cementMount = document.getElementById('cementShowcaseMount');
+    const sandMount = document.getElementById('sandShowcaseMount');
+    const bricksMount = document.getElementById('bricksShowcaseMount');
+    const steelMount = document.getElementById('steelShowcaseMount');
+    const plumbMount = document.getElementById('plumbShowcaseMount');
+    const catalogLayout = document.querySelector('.catalog-layout');
+    const catalogHead = document.querySelector('.catalog-section .section-header');
+    if (tilesMount && catalogLayout) {
+      const isTilesView = activeCategory === 'tiles' && !shortlistIds.length;
+      const isCementView = activeCategory === 'cement' && !shortlistIds.length;
+      const isSandAggView = (activeCategory === 'sand' || activeCategory === 'aggregate') && !shortlistIds.length;
+      const isBricksView = activeCategory === 'bricks' && !shortlistIds.length;
+      const isSteelView = activeCategory === 'steel' && !shortlistIds.length;
+      const isPlumbView = activeCategory === 'plumbing' && !shortlistIds.length;
+      tilesMount.hidden = !isTilesView;
+      if (cementMount) cementMount.hidden = !isCementView;
+      if (sandMount) sandMount.hidden = !isSandAggView;
+      if (bricksMount) bricksMount.hidden = !isBricksView;
+      if (steelMount) steelMount.hidden = !isSteelView;
+      if (plumbMount) plumbMount.hidden = !isPlumbView;
+      catalogLayout.hidden = isTilesView || isCementView || isSandAggView || isBricksView || isSteelView || isPlumbView;
+      if (catalogHead) catalogHead.hidden = isTilesView || isCementView || isSandAggView || isBricksView || isSteelView || isPlumbView;
+      if (isTilesView && window.SahuTilesRedesign) {
+        if (!tilesMount.dataset.initialized) {
+          tilesMount.dataset.initialized = '1';
+          window.SahuTilesRedesign.initTilesShowcase(tilesMount, products);
+        }
+        return;
+      }
+      if (isCementView && cementMount && window.SahuCementRedesign) {
+        if (!cementMount.dataset.initialized) {
+          cementMount.dataset.initialized = '1';
+          window.SahuCementRedesign.initCementShowcase(cementMount, products);
+        }
+        return;
+      }
+      if (isSandAggView && sandMount && window.SahuSandAggRedesign) {
+        if (sandMount.dataset.lastTab !== activeCategory) {
+          sandMount.dataset.lastTab = activeCategory;
+          window.SahuSandAggRedesign.initSandAggregateShowcase(sandMount, products, activeCategory);
+        }
+        return;
+      }
+      if (isBricksView && bricksMount && window.SahuBricksRedesign) {
+        if (!bricksMount.dataset.initialized) {
+          bricksMount.dataset.initialized = '1';
+          window.SahuBricksRedesign.initBricksShowcase(bricksMount, products);
+        }
+        return;
+      }
+      if (isSteelView && steelMount && window.SahuSteelRedesign) {
+        if (!steelMount.dataset.initialized) {
+          steelMount.dataset.initialized = '1';
+          window.SahuSteelRedesign.initSteelShowcase(steelMount, products);
+        }
+        return;
+      }
+      if (isPlumbView && plumbMount && window.SahuPlumbingRedesign) {
+        if (!plumbMount.dataset.initialized) {
+          plumbMount.dataset.initialized = '1';
+          window.SahuPlumbingRedesign.initPlumbingShowcase(plumbMount, products);
+        }
+        return;
+      }
+    }
     renderCementFilters();
     renderSimpoloFilters();
     renderActiveFilterChips();

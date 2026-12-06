@@ -83,12 +83,21 @@ document.addEventListener('DOMContentLoaded', async () => {
   const packshotSize = hasPackshot && product.imageHeight
     ? ` style="--packshot-display-height: ${product.imageHeight * 2}px"` : '';
 
+  const isTile = product.category === 'Tiles & Wall Tiles' || product.simpoloType === 'tiles';
+  const tileChips = isTile ? [
+    product.finishes?.[0] ? `${product.finishes[0]} Finish` : '',
+    product.specifications?.Material || '',
+    product.specifications?.Thickness ? `${product.specifications.Thickness}` : '',
+    product.sizes?.[0] ? `${product.sizes[0]} mm` : ''
+  ].filter(Boolean) : [];
+
   wrapper.innerHTML = `
-    <div class="product-details-container${cement ? ' cement-detail' : ''}">
+    <div class="product-details-container${cement ? ' cement-detail' : ''}${isTile ? ' tile-detail-v2' : ''}">
       <!-- Left: Image Gallery -->
       <div class="gallery-column">
-        <div class="gallery-main">
+        <div class="gallery-main${isTile ? ' tile-detail-main-stage' : ''}">
           ${hasZoom ? `<button class="cement-zoom-trigger" type="button" aria-label="Enlarge product photo"${packshotSize}>${picture}</button>` : picture}
+          ${isTile && hasZoom ? `<button type="button" class="tile-zoom-pill" onclick="this.previousElementSibling?.click()">&#128269; Zoom</button>` : ''}
         </div>
         <p class="product-image-note" id="galleryImageNote"${gallery.length ? '' : ' hidden'}>${gallery.length ? productImageNote(gallery[0], product) : ''}</p>
         <div class="gallery-thumbs" ${gallery.length < 2 ? 'hidden' : ''}>
@@ -117,7 +126,8 @@ document.addEventListener('DOMContentLoaded', async () => {
             ${product.modelCode ? `<span class="simpolo-meta-chip">Model: <strong>${escapeHtml(product.modelCode)}</strong></span>` : ''}
             <span class="simpolo-meta-chip simpolo-availability-chip">${escapeHtml(product.availabilityStatus || 'Check Availability')}</span>
           </div>
-          <p style="font-size: 0.88rem; color: #475569; margin-bottom: 16px;">Category: <strong>${escapeHtml(product.category)}</strong> ${product.subcategory ? `• <em>${escapeHtml(product.subcategory)}</em>` : ''}</p>` : `
+          <p style="font-size: 0.88rem; color: #475569; margin-bottom: 16px;">Category: <strong>${escapeHtml(product.category)}</strong> ${product.subcategory ? `• <em>${escapeHtml(product.subcategory)}</em>` : ''}</p>
+          ${tileChips.length ? `<div class="tile-key-features">${tileChips.map(c => `<div class="tile-feature-chip">${escapeHtml(c)}</div>`).join('')}</div>` : ''}` : `
           <p style="font-size: 0.88rem; color: #475569; margin-bottom: 16px;">Category: <strong>${escapeHtml(product.category)}</strong> ${product.subcategory ? `• <em>${escapeHtml(product.subcategory)}</em>` : ''}</p>`}
 
         <!-- Pricing Block -->

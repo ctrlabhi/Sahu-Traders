@@ -9,9 +9,12 @@
   <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
   <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="stylesheet" href="/css/tiles-redesign.css">
+  <link rel="stylesheet" href="/css/cement-redesign.css">
   <link rel="stylesheet" href="/css/style.css">
   <link rel="stylesheet" href="/css/responsive.css">
   <link rel="stylesheet" href="/css/showroom.css">
+  <link rel="preload" as="fetch" href="/data/products.json" crossorigin>
   <style>
     .dynamic-subfilters {
       display: none;
@@ -178,7 +181,7 @@
   <link rel="stylesheet" href="/css/footer.css">
   <link rel="stylesheet" href="/css/cement.css">
   <link rel="stylesheet" href="/css/smart-features.css">
-  <link rel="stylesheet" href="/css/print.css">
+  <link rel="stylesheet" href="/css/print.css" media="print">
   <link rel="canonical" href="https://sahutraders.co.in/products">
   <meta property="og:url" content="https://sahutraders.co.in/products">
 </head>
@@ -186,34 +189,39 @@
   <a href="#main-content" class="skip-link">Skip to main content</a>
 
   <!-- Top Bar -->
-  <header class="top-bar">
+  <header class="top-bar" aria-label="Business contact details">
     <div class="site-container top-bar-inner">
-      <div class="top-info-group">
-        <a href="https://www.google.com/maps/place/Simpolo+Dealer+-+SAHU+TRADERS/@25.8501648,85.6124617,18.77z/data=!4m6!3m5!1s0x39ed9dd359c86a63:0x5c97611a49c88199!8m2!3d25.8502068!4d85.6122312!16s%2Fg%2F11xp7b8z2n?entry=ttu" data-business-map target="_blank" rel="noopener noreferrer" class="top-info-item top-location-item" aria-label="Open the Sahu Traders location in Google Maps">
-          <svg class="info-icon" viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5a2.5 2.5 0 110-5 2.5 2.5 0 010 5z"/></svg>
-          <span class="location-full">Kothia, Samastipur, Bihar - 848122</span>
-          <span class="location-short">Kothia, Samastipur</span>
-        </a>
-        <span class="v-separator" aria-hidden="true"></span>
-        <div class="top-info-item top-timing-item">
-          <svg class="info-icon" viewBox="0 0 24 24"><path d="M19 4h-1V2h-2v2H8V2H6v2H5c-1.11 0-1.99.9-1.99 2L3 20a2 2 0 002 2h14c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 16H5V10h14v10zm0-12H5V6h14v2z"/></svg>
-          <span class="live-date-text" id="liveDateText">Monday, 30 Nov 2026</span>
-          <span class="hours-text">• Mon - Sun: 8:00 AM – 10:00 PM</span>
-          <span class="live-clock-badge" id="topLiveClockWrap" title="Real-time live clock and business status">
-            <span class="live-pulse-dot" aria-hidden="true"></span>
-            <span class="live-clock-time" id="liveClockTime">--:--:--</span>
-            <span class="live-clock-status" id="liveClockStatus">• Open Now</span>
-          </span>
-        </div>
-        <span class="v-separator top-delivery-sep" aria-hidden="true"></span>
-        <div class="top-info-item top-delivery-item">
-          <svg class="info-icon" viewBox="0 0 24 24"><path d="M20 8h-3V4H1v13h2c0 1.66 1.34 3 3 3s3-1.34 3-3h6c0 1.66 1.34 3 3 3s3-1.34 3-3h2v-5l-3-4zM6 18.5c-.83 0-1.5-.67-1.5-1.5s.67-1.5 1.5-1.5 1.5.67 1.5 1.5-.67 1.5-1.5 1.5zm13.5-9l1.96 2.5H17V9.5h2.5zm-1.5 9c-.83 0-1.5-.67-1.5-1.5s.67-1.5 1.5-1.5 1.5.67 1.5 1.5-.67 1.5-1.5 1.5z"/></svg>
-          <span>Delivery Across Bihar</span>
-        </div>
+      <a href="https://www.google.com/maps/place/Simpolo+Dealer+-+SAHU+TRADERS/@25.8501648,85.6124617,18.77z/data=!4m6!3m5!1s0x39ed9dd359c86a63:0x5c97611a49c88199!8m2!3d25.8502068!4d85.6122312!16s%2Fg%2F11xp7b8z2n?entry=ttu" data-business-map target="_blank" rel="noopener noreferrer"
+        class="top-info-item top-location-item" aria-label="Open Sahu Traders location in Google Maps">
+        <svg class="info-icon" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M20 10c0 5-8 12-8 12s-8-7-8-12a8 8 0 1 1 16 0Z" />
+          <circle cx="12" cy="10" r="2.7" />
+        </svg>
+        <span class="location-full">Kothia, Samastipur, Bihar - 848122</span>
+        <span class="location-short">Kothia, Samastipur</span>
+      </a>
+      <div class="top-info-item top-date-item">
+        <svg class="info-icon" viewBox="0 0 24 24" aria-hidden="true">
+          <rect x="3" y="5" width="18" height="16" rx="2" />
+          <path d="M8 3v4m8-4v4M3 10h18" />
+        </svg>
+        <span class="live-date-text" id="liveDateText">Monday, 30 Nov 2026</span>
       </div>
-      <a href="tel:+919430047804" class="top-bar-phone" aria-label="Proprietors Manoj & Rahul - Call 94300 47804" title="Proprietors: Manoj & Rahul | Call: +91 94300 47804">
-        <svg viewBox="0 0 24 24"><path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/></svg>
-        <span>Prop: Manoj &amp; Rahul</span>
+      <div class="top-info-item top-timing-item">
+        <svg class="info-icon" viewBox="0 0 24 24" aria-hidden="true">
+          <circle cx="12" cy="12" r="9" />
+          <path d="M12 7v5l3.5 2" />
+        </svg>
+        <span class="hours-text"><span>Open: 8:00 AM –</span> <span>10:00 PM (Daily)</span></span>
+      </div>
+      <a href="tel:+919430047804" class="top-info-item top-proprietor-item"
+        aria-label="Proprietor: Manoj &amp; Rahul. Call +91 94300 47804"
+        title="Proprietor: Manoj &amp; Rahul | Call: +91 94300 47804">
+        <svg class="info-icon" viewBox="0 0 24 24" aria-hidden="true">
+          <circle cx="12" cy="7.5" r="3.5" />
+          <path d="M4.5 21v-2a7.5 7.5 0 0 1 15 0v2" />
+        </svg>
+        <span>Proprietor: Manoj &amp; Rahul</span>
       </a>
     </div>
   </header>
@@ -360,6 +368,12 @@
   <!-- Catalog Section -->
   <main id="main-content" class="catalog-section">
     <div class="site-container">
+      <div id="tilesShowcaseMount" hidden></div>
+      <div id="cementShowcaseMount" hidden></div>
+      <div id="sandShowcaseMount" hidden></div>
+      <div id="bricksShowcaseMount" hidden></div>
+      <div id="steelShowcaseMount" hidden></div>
+      <div id="plumbShowcaseMount" hidden></div>
       <div class="section-header" style="margin-top: 0;">
         <h1 class="section-title">Product Catalogue &amp; Materials</h1>
       </div>
@@ -538,7 +552,7 @@
                 <li data-showroom-subfilters="Floor Tiles|Vitrified Tiles|Marble Finish Tiles" data-showroom-simpolo>
                   <a class="showroom-photo" href="/assets/images/shop/optimized/simpolo-tiles-showroom.webp" aria-label="View Simpolo Tiles Collection">
                     <img src="/assets/images/shop/optimized/simpolo-tiles-showroom-768.webp"
-                      srcset="assets/images/shop/thumbnails/simpolo-tiles-showroom-360.webp 360w, assets/images/shop/optimized/simpolo-tiles-showroom-768.webp 768w"
+                      srcset="/assets/images/shop/thumbnails/simpolo-tiles-showroom-360.webp 360w, /assets/images/shop/optimized/simpolo-tiles-showroom-768.webp 768w"
                       sizes="(max-width: 359px) calc(100vw - 32px), (max-width: 1024px) calc(50vw - 24px), 224px" width="1200" height="1600"
                       alt="Simpolo tile displays with large marble-look panels and patterned tiles" loading="lazy" decoding="async">
                     <span>Simpolo Tiles Collection</span>
@@ -547,7 +561,7 @@
                 <li data-showroom-subfilters="Wall Tiles|Kitchen Tiles" data-showroom-simpolo>
                   <a class="showroom-photo" href="/assets/images/shop/optimized/designer-wall-tiles-display.webp" aria-label="View Designer Wall Tiles Collection">
                     <img src="/assets/images/shop/optimized/designer-wall-tiles-display-768.webp"
-                      srcset="assets/images/shop/thumbnails/designer-wall-tiles-display-360.webp 360w, assets/images/shop/optimized/designer-wall-tiles-display-768.webp 768w"
+                      srcset="/assets/images/shop/thumbnails/designer-wall-tiles-display-360.webp 360w, /assets/images/shop/optimized/designer-wall-tiles-display-768.webp 768w"
                       sizes="(max-width: 1024px) calc(100vw - 32px), 460px" width="1600" height="1200"
                       alt="Simpolo wall tile displays with floral patterns, kitchen motifs and decorative tiles" loading="lazy" decoding="async">
                     <span>Designer Wall Tiles Collection</span>
@@ -556,7 +570,7 @@
                 <li data-showroom-subfilters="Kitchen Tiles">
                   <a class="showroom-photo" href="/assets/images/shop/optimized/kitchen-tiles-display.webp" aria-label="View Premium Kitchen Tiles Display">
                     <img src="/assets/images/shop/optimized/kitchen-tiles-display-768.webp"
-                      srcset="assets/images/shop/thumbnails/kitchen-tiles-display-360.webp 360w, assets/images/shop/optimized/kitchen-tiles-display-768.webp 768w"
+                      srcset="/assets/images/shop/thumbnails/kitchen-tiles-display-360.webp 360w, /assets/images/shop/optimized/kitchen-tiles-display-768.webp 768w"
                       sizes="(max-width: 359px) calc(100vw - 32px), (max-width: 1024px) calc(50vw - 24px), 224px" width="1200" height="1600"
                       alt="Kitchen tile display with a countertop, gray drawers and a pendant light" loading="lazy" decoding="async">
                     <span>Premium Kitchen Tiles Display</span>
@@ -565,7 +579,7 @@
                 <li data-showroom-subfilters="Bathroom Tiles">
                   <a class="showroom-photo" href="/assets/images/shop/optimized/premium-bathroom-display.webp" aria-label="View Bathroom Tile Display">
                     <img src="/assets/images/shop/optimized/premium-bathroom-display-768.webp"
-                      srcset="assets/images/shop/thumbnails/premium-bathroom-display-360.webp 360w, assets/images/shop/optimized/premium-bathroom-display-768.webp 768w"
+                      srcset="/assets/images/shop/thumbnails/premium-bathroom-display-360.webp 360w, /assets/images/shop/optimized/premium-bathroom-display-768.webp 768w"
                       sizes="(max-width: 359px) calc(100vw - 32px), (max-width: 1024px) calc(50vw - 24px), 224px" width="1200" height="1600"
                       alt="Bathroom tile display with a white basin, a toilet and a black tiled floor" loading="lazy" decoding="async">
                     <span>Bathroom Tile Display</span>
@@ -574,7 +588,7 @@
                 <li data-showroom-subfilters="Bathroom Tiles">
                   <a class="showroom-photo" href="/assets/images/shop/optimized/luxury-bathroom-display.webp" aria-label="View Premium Bathroom Display">
                     <img src="/assets/images/shop/optimized/luxury-bathroom-display-768.webp"
-                      srcset="assets/images/shop/thumbnails/luxury-bathroom-display-360.webp 360w, assets/images/shop/optimized/luxury-bathroom-display-768.webp 768w"
+                      srcset="/assets/images/shop/thumbnails/luxury-bathroom-display-360.webp 360w, /assets/images/shop/optimized/luxury-bathroom-display-768.webp 768w"
                       sizes="(max-width: 359px) calc(100vw - 32px), (max-width: 1024px) calc(50vw - 24px), 224px" width="1200" height="1600"
                       alt="Close view of a bathroom display with marble-look tiles, a basin and pendant lights" loading="lazy" decoding="async">
                     <span>Premium Bathroom Display</span>
@@ -583,7 +597,7 @@
                 <li data-showroom-subfilters="Wall Tiles|Marble Finish Tiles" data-showroom-simpolo>
                   <a class="showroom-photo" href="/assets/images/shop/optimized/three-panel-marble-look-display.webp" aria-label="View Three full-height marble-look tile displays">
                     <img src="/assets/images/shop/thumbnails/three-panel-marble-look-display-360.webp"
-                      srcset="assets/images/shop/thumbnails/three-panel-marble-look-display-360.webp 360w, assets/images/shop/optimized/three-panel-marble-look-display.webp 1280w"
+                      srcset="/assets/images/shop/thumbnails/three-panel-marble-look-display-360.webp 360w, /assets/images/shop/optimized/three-panel-marble-look-display.webp 1280w"
                       sizes="(width < 360px) calc(100vw - 32px), (width < 1024px) calc(50vw - 32px), 224px"
                       width="1280" height="960" alt="Three full-height marble-look tile displays" loading="lazy" decoding="async">
                     <span>Three full-height marble-look tile displays</span>
@@ -592,7 +606,7 @@
                 <li data-showroom-subfilters="Wall Tiles|Marble Finish Tiles" data-showroom-simpolo>
                   <a class="showroom-photo" href="/assets/images/shop/optimized/bookmatched-marble-look-panels.webp" aria-label="View Bookmatched marble-look tile panels">
                     <img src="/assets/images/shop/thumbnails/bookmatched-marble-look-panels-360.webp"
-                      srcset="assets/images/shop/thumbnails/bookmatched-marble-look-panels-360.webp 360w, assets/images/shop/optimized/bookmatched-marble-look-panels.webp 1080w"
+                      srcset="/assets/images/shop/thumbnails/bookmatched-marble-look-panels-360.webp 360w, /assets/images/shop/optimized/bookmatched-marble-look-panels.webp 1080w"
                       sizes="(width < 360px) calc(100vw - 32px), (width < 1024px) calc(50vw - 32px), 224px"
                       width="1080" height="1440" alt="Bookmatched marble-look tile panels" loading="lazy" decoding="async">
                     <span>Bookmatched marble-look tile panels</span>
@@ -601,7 +615,7 @@
                 <li data-showroom-subfilters="Marble Finish Tiles" data-showroom-simpolo>
                   <a class="showroom-photo" href="/assets/images/shop/optimized/white-veined-marble-look-panels.webp" aria-label="View White marble-look tiles with pale gray veins">
                     <img src="/assets/images/shop/thumbnails/white-veined-marble-look-panels-360.webp"
-                      srcset="assets/images/shop/thumbnails/white-veined-marble-look-panels-360.webp 360w, assets/images/shop/optimized/white-veined-marble-look-panels.webp 1080w"
+                      srcset="/assets/images/shop/thumbnails/white-veined-marble-look-panels-360.webp 360w, /assets/images/shop/optimized/white-veined-marble-look-panels.webp 1080w"
                       sizes="(width < 360px) calc(100vw - 32px), (width < 1024px) calc(50vw - 32px), 224px"
                       width="1080" height="1440" alt="White marble-look tiles with pale gray veins" loading="lazy" decoding="async">
                     <span>White marble-look tiles with pale gray veins</span>
@@ -610,7 +624,7 @@
                 <li data-showroom-subfilters="Marble Finish Tiles">
                   <a class="showroom-photo" href="/assets/images/shop/optimized/white-and-gold-marble-look-tiles.webp" aria-label="View White marble-look tiles with gold veining">
                     <img src="/assets/images/shop/thumbnails/white-and-gold-marble-look-tiles-360.webp"
-                      srcset="assets/images/shop/thumbnails/white-and-gold-marble-look-tiles-360.webp 360w, assets/images/shop/optimized/white-and-gold-marble-look-tiles.webp 1080w"
+                      srcset="/assets/images/shop/thumbnails/white-and-gold-marble-look-tiles-360.webp 360w, /assets/images/shop/optimized/white-and-gold-marble-look-tiles.webp 1080w"
                       sizes="(width < 360px) calc(100vw - 32px), (width < 1024px) calc(50vw - 32px), 224px"
                       width="1080" height="1440" alt="White marble-look tiles with gold veining" loading="lazy" decoding="async">
                     <span>White marble-look tiles with gold veining</span>
@@ -619,7 +633,7 @@
                 <li data-showroom-subfilters="Floor Tiles|Wall Tiles">
                   <a class="showroom-photo" href="/assets/images/shop/optimized/terrazzo-look-tile-display.webp" aria-label="View Light terrazzo-look tile with multicolored chips">
                     <img src="/assets/images/shop/thumbnails/terrazzo-look-tile-display-360.webp"
-                      srcset="assets/images/shop/thumbnails/terrazzo-look-tile-display-360.webp 360w, assets/images/shop/optimized/terrazzo-look-tile-display.webp 1080w"
+                      srcset="/assets/images/shop/thumbnails/terrazzo-look-tile-display-360.webp 360w, /assets/images/shop/optimized/terrazzo-look-tile-display.webp 1080w"
                       sizes="(width < 360px) calc(100vw - 32px), (width < 1024px) calc(50vw - 32px), 224px"
                       width="1080" height="1440" alt="Light terrazzo-look tile with multicolored chips" loading="lazy" decoding="async">
                     <span>Light terrazzo-look tile with multicolored chips</span>
@@ -628,7 +642,7 @@
                 <li data-showroom-subfilters="Wall Tiles">
                   <a class="showroom-photo" href="/assets/images/shop/optimized/devotional-and-landscape-wall-tiles.webp" aria-label="View Decorative wall tiles with devotional and landscape designs">
                     <img src="/assets/images/shop/thumbnails/devotional-and-landscape-wall-tiles-360.webp"
-                      srcset="assets/images/shop/thumbnails/devotional-and-landscape-wall-tiles-360.webp 360w, assets/images/shop/optimized/devotional-and-landscape-wall-tiles.webp 1080w"
+                      srcset="/assets/images/shop/thumbnails/devotional-and-landscape-wall-tiles-360.webp 360w, /assets/images/shop/optimized/devotional-and-landscape-wall-tiles.webp 1080w"
                       sizes="(width < 360px) calc(100vw - 32px), (width < 1024px) calc(50vw - 32px), 224px"
                       width="1080" height="1440" alt="Decorative wall tiles with devotional and landscape designs" loading="lazy" decoding="async">
                     <span>Decorative wall tiles with devotional and landscape designs</span>
@@ -637,7 +651,7 @@
                 <li data-showroom-subfilters="Kitchen Tiles|Wall Tiles">
                   <a class="showroom-photo" href="/assets/images/shop/optimized/fruit-and-vegetable-kitchen-tiles.webp" aria-label="View Fruit and vegetable designs on kitchen tiles">
                     <img src="/assets/images/shop/thumbnails/fruit-and-vegetable-kitchen-tiles-360.webp"
-                      srcset="assets/images/shop/thumbnails/fruit-and-vegetable-kitchen-tiles-360.webp 360w, assets/images/shop/optimized/fruit-and-vegetable-kitchen-tiles.webp 1080w"
+                      srcset="/assets/images/shop/thumbnails/fruit-and-vegetable-kitchen-tiles-360.webp 360w, /assets/images/shop/optimized/fruit-and-vegetable-kitchen-tiles.webp 1080w"
                       sizes="(width < 360px) calc(100vw - 32px), (width < 1024px) calc(50vw - 32px), 224px"
                       width="1080" height="1440" alt="Fruit and vegetable designs on kitchen tiles" loading="lazy" decoding="async">
                     <span>Fruit and vegetable designs on kitchen tiles</span>
@@ -661,7 +675,7 @@
                 <li data-showroom-subfilters="Wash Basins|Toilets &amp; WC|Showers|Bathroom Taps|Bathroom Accessories">
                   <a class="showroom-photo" href="/assets/images/shop/optimized/sanitaryware-collection.webp" aria-label="View Wash Basins &amp; Bathroom Fittings">
                     <img src="/assets/images/shop/optimized/sanitaryware-collection-768.webp"
-                      srcset="assets/images/shop/thumbnails/sanitaryware-collection-360.webp 360w, assets/images/shop/optimized/sanitaryware-collection-768.webp 768w"
+                      srcset="/assets/images/shop/thumbnails/sanitaryware-collection-360.webp 360w, /assets/images/shop/optimized/sanitaryware-collection-768.webp 768w"
                       sizes="(max-width: 359px) calc(100vw - 32px), (max-width: 1024px) calc(50vw - 24px), 224px" width="1200" height="1600"
                       alt="Showroom wall displaying wash basins, faucets, showers and toilets" loading="lazy" decoding="async">
                     <span>Wash Basins &amp; Bathroom Fittings</span>
@@ -670,7 +684,7 @@
                 <li data-showroom-subfilters="Wash Basins|Toilets &amp; WC|Showers|Bathroom Taps">
                   <a class="showroom-photo" href="/assets/images/shop/optimized/simpolo-and-varmora-sanitaryware.webp" aria-label="View Simpolo basins and Varmora sanitaryware on display">
                     <img src="/assets/images/shop/thumbnails/simpolo-and-varmora-sanitaryware-360.webp"
-                      srcset="assets/images/shop/thumbnails/simpolo-and-varmora-sanitaryware-360.webp 360w, assets/images/shop/optimized/simpolo-and-varmora-sanitaryware.webp 1280w"
+                      srcset="/assets/images/shop/thumbnails/simpolo-and-varmora-sanitaryware-360.webp 360w, /assets/images/shop/optimized/simpolo-and-varmora-sanitaryware.webp 1280w"
                       sizes="(width < 360px) calc(100vw - 32px), (width < 1024px) calc(50vw - 32px), 224px"
                       width="1280" height="960" alt="Simpolo basins and Varmora sanitaryware on display" loading="lazy" decoding="async">
                     <span>Simpolo basins and Varmora sanitaryware on display</span>
@@ -679,7 +693,7 @@
                 <li data-showroom-subfilters="Wash Basins|Toilets &amp; WC|Showers|Bathroom Taps">
                   <a class="showroom-photo" href="/assets/images/shop/optimized/bathware-fixture-wall.webp" aria-label="View Showroom wall of basins, taps and toilets">
                     <img src="/assets/images/shop/thumbnails/bathware-fixture-wall-360.webp"
-                      srcset="assets/images/shop/thumbnails/bathware-fixture-wall-360.webp 360w, assets/images/shop/optimized/bathware-fixture-wall.webp 1280w"
+                      srcset="/assets/images/shop/thumbnails/bathware-fixture-wall-360.webp 360w, /assets/images/shop/optimized/bathware-fixture-wall.webp 1280w"
                       sizes="(width < 360px) calc(100vw - 32px), (width < 1024px) calc(50vw - 32px), 224px"
                       width="1280" height="960" alt="Showroom wall of basins, taps and toilets" loading="lazy" decoding="async">
                     <span>Showroom wall of basins, taps and toilets</span>
@@ -688,7 +702,7 @@
                 <li data-showroom-subfilters="Wash Basins|Toilets &amp; WC">
                   <a class="showroom-photo" href="/assets/images/shop/optimized/basin-and-toilet-display.webp" aria-label="View Wash basins and toilets along the bathware wall">
                     <img src="/assets/images/shop/thumbnails/basin-and-toilet-display-360.webp"
-                      srcset="assets/images/shop/thumbnails/basin-and-toilet-display-360.webp 360w, assets/images/shop/optimized/basin-and-toilet-display.webp 1080w"
+                      srcset="/assets/images/shop/thumbnails/basin-and-toilet-display-360.webp 360w, /assets/images/shop/optimized/basin-and-toilet-display.webp 1080w"
                       sizes="(width < 360px) calc(100vw - 32px), (width < 1024px) calc(50vw - 32px), 224px"
                       width="1080" height="1440" alt="Wash basins and toilets along the bathware wall" loading="lazy" decoding="async">
                     <span>Wash basins and toilets along the bathware wall</span>
@@ -697,7 +711,7 @@
                 <li data-showroom-subfilters="Showers|Bathroom Taps">
                   <a class="showroom-photo" href="/assets/images/shop/optimized/showers-and-tap-fittings.webp" aria-label="View Chrome showers, taps and mixer fittings">
                     <img src="/assets/images/shop/thumbnails/showers-and-tap-fittings-360.webp"
-                      srcset="assets/images/shop/thumbnails/showers-and-tap-fittings-360.webp 360w, assets/images/shop/optimized/showers-and-tap-fittings.webp 1080w"
+                      srcset="/assets/images/shop/thumbnails/showers-and-tap-fittings-360.webp 360w, /assets/images/shop/optimized/showers-and-tap-fittings.webp 1080w"
                       sizes="(width < 360px) calc(100vw - 32px), (width < 1024px) calc(50vw - 32px), 224px"
                       width="1080" height="1440" alt="Chrome showers, taps and mixer fittings" loading="lazy" decoding="async">
                     <span>Chrome showers, taps and mixer fittings</span>
@@ -973,10 +987,16 @@
 
   <script src="/js/main.js?v=3" defer></script>
   <script src="/js/product-cards.js?v=2" defer></script>
-  <script src="/js/products.js?v=2"></script>
-  <script src="/js/showroom.js?v=2"></script>
+  <script src="/js/products.js?v=2" defer></script>
+  <script src="/js/showroom.js?v=2" defer></script>
   <script src="/js/features/smart-search.js" defer></script>
   <script src="/js/features/smart-experience.js?v=2" defer></script>
+  <script src="/js/features/tiles-redesign.js" defer></script>
+  <script src="/js/features/cement-redesign.js" defer></script>
+  <script src="/js/features/sand-aggregate-redesign.js" defer></script>
+  <script src="/js/features/bricks-redesign.js" defer></script>
+  <script src="/js/features/steel-redesign.js" defer></script>
+  <script src="/js/features/plumbing-redesign.js" defer></script>
   <script src="/js/ui/polish.js" defer></script>
 </body>
 </html>

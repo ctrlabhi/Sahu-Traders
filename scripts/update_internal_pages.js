@@ -133,6 +133,10 @@ pages.forEach(file => {
 });
 
 // 2. Reconstruct about.html
+const homepage = fs.readFileSync(path.join(__dirname, '..', 'index.html'), 'utf8');
+const topBar = homepage.match(/<header class="top-bar"[^>]*>[\s\S]*?<\/header>/)?.[0];
+if (!topBar) throw new Error('The shared top bar is missing from index.html.');
+
 const aboutHtml = `<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -207,35 +211,7 @@ const aboutHtml = `<!DOCTYPE html>
 <body>
 
   <!-- Top Bar -->
-  <header class="top-bar">
-    <div class="site-container top-bar-inner">
-      <div class="top-info-group">
-        <a href="https://maps.app.goo.gl/yPE56fT82W3TPRut6" data-business-map target="_blank" rel="noopener noreferrer" class="top-info-item top-location-item" aria-label="Open Sahu Traders location in Google Maps">
-          <svg class="info-icon" viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5a2.5 2.5 0 110-5 2.5 2.5 0 010 5z"/></svg>
-          <span class="location-full">Kothia, Samastipur, Bihar - 848122</span>
-          <span class="location-short">Kothia, Samastipur</span>
-        </a>
-        <span class="v-separator"></span>
-        <div class="top-info-item top-date-item">
-          <svg class="info-icon" viewBox="0 0 24 24"><path d="M19 4h-1V2h-2v2H8V2H6v2H5c-1.11 0-1.99.9-1.99 2L3 20a2 2 0 002 2h14c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 16H5V10h14v10zm0-12H5V6h14v2z"/></svg>
-          <span class="live-date-text" id="liveDateText">Monday, 30 Nov 2026</span>
-        </div>
-        <span class="v-separator"></span>
-        <div class="top-info-item top-timing-item">
-          <svg class="info-icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
-          <span class="live-clock-time" id="liveClockTime">--:--:--</span>
-          <span class="live-clock-badge" id="topLiveClockWrap" title="Business open/closed status">
-            <span class="live-pulse-dot" aria-hidden="true"></span>
-            <span class="live-clock-status" id="liveClockStatus">• Open Now</span>
-          </span>
-        </div>
-      </div>
-      <a href="tel:+919430047804" class="top-bar-phone proprietor-badge" aria-label="Proprietors Manoj & Rahul - Call 94300 47804">
-        <svg viewBox="0 0 24 24"><path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/></svg>
-        <span>Prop: Manoj &amp; Rahul</span>
-      </a>
-    </div>
-  </header>
+  ${topBar}
 
   <!-- Main Header -->
   <header class="main-header">

@@ -1,8 +1,6 @@
 'use strict';
 
 document.addEventListener('DOMContentLoaded', async () => {
-  await loadGlobalCatalog();
-
   const emptyEl = document.getElementById('checkoutEmpty');
   const mainEl = document.getElementById('checkoutMain');
   const form = document.getElementById('checkoutForm');
@@ -50,11 +48,14 @@ document.addEventListener('DOMContentLoaded', async () => {
   if (isBuyNow) {
     try {
       const raw = sessionStorage.getItem('sahu_buy_now');
-      buyNowItems = raw ? JSON.parse(raw) : [];
+      const items = raw ? JSON.parse(raw) : [];
+      if (Array.isArray(items)) buyNowItems = items;
     } catch {
       buyNowItems = [];
     }
   }
+
+  if ((isBuyNow ? buyNowItems : CartManager.getCart()).length) await loadGlobalCatalog();
 
   function getNormalizedCart() {
     const cart = isBuyNow ? buyNowItems : CartManager.getCart();

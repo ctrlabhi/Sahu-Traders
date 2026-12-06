@@ -33,31 +33,6 @@ button, a, input, select, textarea {
    1. COMPACT LAYOUT (below 1024px)
    -------------------------------------------------------------------------- */
 @media (width < 1024px) {
-  /* Top Bar Tablet */
-  .top-delivery-item,
-  .top-delivery-sep {
-    display: none !important;
-  }
-  
-  .location-full {
-    display: none !important;
-  }
-  .location-short {
-    display: inline !important;
-  }
-
-  .top-timing-item {
-    display: inline-flex !important;
-  }
-
-  .top-timing-item .hours-text {
-    display: none !important;
-  }
-
-  .top-bar-inner {
-    height: 36px;
-  }
-  
   /* Header Tablet */
   .brand-logo img {
     height: 40px;
@@ -346,56 +321,6 @@ button, a, input, select, textarea {
    Matches the Smartphone in Reference Image
    -------------------------------------------------------------------------- */
 @media (width < 768px) {
-  /* Top Bar Mobile: Location + Prop: Manoj & Rahul */
-  .top-bar {
-    height: 32px;
-  }
-
-  .top-bar-inner {
-    height: 32px;
-    padding: 0 10px;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-  }
-  
-  .top-info-group {
-    display: flex;
-    align-items: center;
-    gap: 6px;
-    overflow: hidden;
-  }
-
-  .top-info-item:not(.top-location-item),
-  .v-separator {
-    display: none !important;
-  }
-  
-  .top-location-item {
-    font-size: 0.72rem;
-    white-space: nowrap;
-    text-overflow: ellipsis;
-    overflow: hidden;
-    max-width: 170px;
-    display: inline-flex;
-    align-items: center;
-    gap: 4px;
-  }
-  
-  .top-bar-phone {
-    padding: 3px 8px;
-    font-size: 0.72rem;
-    gap: 4px;
-    white-space: nowrap;
-    flex-shrink: 0;
-    border-radius: var(--radius-full);
-  }
-  
-  .top-bar-phone svg {
-    width: 11px;
-    height: 11px;
-  }
-
   /* Main Header Mobile */
   .main-header {
     padding: 8px 0;
@@ -1166,16 +1091,6 @@ button, a, input, select, textarea {
    4. ULTRA-SMALL SCREENS (max-width: 360px)
    -------------------------------------------------------------------------- */
 @media (max-width: 360px) {
-  .top-location-item {
-    max-width: 110px;
-    font-size: 0.68rem;
-  }
-
-  .top-bar-phone {
-    font-size: 0.68rem;
-    padding: 2px 6px;
-  }
-
   .brand-logo img {
     height: 28px;
     max-width: 120px;

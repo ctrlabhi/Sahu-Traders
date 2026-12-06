@@ -42,17 +42,10 @@ main { min-width: 0; }
 .hero-cta-secondary { color: white; }
 
 /* Header, search and navigation */
-.top-bar { height: auto; }
-.top-bar-inner { min-height: 38px; height: auto; gap: 12px; }
-.top-info-item, .top-bar-phone { font-size: .78rem; }
-.top-info-group { gap: clamp(5px, .75vw, 13px); min-width: 0; }
-.top-info-group .v-separator { margin-inline: 0; flex: 0 0 1px; }
 .live-clock-time, .live-date-text, .live-clock-status { font-variant-numeric: tabular-nums; }
 .live-clock-time { min-inline-size: 17ch; display: inline-block; }
-.live-date-text { min-inline-size: 22ch; }
-.top-timing-item .hours-text { margin-inline: 2px; }
+.mobile-drawer-business .live-date-text { min-inline-size: 22ch; }
 .live-clock-badge { white-space: nowrap; }
-.top-bar-phone, .top-bar-phone:hover { color: var(--color-primary-navy); background: #ffa132; white-space: nowrap; flex-shrink: 0; }
 .main-header { padding: 0; background: white; }
 .header-inner { min-height: clamp(76px, 6vw, 88px); gap: clamp(10px, 2vw, 32px); }
 .brand-logo { min-width: 0; }
@@ -184,9 +177,6 @@ main { min-width: 0; }
 .hero-showcase-img { object-position: center; }
 .hero-storefront-anchor { display: block; height: 100%; }
 .hero-storefront-anchor picture { display: block; height: 100%; }
-@media (scripting: enabled) {
-  .hero-showcase-img[data-pending] { visibility: hidden; }
-}
 .hero-slider-track {
   display: grid;
   width: 100%;
@@ -554,7 +544,6 @@ main { min-width: 0; }
 
 @media (max-width: 1120px) {
   .featured-carousel-wrapper { --featured-columns: 4; }
-  .top-timing-item .hours-text { display: none; }
 }
 
 @media (1024px <= width < 1320px) {
@@ -647,9 +636,6 @@ main { min-width: 0; }
 }
 
 @media (width < 768px) {
-  .top-bar-inner { min-height: 33px; padding-inline: var(--layout-gutter); }
-  .top-location-item { min-height: 32px; max-width: none; font-size: .75rem; flex-shrink: 0; }
-  .top-bar-phone { font-size: .72rem; padding-inline: 7px; }
   .header-inner { min-height: 64px; }
   .brand-logo { flex: 0 1 226px; }
   .brand-logo img { width: 100%; }
@@ -709,7 +695,6 @@ main { min-width: 0; }
 @media (max-width: 345px) {
   .categories-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .featured-carousel-wrapper { --featured-columns: 1.7; }
-  .top-bar-inner { gap: 4px; }
   .section-title::before, .section-title::after, .title-dash { display: none; }
   .hero-actions-row { gap: 6px; }
 }

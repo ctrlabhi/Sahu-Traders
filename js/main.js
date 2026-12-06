@@ -282,7 +282,7 @@ function initHeroSlider() {
       image.removeAttribute('srcset');
       image.src = '/assets/images/products/photo-unavailable.svg';
       await image.decode().catch(() => { image.hidden = true; });
-    }).finally(() => image.removeAttribute('data-pending'));
+    });
     slideImages.set(index, ready);
     return ready;
   }
@@ -308,7 +308,6 @@ function initHeroSlider() {
       dot.setAttribute('aria-current', String(i === current));
     });
     schedule();
-    if (!paused) prepareSlide((current + 1) % slides.length);
   }
 
   function setPaused(value) {
@@ -429,9 +428,9 @@ function initSearch() {
           return;
         }
 
-        if (!catalogRequest) await loadGlobalCatalog();
-        const list = GLOBAL_CATALOG.length ? GLOBAL_CATALOG : [];
         const ss = window.SahuSmartSearch;
+        const [list] = await Promise.all([loadGlobalCatalog(), ss?.loadAliases()]);
+        if (e.target.value.trim() !== rawQuery) return;
         const allMatches = ss
           ? ss.searchProducts(list, rawQuery)
           : list.filter(item => !item.catalogueHidden && (
