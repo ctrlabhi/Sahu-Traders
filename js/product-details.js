@@ -71,7 +71,7 @@ document.addEventListener('DOMContentLoaded', async () => {
     ? 'assets/images/products/photo-unavailable.svg'
     : 'assets/images/categories/cat-tiles.webp';
   const gallery = cement && !hasPackshot ? [] : (product.images?.length ? product.images : [product.image || fallbackImg]);
-  const hasZoom = hasPackshot || (isSimpolo && product.imageProvenance !== 'Model Photo Unavailable');
+  const hasZoom = gallery.length > 0 && product.imageProvenance !== 'Model Photo Unavailable';
   const sizesList = Array.isArray(product.sizes) ? product.sizes : [];
   const finishesList = Array.isArray(product.finishes) ? product.finishes : [];
   let selectedSize = sizesList[0] || '';
@@ -305,12 +305,91 @@ document.addEventListener('DOMContentLoaded', async () => {
     });
   });
   if (hasZoom) {
-    const dialog = wrapper.querySelector('.cement-packshot-dialog');
     const zoomTrigger = wrapper.querySelector('.cement-zoom-trigger');
+    let viewerModal = document.getElementById('sahuGalleryModal');
+    if (!viewerModal) {
+      viewerModal = document.createElement('dialog');
+      viewerModal.id = 'sahuGalleryModal';
+      viewerModal.className = 'smart-gallery-modal';
+      viewerModal.setAttribute('aria-label', 'Full-screen product image viewer');
+      document.body.appendChild(viewerModal);
+    }
+    let currentIdx = 0;
+    let zoomLevel = 1;
+    let touchStartX = null;
+
+    function openViewer(startIdx = 0) {
+      currentIdx = Math.max(0, Math.min(gallery.length - 1, startIdx));
+      zoomLevel = 1;
+      viewerModal.innerHTML = `
+        <div class="sgv-toolbar">
+          <span class="sgv-counter">${currentIdx + 1} / ${gallery.length}</span>
+          <div class="sgv-controls">
+            <button type="button" id="sgvZoomOut" aria-label="Zoom Out">−</button>
+            <button type="button" id="sgvZoomReset" aria-label="Reset Zoom">100%</button>
+            <button type="button" id="sgvZoomIn" aria-label="Zoom In">+</button>
+            <button type="button" id="sgvClose" aria-label="Close Viewer">✕</button>
+          </div>
+        </div>
+        <div class="sgv-stage">
+          ${gallery.length > 1 ? '<button type="button" class="sgv-nav prev" id="sgvPrev" aria-label="Previous image">‹</button>' : ''}
+          <img id="sgvImg" src="${gallery[currentIdx]}" alt="${escapeHtml(product.name)}">
+          ${gallery.length > 1 ? '<button type="button" class="sgv-nav next" id="sgvNext" aria-label="Next image">›</button>' : ''}
+        </div>
+      `;
+      const imgEl = viewerModal.querySelector('#sgvImg');
+      const applyZoom = () => {
+        imgEl.style.transform = `scale(${zoomLevel})`;
+        viewerModal.querySelector('#sgvZoomReset').textContent = `${Math.round(zoomLevel * 100)}%`;
+      };
+      const go = (delta) => {
+        currentIdx = (currentIdx + delta + gallery.length) % gallery.length;
+        zoomLevel = 1;
+        imgEl.src = gallery[currentIdx];
+        viewerModal.querySelector('.sgv-counter').textContent = `${currentIdx + 1} / ${gallery.length}`;
+        applyZoom();
+      };
+      viewerModal.querySelector('#sgvZoomIn').addEventListener('click', () => { zoomLevel = Math.min(3, zoomLevel + 0.5); applyZoom(); });
+      viewerModal.querySelector('#sgvZoomOut').addEventListener('click', () => { zoomLevel = Math.max(1, zoomLevel - 0.5); applyZoom(); });
+      viewerModal.querySelector('#sgvZoomReset').addEventListener('click', () => { zoomLevel = 1; applyZoom(); });
+      viewerModal.querySelector('#sgvPrev')?.addEventListener('click', () => go(-1));
+      viewerModal.querySelector('#sgvNext')?.addEventListener('click', () => go(1));
+      viewerModal.querySelector('#sgvClose').addEventListener('click', () => viewerModal.close());
+      viewerModal.querySelector('.sgv-stage').addEventListener('touchstart', e => { touchStartX = e.touches[0].clientX; }, { passive: true });
+      viewerModal.querySelector('.sgv-stage').addEventListener('touchend', e => {
+        if (touchStartX === null || gallery.length < 2) return;
+        const dx = e.changedTouches[0].clientX - touchStartX;
+        touchStartX = null;
+        if (Math.abs(dx) > 40) go(dx < 0 ? 1 : -1);
+      }, { passive: true });
+      viewerModal.onkeydown = (e) => {
+        if (e.key === 'ArrowLeft' && gallery.length > 1) go(-1);
+        if (e.key === 'ArrowRight' && gallery.length > 1) go(1);
+      };
+      viewerModal.onclose = () => zoomTrigger.focus();
+      if (!viewerModal.open) viewerModal.showModal();
+    }
+
     zoomTrigger.addEventListener('click', () => {
-      dialog.querySelector('img').src = mainImg.currentSrc;
-      dialog.showModal();
+      const idx = [...thumbs].findIndex(t => t.classList.contains('active'));
+      openViewer(idx >= 0 ? idx : 0);
     });
+
+    // Desktop pointer-based magnifier (only when image naturalWidth >= 500px)
+    if (window.matchMedia('(pointer: fine)').matches) {
+      zoomTrigger.addEventListener('mousemove', e => {
+        if (!mainImg.naturalWidth || mainImg.naturalWidth < 500) return;
+        const r = zoomTrigger.getBoundingClientRect();
+        const x = ((e.clientX - r.left) / r.width) * 100;
+        const y = ((e.clientY - r.top) / r.height) * 100;
+        mainImg.style.transformOrigin = `${x}% ${y}%`;
+        mainImg.style.transform = 'scale(1.65)';
+      });
+      zoomTrigger.addEventListener('mouseleave', () => {
+        mainImg.style.transform = '';
+      });
+    }
+
     if (cement) {
       const showFallback = () => {
         zoomTrigger.insertAdjacentHTML('afterend', cementPhotoFallback());
@@ -390,7 +469,13 @@ document.addEventListener('DOMContentLoaded', async () => {
     const v = getSelectedVariant();
     const vText = v ? [v.size && `Size: ${v.size}`, v.finish && `Finish: ${v.finish}`].filter(Boolean).join(', ') : '';
     const displayName = vText ? `${product.name} (${vText})` : product.name;
-    openMaterialEnquiry([{ name: displayName, quantity, unit: product.unit }], area);
+    const msg = `Hello Sahu Traders,\n\nI would like to enquire about:\n- ${displayName}: ${quantity} ${product.unit}\nDelivery Area: ${area}\n\nPlease confirm price and availability.`;
+    const waUrl = `https://wa.me/919430047804?text=${encodeURIComponent(msg)}`;
+    if (window.SahuPolish?.openEnquiryPreview) {
+      window.SahuPolish.openEnquiryPreview({ title: 'WhatsApp Enquiry Preview', message: msg, waUrl });
+    } else {
+      openMaterialEnquiry([{ name: displayName, quantity, unit: product.unit }], area);
+    }
   });
 
   // Render Related Products (same category, excluding current product)

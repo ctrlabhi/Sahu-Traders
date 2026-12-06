@@ -341,10 +341,13 @@ function initSearch() {
 
     function showEmptyFocusDropdown() {
       const ss = window.SahuSmartSearch;
+      const histEnabled = ss ? ss.isHistoryEnabled() : true;
       const recents = ss ? ss.getRecentSearches() : [];
       let html = '';
+      if (ss) {
+        html += `<div class="search-group-label"><span>Recent Searches${!histEnabled ? ' (Paused)' : ''}</span><span><button type="button" class="search-group-action" data-toggle-history>${histEnabled ? 'Pause History' : 'Enable History'}</button>${recents.length ? ' · <button type="button" class="search-group-action" data-clear-history>Clear All</button>' : ''}</span></div>`;
+      }
       if (recents.length) {
-        html += `<div class="search-group-label"><span>Recent Searches</span><button type="button" class="search-group-action" data-clear-history>Clear All</button></div>`;
         html += `<div class="search-chip-row">${recents.map(q => `<span class="search-quick-chip"><a href="products.html?search=${encodeURIComponent(q)}" style="color:inherit;text-decoration:none;">${escapeHtml(q)}</a><button type="button" class="search-chip-rm" data-rm-recent="${escapeHtml(q)}" aria-label="Remove">✕</button></span>`).join('')}</div>`;
       }
       html += `<div class="search-group-label"><span>Popular Categories &amp; Materials</span></div>`;
@@ -354,6 +357,12 @@ function initSearch() {
     }
 
     dropdown.addEventListener('click', ev => {
+      if (ev.target.closest('[data-toggle-history]') && window.SahuSmartSearch) {
+        ev.preventDefault();
+        window.SahuSmartSearch.setHistoryEnabled(!window.SahuSmartSearch.isHistoryEnabled());
+        showEmptyFocusDropdown();
+        return;
+      }
       const rmBtn = ev.target.closest('[data-rm-recent]');
       if (rmBtn && window.SahuSmartSearch) {
         ev.preventDefault();
