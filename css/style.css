@@ -287,8 +287,8 @@ input, select, textarea {
 }
 
 .live-time-short {
-  font-weight: 700;
-  color: #FFFFFF;
+  font-weight: inherit;
+  color: inherit;
   white-space: nowrap;
 }
 
