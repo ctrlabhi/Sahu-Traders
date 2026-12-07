@@ -320,7 +320,7 @@
   background: #F8FAFC;
 }
 
-@media (max-width: 960px) {
+@media (max-width: 767px) {
   .cart-order-layout {
     grid-template-columns: 1fr;
   }

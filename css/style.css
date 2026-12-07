@@ -2130,7 +2130,7 @@ body.filter-drawer-open {
   border-color: #FF8C1A !important;
 }
 
-@media (max-width: 900px) {
+@media (width < 768px) {
   .showroom-visit-grid {
     grid-template-columns: 1fr;
     gap: 24px;

@@ -312,8 +312,7 @@
 .home-catalogue .brand-category { padding: 0; background: transparent; font-size: clamp(.68rem, .92vw, .79rem); }
 
 @media (max-width: 1023px) {
-  .home-catalogue .categories-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
-  .home-catalogue .featured-carousel-wrapper { --featured-columns: 4; }
+  .home-catalogue .featured-carousel-wrapper { --featured-columns: 6; }
   .home-catalogue .home-about-layout { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .home-catalogue .home-about-facts { grid-column: 1 / -1; grid-template-columns: repeat(4, minmax(0, 1fr)); }
 }

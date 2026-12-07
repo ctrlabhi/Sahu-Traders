@@ -333,7 +333,7 @@
 .calc-room-add-bar { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
 .calc-room-add-bar select { padding: 6px 10px; border: 1px solid #CBD5E1; border-radius: 6px; font-size: 0.84rem; }
 
-@media (max-width: 960px) {
+@media (max-width: 767px) {
   .calc-home-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .calc-workspace-grid { grid-template-columns: 1fr; }
 }

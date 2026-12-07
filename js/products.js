@@ -573,7 +573,7 @@ document.addEventListener('DOMContentLoaded', async () => {
 
   const closeFilterDrawer = connectDrawer({
     panel: filterSidebar, opener: btnOpenFilterDrawer, closer: btnCloseFilterDrawer,
-    backdrop: filterBackdrop, breakpoint: '(width < 1024px)',
+    backdrop: filterBackdrop, breakpoint: '(width < 768px)',
     openClass: 'filter-drawer-open', bodyClass: 'filter-drawer-open'
   });
   btnFilterApply.addEventListener('click', () => closeFilterDrawer());

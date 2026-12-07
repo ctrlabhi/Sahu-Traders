@@ -30,7 +30,7 @@ button, a, input, select, textarea {
 }
 
 /* --------------------------------------------------------------------------
-   1. COMPACT LAYOUT (below 1024px)
+   1. TABLET-FRIENDLY LAYOUT (below 1024px)
    -------------------------------------------------------------------------- */
 @media (width < 1024px) {
   /* Header Tablet */
@@ -42,19 +42,6 @@ button, a, input, select, textarea {
     max-width: 340px;
   }
   
-  .whatsapp-text-wrap {
-    display: none;
-  }
-  
-  .mobile-menu-btn {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    cursor: pointer;
-    min-width: 44px;
-    min-height: 44px;
-  }
-
   /* Navigation Bar Tablet */
   .main-nav {
     overflow-x: auto;
@@ -73,9 +60,9 @@ button, a, input, select, textarea {
     font-size: 0.85rem;
   }
 
-  /* Product Categories Tablet: Exactly 4 cards per row */
+  /* Product Categories Tablet: Keep a wide desktop-style grid */
   .categories-grid {
-    grid-template-columns: repeat(4, 1fr);
+    grid-template-columns: repeat(6, 1fr);
     gap: 12px;
   }
   
@@ -127,8 +114,8 @@ button, a, input, select, textarea {
   }
 }
 
-/* Catalogue filtering shares the compact navigation breakpoint. */
-@media (width < 1024px) {
+/* Mobile-only catalogue filter drawer (matches the navigation breakpoint). */
+@media (width < 768px) {
   /* Catalog Sidebar becomes off-canvas mobile filter drawer */
   .catalog-layout {
     grid-template-columns: 1fr;
@@ -263,7 +250,7 @@ button, a, input, select, textarea {
   }
 }
 
-@media (max-width: 900px) {
+@media (width < 768px) {
   /* Product Details 1-Column Layout */
   .product-details-container {
     grid-template-columns: 1fr !important;
@@ -1029,7 +1016,7 @@ button, a, input, select, textarea {
   }
 }
 
-@media (width < 1024px) {
+@media (width < 768px) {
   .nav-backdrop,
   .filter-backdrop {
     display: block;

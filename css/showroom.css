@@ -552,7 +552,7 @@ body.showroom-viewer-open {
   }
 }
 
-@media (max-width: 800px) {
+@media (max-width: 767px) {
   .showroom-contact {
     grid-template-columns: minmax(0, 1fr);
   }

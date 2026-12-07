@@ -638,7 +638,7 @@ function updatePrimaryNavigation(category) {
 }
 
 function initNavigationDropdowns(list) {
-  const desktop = matchMedia('(width >= 1024px)');
+  const desktop = matchMedia('(width >= 768px)');
   const dropdowns = [
     ['tiles', '/products', 'tiles', 'Tiles options'],
     ['aggregates', '/products', 'sand', 'Sand and aggregate options'],
@@ -795,7 +795,7 @@ function initPrimaryNavigation() {
 
   const close = connectDrawer({
     panel, opener, closer: header.querySelector('button'), backdrop,
-    breakpoint: '(width < 1024px)', openClass: 'mobile-active', bodyClass: 'nav-drawer-open'
+    breakpoint: '(width < 768px)', openClass: 'mobile-active', bodyClass: 'nav-drawer-open'
   });
   panel.addEventListener('click', event => {
     if (event.target.closest('a[href]')) close();

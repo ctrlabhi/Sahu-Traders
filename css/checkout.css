@@ -436,7 +436,7 @@
   font-size: 0.8rem;
 }
 
-@media (max-width: 960px) {
+@media (max-width: 767px) {
   .checkout-layout {
     grid-template-columns: 1fr;
   }
