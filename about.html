@@ -11,7 +11,7 @@
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
   <link rel="stylesheet" href="css/style.css">
   <link rel="stylesheet" href="css/responsive.css">
-  <link rel="stylesheet" href="css/showroom.css">
+  <link rel="stylesheet" href="css/showroom.css?v=5">
   <style>
     .about-card {
       background: var(--color-white);
@@ -525,20 +525,22 @@
     </div>
   </main>
 
-  <dialog class="showroom-viewer" aria-label="Showroom photo viewer">
+  <dialog class="showroom-viewer" aria-labelledby="showroom-viewer-title">
     <div class="showroom-viewer-frame">
       <div class="showroom-viewer-toolbar">
-        <button type="button" data-viewer-zoom aria-pressed="false">Zoom in</button>
-        <button type="button" data-viewer-close autofocus>Close <span aria-hidden="true">&times;</span></button>
-      </div>
-      <div class="showroom-viewer-stage"><img alt=""></div>
-      <div class="showroom-viewer-footer">
-        <button type="button" data-viewer-previous aria-label="Previous photo">&larr;</button>
-        <div class="showroom-viewer-caption" aria-live="polite">
-          <span data-viewer-caption></span>
-          <span class="showroom-viewer-counter" data-viewer-counter></span>
+        <div>
+          <h2 class="showroom-viewer-title" id="showroom-viewer-title">Showroom &amp; Product Gallery</h2>
+          <span class="showroom-viewer-counter" data-viewer-counter aria-live="polite"></span>
         </div>
-        <button type="button" data-viewer-next aria-label="Next photo">&rarr;</button>
+        <div class="showroom-viewer-toolbar-actions">
+          <button type="button" data-viewer-back hidden>&larr; Gallery</button>
+          <button type="button" data-viewer-close autofocus>Close <span aria-hidden="true">&times;</span></button>
+        </div>
+      </div>
+      <div class="showroom-viewer-grid" data-viewer-grid role="list" aria-label="Showroom and product photos"></div>
+      <div class="showroom-viewer-single" data-viewer-single hidden>
+        <div class="showroom-viewer-single-stage"><img data-viewer-large alt=""></div>
+        <p class="showroom-viewer-single-caption" data-viewer-caption></p>
       </div>
     </div>
   </dialog>
@@ -782,7 +784,7 @@
   </footer>
 
   <script src="js/main.js?v=3"></script>
-  <script src="js/showroom.js?v=2"></script>
+  <script src="js/showroom.js?v=5"></script>
   <script src="js/features/smart-search.js" defer></script>
   <script src="js/features/smart-experience.js?v=2" defer></script>
   <script src="js/ui/polish.js" defer></script>

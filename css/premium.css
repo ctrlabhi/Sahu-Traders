@@ -372,7 +372,6 @@ main { min-width: 0; }
 .slider-dot.active::after { background: #FF7A00; width: clamp(14px, 2vw, 28px); }
 
 @media (768px <= width < 1024px) {
-  .hero-stage-overlay path:first-of-type { display: none; }
   .hero-inner,
   .hero-inner.site-container {
     display: grid;

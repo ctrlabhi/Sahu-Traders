@@ -448,55 +448,125 @@ body.showroom-viewer-open {
 
 .showroom-viewer-frame {
   display: grid;
-  grid-template-rows: auto minmax(0, 1fr) auto;
-  gap: 8px;
+  grid-template-rows: auto minmax(0, 1fr);
+  gap: 12px;
   height: 100%;
   padding: max(8px, env(safe-area-inset-top)) max(8px, env(safe-area-inset-right))
     max(8px, env(safe-area-inset-bottom)) max(8px, env(safe-area-inset-left));
 }
 
-.showroom-viewer-toolbar,
-.showroom-viewer-footer {
+.showroom-viewer-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 8px 10px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 12px;
+  background: rgba(15, 31, 52, 0.94);
+}
+
+.showroom-viewer-toolbar-actions {
   display: flex;
   align-items: center;
   gap: 8px;
 }
 
-.showroom-viewer-toolbar {
-  justify-content: end;
+.showroom-viewer-title {
+  margin: 0 0 3px;
+  color: #fff;
+  font-size: clamp(1rem, 2vw, 1.35rem);
+  line-height: 1.2;
 }
 
-.showroom-viewer-footer {
-  justify-content: space-between;
-}
-
-.showroom-viewer-stage {
+.showroom-viewer-grid {
   display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
+  align-content: start;
+  gap: clamp(8px, 1.2vw, 16px);
   min-width: 0;
   min-height: 0;
-  background: #050c17;
-  overflow: hidden;
-  touch-action: pan-y pinch-zoom;
-}
-
-.showroom-viewer-stage.is-zoomed {
+  padding: 2px 3px 12px;
   overflow: auto;
-  touch-action: pan-x pan-y pinch-zoom;
+  overscroll-behavior: contain;
+  scrollbar-gutter: stable;
 }
 
-.showroom-viewer-stage img {
+.showroom-viewer-grid[hidden],
+.showroom-viewer-single[hidden] {
+  display: none;
+}
+
+.showroom-viewer-card {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  margin: 0;
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  border-radius: 12px;
+  background: #111f31;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2);
+}
+
+.showroom-viewer-card-button,
+.showroom-viewer .showroom-viewer-card-button {
+  display: block;
+  width: 100%;
+  min-height: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+}
+
+.showroom-viewer-card-button img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: contain;
+  background: #081321;
+}
+
+.showroom-viewer-card figcaption {
+  padding: 8px 10px;
+  color: #e5edf7;
+  font-size: 0.82rem;
+  line-height: 1.35;
+}
+
+.showroom-viewer-single {
+  display: grid;
+  grid-template-rows: minmax(0, 1fr) auto;
+  gap: 8px;
+  min-width: 0;
+  min-height: 0;
+}
+
+.showroom-viewer-single-stage {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 0;
+  min-height: 0;
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 12px;
+  background: #050c17;
+}
+
+.showroom-viewer-single-stage img {
   display: block;
   width: 100%;
   height: 100%;
-  min-width: 0;
-  min-height: 0;
   object-fit: contain;
 }
 
-.showroom-viewer-stage.is-zoomed img {
-  width: 200%;
-  height: 200%;
-  max-width: none;
+.showroom-viewer-single-caption {
+  margin: 0;
+  color: #e5edf7;
+  font-size: 0.9rem;
+  text-align: center;
 }
 
 .showroom-viewer button {
@@ -514,14 +584,79 @@ body.showroom-viewer-open {
   -webkit-tap-highlight-color: transparent;
 }
 
-.showroom-viewer button:hover,
-.showroom-viewer button[aria-pressed="true"] {
+.showroom-viewer button:hover {
   border-color: var(--color-primary-orange);
 }
 
-.showroom-viewer button:disabled {
-  opacity: 0.5;
-  cursor: default;
+.showroom-viewer[open]:not(.is-closing) .showroom-viewer-frame {
+  animation: showroomGalleryIn 280ms cubic-bezier(0.2, 0.75, 0.25, 1) both;
+}
+
+.showroom-viewer[open]:not(.is-closing) .showroom-viewer-card {
+  animation: showroomGalleryCardIn 320ms cubic-bezier(0.2, 0.75, 0.25, 1) both;
+}
+
+.showroom-viewer.is-single .showroom-viewer-single:not([hidden]) {
+  animation: showroomGalleryIn 240ms cubic-bezier(0.2, 0.75, 0.25, 1) both;
+}
+
+.showroom-viewer.is-closing .showroom-viewer-frame {
+  animation: showroomGalleryOut 260ms cubic-bezier(0.4, 0, 1, 1) both;
+}
+
+.showroom-viewer.is-closing .showroom-viewer-card {
+  animation: showroomGalleryCardOut 220ms ease-in both;
+}
+
+.showroom-viewer.is-closing .showroom-viewer-single:not([hidden]) {
+  animation: showroomGalleryOut 220ms ease-in both;
+}
+
+.showroom-viewer[open]::backdrop {
+  animation: showroomGalleryBackdropIn 280ms ease both;
+}
+
+.showroom-viewer.is-closing::backdrop {
+  animation: showroomGalleryBackdropOut 260ms ease both;
+}
+
+@keyframes showroomGalleryIn {
+  from { opacity: 0; transform: translateY(14px) scale(0.985); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+@keyframes showroomGalleryOut {
+  from { opacity: 1; transform: translateY(0) scale(1); }
+  to { opacity: 0; transform: translateY(10px) scale(0.985); }
+}
+
+@keyframes showroomGalleryCardIn {
+  from { opacity: 0; transform: translateY(10px) scale(0.98); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+@keyframes showroomGalleryCardOut {
+  from { opacity: 1; transform: translateY(0) scale(1); }
+  to { opacity: 0; transform: translateY(6px) scale(0.98); }
+}
+
+@keyframes showroomGalleryBackdropIn {
+  from { background: rgba(3, 18, 46, 0); }
+  to { background: rgba(3, 18, 46, 0.88); }
+}
+
+@keyframes showroomGalleryBackdropOut {
+  from { background: rgba(3, 18, 46, 0.88); }
+  to { background: rgba(3, 18, 46, 0); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .showroom-viewer[open] .showroom-viewer-frame,
+  .showroom-viewer[open] .showroom-viewer-card,
+  .showroom-viewer[open] .showroom-viewer-single,
+  .showroom-viewer[open]::backdrop {
+    animation: none !important;
+  }
 }
 
 .showroom-photo:focus-visible,
@@ -533,17 +668,22 @@ body.showroom-viewer-open {
   outline-offset: 2px;
 }
 
-.showroom-viewer-caption {
-  text-align: center;
-  font-weight: 700;
-  min-width: 0;
-}
-
 .showroom-viewer-counter {
   display: block;
   color: #cbd5e1;
   font-size: 0.875rem;
   font-weight: 400;
+}
+
+@media (max-width: 767px) {
+  .showroom-viewer-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .showroom-viewer-card figcaption {
+    padding: 7px 8px;
+    font-size: 0.76rem;
+  }
 }
 
 @media (max-width: 1024px) {

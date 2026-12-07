@@ -3,118 +3,174 @@ function initShowroomViewer() {
   if (!dialog || typeof dialog.showModal !== 'function') return;
 
   const photoLinks = [...document.querySelectorAll('.showroom-gallery-grid .showroom-photo, .showroom-preview-list .showroom-photo, .showroom-strip-grid .showroom-photo')];
-  const stage = dialog.querySelector('.showroom-viewer-stage');
-  const image = stage.querySelector('img');
-  const caption = dialog.querySelector('[data-viewer-caption]');
+  const gallery = dialog.querySelector('[data-viewer-grid]');
+  const singleViewer = dialog.querySelector('[data-viewer-single]');
+  const singleImage = dialog.querySelector('[data-viewer-large]');
+  const singleCaption = dialog.querySelector('[data-viewer-caption]');
   const counter = dialog.querySelector('[data-viewer-counter]');
-  const zoomButton = dialog.querySelector('[data-viewer-zoom]');
+  const backButton = dialog.querySelector('[data-viewer-back]');
   const closeButton = dialog.querySelector('[data-viewer-close]');
-  const previousButton = dialog.querySelector('[data-viewer-previous]');
-  const nextButton = dialog.querySelector('[data-viewer-next]');
-  let photos = [];
-  let current = 0;
   let opener;
-  let touchStart;
-  let photoRequest = 0;
+  let activePhotos = [];
+  let selectedGalleryIndex = -1;
+  let closeTimer;
+  let isClosing = false;
 
-  function setZoom(zoomed) {
-    stage.classList.toggle('is-zoomed', zoomed);
-    stage.scrollTo(0, 0);
-    zoomButton.textContent = zoomed ? 'Zoom out' : 'Zoom in';
-    zoomButton.setAttribute('aria-pressed', String(zoomed));
-    if (zoomed) {
-      stage.scrollTo((stage.scrollWidth - stage.clientWidth) / 2, (stage.scrollHeight - stage.clientHeight) / 2);
-    }
-  }
+  if (!gallery || !singleViewer || !singleImage || !singleCaption || !counter || !backButton || !closeButton) return;
 
-  function showPhoto(index) {
-    current = (index + photos.length) % photos.length;
-    const photo = photos[current];
-    const request = ++photoRequest;
-    const thumbnail = photo.querySelector('img');
-    setZoom(false);
-    image.alt = thumbnail.alt;
-    image.src = thumbnail.currentSrc || thumbnail.src;
-    caption.textContent = photo.querySelector('span')?.textContent || thumbnail.alt;
-    counter.textContent = `${current + 1} / ${photos.length}`;
-    stage.setAttribute('aria-busy', 'true');
-    zoomButton.disabled = true;
-
-    const fullSize = new Image();
-    fullSize.src = photo.href;
-    fullSize.decode().then(() => {
-      if (request !== photoRequest) return;
-      image.src = fullSize.src;
-      zoomButton.disabled = false;
-    }).catch(() => {
-      if (request !== photoRequest) return;
-      if (image.complete && !image.naturalWidth) image.src = '/assets/images/products/photo-unavailable.svg';
-    }).finally(() => {
-      if (request === photoRequest) stage.removeAttribute('aria-busy');
-    });
-  }
-
-  function openViewer(photo, trigger) {
+  function openGallery(trigger) {
     opener = trigger;
-    photos = photoLinks.filter(link => link.hasAttribute('data-gallery-only') || !link.closest('[hidden]'));
-    previousButton.disabled = nextButton.disabled = photos.length < 2;
-    showPhoto(photos.indexOf(photo));
-    dialog.showModal();
+    isClosing = false;
+    window.clearTimeout(closeTimer);
+
+    activePhotos = photoLinks.filter(link => (link.hasAttribute('data-gallery-only') || !link.closest('[hidden]')) && link.querySelector('img'));
+    const fragment = document.createDocumentFragment();
+    let photoCount = 0;
+
+    for (const photo of activePhotos) {
+      const thumbnail = photo.querySelector('img');
+
+      const figure = document.createElement('figure');
+      figure.className = 'showroom-viewer-card';
+      figure.setAttribute('role', 'listitem');
+
+      const imageButton = document.createElement('button');
+      imageButton.type = 'button';
+      imageButton.className = 'showroom-viewer-card-button';
+      imageButton.dataset.photoIndex = String(photoCount);
+      imageButton.setAttribute('aria-label', `View larger: ${thumbnail.alt || `Showroom photo ${photoCount + 1}`}`);
+
+      const image = document.createElement('img');
+      image.src = thumbnail.currentSrc || thumbnail.src;
+      image.alt = '';
+      image.loading = photoCount < 8 ? 'eager' : 'lazy';
+      image.decoding = 'async';
+
+      const caption = document.createElement('figcaption');
+      caption.textContent = thumbnail.alt || `Showroom photo ${photoCount + 1}`;
+
+      imageButton.append(image);
+      figure.append(imageButton, caption);
+      fragment.append(figure);
+      photoCount++;
+    }
+
+    gallery.replaceChildren(fragment);
+    gallery.hidden = false;
+    singleViewer.hidden = true;
+    backButton.hidden = true;
+    dialog.classList.remove('is-single');
+    counter.textContent = photoCount === 1 ? '1 photo' : `${photoCount} photos`;
+    if (!photoCount) return;
+
+    dialog.classList.remove('is-closing');
+    if (!dialog.open) dialog.showModal();
     document.body.classList.add('showroom-viewer-open');
   }
 
+  function openPhoto(photo, trigger, returnToGallery = false) {
+    if (!returnToGallery) opener = trigger;
+    isClosing = false;
+    window.clearTimeout(closeTimer);
+
+    const thumbnail = photo.querySelector('img');
+    if (!thumbnail) return;
+
+    selectedGalleryIndex = activePhotos.indexOf(photo);
+    gallery.hidden = true;
+    singleViewer.hidden = false;
+    backButton.hidden = !returnToGallery;
+    dialog.classList.add('is-single');
+
+    singleImage.src = photo.href;
+    singleImage.alt = thumbnail.alt || 'Showroom photo';
+    singleCaption.textContent = thumbnail.alt || 'Showroom photo';
+    counter.textContent = returnToGallery && selectedGalleryIndex >= 0
+      ? `Photo ${selectedGalleryIndex + 1} of ${activePhotos.length}`
+      : '';
+
+    dialog.classList.remove('is-closing');
+    if (!dialog.open) dialog.showModal();
+    document.body.classList.add('showroom-viewer-open');
+    (returnToGallery ? backButton : closeButton).focus({ preventScroll: true });
+  }
+
+  function returnToGallery() {
+    if (!dialog.open || !activePhotos.length) return;
+    singleImage.removeAttribute('src');
+    singleViewer.hidden = true;
+    gallery.hidden = false;
+    backButton.hidden = true;
+    dialog.classList.remove('is-single');
+    counter.textContent = `${activePhotos.length} photos`;
+    gallery.querySelector(`[data-photo-index="${selectedGalleryIndex}"]`)?.focus({ preventScroll: true });
+  }
+
+  function closeGallery() {
+    if (!dialog.open || isClosing) return;
+    isClosing = true;
+    dialog.classList.add('is-closing');
+
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      dialog.close();
+      return;
+    }
+
+    closeTimer = window.setTimeout(() => dialog.close(), 280);
+  }
+
   const galleryTriggerSelector = '[data-showroom-open], .showroom-view-all-card';
-  for (const link of [...photoLinks, ...document.querySelectorAll(galleryTriggerSelector)]) {
-    const opensFullGallery = link.matches(galleryTriggerSelector);
-    if (opensFullGallery && photoLinks.length) link.setAttribute('aria-haspopup', 'dialog');
+  for (const link of photoLinks) {
+    link.setAttribute('aria-haspopup', 'dialog');
     link.addEventListener('click', event => {
       if (event.defaultPrevented || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
-      const photo = opensFullGallery ? photoLinks[0] : link;
-      if (!photo) return;
       event.preventDefault();
-      openViewer(photo, link);
+      openPhoto(link, link);
     });
   }
 
-  closeButton.addEventListener('click', () => dialog.close());
-  // A tap immediately after a swipe can reach pointerup without a synthesized click.
-  closeButton.addEventListener('pointerup', event => {
-    if (event.pointerType === 'touch' && closeButton.contains(document.elementFromPoint(event.clientX, event.clientY))) {
-      dialog.close();
-    }
-  });
-  previousButton.addEventListener('click', () => showPhoto(current - 1));
-  nextButton.addEventListener('click', () => showPhoto(current + 1));
-  zoomButton.addEventListener('click', () => setZoom(!stage.classList.contains('is-zoomed')));
+  for (const link of document.querySelectorAll(galleryTriggerSelector)) {
+    link.setAttribute('aria-haspopup', 'dialog');
+    link.addEventListener('click', event => {
+      if (event.defaultPrevented || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+      if (!photoLinks.length) return;
+      event.preventDefault();
+      openGallery(link);
+    });
+  }
 
-  dialog.addEventListener('keydown', event => {
-    if (photos.length < 2 || (event.key !== 'ArrowLeft' && event.key !== 'ArrowRight')) return;
+  gallery.addEventListener('click', event => {
+    const imageButton = event.target.closest('[data-photo-index]');
+    if (!imageButton) return;
+    const photo = activePhotos[Number(imageButton.dataset.photoIndex)];
+    if (photo) openPhoto(photo, opener, true);
+  });
+
+  backButton.addEventListener('click', returnToGallery);
+  closeButton.addEventListener('click', closeGallery);
+  dialog.addEventListener('cancel', event => {
     event.preventDefault();
-    showPhoto(current + (event.key === 'ArrowLeft' ? -1 : 1));
+    closeGallery();
+  });
+  dialog.addEventListener('click', event => {
+    if (event.target === dialog) closeGallery();
   });
 
   dialog.addEventListener('close', () => {
-    photoRequest++;
-    stage.removeAttribute('aria-busy');
+    window.clearTimeout(closeTimer);
+    isClosing = false;
+    dialog.classList.remove('is-closing');
+    dialog.classList.remove('is-single');
     document.body.classList.remove('showroom-viewer-open');
-    image.removeAttribute('src');
-    touchStart = null;
+    gallery.replaceChildren();
+    gallery.hidden = false;
+    singleViewer.hidden = true;
+    singleImage.removeAttribute('src');
+    backButton.hidden = true;
+    activePhotos = [];
+    selectedGalleryIndex = -1;
     opener?.focus({ preventScroll: true });
-  });
-
-  stage.addEventListener('pointerdown', event => {
-    if (photos.length < 2 || event.pointerType !== 'touch' || !event.isPrimary || stage.classList.contains('is-zoomed')) return;
-    touchStart = { x: event.clientX, y: event.clientY };
-  });
-  stage.addEventListener('pointercancel', () => { touchStart = null; });
-  stage.addEventListener('pointerup', event => {
-    if (event.pointerType !== 'touch' || !event.isPrimary || !touchStart) return;
-    const dx = event.clientX - touchStart.x;
-    const dy = event.clientY - touchStart.y;
-    touchStart = null;
-    if (Math.abs(dx) >= 48 && Math.abs(dx) > Math.abs(dy) * 1.5) {
-      showPhoto(current + (dx < 0 ? 1 : -1));
-    }
+    opener = null;
   });
 }
 

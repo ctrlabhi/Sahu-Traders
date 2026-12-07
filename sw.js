@@ -29,7 +29,11 @@ self.addEventListener('activate', event => {
     caches.keys().then(keys => Promise.all(
       keys.filter(k => k.startsWith(CACHE_PREFIX) && k !== STATIC_CACHE && k !== IMG_CACHE)
         .map(k => caches.delete(k))
-    )).then(() => self.clients.claim())
+    )).then(async () => {
+      const imageCache = await caches.open(IMG_CACHE);
+      await imageCache.delete(new URL('/assets/images/branding/logo-inverse.svg', self.location.origin).href);
+      await self.clients.claim();
+    })
   );
 });
 
