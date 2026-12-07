@@ -63,10 +63,13 @@ function initShowroomViewer() {
     document.body.classList.add('showroom-viewer-open');
   }
 
-  for (const link of [...photoLinks, ...document.querySelectorAll('.showroom-view-all-card')]) {
+  const galleryTriggerSelector = '[data-showroom-open], .showroom-view-all-card';
+  for (const link of [...photoLinks, ...document.querySelectorAll(galleryTriggerSelector)]) {
+    const opensFullGallery = link.matches(galleryTriggerSelector);
+    if (opensFullGallery && photoLinks.length) link.setAttribute('aria-haspopup', 'dialog');
     link.addEventListener('click', event => {
       if (event.defaultPrevented || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
-      const photo = link.matches('.showroom-view-all-card') ? photoLinks[0] : link;
+      const photo = opensFullGallery ? photoLinks[0] : link;
       if (!photo) return;
       event.preventDefault();
       openViewer(photo, link);

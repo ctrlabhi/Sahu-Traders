@@ -87,28 +87,8 @@
   text-align: center;
 }
 
-.visit-contact .visit-heading h2 {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: clamp(8px, 1.4vw, 22px);
-  font-size: clamp(1.75rem, 3.2vw, 3.1rem);
-  font-weight: 850;
-  letter-spacing: -.035em;
-  line-height: 1.13;
-}
-
-.visit-contact .visit-heading h2::before,
-.visit-contact .visit-heading h2::after {
-  content: "";
-  flex: 0 1 clamp(14px, 4vw, 60px);
-  height: 2px;
-  border-radius: 2px;
-  background: linear-gradient(90deg, #ffcf9e, var(--visit-orange));
-}
-
-.visit-contact .visit-heading h2::after {
-  transform: scaleX(-1);
+.visit-contact .visit-heading .section-heading-wrap {
+  margin-bottom: 0;
 }
 
 .visit-contact .visit-heading p {

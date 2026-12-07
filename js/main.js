@@ -544,7 +544,7 @@ function connectDrawer({ panel, opener, closer, backdrop, breakpoint, openClass,
   backdrop.addEventListener('click', () => close());
   mobile.addEventListener('change', () => close(false));
   document.addEventListener('keydown', event => {
-    if (!isOpen()) return;
+    if (!isOpen() || event.defaultPrevented) return;
     if (event.key === 'Escape') {
       event.preventDefault();
       close();
@@ -616,7 +616,8 @@ function updatePrimaryNavigation(category) {
     const linkCategory = url.searchParams.get('category') || 'all';
     const isCategory = linkPage === '/products' && currentCategory === linkCategory;
     const isAbout = linkPage === '/about' && page === '/about' && url.hash === location.hash;
-    markCurrent(link, isCategory ? (isCatalogue ? 'page' : 'location') : (isAbout ? 'page' : ''));
+    const isCalculator = page === '/construction-calculators' && linkPage === page && url.search === location.search;
+    markCurrent(link, isCategory ? (isCatalogue ? 'page' : 'location') : (isAbout || isCalculator ? 'page' : ''));
   }
 
   if (categories && categories.dataset.category !== currentCategory) {
@@ -628,10 +629,12 @@ function updatePrimaryNavigation(category) {
 function initNavigationDropdowns(list) {
   const desktop = matchMedia('(width >= 1024px)');
   const dropdowns = [
-    ['tiles', '/products?category=tiles', 'Tiles options'],
-    ['aggregates', '/products?category=sand', 'Sand and aggregate options'],
-    ['about', '/about', 'About Sahu Traders options']
+    ['tiles', '/products', 'tiles', 'Tiles options'],
+    ['aggregates', '/products', 'sand', 'Sand and aggregate options'],
+    ['calculators', '/construction-calculators', null, 'Calculator options', true],
+    ['about', '/about', null, 'About Sahu Traders options']
   ];
+  const links = [...list.querySelectorAll(':scope > .nav-item > a.nav-link')];
   let active;
   let hoverTimeout;
 
@@ -645,7 +648,7 @@ function initNavigationDropdowns(list) {
   }
 
   function open(dropdown, manual) {
-    if (!desktop.matches) return;
+    if (!desktop.matches && !dropdown.onMobile) return;
     close();
     dropdown.item.classList.add('dropdown-open');
     dropdown.menu.hidden = false;
@@ -653,8 +656,11 @@ function initNavigationDropdowns(list) {
     active = { ...dropdown, manual };
   }
 
-  for (const [id, href, label] of dropdowns) {
-    const link = list.querySelector(`:scope > .nav-item > a[href="${href}"]`);
+  for (const [id, path, category, label, onMobile = false] of dropdowns) {
+    const link = links.find(anchor => {
+      const url = new URL(anchor.href);
+      return sitePagePath(url.pathname) === path && url.searchParams.get('category') === category;
+    });
     if (!link) continue;
     const item = link.parentElement;
     const menu = item.querySelector('.dropdown-menu');
@@ -667,16 +673,17 @@ function initNavigationDropdowns(list) {
     group.append(link);
     group.insertAdjacentHTML('beforeend', `<button class="nav-disclosure" type="button" aria-label="${label}" aria-expanded="false" aria-controls="nav-${id}"></button>`);
     const button = group.querySelector('button');
+    if (onMobile) button.classList.add('nav-disclosure-mobile');
     const caret = link.querySelector('.arrow-down');
     if (caret) {
       caret.setAttribute('aria-hidden', 'true');
       button.append(caret);
     }
-    const dropdown = { item, button, menu };
+    const dropdown = { item, button, menu, onMobile };
 
     item.addEventListener('pointerenter', event => {
       clearTimeout(hoverTimeout);
-      if (event.pointerType === 'mouse' && active?.item !== item && !active?.manual) open(dropdown, false);
+      if (desktop.matches && event.pointerType === 'mouse' && active?.item !== item && !active?.manual) open(dropdown, false);
     });
     item.addEventListener('pointerleave', () => {
       if (active?.item === item && !active.manual && !item.contains(document.activeElement)) {
@@ -704,6 +711,7 @@ function initNavigationDropdowns(list) {
   });
   document.addEventListener('keydown', event => {
     if (event.key !== 'Escape' || !active) return;
+    event.preventDefault();
     const { item, button } = active;
     close();
     if (item.contains(document.activeElement)) button.focus();
@@ -722,17 +730,22 @@ function initPrimaryNavigation() {
   header.className = 'mobile-close-btn';
   header.innerHTML = '<img src="/assets/images/branding/logo-inverse.svg" alt="Sahu Traders" width="170" height="34"><button type="button" aria-label="Close navigation"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 6l12 12M18 6 6 18"/></svg></button>';
   panel.prepend(header);
+  for (const icon of panel.querySelectorAll('svg')) {
+    icon.setAttribute('aria-hidden', 'true');
+    icon.setAttribute('focusable', 'false');
+  }
 
   const list = panel.querySelector('.nav-list');
   const categoryGroup = document.createElement('li');
   categoryGroup.className = 'nav-item mobile-only-nav';
-  categoryGroup.innerHTML = '<details class="mobile-nav-categories"><summary>Product Categories</summary><ul><li><a class="nav-link" href="/products">All Materials</a></li><li><a class="nav-link" href="/products?category=simpolo">Simpolo Tiles</a></li></ul></details>';
+  categoryGroup.innerHTML = '<details class="mobile-nav-categories"><summary>Product Categories</summary><ul><li><a class="nav-link" href="/products.html">All Materials</a></li><li><a class="nav-link" href="/products.html?category=simpolo">Simpolo Tiles</a></li></ul></details>';
   const categoryList = categoryGroup.querySelector('ul');
   list.querySelectorAll(':scope > .nav-item > a[href*="category="]').forEach(link => {
     const navItem = link.closest('.nav-item');
     navItem.classList.add('desktop-category');
     const item = document.createElement('li');
     const copy = link.cloneNode(true);
+    copy.querySelector('.arrow-down')?.remove();
     const category = new URL(copy.href).searchParams.get('category');
     if (category === 'sand') {
       const span = copy.querySelector('span');
@@ -742,11 +755,16 @@ function initPrimaryNavigation() {
     item.append(copy);
     categoryList.append(item);
     if (category === 'sand') {
-      categoryList.insertAdjacentHTML('beforeend', '<li><a class="nav-link" href="/products?category=aggregate">Aggregate (Gitti)</a></li>');
+      categoryList.insertAdjacentHTML('beforeend', '<li><a class="nav-link" href="/products.html?category=aggregate">Aggregate (Gitti)</a></li>');
     }
   });
   list.firstElementChild.after(categoryGroup);
-  list.insertAdjacentHTML('beforeend', '<li class="nav-item mobile-only-nav"><a class="nav-link" href="/about#showroom-gallery">Showroom</a></li><li class="nav-item mobile-only-nav"><a class="nav-link" href="/enquiry">Send an Enquiry</a></li>');
+  list.insertAdjacentHTML('beforeend', '<li class="nav-item mobile-only-nav"><a class="nav-link" href="/about.html#showroom-gallery">Showroom</a></li><li class="nav-item mobile-only-nav"><a class="nav-link" href="/enquiry.html">Send an Enquiry</a></li>');
+  for (const link of list.querySelectorAll('a[href^="/"]')) {
+    const href = link.getAttribute('href');
+    const staticHref = href.replace(/^\/(products|construction-calculators|bulk-enquiry|about|contact|enquiry)(?=[?#]|$)/, '/$1.html');
+    if (href !== staticHref) link.setAttribute('href', staticHref);
+  }
   initNavigationDropdowns(list);
   updatePrimaryNavigation();
   if (sitePagePath(location.pathname) === '/about') {
