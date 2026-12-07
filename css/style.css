@@ -216,6 +216,8 @@ input, select, textarea {
 
 .top-bar .top-proprietor-item {
   margin-inline-start: 0;
+  pointer-events: none;
+  cursor: default;
 }
 
 .top-bar .location-short {
@@ -548,6 +550,14 @@ input, select, textarea {
 
 .action-enquiry:hover {
   transform: translateY(-1px);
+}
+
+.action-enquiry:not([data-has-items]) {
+  display: none;
+}
+
+.v-separator-dark:has(+ .action-enquiry:not([data-has-items])) {
+  display: none;
 }
 
 .action-enquiry svg {

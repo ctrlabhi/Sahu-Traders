@@ -1,7 +1,16 @@
 const CACHE_PREFIX = 'sahu-traders-';
-const STATIC_CACHE = `${CACHE_PREFIX}static-v3`;
+const STATIC_CACHE = `${CACHE_PREFIX}static-v5`;
 const IMG_CACHE = `${CACHE_PREFIX}img-v1`;
 const MAX_IMG_ENTRIES = 120;
+const ICON_ASSETS = [
+  '/favicon.svg',
+  '/favicon.ico',
+  '/favicon-16x16.png',
+  '/favicon-32x32.png',
+  '/favicon-192x192.png',
+  '/apple-touch-icon.png',
+  '/assets/images/branding/logo-inverse.svg'
+];
 
 const CORE_ASSETS = [
   '/',
@@ -31,7 +40,7 @@ self.addEventListener('activate', event => {
         .map(k => caches.delete(k))
     )).then(async () => {
       const imageCache = await caches.open(IMG_CACHE);
-      await imageCache.delete(new URL('/assets/images/branding/logo-inverse.svg', self.location.origin).href);
+      await Promise.all(ICON_ASSETS.map(path => imageCache.delete(new URL(path, self.location.origin).href)));
       await self.clients.claim();
     })
   );

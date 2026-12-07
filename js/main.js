@@ -209,6 +209,11 @@ function updateCartBadge() {
     link.setAttribute('aria-label', `View Shopping Cart, ${lineCount} ${itemLabel}`);
     link.toggleAttribute('data-has-items', lineCount > 0);
   });
+  document.querySelectorAll('.action-enquiry').forEach(link => {
+    link.href = '/enquiry.html';
+    link.setAttribute('aria-label', `Send an enquiry for ${lineCount} ${itemLabel}`);
+    link.toggleAttribute('data-has-items', lineCount > 0);
+  });
 }
 
 // Toast Notification
@@ -958,9 +963,19 @@ function initSiteFooter() {
   desktop.addEventListener('change', syncAccordions);
 }
 
+function initProprietorLabel() {
+  document.querySelectorAll('a.top-proprietor-item').forEach(link => {
+    const label = document.createElement('div');
+    label.className = link.className;
+    label.replaceChildren(...link.childNodes);
+    link.replaceWith(label);
+  });
+}
+
 // Initialize on DOMContentLoaded
 document.addEventListener('DOMContentLoaded', () => {
   updateCartBadge();
+  initProprietorLabel();
   normalizeLegacyPageUrl();
   initHeroSlider();
   initSiteFooter();
