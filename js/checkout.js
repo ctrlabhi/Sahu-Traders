@@ -78,13 +78,13 @@ document.addEventListener('DOMContentLoaded', async () => {
   }
 
   if (isBuyNow) {
-    const editLinks = mainEl.querySelectorAll('a[href="/cart"]');
+    const editLinks = mainEl.querySelectorAll('a[href$="cart.html"]');
     editLinks.forEach(a => {
       if (buyNowItems[0]?.id) {
-        a.href = `/product-details?id=${encodeURIComponent(buyNowItems[0].id)}`;
+        a.href = `/product-details.html?id=${encodeURIComponent(buyNowItems[0].id)}`;
         a.textContent = 'Back to Product';
       } else {
-        a.href = '/products';
+        a.href = '/products.html';
         a.textContent = 'Continue Shopping';
       }
     });

@@ -68,7 +68,8 @@ const CartManager = {
   getCart() {
     try {
       const stored = localStorage.getItem('sahu_cart');
-      return stored ? JSON.parse(stored) : [];
+      const cart = stored ? JSON.parse(stored) : [];
+      return Array.isArray(cart) ? cart : [];
     } catch (e) {
       console.error('Error reading cart from localStorage', e);
       return [];
@@ -158,7 +159,7 @@ const CartManager = {
     } catch (e) {
       console.error('Error saving Buy Now item', e);
     }
-    window.location.href = '/checkout?mode=buynow';
+    window.location.href = '/checkout.html?mode=buynow';
   },
 
   findItem(productId, variant) {
@@ -194,16 +195,21 @@ const CartManager = {
     return Math.round(cart.reduce((total, item) => total + (Number(item.quantity) || 0), 0) * 100) / 100;
   },
 
-  updateBadge() {
-    const lineCount = this.getCount();
-    const badges = document.querySelectorAll('.cart-badge');
-    badges.forEach(badge => {
-      badge.textContent = lineCount > 99 ? '99+' : lineCount;
-      badge.closest('a')?.setAttribute('aria-label', `View Shopping Cart, ${lineCount} ${lineCount === 1 ? 'item' : 'items'}`);
-      badge.style.display = 'flex';
-    });
-  }
+  updateBadge: updateCartBadge
 };
+
+// Generated product pages also call this after saving an item.
+function updateCartBadge() {
+  const lineCount = CartManager.getCount();
+  const itemLabel = lineCount === 1 ? 'item' : 'items';
+  document.querySelectorAll('.action-cart').forEach(link => {
+    const badge = link.querySelector('.cart-badge');
+    if (badge) badge.textContent = lineCount > 99 ? '99+' : lineCount;
+    link.href = '/cart.html';
+    link.setAttribute('aria-label', `View Shopping Cart, ${lineCount} ${itemLabel}`);
+    link.toggleAttribute('data-has-items', lineCount > 0);
+  });
+}
 
 // Toast Notification
 function showToast(message, showViewCart = false) {
@@ -217,7 +223,7 @@ function showToast(message, showViewCart = false) {
   toast.innerHTML = `
     <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#FF7800" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
     <span>${escapeHtml(message)}</span>
-    ${showViewCart ? '<a href="/cart" class="toast-cart-link">View Cart</a>' : ''}
+    ${showViewCart ? '<a href="/cart.html" class="toast-cart-link">View Cart</a>' : ''}
   `;
   toast.classList.add('show');
   clearTimeout(toast._timer);
@@ -277,6 +283,18 @@ function initHeroSlider() {
     timer = setTimeout(() => show(current + 1), 4500);
   }
 
+  function warmUpcoming(fromIndex) {
+    const nextIdx = (fromIndex + 1) % slides.length;
+    prepareSlide(nextIdx);
+    const warmRest = () => {
+      for (let offset = 2; offset < slides.length; offset++) {
+        prepareSlide((fromIndex + offset) % slides.length);
+      }
+    };
+    if ('requestIdleCallback' in window) requestIdleCallback(warmRest, { timeout: 1500 });
+    else setTimeout(warmRest, 300);
+  }
+
   async function show(index) {
     const request = ++selection;
     const target = (index + slides.length) % slides.length;
@@ -291,6 +309,7 @@ function initHeroSlider() {
       dot.classList.toggle('active', i === current);
       dot.setAttribute('aria-current', String(i === current));
     });
+    warmUpcoming(current);
     schedule();
   }
 
@@ -949,13 +968,13 @@ function initSiteFooter() {
 
 // Initialize on DOMContentLoaded
 document.addEventListener('DOMContentLoaded', () => {
+  updateCartBadge();
   normalizeLegacyPageUrl();
   initHeroSlider();
   initSiteFooter();
   initPrimaryNavigation();
   initLiveClock();
   initBusinessLocation();
-  CartManager.updateBadge();
   initSearch();
   initFeaturedProducts();
   if (window.SahuAssetLoader) {
@@ -964,6 +983,13 @@ document.addEventListener('DOMContentLoaded', () => {
       section => [...section.querySelectorAll('img[data-src], img[src]')].slice(0, 8).map(img => img.dataset.src || img.getAttribute('src'))
     );
   }
+});
+
+window.addEventListener('storage', event => {
+  if (event.key === 'sahu_cart' || event.key === null) updateCartBadge();
+});
+window.addEventListener('pageshow', event => {
+  if (event.persisted) updateCartBadge();
 });
 
 if ('serviceWorker' in navigator) {
