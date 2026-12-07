@@ -1028,3 +1028,26 @@ button, a, input, select, textarea {
     scroll-behavior: auto !important;
   }
 }
+
+@media (width < 1024px) {
+  .nav-backdrop,
+  .filter-backdrop {
+    display: block;
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+    transition: opacity 220ms ease, visibility 0s linear 220ms;
+  }
+
+  .nav-backdrop.active,
+  .filter-backdrop.active {
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+    transition-delay: 0s;
+  }
+
+  .mobile-nav-categories summary::after {
+    transition: transform 220ms ease;
+  }
+}

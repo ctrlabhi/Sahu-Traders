@@ -1,5 +1,5 @@
 const CACHE_PREFIX = 'sahu-traders-';
-const STATIC_CACHE = `${CACHE_PREFIX}static-v2`;
+const STATIC_CACHE = `${CACHE_PREFIX}static-v3`;
 const IMG_CACHE = `${CACHE_PREFIX}img-v1`;
 const MAX_IMG_ENTRIES = 120;
 
