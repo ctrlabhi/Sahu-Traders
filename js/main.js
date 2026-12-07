@@ -237,12 +237,7 @@ function initHeroSlider() {
   if (!slider) return;
   const slides = [...slider.querySelectorAll('.hero-slide')];
   const dots = [...slider.querySelectorAll('.slider-dot')];
-  const controls = slider.querySelector('.slider-dots');
   const motion = matchMedia('(prefers-reduced-motion: reduce)');
-  const pause = document.createElement('button');
-  pause.type = 'button';
-  pause.className = 'slider-pause';
-  controls.append(pause);
 
   let current = 0;
   let timer;
@@ -280,7 +275,7 @@ function initHeroSlider() {
   function schedule() {
     clearTimeout(timer);
     if (paused || pending || hovering || document.hidden || slider.contains(document.activeElement)) return;
-    timer = setTimeout(() => show(current + 1), 4500);
+    timer = setTimeout(() => show(current + 1), 7500);
   }
 
   function warmUpcoming(fromIndex) {
@@ -315,15 +310,12 @@ function initHeroSlider() {
 
   function setPaused(value) {
     paused = value;
-    pause.textContent = paused ? '▶' : 'Ⅱ';
-    pause.setAttribute('aria-label', paused ? 'Play slideshow' : 'Pause slideshow');
     schedule();
   }
 
   slider.querySelector('.slider-control-btn.prev')?.addEventListener('click', () => show(current - 1));
   slider.querySelector('.slider-control-btn.next')?.addEventListener('click', () => show(current + 1));
   dots.forEach((dot, index) => dot.addEventListener('click', () => show(index)));
-  pause.addEventListener('click', () => setPaused(!paused));
   motion.addEventListener('change', event => setPaused(event.matches));
   document.addEventListener('visibilitychange', schedule);
   slider.addEventListener('mouseenter', () => { hovering = true; schedule(); });

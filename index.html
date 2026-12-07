@@ -322,70 +322,109 @@
        ======================================================================== -->
   <main id="main-content">
     <section class="hero-slider-section" aria-label="Hero slider">
+      <svg class="hero-svg-defs" aria-hidden="true" focusable="false">
+        <defs>
+          <clipPath id="hero-curve-clip" clipPathUnits="objectBoundingBox">
+            <path d="M 0.125,0 C 0.08,0.20 0.036,0.54 0,1 L 1,1 L 1,0 Z" />
+          </clipPath>
+        </defs>
+      </svg>
+
+      <svg class="hero-bg-waves" viewBox="0 0 1440 554" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+        <defs>
+          <radialGradient id="heroNavyGlow" cx="24%" cy="34%" r="44%">
+            <stop offset="0%" stop-color="#0B2B52" stop-opacity="0.38" />
+            <stop offset="100%" stop-color="#020B1C" stop-opacity="0" />
+          </radialGradient>
+          <linearGradient id="heroNavyBase" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0%" stop-color="#020A19" />
+            <stop offset="55%" stop-color="#04142E" />
+            <stop offset="100%" stop-color="#020C1F" />
+          </linearGradient>
+          <linearGradient id="heroNavyWave1" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0%" stop-color="#0B2E59" stop-opacity="0.34" />
+            <stop offset="100%" stop-color="#041530" stop-opacity="0.04" />
+          </linearGradient>
+          <linearGradient id="heroNavyWave2" x1="0" y1="1" x2="1" y2="0">
+            <stop offset="0%" stop-color="#082447" stop-opacity="0.32" />
+            <stop offset="100%" stop-color="#031129" stop-opacity="0.04" />
+          </linearGradient>
+          <linearGradient id="heroNavyRibbon" x1="0" y1="0" x2="1" y2="0">
+            <stop offset="0%" stop-color="#114075" stop-opacity="0.18" />
+            <stop offset="100%" stop-color="#061B3A" stop-opacity="0" />
+          </linearGradient>
+        </defs>
+        <rect width="1440" height="554" fill="url(#heroNavyBase)" />
+        <rect width="1440" height="554" fill="url(#heroNavyGlow)" />
+        <path d="M 0,140 C 200,50 420,210 690,25 L 720,0 L 0,0 Z" fill="url(#heroNavyWave1)" />
+        <path d="M 0,415 C 215,290 450,450 690,230 L 690,554 L 0,554 Z" fill="url(#heroNavyWave2)" />
+        <path d="M 0,270 C 190,195 390,320 620,130 L 620,175 C 390,365 190,240 0,315 Z" fill="url(#heroNavyRibbon)" />
+      </svg>
+
       <div class="hero-slider-track">
-        <!-- Slide 1: Sahu Traders Storefront -->
+        <!-- Slide 1: Sahu Traders Main Showroom -->
         <div class="hero-slide active">
           <div class="hero-inner site-container">
-            <!-- Left: Navy Content Panel with Diagonal Edge -->
             <div class="hero-content-panel">
-              <div class="hero-tagline">Build Your Dream with</div>
+              <div class="hero-tagline">Build &bull; Renovate &bull; Upgrade with</div>
               <h1 class="hero-heading">
                 <span class="brand-white">Sahu</span> <span class="brand-orange">Traders</span>
               </h1>
-              <p class="hero-subtitle">Tiles, Bathware, Cement &amp; Building Materials for Your Home and Construction
-                Needs</p>
+              <p class="hero-subtitle">Tiles, Bathware, Cement &amp; Building Materials for Your Home and Construction Needs</p>
 
               <div class="hero-features">
                 <div class="hero-feature-item">
                   <svg viewBox="0 0 24 24">
-                    <polygon points="6 2 18 2 22 8 12 22 2 8 6 2" />
-                    <line x1="2" y1="8" x2="22" y2="8" />
-                    <line x1="12" y1="2" x2="12" y2="22" />
+                    <path d="M12 2l7 3v6c0 5-3.5 9.2-7 11-3.5-1.8-7-6-7-11V5l7-3z" />
+                    <polyline points="9 12 11.2 14.2 15.5 9.8" />
                   </svg>
-                  <span>Trusted Quality</span>
+                  <span>Trusted<br>Quality</span>
                 </div>
                 <span class="hero-feature-divider" aria-hidden="true"></span>
                 <div class="hero-feature-item">
                   <svg viewBox="0 0 24 24">
-                    <rect x="1" y="3" width="15" height="13" rx="1" />
-                    <polygon points="16 8 20 8 23 11 23 16 16 16 16 8" />
-                    <circle cx="5.5" cy="18.5" r="2.5" />
-                    <circle cx="18.5" cy="18.5" r="2.5" />
+                    <rect x="2" y="5" width="13" height="11" rx="1" />
+                    <polygon points="15 9 19 9 22 12 22 16 15 16 15 9" />
+                    <circle cx="6.5" cy="18.5" r="2" />
+                    <circle cx="18.5" cy="18.5" r="2" />
                   </svg>
-                  <span>Timely Delivery</span>
+                  <span>Timely<br>Delivery</span>
                 </div>
                 <span class="hero-feature-divider" aria-hidden="true"></span>
                 <div class="hero-feature-item">
                   <svg viewBox="0 0 24 24">
-                    <circle cx="12" cy="12" r="10" />
-                    <path d="M8 8h8M8 11h8M8 14h4a3 3 0 000-6" />
-                    <path d="M11 14l4 5" />
+                    <circle cx="12" cy="12" r="9.5" />
+                    <path d="M8.5 8h7M8.5 11.2h7M8.5 14h3.5a2.6 2.6 0 000-6" />
+                    <path d="M11 14l4 4.5" />
                   </svg>
-                  <span>Best Prices</span>
+                  <span>Best<br>Prices</span>
                 </div>
                 <span class="hero-feature-divider" aria-hidden="true"></span>
                 <div class="hero-feature-item">
                   <svg viewBox="0 0 24 24">
-                    <path
-                      d="M21 16V8a2 2 0 00-1-1.73l-7-4a2 2 0 00-2 0l-7 4A2 2 0 003 8v8a2 2 0 001 1.73l7 4a2 2 0 002 0l7-4A2 2 0 0021 16z" />
-                    <polyline points="3.27 6.96 12 12.01 20.73 6.96" />
-                    <line x1="12" y1="22.08" x2="12" y2="12" />
+                    <polygon points="12 3 21 7.5 12 12 3 7.5 12 3" />
+                    <polyline points="3 12 12 16.5 21 12" />
+                    <polyline points="3 16.5 12 21 21 16.5" />
                   </svg>
-                  <span>Bulk Supply</span>
+                  <span>Bulk<br>Supply</span>
                 </div>
               </div>
 
               <div class="hero-actions-row">
-                <a href="/enquiry" class="hero-cta-btn">
-                  <span>Enquire Now</span>
+                <a href="/products.html" class="hero-cta-btn">
+                  <svg class="cta-cart-icon" viewBox="0 0 24 24">
+                    <circle cx="9" cy="20" r="1.5" />
+                    <circle cx="18" cy="20" r="1.5" />
+                    <path d="M2 3h3l2.2 10.5a1.5 1.5 0 001.5 1.2h9.5a1.5 1.5 0 001.5-1.1L21.5 7H6" />
+                  </svg>
+                  <span>Explore Products</span>
                   <svg viewBox="0 0 24 24">
                     <path d="M5 12h14M12 5l7 7-7 7" />
                   </svg>
                 </a>
                 <a href="#showroom-visit" class="hero-cta-btn hero-cta-secondary">
-                  <svg viewBox="0 0 24 24" style="width:16px;height:16px;fill:currentColor;">
-                    <path
-                      d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5a2.5 2.5 0 110-5 2.5 2.5 0 010 5z" />
+                  <svg viewBox="0 0 24 24">
+                    <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5a2.5 2.5 0 110-5 2.5 2.5 0 010 5z" />
                   </svg>
                   <span>Visit Our Showroom</span>
                 </a>
@@ -393,15 +432,14 @@
             </div>
 
             <div class="hero-showcase-panel">
-              <a href="#showroom-gallery" class="hero-storefront-anchor"
-                aria-label="Explore the Sahu Traders showroom gallery">
+              <a href="#showroom-gallery" class="hero-storefront-anchor" aria-label="Explore the Sahu Traders showroom gallery">
                 <picture>
                   <source type="image/avif"
                     srcset="assets/images/shop/optimized/sahu-traders-storefront-400.avif 400w, assets/images/shop/optimized/sahu-traders-storefront-832.avif 832w, assets/images/shop/optimized/sahu-traders-storefront-1200.avif 1200w, assets/images/shop/optimized/sahu-traders-storefront-1600.avif 1600w"
-                    sizes="(width < 768px) 100vw, min(57vw, 50.16rem)">
+                    sizes="(width < 768px) 61vw, 61vw">
                   <img src="assets/images/shop/optimized/sahu-traders-storefront-768.webp"
                     srcset="assets/images/shop/thumbnails/sahu-traders-storefront-360.webp 360w, assets/images/shop/optimized/sahu-traders-storefront-768.webp 768w, assets/images/shop/optimized/sahu-traders-storefront.webp 1600w"
-                    sizes="(width < 768px) 100vw, min(57vw, 50.16rem)"
+                    sizes="(width < 768px) 61vw, 61vw"
                     alt="Sahu Traders Storefront - Simpolo Tiles &amp; Building Materials Showroom"
                     class="hero-showcase-img" width="1600" height="930" fetchpriority="high" decoding="async">
                 </picture>
@@ -410,48 +448,145 @@
           </div>
         </div>
 
-        <!-- Slide 2: Showroom reception -->
+        <!-- Slide 2: Sahu Traders Reception -->
         <div class="hero-slide hero-reception-slide">
           <div class="hero-inner site-container">
             <div class="hero-content-panel">
-              <div class="hero-tagline">Build Your Dream with</div>
-              <h2 class="hero-heading"><span class="brand-white">Sahu</span> <span class="brand-orange">Traders</span>
+              <div class="hero-tagline">Welcome to Our Showroom</div>
+              <h2 class="hero-heading">
+                <span class="brand-white">Sahu Traders</span><br><span class="brand-orange">Reception</span>
               </h2>
-              <p class="hero-subtitle">Tiles, Bathware, Cement &amp; Building Materials for Your Home and Construction
-                Needs</p>
+              <p class="hero-subtitle">Get expert guidance for Tiles, Bathware, Cement and Building Materials for your home and construction projects.</p>
+              <div class="hero-features">
+                <div class="hero-feature-item">
+                  <svg viewBox="0 0 24 24">
+                    <circle cx="12" cy="7.5" r="3.5" />
+                    <path d="M5 20a7 7 0 0114 0" />
+                  </svg>
+                  <span>Expert<br>Guidance</span>
+                </div>
+                <span class="hero-feature-divider" aria-hidden="true"></span>
+                <div class="hero-feature-item">
+                  <svg viewBox="0 0 24 24">
+                    <polygon points="12 3 21 7.5 12 12 3 7.5 12 3" />
+                    <polyline points="3 12 12 16.5 21 12" />
+                    <polyline points="3 16.5 12 21 21 16.5" />
+                  </svg>
+                  <span>Trusted<br>Products</span>
+                </div>
+                <span class="hero-feature-divider" aria-hidden="true"></span>
+                <div class="hero-feature-item">
+                  <svg viewBox="0 0 24 24">
+                    <path d="M4 17h16v2H4zM6 17V11a6 6 0 0112 0v6" />
+                    <line x1="12" y1="3" x2="12" y2="5" />
+                  </svg>
+                  <span>Project<br>Support</span>
+                </div>
+                <span class="hero-feature-divider" aria-hidden="true"></span>
+                <div class="hero-feature-item">
+                  <svg viewBox="0 0 24 24">
+                    <circle cx="12" cy="12" r="9.5" />
+                    <polyline points="8.5 12.2 11 14.8 15.8 9.6" />
+                  </svg>
+                  <span>Friendly<br>Service</span>
+                </div>
+              </div>
               <div class="hero-actions-row">
-                <a href="/enquiry" class="hero-cta-btn">Enquire Now</a>
-                <a href="#showroom-visit" class="hero-cta-btn hero-cta-secondary">Visit Our Showroom</a>
+                <a href="/products.html" class="hero-cta-btn">
+                  <svg class="cta-cart-icon" viewBox="0 0 24 24">
+                    <circle cx="9" cy="20" r="1.5" />
+                    <circle cx="18" cy="20" r="1.5" />
+                    <path d="M2 3h3l2.2 10.5a1.5 1.5 0 001.5 1.2h9.5a1.5 1.5 0 001.5-1.1L21.5 7H6" />
+                  </svg>
+                  <span>Explore Products</span>
+                  <svg viewBox="0 0 24 24">
+                    <path d="M5 12h14M12 5l7 7-7 7" />
+                  </svg>
+                </a>
+                <a href="#showroom-visit" class="hero-cta-btn hero-cta-secondary">
+                  <svg viewBox="0 0 24 24">
+                    <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5a2.5 2.5 0 110-5 2.5 2.5 0 010 5z" />
+                  </svg>
+                  <span>Visit Our Showroom</span>
+                </a>
               </div>
             </div>
             <div class="hero-showcase-panel">
               <img class="hero-showcase-img" data-src="assets/images/shop/optimized/showroom-reception-1-800.webp"
                 data-srcset="assets/images/shop/optimized/showroom-reception-1-400.webp 400w, assets/images/shop/optimized/showroom-reception-1-800.webp 800w, assets/images/shop/optimized/showroom-reception-1-1280.webp 1280w"
-                sizes="(max-width: 767px) 100vw, (max-width: 1408px) 57vw, 803px" width="1280" height="960"
+                sizes="(max-width: 767px) 61vw, 61vw" width="1280" height="960"
                 alt="Sahu Traders showroom reception with a marble wall, chandelier and desk" decoding="async">
             </div>
           </div>
         </div>
 
-        <!-- Slide 3: Showroom seating area -->
+        <!-- Slide 3: Sahu Traders Customer Lounge -->
         <div class="hero-slide hero-reception-slide hero-reception-wide">
           <div class="hero-inner site-container">
             <div class="hero-content-panel">
-              <div class="hero-tagline">Build Your Dream with</div>
-              <h2 class="hero-heading"><span class="brand-white">Sahu</span> <span class="brand-orange">Traders</span>
+              <div class="hero-tagline">Welcome to Our Showroom</div>
+              <h2 class="hero-heading">
+                <span class="brand-white">Sahu Traders</span><br><span class="brand-orange">Customer Lounge</span>
               </h2>
-              <p class="hero-subtitle">Tiles, Bathware, Cement &amp; Building Materials for Your Home and Construction
-                Needs</p>
+              <p class="hero-subtitle">Comfortable customer seating, expert guidance and trusted support for tiles, bathware, cement and building materials.</p>
+              <div class="hero-features">
+                <div class="hero-feature-item">
+                  <svg viewBox="0 0 24 24">
+                    <path d="M4 11V8a2 2 0 012-2h12a2 2 0 012 2v3" />
+                    <path d="M2 11h20v5H2zM5 16v3M19 16v3" />
+                  </svg>
+                  <span>Customer<br>Seating</span>
+                </div>
+                <span class="hero-feature-divider" aria-hidden="true"></span>
+                <div class="hero-feature-item">
+                  <svg viewBox="0 0 24 24">
+                    <circle cx="12" cy="7.5" r="3.5" />
+                    <path d="M5 20a7 7 0 0114 0" />
+                  </svg>
+                  <span>Expert<br>Guidance</span>
+                </div>
+                <span class="hero-feature-divider" aria-hidden="true"></span>
+                <div class="hero-feature-item">
+                  <svg viewBox="0 0 24 24">
+                    <path d="M12 2l7 3v6c0 5-3.5 9.2-7 11-3.5-1.8-7-6-7-11V5l7-3z" />
+                    <polyline points="9 12 11.2 14.2 15.5 9.8" />
+                  </svg>
+                  <span>Trusted<br>Products</span>
+                </div>
+                <span class="hero-feature-divider" aria-hidden="true"></span>
+                <div class="hero-feature-item">
+                  <svg viewBox="0 0 24 24">
+                    <circle cx="12" cy="12" r="9.5" />
+                    <polyline points="8.5 12.2 11 14.8 15.8 9.6" />
+                  </svg>
+                  <span>Friendly<br>Service</span>
+                </div>
+              </div>
               <div class="hero-actions-row">
-                <a href="/enquiry" class="hero-cta-btn">Enquire Now</a>
-                <a href="#showroom-visit" class="hero-cta-btn hero-cta-secondary">Visit Our Showroom</a>
+                <a href="/products.html" class="hero-cta-btn">
+                  <svg class="cta-cart-icon" viewBox="0 0 24 24">
+                    <circle cx="9" cy="20" r="1.5" />
+                    <circle cx="18" cy="20" r="1.5" />
+                    <path d="M2 3h3l2.2 10.5a1.5 1.5 0 001.5 1.2h9.5a1.5 1.5 0 001.5-1.1L21.5 7H6" />
+                  </svg>
+                  <span>Explore Products</span>
+                  <svg viewBox="0 0 24 24">
+                    <path d="M5 12h14M12 5l7 7-7 7" />
+                  </svg>
+                </a>
+                <a href="#showroom-visit" class="hero-cta-btn hero-cta-secondary">
+                  <svg viewBox="0 0 24 24">
+                    <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5a2.5 2.5 0 110-5 2.5 2.5 0 010 5z" />
+                  </svg>
+                  <span>Visit Our Showroom</span>
+                </a>
               </div>
             </div>
             <div class="hero-showcase-panel">
               <img class="hero-showcase-img" data-src="assets/images/shop/optimized/showroom-reception-2-800.webp"
                 data-srcset="assets/images/shop/optimized/showroom-reception-2-400.webp 400w, assets/images/shop/optimized/showroom-reception-2-800.webp 800w, assets/images/shop/optimized/showroom-reception-2-1280.webp 1280w"
-                sizes="(max-width: 767px) 100vw, (max-width: 1408px) 57vw, 803px" width="1280" height="960"
-                alt="Sahu Traders showroom reception viewed from the customer seating area" decoding="async">
+                sizes="(max-width: 767px) 61vw, 61vw" width="1280" height="960"
+                alt="Sahu Traders customer lounge and reception desk" decoding="async">
             </div>
           </div>
         </div>
@@ -460,157 +595,255 @@
         <div class="hero-slide">
           <div class="hero-inner site-container">
             <div class="hero-content-panel">
-              <div class="hero-tagline">Exclusive Living Spaces</div>
+              <div class="hero-tagline">Explore Our Tiles Showroom</div>
               <h2 class="hero-heading">
-                <span class="brand-white">Premium</span> <span class="brand-orange">Tiles</span>
+                <span class="brand-white">Premium</span><br><span class="brand-orange">Tiles Collection</span>
               </h2>
-              <p class="hero-subtitle">Simpolo Vitrified, Glazed Marble &amp; Wooden Designer Planks</p>
+              <p class="hero-subtitle">Discover a wide range of floor &amp; wall tiles, designer collection and modern finishes for your home and commercial spaces.</p>
               <div class="hero-features">
                 <div class="hero-feature-item">
                   <svg viewBox="0 0 24 24">
-                    <polygon points="6 2 18 2 22 8 12 22 2 8 6 2" />
+                    <rect x="4" y="4" width="6.5" height="6.5" rx="1" />
+                    <rect x="13.5" y="4" width="6.5" height="6.5" rx="1" />
+                    <rect x="4" y="13.5" width="6.5" height="6.5" rx="1" />
+                    <rect x="13.5" y="13.5" width="6.5" height="6.5" rx="1" />
                   </svg>
-                  <span>Italian Marble Look</span>
+                  <span>Wide<br>Variety</span>
                 </div>
-                <span class="hero-feature-divider"></span>
+                <span class="hero-feature-divider" aria-hidden="true"></span>
                 <div class="hero-feature-item">
                   <svg viewBox="0 0 24 24">
-                    <circle cx="12" cy="12" r="10" />
+                    <polygon points="12 3 21 7.5 12 12 3 7.5 12 3" />
+                    <polyline points="3 12 12 16.5 21 12" />
+                    <polyline points="3 16.5 12 21 21 16.5" />
                   </svg>
-                  <span>Stain Resistant</span>
+                  <span>Trendy<br>Designs</span>
                 </div>
-                <span class="hero-feature-divider"></span>
+                <span class="hero-feature-divider" aria-hidden="true"></span>
                 <div class="hero-feature-item">
                   <svg viewBox="0 0 24 24">
-                    <path
-                      d="M21 16V8a2 2 0 00-1-1.73l-7-4a2 2 0 00-2 0l-7 4A2 2 0 003 8v8a2 2 0 001 1.73l7 4a2 2 0 002 0l7-4A2 2 0 0021 16z" />
+                    <path d="M12 2l7 3v6c0 5-3.5 9.2-7 11-3.5-1.8-7-6-7-11V5l7-3z" />
+                    <polyline points="9 12 11.2 14.2 15.5 9.8" />
                   </svg>
-                  <span>Direct Showroom Rates</span>
+                  <span>Trusted<br>Quality</span>
+                </div>
+                <span class="hero-feature-divider" aria-hidden="true"></span>
+                <div class="hero-feature-item">
+                  <svg viewBox="0 0 24 24">
+                    <path d="M20.59 13.41l-7.17 7.17a2 2 0 01-2.83 0L2 12V2h10l8.59 8.59a2 2 0 010 2.82z" />
+                    <circle cx="7" cy="7" r="1.3" />
+                  </svg>
+                  <span>Best<br>Prices</span>
                 </div>
               </div>
               <div class="hero-actions-row">
                 <a href="/products.html?category=tiles" class="hero-cta-btn">
+                  <svg class="cta-cart-icon" viewBox="0 0 24 24">
+                    <circle cx="9" cy="20" r="1.5" />
+                    <circle cx="18" cy="20" r="1.5" />
+                    <path d="M2 3h3l2.2 10.5a1.5 1.5 0 001.5 1.2h9.5a1.5 1.5 0 001.5-1.1L21.5 7H6" />
+                  </svg>
                   <span>Explore Tiles</span>
                   <svg viewBox="0 0 24 24">
                     <path d="M5 12h14M12 5l7 7-7 7" />
                   </svg>
                 </a>
-              </div>
-            </div>
-            <div class="hero-showcase-panel">
-              <img data-src="assets/images/banners/hero-slide-2.webp" alt="Premium Tiles Showcase"
-                class="hero-showcase-img" width="1400" height="781" decoding="async">
-            </div>
-          </div>
-        </div>
-
-        <!-- Slide 5: Cement, Sand & Aggregate -->
-        <div class="hero-slide">
-          <div class="hero-inner site-container">
-            <div class="hero-content-panel">
-              <div class="hero-tagline">Direct Factory Supply</div>
-              <h2 class="hero-heading">
-                <span class="brand-white">Cement &amp;</span> <span class="brand-orange">Aggregates</span>
-              </h2>
-              <p class="hero-subtitle">UltraTech, ACC, Dalmia Cement, Clean Balu &amp; Gitti</p>
-              <div class="hero-features">
-                <div class="hero-feature-item">
+                <a href="#showroom-visit" class="hero-cta-btn hero-cta-secondary">
                   <svg viewBox="0 0 24 24">
-                    <rect x="1" y="3" width="15" height="13" rx="1" />
+                    <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5a2.5 2.5 0 110-5 2.5 2.5 0 010 5z" />
                   </svg>
-                  <span>Site Dump Delivery</span>
-                </div>
-                <span class="hero-feature-divider"></span>
-                <div class="hero-feature-item">
-                  <svg viewBox="0 0 24 24">
-                    <polygon points="6 2 18 2 22 8 12 22 2 8 6 2" />
-                  </svg>
-                  <span>100% Genuine Branded</span>
-                </div>
-                <span class="hero-feature-divider"></span>
-                <div class="hero-feature-item">
-                  <svg viewBox="0 0 24 24">
-                    <circle cx="12" cy="12" r="10" />
-                  </svg>
-                  <span>Transparent Measurement</span>
-                </div>
-              </div>
-              <div class="hero-actions-row">
-                <a href="/bulk-enquiry" class="hero-cta-btn">
-                  <span>Order Bulk Site Supply</span>
-                  <svg viewBox="0 0 24 24">
-                    <path d="M5 12h14M12 5l7 7-7 7" />
-                  </svg>
+                  <span>Visit Our Showroom</span>
                 </a>
               </div>
             </div>
             <div class="hero-showcase-panel">
-              <img data-src="assets/images/banners/hero-slide-3.webp" alt="Cement Sand Supply" class="hero-showcase-img"
-                width="1400" height="781" decoding="async">
+              <img data-src="assets/images/shop/optimized/simpolo-tiles-showroom.webp"
+                data-srcset="assets/images/shop/optimized/simpolo-tiles-showroom-768.webp 768w, assets/images/shop/optimized/simpolo-tiles-showroom.webp 1280w"
+                sizes="(max-width: 767px) 64vw, 64vw"
+                alt="Simpolo Premium Tiles Showroom Display at Sahu Traders"
+                class="hero-showcase-img" width="1280" height="800" decoding="async">
             </div>
           </div>
         </div>
 
-        <!-- Slide 6: Bathroom Tiles & Sanitaryware -->
-        <div class="hero-slide">
+        <!-- Slide 5: Bathroom & Sanitaryware -->
+        <div class="hero-slide hero-slide-bathroom">
           <div class="hero-inner site-container">
             <div class="hero-content-panel">
-              <div class="hero-tagline">Modern Bath Spaces</div>
+              <div class="hero-tagline">Upgrade Your Bathroom with</div>
               <h2 class="hero-heading">
-                <span class="brand-white">Bathroom &amp;</span> <span class="brand-orange">Sanitary</span>
+                <span class="brand-white">Bathroom &amp;</span><br><span class="brand-orange">Sanitaryware</span>
               </h2>
-              <p class="hero-subtitle">Luxury Wash Basins, Faucets, Commodes &amp; Designer Bath Tiles</p>
+              <p class="hero-subtitle">Premium wash basins, commodes, faucets, showers and complete bathroom solutions for a modern and stylish space.</p>
               <div class="hero-features">
                 <div class="hero-feature-item">
                   <svg viewBox="0 0 24 24">
-                    <polygon points="6 2 18 2 22 8 12 22 2 8 6 2" />
+                    <path d="M4 12h16v2a5 5 0 01-5 5H9a5 5 0 01-5-5v-2z" />
+                    <path d="M6 12V7a2 2 0 014 0v1" />
                   </svg>
-                  <span>Simpolo &amp; Branded Fittings</span>
+                  <span>Wide<br>Range</span>
                 </div>
-                <span class="hero-feature-divider"></span>
+                <span class="hero-feature-divider" aria-hidden="true"></span>
                 <div class="hero-feature-item">
                   <svg viewBox="0 0 24 24">
-                    <path
-                      d="M21 16V8a2 2 0 00-1-1.73l-7-4a2 2 0 00-2 0l-7 4A2 2 0 003 8v8a2 2 0 001 1.73l7 4a2 2 0 002 0l7-4A2 2 0 0021 16z" />
+                    <path d="M6 12h11a3 3 0 013 3v1h-3v-1a1 1 0 00-1-1H6v-2z" />
+                    <path d="M10 12V7h4v2" />
+                    <path d="M8 7h8" />
                   </svg>
-                  <span>Complete Bath Sets</span>
+                  <span>Branded<br>Fittings</span>
+                </div>
+                <span class="hero-feature-divider" aria-hidden="true"></span>
+                <div class="hero-feature-item">
+                  <svg viewBox="0 0 24 24">
+                    <path d="M7 4h4v9h6a2 2 0 012 2v1a4 4 0 01-4 4H9a4 4 0 01-4-4V6a2 2 0 012-2z" />
+                  </svg>
+                  <span>Premium<br>Sanitaryware</span>
+                </div>
+                <span class="hero-feature-divider" aria-hidden="true"></span>
+                <div class="hero-feature-item">
+                  <svg viewBox="0 0 24 24">
+                    <path d="M7 9a5 5 0 0110 0H7z" />
+                    <path d="M12 4V2" />
+                    <path d="M8 14v2M12 14v3M16 14v2" />
+                  </svg>
+                  <span>Complete<br>Bath Sets</span>
                 </div>
               </div>
               <div class="hero-actions-row">
                 <a href="/products.html?category=plumbing" class="hero-cta-btn">
+                  <svg class="cta-cart-icon" viewBox="0 0 24 24">
+                    <circle cx="9" cy="20" r="1.5" />
+                    <circle cx="18" cy="20" r="1.5" />
+                    <path d="M2 3h3l2.2 10.5a1.5 1.5 0 001.5 1.2h9.5a1.5 1.5 0 001.5-1.1L21.5 7H6" />
+                  </svg>
                   <span>Explore Sanitaryware</span>
                   <svg viewBox="0 0 24 24">
                     <path d="M5 12h14M12 5l7 7-7 7" />
                   </svg>
                 </a>
+                <a href="#showroom-visit" class="hero-cta-btn hero-cta-secondary">
+                  <svg viewBox="0 0 24 24">
+                    <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5a2.5 2.5 0 110-5 2.5 2.5 0 010 5z" />
+                  </svg>
+                  <span>Visit Our Showroom</span>
+                </a>
               </div>
             </div>
             <div class="hero-showcase-panel">
-              <img data-src="assets/images/shop/optimized/premium-bathroom-display.webp"
-                data-srcset="assets/images/shop/thumbnails/premium-bathroom-display-360.webp 360w, assets/images/shop/optimized/premium-bathroom-display-768.webp 768w, assets/images/shop/optimized/premium-bathroom-display.webp 1200w"
-                sizes="(max-width: 767px) 100vw, (max-width: 1440px) 56vw, 776px" width="1200" height="800"
+              <img data-src="assets/images/shop/optimized/bathroom-hero-landscape.webp"
+                data-srcset="assets/images/shop/optimized/bathroom-hero-landscape-400.webp 400w, assets/images/shop/optimized/bathroom-hero-landscape-800.webp 800w, assets/images/shop/optimized/bathroom-hero-landscape.webp 1280w"
+                sizes="(max-width: 767px) 64vw, 64vw" width="1280" height="720"
                 alt="Bathroom Tiles and Sanitaryware Showroom Display" class="hero-showcase-img" decoding="async">
+            </div>
+          </div>
+        </div>
+
+        <!-- Slide 6: Cement & Aggregates -->
+        <div class="hero-slide">
+          <div class="hero-inner site-container">
+            <div class="hero-content-panel">
+              <div class="hero-tagline">Strong Foundations for Every Construction</div>
+              <h2 class="hero-heading">
+                <span class="brand-white">Cement &amp;</span> <span class="brand-orange">Aggregates</span>
+              </h2>
+              <p class="hero-subtitle">Premium Cement, Sand, Gitti and Essential Construction Materials for Your Home and Construction Projects.</p>
+              <div class="hero-features">
+                <div class="hero-feature-item">
+                  <svg viewBox="0 0 24 24">
+                    <path d="M12 2l7 3v6c0 5-3.5 9.2-7 11-3.5-1.8-7-6-7-11V5l7-3z" />
+                    <polyline points="9 12 11.2 14.2 15.5 9.8" />
+                  </svg>
+                  <span>Trusted<br>Cement Brands</span>
+                </div>
+                <span class="hero-feature-divider" aria-hidden="true"></span>
+                <div class="hero-feature-item">
+                  <svg viewBox="0 0 24 24">
+                    <polygon points="12 3 21 7.5 12 12 3 7.5 12 3" />
+                    <polyline points="3 12 12 16.5 21 12" />
+                    <polyline points="3 16.5 12 21 21 16.5" />
+                  </svg>
+                  <span>Quality<br>Materials</span>
+                </div>
+                <span class="hero-feature-divider" aria-hidden="true"></span>
+                <div class="hero-feature-item">
+                  <svg viewBox="0 0 24 24">
+                    <rect x="8.5" y="4" width="7" height="5" rx="0.8" />
+                    <rect x="3" y="13" width="7" height="5" rx="0.8" />
+                    <rect x="14" y="13" width="7" height="5" rx="0.8" />
+                    <path d="M12 9v2M6.5 13v-2h11v2" />
+                  </svg>
+                  <span>Multiple<br>Material Types</span>
+                </div>
+                <span class="hero-feature-divider" aria-hidden="true"></span>
+                <div class="hero-feature-item">
+                  <svg viewBox="0 0 24 24">
+                    <rect x="2" y="5" width="13" height="11" rx="1" />
+                    <polygon points="15 9 19 9 22 12 22 16 15 16 15 9" />
+                    <circle cx="6.5" cy="18.5" r="2" />
+                    <circle cx="18.5" cy="18.5" r="2" />
+                  </svg>
+                  <span>Bulk<br>Supply</span>
+                </div>
+              </div>
+              <div class="hero-actions-row">
+                <a href="/products.html?category=cement" class="hero-cta-btn">
+                  <svg class="cta-cart-icon" viewBox="0 0 24 24">
+                    <circle cx="9" cy="20" r="1.5" />
+                    <circle cx="18" cy="20" r="1.5" />
+                    <path d="M2 3h3l2.2 10.5a1.5 1.5 0 001.5 1.2h9.5a1.5 1.5 0 001.5-1.1L21.5 7H6" />
+                  </svg>
+                  <span>Explore Cement</span>
+                  <svg viewBox="0 0 24 24">
+                    <path d="M5 12h14M12 5l7 7-7 7" />
+                  </svg>
+                </a>
+                <a href="/products.html?category=sand-aggregate" class="hero-cta-btn hero-cta-secondary">
+                  <svg viewBox="0 0 24 24">
+                    <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5a2.5 2.5 0 110-5 2.5 2.5 0 010 5z" />
+                  </svg>
+                  <span>Explore Sand &amp; Aggregate</span>
+                </a>
+              </div>
+            </div>
+            <div class="hero-showcase-panel">
+              <img data-src="assets/images/banners/hero-slide-3.webp" alt="Cement, Sand and Aggregates Supply" class="hero-showcase-img"
+                width="1400" height="781" decoding="async">
             </div>
           </div>
         </div>
       </div>
 
-      <!-- Slider Arrow Controls -->
-      <button class="slider-control-btn prev" type="button" aria-label="Previous slide">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 18l-6-6 6-6" /></svg>
-      </button>
-      <button class="slider-control-btn next" type="button" aria-label="Next slide">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18l6-6-6-6" /></svg>
-      </button>
+      <svg class="hero-stage-overlay" viewBox="0 0 1440 554" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+        <defs>
+          <linearGradient id="heroCurveGrad" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#FFB933" />
+            <stop offset="50%" stop-color="#FF8A00" />
+            <stop offset="100%" stop-color="#FF6800" />
+          </linearGradient>
+          <linearGradient id="heroBottomWaveLeft" x1="0" y1="0" x2="1" y2="0">
+            <stop offset="0%" stop-color="#FF7800" />
+            <stop offset="60%" stop-color="#FFA524" />
+            <stop offset="100%" stop-color="#FF6B00" stop-opacity="0" />
+          </linearGradient>
+          <linearGradient id="heroBottomWaveRight" x1="0" y1="1" x2="1" y2="0">
+            <stop offset="0%" stop-color="#FF6B00" />
+            <stop offset="55%" stop-color="#FF9618" />
+            <stop offset="100%" stop-color="#FFB02E" />
+          </linearGradient>
+        </defs>
+        <path d="M 641,0 C 600,111 559,299 526,554 L 519.5,554 C 552.5,299 593.5,111 634.5,0 Z" fill="url(#heroCurveGrad)" />
+        <path d="M 0,512 C 165,526 335,546 495,554 L 0,554 Z" fill="url(#heroBottomWaveLeft)" />
+        <path d="M 855,554 C 1070,540 1265,522 1440,502 L 1440,554 Z" fill="url(#heroBottomWaveRight)" />
+      </svg>
 
       <!-- Slider Pagination Dots -->
       <div class="slider-dots" role="group" aria-label="Slideshow controls">
-        <button class="slider-dot active" type="button" aria-label="Slide 1, storefront"></button>
-        <button class="slider-dot" type="button" aria-label="Slide 2, showroom reception"></button>
-        <button class="slider-dot" type="button" aria-label="Slide 3, showroom seating"></button>
-        <button class="slider-dot" type="button" aria-label="Slide 4, premium tiles"></button>
-        <button class="slider-dot" type="button" aria-label="Slide 5, cement and aggregates"></button>
-        <button class="slider-dot" type="button" aria-label="Slide 6, bathware"></button>
+        <button class="slider-dot active" type="button" aria-label="Slide 1, Sahu Traders Main Showroom"></button>
+        <button class="slider-dot" type="button" aria-label="Slide 2, Sahu Traders Reception"></button>
+        <button class="slider-dot" type="button" aria-label="Slide 3, Sahu Traders Customer Lounge"></button>
+        <button class="slider-dot" type="button" aria-label="Slide 4, Premium Tiles Collection"></button>
+        <button class="slider-dot" type="button" aria-label="Slide 5, Bathroom and Sanitaryware"></button>
+        <button class="slider-dot" type="button" aria-label="Slide 6, Cement and Aggregates"></button>
       </div>
     </section>
 
@@ -1422,7 +1655,7 @@
               <span>Expert Guidance</span>
             </li>
             <li>
-              <a class="footer-highlight" href="/about#showroom-gallery">
+              <a class="footer-highlight" href="/about.html#showroom-gallery">
                 <svg class="footer-icon" aria-hidden="true">
                   <use href="#footer-icon-shop" />
                 </svg>
@@ -1445,16 +1678,16 @@
                 </svg><a href="/">Home</a></li>
               <li><svg class="footer-icon" aria-hidden="true">
                   <use href="#footer-icon-chevron" />
-                </svg><a href="/products">All Products</a></li>
+                </svg><a href="/products.html">All Products</a></li>
               <li><svg class="footer-icon" aria-hidden="true">
                   <use href="#footer-icon-chevron" />
-                </svg><a href="/bulk-enquiry">Bulk Enquiry</a></li>
+                </svg><a href="/bulk-enquiry.html">Bulk Enquiry</a></li>
               <li><svg class="footer-icon" aria-hidden="true">
                   <use href="#footer-icon-chevron" />
-                </svg><a href="/about">About Us</a></li>
+                </svg><a href="/about.html">About Us</a></li>
               <li><svg class="footer-icon" aria-hidden="true">
                   <use href="#footer-icon-chevron" />
-                </svg><a href="/contact">Contact Us</a></li>
+                </svg><a href="/contact.html">Contact Us</a></li>
             </ul>
           </details>
         </div>
@@ -1574,9 +1807,9 @@
           </span>
           <span class="footer-bar-sep" aria-hidden="true">|</span>
           <nav class="footer-site-links" aria-label="Footer support links">
-            <a href="/contact">Help &amp; Support</a>
-            <a href="/privacy-policy" style="margin-left:8px;">Privacy</a>
-            <a href="/terms-of-use" style="margin-left:8px;">Terms</a>
+            <a href="/contact.html">Help &amp; Support</a>
+            <a href="/privacy-policy.html" style="margin-left:8px;">Privacy</a>
+            <a href="/terms-of-use.html" style="margin-left:8px;">Terms</a>
           </nav>
         </div>
         <!-- AbhishekKumar -->

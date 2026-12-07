@@ -73,45 +73,6 @@ button, a, input, select, textarea {
     font-size: 0.85rem;
   }
 
-  /* Hero Landscape Tablet (900px - 1023px) */
-  .hero-inner {
-    grid-template-columns: minmax(0, 46%) minmax(0, 54%);
-    min-height: 340px;
-  }
-
-  .hero-content-panel {
-    padding: 28px 34px 36px 20px;
-  }
-
-  .hero-heading {
-    font-size: 2.15rem;
-  }
-
-  .hero-subtitle {
-    font-size: 0.9rem;
-    margin-bottom: 16px;
-  }
-
-  .hero-features {
-    gap: 10px;
-    margin-bottom: 18px;
-  }
-
-  .hero-feature-item {
-    font-size: 0.72rem;
-    min-width: 58px;
-  }
-
-  .hero-feature-item svg {
-    width: 20px;
-    height: 20px;
-  }
-
-  .hero-cta-btn {
-    padding: 9px 18px;
-    font-size: 0.86rem;
-  }
-
   /* Product Categories Tablet: Exactly 4 cards per row */
   .categories-grid {
     grid-template-columns: repeat(4, 1fr);
@@ -303,120 +264,11 @@ button, a, input, select, textarea {
 }
 
 @media (max-width: 900px) {
-@media (max-width: 900px) {
   /* Product Details 1-Column Layout */
   .product-details-container {
     grid-template-columns: 1fr !important;
     padding: 20px !important;
     gap: 24px !important;
-  }
-
-  /* Hero Image-First Stacked Layout (Portrait Tablets & Phones < 900px) */
-  .hero-inner,
-  .hero-inner.site-container {
-    display: flex;
-    flex-direction: column;
-    min-height: auto;
-    padding: 12px 14px 52px;
-  }
-
-  .hero-showcase-panel {
-    order: -1;
-    display: block;
-    position: relative;
-    width: 100%;
-    margin-left: 0;
-    clip-path: none;
-    height: auto;
-    aspect-ratio: 16 / 9.4;
-    border-radius: 14px;
-    border: 1.5px solid #FF8C1A;
-    box-shadow: 0 10px 24px rgba(0, 0, 0, 0.45);
-    margin-bottom: 14px;
-  }
-
-  .hero-showcase-panel::before {
-    display: none;
-  }
-
-  .hero-showcase-img {
-    object-fit: cover;
-    object-position: center top;
-  }
-
-  .hero-content-panel {
-    background: transparent;
-    padding: 2px 4px 4px;
-    text-align: center;
-    align-items: center;
-  }
-
-  .hero-tagline {
-    font-size: clamp(0.84rem, 2.8vw, 0.98rem);
-    justify-content: center;
-  }
-
-  .hero-heading {
-    font-size: clamp(1.75rem, 6.8vw, 2.45rem);
-    margin-bottom: 8px;
-  }
-
-  .hero-subtitle {
-    font-size: clamp(0.84rem, 3vw, 0.98rem);
-    margin-bottom: 14px;
-    max-width: 44ch;
-  }
-
-  .hero-features {
-    display: flex;
-    justify-content: center;
-    align-items: flex-start;
-    gap: 6px;
-    width: 100%;
-    max-width: 560px;
-    margin-bottom: 16px;
-  }
-
-  .hero-feature-item {
-    flex: 1 1 0;
-    min-width: 0;
-    font-size: clamp(0.66rem, 2.5vw, 0.78rem);
-  }
-
-  .hero-feature-item svg {
-    width: 21px;
-    height: 21px;
-  }
-
-  .hero-feature-divider {
-    height: 32px;
-  }
-
-  .hero-actions-row {
-    justify-content: center;
-    gap: 10px;
-    width: 100%;
-  }
-
-  .hero-cta-btn {
-    padding: 10px 18px;
-    font-size: clamp(0.8rem, 2.8vw, 0.92rem);
-  }
-
-  .slider-control-btn {
-    top: 27%;
-    width: 32px;
-    height: 32px;
-  }
-}
-
-@media (max-width: 479px) {
-  .slider-control-btn {
-    display: none;
-  }
-  .hero-cta-btn {
-    padding: 9px 14px;
-    font-size: 0.79rem;
   }
 }
 
@@ -718,41 +570,7 @@ button, a, input, select, textarea {
     fill: currentColor;
   }
 
-  /* Mobile Hero refinements already handled by < 900px image-first layout */
-  .hero-inner {
-    padding: 10px 12px 50px;
-  }
-
-  .hero-showcase-panel {
-    border-radius: 12px;
-    margin-bottom: 12px;
-  }
-
-  .hero-tagline::before,
-  .hero-tagline::after {
-    width: 16px;
-  }
-
-  .hero-actions-row {
-    justify-content: center;
-  }
-
-  .hero-actions-row .hero-cta-btn {
-    min-height: 44px;
-    margin-bottom: 0;
-    padding-inline: 13px;
-  }
-  
-  .slider-control-btn {
-    display: none !important; /* Phone displays pagination dots */
-  }
-  
-  .slider-dots {
-    position: static;
-    transform: none;
-    justify-content: center;
-    padding: 6px 0;
-  }
+  /* Hero stays proportional 2.6:1 side-by-side on mobile */
 
   /* Section Titles Mobile */
   .section-header {
@@ -1155,10 +973,6 @@ button, a, input, select, textarea {
     gap: 6px;
   }
 
-  .hero-heading {
-    font-size: 1.6rem;
-  }
-
   /* At 320px–360px, switch catalogue to 1 column for clean breathing room */
   .products-grid {
     grid-template-columns: 1fr;
@@ -1195,15 +1009,6 @@ button, a, input, select, textarea {
    5. LANDSCAPE ORIENTATION ON MOBILE
    -------------------------------------------------------------------------- */
 @media (max-height: 500px) and (orientation: landscape) {
-  .hero-content-panel {
-    padding: 16px;
-  }
-  .hero-heading {
-    font-size: 1.45rem;
-  }
-  .hero-subtitle {
-    margin-bottom: 8px;
-  }
   .gallery-main {
     height: 180px;
   }
