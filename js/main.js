@@ -6,7 +6,6 @@
 // Cache of Centralized Products loaded from data/products.json
 let GLOBAL_CATALOG = [];
 let catalogRequest;
-let featuredRequest;
 
 function loadGlobalCatalog() {
   catalogRequest ??= fetch('/data/products.json')
@@ -20,21 +19,6 @@ function loadGlobalCatalog() {
     })
     .then(products => { GLOBAL_CATALOG = products; return products; });
   return catalogRequest;
-}
-
-function loadFeaturedCatalog() {
-  if (GLOBAL_CATALOG.length > 0) return Promise.resolve(GLOBAL_CATALOG);
-  featuredRequest ??= fetch('/data/featured-products.json')
-    .then(response => {
-      if (!response.ok) throw new Error(`Featured HTTP ${response.status}`);
-      return response.json();
-    })
-    .then(products => {
-      if (!GLOBAL_CATALOG.length) GLOBAL_CATALOG = products;
-      return products;
-    })
-    .catch(() => loadGlobalCatalog());
-  return featuredRequest;
 }
 
 function productImageNote(image, product) {
@@ -902,94 +886,34 @@ function initFeaturedProducts() {
   const track = document.getElementById('featuredCarouselTrack');
   const prevBtn = document.getElementById('featuredPrevBtn');
   const nextBtn = document.getElementById('featuredNextBtn');
+  if (!track || !prevBtn || !nextBtn) return;
 
-  if (track && prevBtn && nextBtn) {
-    function updateControls() {
-      const max = track.scrollWidth - track.clientWidth;
-      prevBtn.hidden = nextBtn.hidden = max < 4;
-      prevBtn.disabled = track.scrollLeft < 2;
-      nextBtn.disabled = track.scrollLeft >= max - 2;
-    }
-    const move = direction => track.scrollBy({
-      left: direction * track.clientWidth,
-      behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth'
-    });
-    prevBtn.addEventListener('click', () => move(-1));
-    nextBtn.addEventListener('click', () => move(1));
-    track.addEventListener('scroll', updateControls, { passive: true });
-    new ResizeObserver(updateControls).observe(track);
-    updateControls();
+  function updateControls() {
+    const max = track.scrollWidth - track.clientWidth;
+    prevBtn.hidden = nextBtn.hidden = max < 4;
+    prevBtn.disabled = track.scrollLeft < 2;
+    nextBtn.disabled = track.scrollLeft >= max - 2;
   }
 
-  document.querySelectorAll('.featured-product-card').forEach(card => {
-    const minusBtn = card.querySelector('.qty-btn.minus');
-    const plusBtn = card.querySelector('.qty-btn.plus');
-    const input = card.querySelector('.qty-input');
-    const addBtn = card.querySelector('.featured-add-cart-btn');
-    const productId = card.dataset.productId;
-    const product = GLOBAL_CATALOG.find(item => item.id === productId);
-    if (!product) return;
-    const image = card.querySelector('img');
-    const badge = card.querySelector('.featured-card-badge');
-    const price = card.querySelector('.featured-card-price');
-    const priceTag = card.querySelector('.featured-card-indicative');
-    const body = card.querySelector('.featured-card-body');
-    const note = document.createElement('p');
-    const initialQuantity = product.minimumQuantity || 1;
-    const hasPrice = product.price != null;
-
-    card.querySelector('.featured-card-title a').textContent = product.name;
-    let imgSrc = product.thumbnail || product.images?.[0] || product.image;
-    if (imgSrc && !imgSrc.startsWith('/') && !imgSrc.startsWith('http') && !imgSrc.startsWith('data:')) imgSrc = '/' + imgSrc;
-    image.src = imgSrc;
-    image.alt = '';
-    image.closest('a').setAttribute('aria-label', `View ${product.name}`);
-    badge.textContent = product.brandStatus === 'confirmed' ? product.brand : (product.subcategory || product.category);
-    badge.style.removeProperty('visibility');
-    price.textContent = hasPrice ? `₹ ${product.price.toLocaleString('en-IN')} / ${product.unit}` : 'Contact for Price';
-    priceTag.hidden = !hasPrice;
-    note.className = 'product-image-note';
-    note.textContent = productImageNote(image.getAttribute('src'), product);
-    body.prepend(note);
-
-    card.style.cursor = 'pointer';
-    card.addEventListener('click', e => {
-      if (e.target.closest('a, button, input')) return;
-      window.location.href = `/product-details.html?id=${encodeURIComponent(productId)}`;
-    });
-
-    if (minusBtn && plusBtn && input && addBtn) {
-      const subtotal = document.createElement('p');
-      subtotal.className = 'card-subtotal-text';
-      subtotal.hidden = !hasPrice;
-      body.insertBefore(subtotal, card.querySelector('.featured-card-qty-row'));
-      input.value = initialQuantity;
-
-      const updateSubtotal = () => {
-        if (hasPrice) subtotal.textContent = `Est. subtotal ₹ ${(product.price * normalizeQuantity(input.value, initialQuantity, product.unit)).toLocaleString('en-IN')}`;
-      };
-      const setQuantity = value => {
-        input.value = normalizeQuantity(value, initialQuantity, product.unit);
-        updateSubtotal();
-      };
-      updateSubtotal();
-
-      const stepDelta = isDecimalUnit(product.unit) && String(product.unit).toLowerCase() === 'ton' ? 0.5 : 1;
-      minusBtn.addEventListener('click', () => setQuantity(normalizeQuantity(input.value, initialQuantity, product.unit) - stepDelta));
-      plusBtn.addEventListener('click', () => setQuantity(normalizeQuantity(input.value, initialQuantity, product.unit) + stepDelta));
-      input.addEventListener('input', updateSubtotal);
-      input.addEventListener('change', () => setQuantity(input.value));
-      addBtn.addEventListener('click', () => CartManager.addItem(productId, normalizeQuantity(input.value, initialQuantity, product.unit)));
-
-      const buyNowBtn = card.querySelector('.featured-buy-now-btn');
-      if (buyNowBtn) {
-        buyNowBtn.addEventListener('click', () => CartManager.buyNow(productId, normalizeQuantity(input.value, initialQuantity, product.unit)));
-      }
-    }
+  const move = direction => track.scrollBy({
+    left: direction * track.clientWidth,
+    behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth'
   });
+  prevBtn.addEventListener('click', () => move(-1));
+  nextBtn.addEventListener('click', () => move(1));
+  track.addEventListener('scroll', updateControls, { passive: true });
+  new ResizeObserver(updateControls).observe(track);
+  updateControls();
+
+  const shortlist = window.SahuSmartExp;
+  if (shortlist) {
+    for (const button of track.querySelectorAll('[data-save-id]')) {
+      button.hidden = false;
+      button.addEventListener('click', () => shortlist.toggleSaved(button.dataset.saveId));
+    }
+    shortlist.syncSavedButtons();
+  }
 }
-
-
 
 function initSiteFooter() {
   const footer = document.querySelector('.site-footer');
@@ -1006,7 +930,7 @@ function initSiteFooter() {
 }
 
 // Initialize on DOMContentLoaded
-document.addEventListener('DOMContentLoaded', async () => {
+document.addEventListener('DOMContentLoaded', () => {
   normalizeLegacyPageUrl();
   initHeroSlider();
   initSiteFooter();
@@ -1015,10 +939,7 @@ document.addEventListener('DOMContentLoaded', async () => {
   initBusinessLocation();
   CartManager.updateBadge();
   initSearch();
-  if (document.getElementById('featuredProductsGrid') || document.getElementById('featuredCarouselTrack')) {
-    await loadFeaturedCatalog();
-    initFeaturedProducts();
-  }
+  initFeaturedProducts();
   if (window.SahuAssetLoader) {
     SahuAssetLoader.observePrefetch(
       document.querySelectorAll('.featured-brands-section, .showroom-gallery, .featured-carousel-track'),

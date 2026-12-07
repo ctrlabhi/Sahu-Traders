@@ -186,7 +186,8 @@ input, select, textarea {
 .top-bar-inner {
   display: flex;
   align-items: center;
-  column-gap: clamp(12px, 2vw, 28px);
+  justify-content: space-between;
+  column-gap: clamp(10px, 1.5vw, 20px);
   min-height: 38px;
   padding-block: 6px;
 }
@@ -214,7 +215,7 @@ input, select, textarea {
 }
 
 .top-bar .top-proprietor-item {
-  margin-inline-start: auto;
+  margin-inline-start: 0;
 }
 
 .top-bar .location-short {
@@ -243,7 +244,7 @@ input, select, textarea {
 
 @media (width < 768px) {
   .top-bar {
-    font-size: clamp(0.46rem, 2.02vw, 0.68rem);
+    font-size: clamp(0.44rem, 1.92vw, 0.66rem);
     line-height: 1.2;
   }
 
@@ -252,7 +253,7 @@ input, select, textarea {
     flex-wrap: nowrap;
     align-items: center;
     justify-content: space-between;
-    column-gap: clamp(3px, 1.2vw, 8px);
+    column-gap: clamp(4px, 1.2vw, 8px);
     min-height: 28px;
     padding-block: 4px;
     padding-inline: 6px;
