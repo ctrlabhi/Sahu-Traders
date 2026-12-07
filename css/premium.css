@@ -377,7 +377,7 @@ main { min-width: 0; }
   .hero-inner.site-container {
     display: grid;
     grid-template-columns: minmax(0, 46%) minmax(0, 54%);
-    aspect-ratio: 1.7 / 1;
+    aspect-ratio: 2.3 / 1;
     height: auto;
     min-height: 0;
     padding: 0;
