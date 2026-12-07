@@ -845,10 +845,14 @@ function initLiveClock() {
     const openingHour = Math.floor(openingMinutes / 60);
     const opensLabel = `${openingHour % 12 || 12}:${opens.slice(3)} ${openingHour >= 12 ? 'PM' : 'AM'}`;
 
-    // Update Date elements
+    // Update Date & compact live time elements
+    const shortTimeStr = `${displayHours}:${minute} ${ampm}`;
     const dateEls = document.querySelectorAll('.live-date-text, #liveDateText');
     dateEls.forEach(el => {
       el.textContent = fullDateStr;
+    });
+    document.querySelectorAll('.live-time-short, #liveTimeShort').forEach(el => {
+      el.textContent = shortTimeStr;
     });
 
     const clockTimeEls = document.querySelectorAll('.live-clock-time, #liveClockTime');
