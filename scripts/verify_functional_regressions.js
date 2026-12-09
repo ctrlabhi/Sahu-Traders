@@ -28,30 +28,45 @@ const edgePath = 'C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.
     return { hasForm: !!form, hasInput: !!input, hasBtn: !!btn };
   });
 
-  // 3. Featured product quantity selectors & Add to cart & persistence
+  // 3. Featured product card link + quantity controls, indicative subtotal & cart persistence on product-details
+  results.featuredCards = await page.evaluate(() => {
+    const cards = document.querySelectorAll('.featured-product-card');
+    const firstLink = document.querySelector('.featured-product-card .featured-details-link')?.getAttribute('href') || '';
+    return { count: cards.length, firstLink };
+  });
+
+  await page.goto('http://127.0.0.1:8888/product-details.html?id=tile-01', { waitUntil: 'networkidle0' });
   results.featuredCart = await page.evaluate(async () => {
     localStorage.removeItem('sahu_cart');
-    const plusBtn = document.querySelector('.featured-product-card .qty-btn.plus');
-    const input = document.querySelector('.featured-product-card .qty-input');
-    const initialVal = parseInt(input.value, 10);
+    const plusBtn = document.getElementById('detailsQtyPlus');
+    const minusBtn = document.getElementById('detailsQtyMinus');
+    const input = document.getElementById('detailsQtyInput');
+    const subtotalEl = document.getElementById('subtotalDisplay');
+    const initialVal = parseFloat(input.value);
+    const initialSub = subtotalEl?.textContent?.trim() || '';
     plusBtn.click();
-    const afterPlusVal = parseInt(input.value, 10);
+    const afterPlusVal = parseFloat(input.value);
+    const afterPlusSub = subtotalEl?.textContent?.trim() || '';
+    minusBtn.click();
+    const afterMinusVal = parseFloat(input.value);
 
-    const addBtn = document.querySelector('.featured-product-card .featured-add-cart-btn');
+    const addBtn = document.querySelector('.btn-add-cart, .details-add-cart-btn, #detailsAddToCart');
     addBtn.click();
 
-    // Check header cart count
     const cartBadge = document.querySelector('.cart-count-badge')?.textContent;
     const storedCart = JSON.parse(localStorage.getItem('sahu_cart') || '[]');
 
     return {
       initialVal,
       afterPlusVal,
+      afterMinusVal,
+      subtotalChanged: initialSub !== afterPlusSub,
       cartBadge,
       storedCount: storedCart.length,
       storedItem: storedCart[0]?.name
     };
   });
+  await page.goto('http://127.0.0.1:8888/index.html', { waitUntil: 'networkidle0' });
 
   // 4. Showroom Lightbox
   results.showroomLightbox = await page.evaluate(() => {

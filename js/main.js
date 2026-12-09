@@ -284,15 +284,19 @@ function initHeroSlider() {
   }
 
   function warmUpcoming(fromIndex) {
-    const nextIdx = (fromIndex + 1) % slides.length;
-    prepareSlide(nextIdx);
-    const warmRest = () => {
-      for (let offset = 2; offset < slides.length; offset++) {
-        prepareSlide((fromIndex + offset) % slides.length);
-      }
+    const startWarm = () => {
+      const nextIdx = (fromIndex + 1) % slides.length;
+      prepareSlide(nextIdx);
     };
-    if ('requestIdleCallback' in window) requestIdleCallback(warmRest, { timeout: 1500 });
-    else setTimeout(warmRest, 300);
+    if (document.readyState === 'complete') {
+      if ('requestIdleCallback' in window) requestIdleCallback(startWarm, { timeout: 1500 });
+      else setTimeout(startWarm, 300);
+    } else {
+      window.addEventListener('load', () => {
+        if ('requestIdleCallback' in window) requestIdleCallback(startWarm, { timeout: 1500 });
+        else setTimeout(startWarm, 300);
+      }, { once: true });
+    }
   }
 
   async function show(index) {
@@ -986,7 +990,7 @@ document.addEventListener('DOMContentLoaded', () => {
   initFeaturedProducts();
   if (window.SahuAssetLoader) {
     SahuAssetLoader.observePrefetch(
-      document.querySelectorAll('.featured-brands-section, .showroom-gallery, .featured-carousel-track'),
+      document.querySelectorAll('.featured-brands-section, #showroom-gallery, .featured-carousel-track'),
       section => [...section.querySelectorAll('img[data-src], img[src]')].slice(0, 8).map(img => img.dataset.src || img.getAttribute('src'))
     );
   }
