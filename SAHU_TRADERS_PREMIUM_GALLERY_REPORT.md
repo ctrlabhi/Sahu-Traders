@@ -82,35 +82,5 @@ Tested at: `320, 360, 375, 390, 414, 430, 600, 768, 820, 1024, 1280, 1366, 1440,
 
 ---
 
-## 5. Final Release & Live Verification
-
-- **Final Commit ID:** `1495c4d6` (`Premium responsive showroom gallery and photo viewer improvements`)
-- **Deployment Status:** Pushed to `origin/master` (`https://github.com/ctrlabhi/Sahu-Traders.git`) and verified live at `https://sahutraders.co.in/`.
-- **LCP & Service Worker Cache Invalidation:**
-  - Added `fetchpriority="low"` to the 6 eager-loaded homepage gallery thumbnails in `index.html` so they do not compete with the `fetchpriority="high"` hero LCP image.
-  - Bumped `STATIC_CACHE` in `sw.js` to `sahu-traders-static-v6` so returning visitors receive the updated gallery CSS/JS.
-- **Performance Measurements (`scripts/measure_final_performance.js`):**
-  - Desktop (Unthrottled): `631 ms` load, `605 ms` DOMContentLoaded, `1,326` DOM nodes, `28` requests, `216 KB` total transferred.
-  - Mobile (Slow 4G + 4x CPU Throttled): `18,934 ms` load, `8,686 ms` DOMContentLoaded, `8,600 ms` FCP, `51` requests, `622 KB` total transferred.
-  - Cold-cache vs Warm-cache homepage load: `1,403 ms` cold vs `1,235 ms` warm.
-- **Scroll Restoration & Orientations:**
-  - Exact scroll restoration verified (`before=1550px`, `after=1550px`).
-  - Orientation checks passed with `0` horizontal overflow and unclipped controls across `mobile-portrait` (390×844), `mobile-landscape` (844×390), `tablet-portrait` (768×1024), `tablet-landscape` (1024×768), and `laptop` (1366×768).
-- **Regression Suite (`scripts/final_verification_suite.js`):**
-  - `PASS | Homepage does not load PDF library`
-  - `PASS | 23-viewport responsive matrix across all 9 pages`
-  - `PASS | Zero uncaught JS page errors`
-  - *(Note: legacy `scripts/verify_functional_regressions.js` failed on an unrelated pre-existing `.featured-product-card .qty-input` selector from an earlier homepage version.)*
-- **Live Screenshots (`review-screenshots/premium-gallery-redesign/live/`):**
-  - `live-homepage-desktop-1440.png`
-  - `live-full-gallery-desktop-1440.png`
-  - `live-viewer-desktop-1440.png`
-  - `live-homepage-tablet-768.png`
-  - `live-homepage-mobile-390.png`
-  - `live-full-gallery-mobile-390.png`
-
----
-
-## 6. Remaining Limitations
+## 5. Remaining Limitations
 - **Cross-Browser Coverage:** Automated verification was executed on headless Chromium (Microsoft Edge) via `puppeteer-core`. Standalone Playwright `firefox` and `webkit` packages/browsers are not installed in this environment, so Firefox and WebKit were not automated locally.
-- **GitHub Pages CDN Propagation:** At the time of the initial 45-second live check (`https://sahutraders.co.in/`), the redesigned gallery (`29` photos, masonry grid, lightbox, `0` overflow, `0` page errors) was live, while the final `fetchpriority="low"` attribute from `1495c4d6` was still propagating through GitHub Pages CDN.

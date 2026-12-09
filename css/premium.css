@@ -257,65 +257,6 @@ main { min-width: 0; }
   stroke: currentColor;
   stroke-width: 2;
 }
-/* Ensure desktop browser zoom scales the hero proportionally with the rest of the page */
-@media (min-width: 820px) {
-  .hero-inner,
-  .hero-inner.site-container {
-    max-width: var(--layout-max, 1440px);
-    margin-inline: auto;
-    min-height: 29rem;
-    aspect-ratio: auto;
-  }
-  .hero-content-panel {
-    padding: 1.75rem 1.5rem 2rem 2.75rem;
-  }
-  .hero-tagline {
-    font-size: 1.15rem;
-    margin-bottom: 0.55rem;
-    gap: 0.75rem;
-  }
-  .hero-tagline::before,
-  .hero-tagline::after {
-    width: 2.25rem;
-    height: 2px;
-  }
-  .hero-heading {
-    font-size: 3.35rem;
-    margin-bottom: 0.7rem;
-  }
-  .hero-subtitle {
-    font-size: 1.2rem;
-    margin-bottom: 1.35rem;
-  }
-  .hero-features {
-    gap: 1.1rem;
-    margin-bottom: 1.5rem;
-  }
-  .hero-feature-item {
-    font-size: 0.96rem;
-    gap: 0.45rem;
-  }
-  .hero-feature-item svg {
-    width: 2.6rem;
-    height: 2.6rem;
-  }
-  .hero-feature-divider {
-    height: 4.1rem;
-  }
-  .hero-actions-row {
-    gap: 0.75rem;
-  }
-  .hero-actions-row .hero-cta-btn {
-    min-height: 3.25rem;
-    font-size: 1rem;
-    padding: 0.75rem 1.35rem;
-    gap: 0.5rem;
-  }
-  .hero-cta-btn svg {
-    width: 1.15rem;
-    height: 1.15rem;
-  }
-}
 .hero-showcase-panel {
   position: relative;
   width: 100%;
@@ -449,15 +390,15 @@ main { min-width: 0; }
   .hero-content-panel {
     padding: 14px 14px 18px 22px;
   }
-  .hero-tagline { font-size: 0.95rem; }
-  .hero-heading { font-size: 2.55rem; }
-  .hero-subtitle { font-size: 1rem; }
-  .hero-features { gap: 0.65rem; }
-  .hero-feature-item { font-size: 0.82rem; }
-  .hero-feature-item svg { width: 1.85rem; height: 1.85rem; }
-  .hero-feature-divider { height: 3rem; }
-  .hero-actions-row { gap: 0.5rem; }
-  .hero-actions-row .hero-cta-btn { font-size: 0.9rem; padding-inline: 1rem; }
+  .hero-tagline { font-size: clamp(.78rem, 1.1vw, 1rem); }
+  .hero-heading { font-size: clamp(1.65rem, 3.4vw, 2.35rem); }
+  .hero-subtitle { font-size: clamp(.84rem, 1.15vw, 1rem); }
+  .hero-features { gap: 6px; }
+  .hero-feature-item { font-size: clamp(.66rem, .9vw, .78rem); }
+  .hero-feature-item svg { width: 24px; height: 24px; }
+  .hero-feature-divider { height: 40px; }
+  .hero-actions-row { gap: 6px; }
+  .hero-actions-row .hero-cta-btn { font-size: clamp(.76rem, .95vw, .88rem); padding-inline: 12px; }
 }
 
 .categories-section, .featured-products-section, .promo-banners-section, .why-choose-section-v2,
