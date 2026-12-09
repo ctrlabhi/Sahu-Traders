@@ -36,7 +36,7 @@
   <!-- Stylesheets -->
   <link rel="stylesheet" href="css/style.css">
   <link rel="stylesheet" href="css/responsive.css">
-  <link rel="stylesheet" href="css/showroom.css?v=5">
+  <link rel="stylesheet" href="css/showroom.css?v=6">
 
   <!-- LocalBusiness Structured Data -->
   <script type="application/ld+json">
@@ -1108,13 +1108,21 @@
       <section class="showroom-strip-section" id="showroom-gallery" aria-labelledby="home-showroom-title">
         <div class="site-container">
           <div class="home-gallery-heading">
-            <h2 id="home-showroom-title">Our Showroom &amp; Product Gallery</h2>
-            <a class="home-section-link" href="/about.html#showroom-gallery" data-showroom-open>View Full Gallery <span aria-hidden="true">→</span></a>
+            <div class="home-gallery-title-group">
+              <span class="home-gallery-eyebrow">Visit Kothia Showroom</span>
+              <h2 id="home-showroom-title">Our Showroom &amp; Product Gallery</h2>
+              <p class="home-gallery-subtitle">Explore our Simpolo tile displays, bathware fixtures, and stocked building materials.</p>
+            </div>
+            <div class="home-gallery-actions">
+              <span class="home-gallery-count" aria-label="29 showroom and product photographs">29 Photos</span>
+              <a class="home-section-link" href="/about.html#showroom-gallery" data-showroom-open>View Full Gallery <span aria-hidden="true">→</span></a>
+            </div>
           </div>
 
           <div class="showroom-strip-grid">
             <a href="assets/images/shop/optimized/sahu-traders-storefront.webp"
               class="showroom-strip-card showroom-photo showroom-storefront-photo" hidden data-gallery-only
+              data-gallery-category="Storefront"
               aria-label="View Sahu Traders storefront and Simpolo sign">
               <img src="assets/images/shop/thumbnails/sahu-traders-storefront-360.webp"
                 alt="Sahu Traders storefront and Simpolo sign" class="showroom-strip-img" width="1600" height="930"
@@ -1122,6 +1130,7 @@
             </a>
             <a href="assets/images/shop/optimized/showroom-reception-1-1280.webp"
               class="showroom-strip-card showroom-photo" hidden data-gallery-only
+              data-gallery-category="Showroom Interiors"
               aria-label="View Showroom reception desk beneath the chandelier">
               <img src="assets/images/shop/optimized/showroom-reception-1-400.webp"
                 alt="Showroom reception desk beneath the chandelier" class="showroom-strip-img" width="1280" height="960"
@@ -1129,36 +1138,45 @@
             </a>
             <a href="assets/images/shop/optimized/showroom-reception-2-1280.webp"
               class="showroom-strip-card showroom-photo"
+              data-gallery-category="Showroom Interiors"
               aria-label="View Showroom reception and customer seating">
               <img src="assets/images/shop/optimized/showroom-reception-2-400.webp"
                 alt="Showroom reception and customer seating" class="showroom-strip-img" width="1280" height="960"
-                loading="lazy" decoding="async">
+                loading="eager" decoding="async">
             </a>
-            <a href="assets/images/shop/optimized/showroom-interior.webp" class="showroom-strip-card showroom-photo" hidden data-gallery-only aria-label="View Showroom entrance viewed from inside">
+            <a href="assets/images/shop/optimized/showroom-interior.webp" class="showroom-strip-card showroom-photo" hidden data-gallery-only
+              data-gallery-category="Showroom Interiors"
+              aria-label="View Showroom entrance viewed from inside">
               <img src="assets/images/shop/thumbnails/showroom-interior-360.webp"
                 alt="Showroom entrance viewed from inside" class="showroom-strip-img" width="960" height="1280"
                 loading="lazy" decoding="async">
             </a>
             <a href="assets/images/shop/optimized/tiles-and-bathware-showroom.webp"
-              class="showroom-strip-card showroom-photo" hidden data-gallery-only
+              class="showroom-strip-card showroom-photo"
+              data-gallery-category="Showroom Interiors"
               aria-label="View Showroom aisle with tile displays, taps and wash basins">
               <img src="assets/images/shop/thumbnails/tiles-and-bathware-showroom-360.webp"
                 alt="Showroom aisle with tile displays, taps and wash basins" class="showroom-strip-img" width="1280" height="960"
-                loading="lazy" decoding="async">
+                loading="eager" decoding="async">
             </a>
-            <a href="assets/images/shop/optimized/simpolo-tiles-showroom.webp" class="showroom-strip-card showroom-photo" hidden data-gallery-only aria-label="View Simpolo floor and wall tile showroom">
+            <a href="assets/images/shop/optimized/simpolo-tiles-showroom.webp" class="showroom-strip-card showroom-photo" hidden data-gallery-only
+              data-gallery-category="Tiles Display"
+              aria-label="View Simpolo floor and wall tile showroom">
               <img src="assets/images/shop/thumbnails/simpolo-tiles-showroom-360.webp"
                 alt="Simpolo floor and wall tile showroom" class="showroom-strip-img" width="1200" height="1600"
                 loading="lazy" decoding="async">
             </a>
             <a href="assets/images/shop/optimized/three-panel-marble-look-display.webp"
-              class="showroom-strip-card showroom-photo" aria-label="View Three full-height marble-look tile displays">
+              class="showroom-strip-card showroom-photo"
+              data-gallery-category="Tiles Display"
+              aria-label="View Three full-height marble-look tile displays">
               <img src="assets/images/shop/thumbnails/three-panel-marble-look-display-360.webp"
                 alt="Three full-height marble-look tile displays" class="showroom-strip-img" width="1280" height="960"
-                loading="lazy" decoding="async">
+                loading="eager" decoding="async">
             </a>
             <a href="assets/images/shop/optimized/bookmatched-marble-look-panels.webp"
               class="showroom-strip-card showroom-photo" hidden data-gallery-only
+              data-gallery-category="Tiles Display"
               aria-label="View Bookmatched marble-look tile panels">
               <img src="assets/images/shop/thumbnails/bookmatched-marble-look-panels-360.webp"
                 alt="Bookmatched marble-look tile panels" class="showroom-strip-img" width="1080" height="1440"
@@ -1166,6 +1184,7 @@
             </a>
             <a href="assets/images/shop/optimized/white-veined-marble-look-panels.webp"
               class="showroom-strip-card showroom-photo" hidden data-gallery-only
+              data-gallery-category="Tiles Display"
               aria-label="View White marble-look tiles with pale gray veins">
               <img src="assets/images/shop/thumbnails/white-veined-marble-look-panels-360.webp"
                 alt="White marble-look tiles with pale gray veins" class="showroom-strip-img" width="1080" height="1440"
@@ -1173,6 +1192,7 @@
             </a>
             <a href="assets/images/shop/optimized/white-and-gold-marble-look-tiles.webp"
               class="showroom-strip-card showroom-photo" hidden data-gallery-only
+              data-gallery-category="Tiles Display"
               aria-label="View White marble-look tiles with gold veining">
               <img src="assets/images/shop/thumbnails/white-and-gold-marble-look-tiles-360.webp"
                 alt="White marble-look tiles with gold veining" class="showroom-strip-img" width="1080" height="1440"
@@ -1180,6 +1200,7 @@
             </a>
             <a href="assets/images/shop/optimized/terrazzo-look-tile-display.webp"
               class="showroom-strip-card showroom-photo" hidden data-gallery-only
+              data-gallery-category="Tiles Display"
               aria-label="View Light terrazzo-look tile with multicolored chips">
               <img src="assets/images/shop/thumbnails/terrazzo-look-tile-display-360.webp"
                 alt="Light terrazzo-look tile with multicolored chips" class="showroom-strip-img" width="1080"
@@ -1187,6 +1208,7 @@
             </a>
             <a href="assets/images/shop/optimized/designer-wall-tiles-display.webp"
               class="showroom-strip-card showroom-photo" hidden data-gallery-only
+              data-gallery-category="Tiles Display"
               aria-label="View Designer wall tile display">
               <img src="assets/images/shop/thumbnails/designer-wall-tiles-display-360.webp"
                 alt="Designer wall tile display" class="showroom-strip-img" width="1600" height="1200" loading="lazy"
@@ -1194,41 +1216,51 @@
             </a>
             <a href="assets/images/shop/optimized/devotional-and-landscape-wall-tiles.webp"
               class="showroom-strip-card showroom-photo" hidden data-gallery-only
+              data-gallery-category="Tiles Display"
               aria-label="View Decorative wall tiles with devotional and landscape designs">
               <img src="assets/images/shop/thumbnails/devotional-and-landscape-wall-tiles-360.webp"
                 alt="Decorative wall tiles with devotional and landscape designs" class="showroom-strip-img" width="1080"
                 height="1440" loading="lazy" decoding="async">
             </a>
-            <a href="assets/images/shop/optimized/kitchen-tiles-display.webp" class="showroom-strip-card showroom-photo" hidden data-gallery-only aria-label="View Kitchen tile display with countertop and pendant light">
+            <a href="assets/images/shop/optimized/kitchen-tiles-display.webp" class="showroom-strip-card showroom-photo" hidden data-gallery-only
+              data-gallery-category="Tiles Display"
+              aria-label="View Kitchen tile display with countertop and pendant light">
               <img src="assets/images/shop/thumbnails/kitchen-tiles-display-360.webp"
                 alt="Kitchen tile display with countertop and pendant light" class="showroom-strip-img" width="1200"
                 height="1600" loading="lazy" decoding="async">
             </a>
             <a href="assets/images/shop/optimized/fruit-and-vegetable-kitchen-tiles.webp"
               class="showroom-strip-card showroom-photo" hidden data-gallery-only
+              data-gallery-category="Tiles Display"
               aria-label="View Fruit and vegetable designs on kitchen tiles">
               <img src="assets/images/shop/thumbnails/fruit-and-vegetable-kitchen-tiles-360.webp"
                 alt="Fruit and vegetable designs on kitchen tiles" class="showroom-strip-img" width="1080" height="1440"
                 loading="lazy" decoding="async">
             </a>
-            <a href="assets/images/shop/optimized/sanitaryware-collection.webp" class="showroom-strip-card showroom-photo" hidden data-gallery-only aria-label="View Sanitaryware collection">
+            <a href="assets/images/shop/optimized/sanitaryware-collection.webp" class="showroom-strip-card showroom-photo" hidden data-gallery-only
+              data-gallery-category="Bathroom & Sanitary"
+              aria-label="View Sanitaryware collection">
               <img src="assets/images/shop/thumbnails/sanitaryware-collection-360.webp" alt="Sanitaryware collection"
                 class="showroom-strip-img" width="1200" height="1600" loading="lazy" decoding="async">
             </a>
             <a href="assets/images/shop/optimized/simpolo-and-varmora-sanitaryware.webp"
               class="showroom-strip-card showroom-photo" hidden data-gallery-only
+              data-gallery-category="Bathroom & Sanitary"
               aria-label="View Simpolo basins and Varmora sanitaryware on display">
               <img src="assets/images/shop/thumbnails/simpolo-and-varmora-sanitaryware-360.webp"
                 alt="Simpolo basins and Varmora sanitaryware on display" class="showroom-strip-img" width="1280"
                 height="960" loading="lazy" decoding="async">
             </a>
-            <a href="assets/images/shop/optimized/bathware-fixture-wall.webp" class="showroom-strip-card showroom-photo" aria-label="View Showroom wall of basins, taps and toilets">
+            <a href="assets/images/shop/optimized/bathware-fixture-wall.webp" class="showroom-strip-card showroom-photo"
+              data-gallery-category="Bathroom & Sanitary"
+              aria-label="View Showroom wall of basins, taps and toilets">
               <img src="assets/images/shop/thumbnails/bathware-fixture-wall-360.webp"
                 alt="Showroom wall of basins, taps and toilets" class="showroom-strip-img" width="1280" height="960"
-                loading="lazy" decoding="async">
+                loading="eager" decoding="async">
             </a>
             <a href="assets/images/shop/optimized/basin-and-toilet-display.webp"
               class="showroom-strip-card showroom-photo" hidden data-gallery-only
+              data-gallery-category="Bathroom & Sanitary"
               aria-label="View Wash basins and toilets along the bathware wall">
               <img src="assets/images/shop/thumbnails/basin-and-toilet-display-360.webp"
                 alt="Wash basins and toilets along the bathware wall" class="showroom-strip-img" width="1080"
@@ -1236,17 +1268,21 @@
             </a>
             <a href="assets/images/shop/optimized/showers-and-tap-fittings.webp"
               class="showroom-strip-card showroom-photo" hidden data-gallery-only
+              data-gallery-category="Bathroom & Sanitary"
               aria-label="View Chrome showers, taps and mixer fittings">
               <img src="assets/images/shop/thumbnails/showers-and-tap-fittings-360.webp"
                 alt="Chrome showers, taps and mixer fittings" class="showroom-strip-img" width="1080" height="1440"
                 loading="lazy" decoding="async">
             </a>
-            <a href="assets/images/shop/optimized/luxury-bathroom-display.webp" class="showroom-strip-card showroom-photo" aria-label="View Luxury bathroom display">
+            <a href="assets/images/shop/optimized/luxury-bathroom-display.webp" class="showroom-strip-card showroom-photo" hidden data-gallery-only
+              data-gallery-category="Bathroom & Sanitary"
+              aria-label="View Luxury bathroom display">
               <img src="assets/images/shop/thumbnails/luxury-bathroom-display-360.webp" alt="Luxury bathroom display"
                 class="showroom-strip-img" width="1200" height="1600" loading="lazy" decoding="async">
             </a>
             <a href="assets/images/shop/optimized/premium-bathroom-display.webp"
               class="showroom-strip-card showroom-photo" hidden data-gallery-only
+              data-gallery-category="Bathroom & Sanitary"
               aria-label="View Premium bathroom tile display">
               <img src="assets/images/shop/thumbnails/premium-bathroom-display-360.webp"
                 alt="Premium bathroom tile display" class="showroom-strip-img" width="1200" height="1600" loading="lazy"
@@ -1254,25 +1290,30 @@
             </a>
             <a href="assets/images/shop/optimized/warehouse-boxed-tile-stock.webp"
               class="showroom-strip-card showroom-photo"
+              data-gallery-category="Warehouse"
               aria-label="View Tile cartons stacked in the warehouse">
               <img src="assets/images/shop/thumbnails/warehouse-boxed-tile-stock-360.webp"
                 alt="Tile cartons stacked in the warehouse" class="showroom-strip-img" width="1280" height="960"
-                loading="lazy" decoding="async">
+                loading="eager" decoding="async">
             </a>
             <a href="assets/images/shop/optimized/warehouse-tile-slab-aisle.webp"
               class="showroom-strip-card showroom-photo" hidden data-gallery-only
+              data-gallery-category="Warehouse"
               aria-label="View Warehouse aisle with tile slabs and cartons">
               <img src="assets/images/shop/thumbnails/warehouse-tile-slab-aisle-360.webp"
                 alt="Warehouse aisle with tile slabs and cartons" class="showroom-strip-img" width="1280" height="960"
                 loading="lazy" decoding="async">
             </a>
-            <a href="assets/images/shop/optimized/simpolo-tile-stockroom.webp" class="showroom-strip-card showroom-photo" hidden data-gallery-only aria-label="View Simpolo slab and tile stockroom">
+            <a href="assets/images/shop/optimized/simpolo-tile-stockroom.webp" class="showroom-strip-card showroom-photo" hidden data-gallery-only
+              data-gallery-category="Warehouse"
+              aria-label="View Simpolo slab and tile stockroom">
               <img src="assets/images/shop/thumbnails/simpolo-tile-stockroom-360.webp"
                 alt="Simpolo slab and tile stockroom" class="showroom-strip-img" width="1280" height="960" loading="lazy"
                 decoding="async">
             </a>
             <a href="assets/images/shop/optimized/stockroom-tiles-and-fittings.webp"
               class="showroom-strip-card showroom-photo" hidden data-gallery-only
+              data-gallery-category="Warehouse"
               aria-label="View Boxed tiles and plumbing fittings in the stockroom">
               <img src="assets/images/shop/thumbnails/stockroom-tiles-and-fittings-360.webp"
                 alt="Boxed tiles and plumbing fittings in the stockroom" class="showroom-strip-img" width="1080"
@@ -1280,16 +1321,21 @@
             </a>
             <a href="assets/images/shop/optimized/warehouse-tiles-and-rebar.webp"
               class="showroom-strip-card showroom-photo"
+              data-gallery-category="Building Materials"
               aria-label="View Warehouse stock of tiles and steel reinforcement bars">
               <img src="assets/images/shop/thumbnails/warehouse-tiles-and-rebar-360.webp"
                 alt="Warehouse stock of tiles and steel reinforcement bars" class="showroom-strip-img" width="1280"
-                height="960" loading="lazy" decoding="async">
+                height="960" loading="eager" decoding="async">
             </a>
-            <a href="assets/images/shop/optimized/tmt-rebar-bundles.webp" class="showroom-strip-card showroom-photo" hidden data-gallery-only aria-label="View Bundles of TMT reinforcement bars">
+            <a href="assets/images/shop/optimized/tmt-rebar-bundles.webp" class="showroom-strip-card showroom-photo" hidden data-gallery-only
+              data-gallery-category="Building Materials"
+              aria-label="View Bundles of TMT reinforcement bars">
               <img src="assets/images/shop/thumbnails/tmt-rebar-bundles-360.webp" alt="Bundles of TMT reinforcement bars"
                 class="showroom-strip-img" width="1080" height="1440" loading="lazy" decoding="async">
             </a>
-            <a href="assets/images/shop/optimized/warehouse-steel-coils.webp" class="showroom-strip-card showroom-photo" hidden data-gallery-only aria-label="View Steel coils and cartons of tiles in the warehouse">
+            <a href="assets/images/shop/optimized/warehouse-steel-coils.webp" class="showroom-strip-card showroom-photo" hidden data-gallery-only
+              data-gallery-category="Building Materials"
+              aria-label="View Steel coils and cartons of tiles in the warehouse">
               <img src="assets/images/shop/thumbnails/warehouse-steel-coils-360.webp"
                 alt="Steel coils and cartons of tiles in the warehouse" class="showroom-strip-img" width="1280"
                 height="960" loading="lazy" decoding="async">
@@ -1565,20 +1611,46 @@
 
   <dialog class="showroom-viewer" aria-labelledby="showroom-viewer-title">
     <div class="showroom-viewer-frame">
-      <div class="showroom-viewer-toolbar">
-        <div>
+      <header class="showroom-viewer-toolbar">
+        <div class="showroom-viewer-heading">
           <h2 class="showroom-viewer-title" id="showroom-viewer-title">Showroom &amp; Product Gallery</h2>
-          <span class="showroom-viewer-counter" data-viewer-counter aria-live="polite"></span>
+          <p class="showroom-viewer-subtitle" data-viewer-subtitle>Kothia, Samastipur &bull; Tiles, Bathware &amp; Building Materials</p>
         </div>
         <div class="showroom-viewer-toolbar-actions">
-          <button type="button" data-viewer-back hidden>&larr; Gallery</button>
-          <button type="button" data-viewer-close autofocus>Close <span aria-hidden="true">&times;</span></button>
+          <span class="showroom-viewer-counter" data-viewer-counter aria-live="polite"></span>
+          <button type="button" class="showroom-viewer-btn-back" data-viewer-back hidden>&larr; Gallery</button>
+          <button type="button" class="showroom-viewer-btn-close" data-viewer-close autofocus aria-label="Close gallery">Close <span aria-hidden="true">&times;</span></button>
         </div>
-      </div>
+      </header>
+
+      <div class="showroom-viewer-filters" data-viewer-filters role="tablist" aria-label="Filter gallery by category"></div>
+
       <div class="showroom-viewer-grid" data-viewer-grid role="list" aria-label="Showroom and product photos"></div>
+
       <div class="showroom-viewer-single" data-viewer-single hidden>
-        <div class="showroom-viewer-single-stage"><img data-viewer-large alt=""></div>
-        <p class="showroom-viewer-single-caption" data-viewer-caption></p>
+        <div class="showroom-viewer-single-stage" data-viewer-stage>
+          <button type="button" class="showroom-viewer-nav showroom-viewer-prev" data-viewer-prev aria-label="Previous photograph">
+            <span aria-hidden="true">&#8249;</span>
+          </button>
+          <div class="showroom-viewer-canvas" data-viewer-canvas>
+            <img class="showroom-viewer-large" data-viewer-large alt="" draggable="false">
+          </div>
+          <button type="button" class="showroom-viewer-nav showroom-viewer-next" data-viewer-next aria-label="Next photograph">
+            <span aria-hidden="true">&#8250;</span>
+          </button>
+        </div>
+        <div class="showroom-viewer-hud" data-viewer-hud>
+          <div class="showroom-viewer-hud-row">
+            <p class="showroom-viewer-single-caption" data-viewer-caption></p>
+            <div class="showroom-viewer-zoom-controls" role="group" aria-label="Image zoom and display controls">
+              <button type="button" data-viewer-zoom-out aria-label="Zoom out" title="Zoom out (-)">&minus;</button>
+              <button type="button" data-viewer-zoom-reset aria-label="Reset zoom" title="Reset zoom (0)">100%</button>
+              <button type="button" data-viewer-zoom-in aria-label="Zoom in" title="Zoom in (+)">+</button>
+              <button type="button" data-viewer-fullscreen aria-label="Toggle full-screen" title="Full-screen">&#x26F6;</button>
+            </div>
+          </div>
+          <div class="showroom-viewer-thumbs" data-viewer-thumbs role="listbox" aria-label="Gallery thumbnails"></div>
+        </div>
       </div>
     </div>
   </dialog>
@@ -1823,7 +1895,7 @@
 
   <!-- Scripts -->
   <script src="js/main.js?v=5" defer></script>
-  <script src="js/showroom.js?v=5" defer></script>
+  <script src="js/showroom.js?v=6" defer></script>
   <script src="js/features/smart-search.js" defer></script>
   <script src="js/features/smart-experience.js?v=2" defer></script>
   <script src="js/ui/polish.js" defer></script>
