@@ -1,0 +1,445 @@
+/* Homepage hero: keep every real source photo in its original aspect ratio. */
+.hero-slider-section {
+  position: relative;
+  overflow: hidden;
+  border-bottom: 0;
+  background:
+    radial-gradient(circle at 14% 40%, rgba(255, 122, 0, 0.13), transparent 34%),
+    linear-gradient(116deg, #020c21 0%, #071a38 58%, #0c2142 100%);
+}
+
+.hero-slider-section::after {
+  content: "";
+  position: absolute;
+  z-index: 6;
+  inset: auto 0 0;
+  height: 5px;
+  background: linear-gradient(90deg, #ff7900, #ffb000 48%, #ff7900);
+  pointer-events: none;
+}
+
+.hero-slider-section .hero-bg-waves {
+  display: block;
+}
+
+/* The old curved SVG divider sat over the actual photos and hid their edges. */
+.hero-slider-section .hero-stage-overlay {
+  display: none;
+}
+
+.hero-slider-section .hero-slider-track {
+  position: relative;
+  z-index: 2;
+}
+
+.hero-slider-section .hero-inner.site-container {
+  width: 100%;
+  max-width: 1440px;
+  margin-inline: auto;
+  overflow: hidden;
+  box-sizing: border-box;
+}
+
+.hero-slider-section .hero-content-panel {
+  min-width: 0;
+  background: transparent;
+  text-align: left;
+  align-items: flex-start;
+}
+
+.hero-slider-section .hero-showcase-panel {
+  position: relative;
+  min-width: 0;
+  width: 100%;
+  height: auto;
+  margin: 0;
+  align-self: center;
+  overflow: hidden;
+  clip-path: none;
+  aspect-ratio: 16 / 9;
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  border-left: 5px solid #ff9300;
+  border-radius: clamp(16px, 2vw, 24px);
+  background: #071426;
+  box-shadow: 0 18px 42px rgba(0, 0, 0, 0.26);
+}
+
+.hero-slider-section .hero-storefront-anchor,
+.hero-slider-section .hero-showcase-panel picture {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.hero-slider-section .hero-showcase-img {
+  display: block;
+  width: 100% !important;
+  height: 100% !important;
+  max-width: none !important;
+  object-fit: contain;
+  object-position: center;
+  background: #071426;
+}
+
+/* Match each photo frame to the source photo, so neither CSS nor the source
+   conversion removes the top, bottom, or sides. */
+.hero-slider-section .hero-slide-showroom .hero-showcase-panel {
+  aspect-ratio: 1600 / 930;
+}
+
+.hero-slider-section .hero-slide-reception .hero-showcase-panel,
+.hero-slider-section .hero-slide-lounge .hero-showcase-panel,
+.hero-slider-section .hero-slide-tiles .hero-showcase-panel {
+  aspect-ratio: 4 / 3;
+}
+
+.hero-slider-section .hero-slide-bathroom .hero-showcase-panel {
+  aspect-ratio: 1280 / 714;
+}
+
+.hero-slider-section .hero-slide-cement .hero-showcase-panel {
+  aspect-ratio: 1100 / 614;
+}
+
+.hero-slider-section .hero-tagline {
+  margin-bottom: 8px;
+  color: #f4f6fb;
+  font-size: clamp(0.94rem, 1.25vw, 1.2rem);
+  font-weight: 600;
+  letter-spacing: 0.01em;
+}
+
+.hero-slider-section .hero-heading {
+  max-width: 19ch;
+  margin-bottom: 12px;
+  font-size: clamp(2.5rem, 4.4vw, 4.5rem);
+  line-height: 1.06;
+  letter-spacing: -0.035em;
+}
+
+.hero-slider-section .hero-heading .brand-orange {
+  color: #ff7900;
+}
+
+.hero-slider-section .hero-subtitle {
+  max-width: 44ch;
+  margin-bottom: 20px;
+  color: #f4f6fb;
+  font-size: clamp(0.95rem, 1.25vw, 1.18rem);
+  line-height: 1.5;
+}
+
+.hero-slider-section .hero-features {
+  width: 100%;
+  max-width: 590px;
+  margin-bottom: 22px;
+  justify-content: flex-start;
+  gap: clamp(8px, 1.1vw, 16px);
+}
+
+.hero-slider-section .hero-feature-divider {
+  opacity: 0.66;
+}
+
+.hero-slider-section .hero-feature-item {
+  min-width: 0;
+  color: #f3f6fb;
+}
+
+.hero-slider-section .hero-feature-item svg {
+  color: #ffa000;
+  stroke: currentColor;
+  stroke-width: 2;
+}
+
+.hero-slider-section .hero-actions-row {
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.hero-slider-section .hero-actions-row .hero-cta-btn {
+  min-height: clamp(46px, 3.7vw, 56px);
+  padding-inline: clamp(18px, 2vw, 30px);
+  border-radius: 999px;
+  font-size: clamp(0.9rem, 1.08vw, 1.12rem);
+  font-weight: 700;
+  transition: transform 180ms ease, box-shadow 180ms ease, background-color 180ms ease;
+}
+
+.hero-slider-section .hero-actions-row .hero-cta-btn:not(.hero-cta-secondary) {
+  color: #071426;
+  background: linear-gradient(115deg, #ffb000 0%, #ff9000 52%, #ff7600 100%);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.35), 0 8px 20px rgba(255, 122, 0, 0.22);
+}
+
+.hero-slider-section .hero-actions-row .hero-cta-btn:not(.hero-cta-secondary) .cta-cart-icon {
+  color: #ffffff;
+}
+
+.hero-slider-section .hero-actions-row .hero-cta-btn.hero-cta-secondary {
+  color: #ffffff;
+  border: 2px solid rgba(255, 255, 255, 0.9);
+  background: rgba(3, 18, 36, 0.24);
+  box-shadow: none;
+}
+
+.hero-slider-section .hero-actions-row .hero-cta-btn.hero-cta-secondary svg {
+  color: #ffa000;
+}
+
+.hero-slider-section .hero-actions-row .hero-cta-btn:hover {
+  transform: translateY(-2px);
+}
+
+.hero-slider-section .hero-actions-row .hero-cta-btn:not(.hero-cta-secondary):hover {
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.42), 0 12px 24px rgba(255, 122, 0, 0.34);
+}
+
+.hero-slider-section .hero-actions-row .hero-cta-btn:active {
+  transform: translateY(1px);
+}
+
+.hero-slider-section .hero-actions-row .hero-cta-btn:focus-visible {
+  outline: 3px solid #ffd36a;
+  outline-offset: 3px;
+}
+
+.hero-slider-section .slider-dots {
+  z-index: 10;
+  bottom: 2px;
+  gap: clamp(7px, 0.8vw, 14px);
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  backdrop-filter: none;
+}
+
+.hero-slider-section .slider-dot::after {
+  width: clamp(8px, 0.86vw, 15px);
+  height: clamp(8px, 0.86vw, 15px);
+}
+
+.hero-slider-section .slider-dot.active::after {
+  width: clamp(24px, 2.1vw, 38px);
+  background: linear-gradient(100deg, #ffb000 0%, #ff7900 100%);
+}
+
+@media (min-width: 1200px) {
+  .hero-slider-section .hero-inner.site-container {
+    display: grid;
+    grid-template-columns: minmax(0, 42%) minmax(0, 58%);
+    min-height: clamp(450px, 34vw, 520px);
+    aspect-ratio: auto;
+    padding: 18px 30px;
+    gap: 0;
+  }
+
+  .hero-slider-section .hero-content-panel {
+    padding: 26px clamp(18px, 2vw, 30px) 34px 12px;
+  }
+}
+
+@media (min-width: 768px) and (max-width: 1199px) {
+  .hero-slider-section .hero-inner.site-container {
+    display: grid;
+    grid-template-columns: minmax(0, 44%) minmax(0, 56%);
+    min-height: clamp(360px, 42vw, 460px);
+    height: auto;
+    aspect-ratio: auto;
+    padding: 14px 24px;
+    gap: 0;
+    align-items: center;
+  }
+
+  .hero-slider-section .hero-content-panel {
+    order: 0;
+    min-height: 0;
+    padding: 14px 12px 14px 8px;
+    text-align: left;
+    align-items: flex-start;
+  }
+
+  .hero-slider-section .hero-showcase-panel {
+    order: 0;
+    align-self: center;
+    width: 100%;
+    height: auto;
+    border-radius: 16px;
+  }
+
+  .hero-slider-section .hero-tagline {
+    margin-bottom: 4px;
+    font-size: clamp(0.82rem, 1.25vw, 0.95rem);
+  }
+
+  .hero-slider-section .hero-heading {
+    max-width: 19ch;
+    margin-bottom: 8px;
+    font-size: clamp(1.8rem, 3.8vw, 2.55rem);
+  }
+
+  .hero-slider-section .hero-subtitle {
+    max-width: 38ch;
+    margin-bottom: 12px;
+    font-size: clamp(0.8rem, 1.12vw, 0.95rem);
+    line-height: 1.38;
+  }
+
+  .hero-slider-section .hero-features {
+    max-width: none;
+    margin-bottom: 13px;
+    gap: clamp(3px, 0.55vw, 8px);
+  }
+
+  .hero-slider-section .hero-feature-divider {
+    height: 32px;
+  }
+
+  .hero-slider-section .hero-feature-item {
+    min-width: 0;
+    gap: 4px;
+    font-size: clamp(0.62rem, 0.95vw, 0.76rem);
+  }
+
+  .hero-slider-section .hero-feature-item svg {
+    width: 22px;
+    height: 22px;
+  }
+
+  .hero-slider-section .hero-actions-row {
+    gap: 6px;
+    flex-wrap: wrap;
+  }
+
+  .hero-slider-section .hero-actions-row .hero-cta-btn {
+    min-height: 40px;
+    padding-inline: 6px;
+    gap: 5px;
+    font-size: clamp(0.72rem, 0.98vw, 0.86rem);
+  }
+}
+
+@media (width < 768px) {
+  .hero-slider-section .hero-inner.site-container {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    max-width: 100%;
+    min-height: 0;
+    height: auto;
+    aspect-ratio: auto;
+    padding: 0 0 38px;
+    gap: 0;
+  }
+
+  .hero-slider-section .hero-showcase-panel {
+    order: -1;
+    align-self: stretch;
+    width: 100%;
+    height: auto;
+    margin: 0;
+    border: 0;
+    border-bottom: 3px solid #ff8700;
+    border-radius: 0;
+    box-shadow: none;
+    clip-path: none;
+  }
+
+  .hero-slider-section .hero-content-panel,
+  .hero-slider-section .hero-slide.active .hero-content-panel {
+    order: 0;
+    min-height: 0;
+    margin: 0;
+    padding: 0 14px;
+    flex: 0 0 auto;
+    text-align: center;
+    align-items: center;
+  }
+
+  .hero-slider-section .hero-tagline,
+  .hero-slider-section .hero-slide.active .hero-tagline {
+    justify-content: center;
+    margin: 0 0 5px;
+    font-size: clamp(0.76rem, 3.2vw, 0.9rem);
+  }
+
+  .hero-slider-section .hero-heading,
+  .hero-slider-section .hero-slide.active .hero-heading {
+    max-width: 19ch;
+    margin-bottom: 7px;
+    font-size: clamp(1.65rem, 7vw, 2.2rem);
+    line-height: 1.08;
+  }
+
+  .hero-slider-section .hero-subtitle,
+  .hero-slider-section .hero-slide.active .hero-subtitle {
+    max-width: 42ch;
+    margin-bottom: 13px;
+    font-size: clamp(0.82rem, 3.25vw, 0.94rem);
+    line-height: 1.42;
+  }
+
+  .hero-slider-section .hero-features,
+  .hero-slider-section .hero-slide.active .hero-features {
+    max-width: 440px;
+    margin-bottom: 15px;
+    justify-content: center;
+    gap: 5px;
+  }
+
+  .hero-slider-section .hero-feature-divider {
+    display: none;
+  }
+
+  .hero-slider-section .hero-slide.active .hero-feature-item {
+    flex: 1 1 0;
+    gap: 4px;
+    font-size: clamp(0.62rem, 2.7vw, 0.75rem);
+    line-height: 1.15;
+  }
+
+  .hero-slider-section .hero-feature-item svg {
+    width: 26px;
+    height: 26px;
+  }
+
+  .hero-slider-section .hero-actions-row,
+  .hero-slider-section .hero-slide.active .hero-actions-row {
+    width: 100%;
+    justify-content: center;
+    gap: 8px;
+  }
+
+  .hero-slider-section .hero-actions-row .hero-cta-btn,
+  .hero-slider-section .hero-slide.active .hero-actions-row .hero-cta-btn {
+    min-height: 42px;
+    max-width: 100%;
+    padding: 9px 13px;
+    font-size: clamp(0.74rem, 3vw, 0.86rem);
+  }
+
+  .hero-slider-section .hero-actions-row .hero-cta-btn:not(.hero-cta-secondary) {
+    color: #071426;
+  }
+
+  .hero-slider-section .slider-dots {
+    bottom: 7px;
+    gap: 8px;
+  }
+
+  .hero-slider-section .slider-dot::after {
+    width: 8px;
+    height: 8px;
+  }
+
+  .hero-slider-section .slider-dot.active::after {
+    width: 22px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-slider-section .hero-actions-row .hero-cta-btn {
+    transition: none;
+  }
+}
