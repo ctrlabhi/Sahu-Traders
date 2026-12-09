@@ -4,6 +4,29 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Building Materials & Tiles Catalogue | Sahu Traders Samastipur</title>
+  <script>
+  (function () {
+    var p = new URLSearchParams(location.search);
+    var cat = (p.get('category') || '').toLowerCase();
+    var search = p.get('search') || '';
+    var shortlist = p.get('shortlist') || '';
+    var map = { tiles: 'tiles', cement: 'cement', sand: 'sand', aggregate: 'aggregate', bricks: 'bricks', steel: 'steel', plumbing: 'plumbing' };
+    if (map[cat] && !search && !shortlist) {
+      document.documentElement.dataset.catalogMode = map[cat];
+    }
+  })();
+  </script>
+  <style>
+    html[data-catalog-mode] .catalog-section > .site-container > .section-header,
+    html[data-catalog-mode] .catalog-section > .site-container > .catalog-layout {
+      display: none !important;
+    }
+    .cat-shell-skel {
+      background: linear-gradient(90deg, #eef2f7 25%, #f8fafc 50%, #eef2f7 75%);
+      background-size: 200% 100%;
+      border-radius: 8px;
+    }
+  </style>
   <meta name="description" content="Browse Simpolo designer tiles, cement bags, sand, aggregate and plumbing fittings with direct site delivery across Bihar.">
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
   <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
@@ -375,6 +398,7 @@
       <div id="bricksShowcaseMount" hidden></div>
       <div id="steelShowcaseMount" hidden></div>
       <div id="plumbShowcaseMount" hidden></div>
+      <script src="js/category-shell.js?v=1"></script>
       <div class="section-header" style="margin-top: 0;">
         <h1 class="section-title">Product Catalogue &amp; Materials</h1>
       </div>

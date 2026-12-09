@@ -34,7 +34,34 @@ document.addEventListener('DOMContentLoaded', async () => {
   const ITEMS_PER_PAGE = 24;
   let visibleLimit = ITEMS_PER_PAGE;
 
-  const products = (await loadGlobalCatalog()).filter(item => !item.catalogueHidden);
+  let products = [];
+  try {
+    products = (await loadGlobalCatalog()).filter(item => !item.catalogueHidden);
+  } catch (err) {
+    const mode = document.documentElement.dataset.catalogMode;
+    const mountMap = {
+      tiles: 'tilesShowcaseMount',
+      cement: 'cementShowcaseMount',
+      sand: 'sandShowcaseMount',
+      aggregate: 'sandShowcaseMount',
+      bricks: 'bricksShowcaseMount',
+      steel: 'steelShowcaseMount',
+      plumbing: 'plumbShowcaseMount'
+    };
+    const activeMount = mode ? document.getElementById(mountMap[mode]) : null;
+    if (activeMount) {
+      activeMount.hidden = false;
+      activeMount.innerHTML = `
+        <div style="background:#fff;border:1px solid #e2e8f0;border-radius:14px;padding:32px 20px;text-align:center;max-width:520px;margin:24px auto;">
+          <h2 style="margin:0 0 8px;color:#061a2b;font-size:1.15rem;">Unable to load catalogue products</h2>
+          <p style="margin:0 0 16px;color:#64748b;font-size:0.9rem;">Please check your internet connection and try again.</p>
+          <button type="button" onclick="location.reload()" style="background:#ff7900;color:#fff;border:none;border-radius:8px;padding:10px 20px;font-weight:700;cursor:pointer;">Retry</button>
+        </div>`;
+    } else if (statusEl) {
+      statusEl.textContent = 'Unable to load catalogue materials. Please refresh to retry.';
+    }
+    return;
+  }
   window.SahuSmartSearch?.loadAliases();
   const shortlist = new URLSearchParams(location.search).get('shortlist');
   const shortlistIds = (shortlist || '').split(',').map(s => s.trim()).filter(Boolean);
@@ -770,6 +797,13 @@ document.addEventListener('DOMContentLoaded', async () => {
       const isBricksView = activeCategory === 'bricks' && !shortlistIds.length;
       const isSteelView = activeCategory === 'steel' && !shortlistIds.length;
       const isPlumbView = activeCategory === 'plumbing' && !shortlistIds.length;
+      if (isTilesView) document.documentElement.dataset.catalogMode = 'tiles';
+      else if (isCementView) document.documentElement.dataset.catalogMode = 'cement';
+      else if (isSandAggView) document.documentElement.dataset.catalogMode = activeCategory;
+      else if (isBricksView) document.documentElement.dataset.catalogMode = 'bricks';
+      else if (isSteelView) document.documentElement.dataset.catalogMode = 'steel';
+      else if (isPlumbView) document.documentElement.dataset.catalogMode = 'plumbing';
+      else delete document.documentElement.dataset.catalogMode;
       tilesMount.hidden = !isTilesView;
       if (cementMount) cementMount.hidden = !isCementView;
       if (sandMount) sandMount.hidden = !isSandAggView;

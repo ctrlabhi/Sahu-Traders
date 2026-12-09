@@ -336,7 +336,15 @@
     <div class="site-container">
       <div id="productDetailsWrapper">
         <!-- Rendered dynamically by js/product-details.js -->
-        <div style="text-align: center; padding: 60px; color: #64748B;">Loading product details...</div>
+        <div class="product-details-grid" aria-hidden="true" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:24px;background:#fff;border:1px solid #e2e8f0;border-radius:14px;padding:20px;">
+          <div style="aspect-ratio:4/3;background:#f1f5f9;border-radius:12px;"></div>
+          <div style="display:flex;flex-direction:column;gap:12px;justify-content:center;">
+            <div style="height:16px;width:35%;background:#eef2f7;border-radius:6px;"></div>
+            <div style="height:28px;width:85%;background:#eef2f7;border-radius:6px;"></div>
+            <div style="height:22px;width:45%;background:#eef2f7;border-radius:6px;"></div>
+            <div style="height:44px;width:100%;background:#eef2f7;border-radius:8px;margin-top:8px;"></div>
+          </div>
+        </div>
       </div>
 
       <!-- Related Products Section -->
