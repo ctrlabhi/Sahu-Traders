@@ -11,8 +11,23 @@
     var search = p.get('search') || '';
     var shortlist = p.get('shortlist') || '';
     var map = { tiles: 'tiles', cement: 'cement', sand: 'sand', aggregate: 'aggregate', bricks: 'bricks', steel: 'steel', plumbing: 'plumbing' };
+    var heroImgs = {
+      tiles: '/assets/images/shop/optimized/luxury-bathroom-display-768.webp',
+      cement: '/assets/images/banners/cement-packshots.webp',
+      sand: '/assets/images/products/aggregate/aggregate-20mm-blue-metal.webp',
+      aggregate: '/assets/images/products/aggregate/aggregate-20mm-blue-metal.webp',
+      bricks: '/assets/images/banners/bricks-hero.webp',
+      steel: '/assets/images/banners/steel-hero.webp',
+      plumbing: '/assets/images/banners/plumbing-hero.webp'
+    };
     if (map[cat] && !search && !shortlist) {
       document.documentElement.dataset.catalogMode = map[cat];
+      var link = document.createElement('link');
+      link.rel = 'preload';
+      link.as = 'image';
+      link.href = heroImgs[cat];
+      link.setAttribute('fetchpriority', 'high');
+      document.head.appendChild(link);
     }
   })();
   </script>
@@ -398,7 +413,7 @@
       <div id="bricksShowcaseMount" hidden></div>
       <div id="steelShowcaseMount" hidden></div>
       <div id="plumbShowcaseMount" hidden></div>
-      <script src="js/category-shell.js?v=1"></script>
+      <script src="js/category-shell.js?v=2"></script>
       <div class="section-header" style="margin-top: 0;">
         <h1 class="section-title">Product Catalogue &amp; Materials</h1>
       </div>

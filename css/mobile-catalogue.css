@@ -394,6 +394,29 @@
     border-radius: 8px;
   }
 
+  /* Tiles: edge-to-edge full-width texture fill without white margins */
+  #tilesShowcaseMount .tile-card-media,
+  .tile-card-v2.is-tile-card .tile-card-media {
+    padding: 0;
+    margin: 0;
+    background: #F1F5F9;
+    border-bottom: 1px solid #E2E8F0;
+  }
+
+  #tilesShowcaseMount .tile-card-media img,
+  .tile-card-v2.is-tile-card .tile-card-media img {
+    width: 100%;
+    height: 100%;
+    max-width: none;
+    max-height: none;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+    border-radius: 0;
+    margin: 0;
+    padding: 0;
+  }
+
   .tile-card-save {
     top: 8px;
     right: 8px;

@@ -11,7 +11,8 @@ function cementPhotoFallback() {
   </span>`;
 }
 
-function renderProductCard(item) {
+function renderProductCard(item, index = 99) {
+  const imgLoadAttr = index < 8 ? 'loading="eager" decoding="sync"' : 'loading="lazy" decoding="async"';
   const minQty = item.minimumQuantity || 1;
   const hasPrice = item.price !== null && item.price !== undefined;
   const priceStr = hasPrice ? `₹ ${item.price.toLocaleString('en-IN')}` : 'Contact for Price';
@@ -62,7 +63,7 @@ function renderProductCard(item) {
       <article class="product-item-card tile-card-v2 cement-card-v2 ${cardExtraClass}" data-id="${item.id}" data-unit="${escapeHtml(unit)}">
         <div class="tile-card-media">
           <a href="/product-details.html?id=${item.id}" aria-label="View details for ${escapeHtml(item.name)}" style="display:block;width:100%;height:100%;">
-            <img src="${thumb}" alt="${escapeHtml(item.name)}" width="320" height="240" loading="lazy" decoding="async">
+            <img src="${thumb}" alt="${escapeHtml(item.name)}" width="320" height="240" ${imgLoadAttr}>
           </a>
           <button type="button" class="btn-save-product tile-card-save" data-save-id="${escapeHtml(item.id)}" aria-label="Save ${escapeHtml(item.name)}" aria-pressed="false" title="Save Product">
             <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg>
@@ -107,7 +108,7 @@ function renderProductCard(item) {
       <article class="product-item-card tile-card-v2 cement-card-v2 cement-product-card" data-id="${item.id}" data-unit="${escapeHtml(unit)}">
         <div class="tile-card-media">
           <a href="/product-details.html?id=${item.id}" aria-label="View details for ${escapeHtml(item.name)}" style="display:block;width:100%;height:100%;">
-            ${item.cement && !hasCementPhoto ? cementPhotoFallback() : `<img src="${thumb}" alt="${escapeHtml(item.name)}" width="270" height="337" loading="lazy" decoding="async" data-cement-photo>`}
+            ${item.cement && !hasCementPhoto ? cementPhotoFallback() : `<img src="${thumb}" alt="${escapeHtml(item.name)}" width="270" height="337" ${imgLoadAttr} data-cement-photo>`}
           </a>
           <button type="button" class="btn-save-product tile-card-save" data-save-id="${escapeHtml(item.id)}" aria-label="Save ${escapeHtml(item.name)}" aria-pressed="false" title="Save Product">
             <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg>
@@ -150,10 +151,10 @@ function renderProductCard(item) {
     const subMeta = [sizeText, finishText].filter(Boolean).join(' · ');
     const isSimpoloConfirmed = item.brandStatus === 'confirmed' && isSimpolo;
     return `
-      <article class="product-item-card tile-card-v2${isSimpolo ? ' simpolo-product-card' : ''}" data-id="${item.id}" data-unit="${escapeHtml(unit)}">
+      <article class="product-item-card tile-card-v2 is-tile-card${isSimpolo ? ' simpolo-product-card' : ''}" data-id="${item.id}" data-unit="${escapeHtml(unit)}">
         <div class="tile-card-media">
           <a href="/product-details.html?id=${item.id}" aria-label="View details for ${escapeHtml(item.name)}" style="display:block;width:100%;height:100%;">
-            <img src="${thumb}" alt="${escapeHtml(item.name)}" width="320" height="240" loading="lazy" decoding="async">
+            <img src="${thumb}" alt="${escapeHtml(item.name)}" width="320" height="240" ${imgLoadAttr}>
           </a>
           <button type="button" class="btn-save-product tile-card-save" data-save-id="${escapeHtml(item.id)}" aria-label="Save ${escapeHtml(item.name)}" aria-pressed="false" title="Save Product">
             <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg>
