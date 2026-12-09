@@ -144,7 +144,7 @@
             </div>
 
             <div class="tiles-filter-bar mobile-collapsed" id="bricksFilterBar">
-              <input type="search" id="bricksSearchInput" class="tiles-search-inline" placeholder="Search red brick, AAC, fly ash, paver...">
+              <input type="search" id="bricksSearchInput" class="tiles-search-inline" placeholder="Search bricks &amp; blocks...">
               <button type="button" class="tiles-mobile-filter-trigger" id="bricksMobileFilterBtn">Filters &#9662;</button>
               <select id="bricksSubcat" class="tiles-filter-select" aria-label="Filter by Material Type">
                 <option value="all">Material (All)</option>

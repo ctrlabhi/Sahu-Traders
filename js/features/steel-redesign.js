@@ -149,7 +149,7 @@
             </div>
 
             <div class="tiles-filter-bar mobile-collapsed" id="steelFilterBar">
-              <input type="search" id="steelSearchInput" class="tiles-search-inline" placeholder="Search TMT, 8mm, 12mm, Fe 500D, angle, pipe...">
+              <input type="search" id="steelSearchInput" class="tiles-search-inline" placeholder="Search steel &amp; TMT...">
               <button type="button" class="tiles-mobile-filter-trigger" id="steelMobileFilterBtn">Filters &#9662;</button>
               <select id="steelSubcat" class="tiles-filter-select" aria-label="Filter by Material Type">
                 <option value="all">Material (All)</option>

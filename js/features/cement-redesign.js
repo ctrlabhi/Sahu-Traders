@@ -146,7 +146,7 @@
           </div>
 
           <div class="tiles-filter-bar mobile-collapsed" id="cementFilterBar">
-            <input type="search" id="cSearchInput" class="tiles-search-inline" placeholder="Search cement by brand, grade or type...">
+            <input type="search" id="cSearchInput" class="tiles-search-inline" placeholder="Search cement...">
             <button type="button" class="tiles-mobile-filter-trigger" id="cMobileFilterBtn">Filters &#9662;</button>
             <select id="cBrand" class="tiles-filter-select" aria-label="Filter by Brand">
               <option value="all">Brand (All)</option>

@@ -217,7 +217,7 @@
           </div>
 
           <div class="tiles-filter-bar mobile-collapsed" id="tilesFilterBar">
-            <input type="search" id="tilesSearchInput" class="tiles-search-inline" placeholder="Search tiles by name, code or size...">
+            <input type="search" id="tilesSearchInput" class="tiles-search-inline" placeholder="Search tiles...">
             <button type="button" class="tiles-mobile-filter-trigger" id="tilesMobileFilterBtn">Filters &#9662;</button>
             <select id="fBrand" class="tiles-filter-select" aria-label="Filter by Brand">
               <option value="all">Brand (All)</option>

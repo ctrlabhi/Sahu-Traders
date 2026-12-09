@@ -134,17 +134,19 @@
           </aside>
 
           <section aria-labelledby="plumbGridHeading">
-            <div style="background:#FFFFFF;border:1px solid #E2E8F0;border-radius:12px;padding:12px;margin-bottom:14px;">
-              <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:8px;flex-wrap:wrap;">
-                <strong style="font-size:0.88rem;color:#061A2B;">Available Catalogue Brands</strong>
-                <span style="font-size:0.75rem;color:#64748B;">Click a brand to filter</span>
+            <div class="mc-brands-card" id="plumbBrandsCard">
+              <div class="mc-brands-head">
+                <strong class="mc-brands-title">Catalogue Brands</strong>
+                <button type="button" class="mc-brands-toggle" id="plumbBrandsToggleBtn" aria-expanded="false" aria-label="Expand all brands">
+                  <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="6 9 12 15 18 9"/></svg>
+                </button>
               </div>
-              <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;">
-                <button type="button" class="tiles-size-pill active" data-p-brand="all">All Brands (${materials.length})</button>
+              <div class="mc-brands-row">
+                <button type="button" class="tiles-size-pill active" data-p-brand="all">All (${materials.length})</button>
                 ${brands.map(b => {
                   const cnt = materials.filter(m => (m.brand || 'Standard Commercial') === b).length;
-                  const logo = b === 'Simpolo' ? `<img src="/assets/images/brands/simpolo-logo.webp" alt="Simpolo" width="60" height="20" style="height:18px;width:auto;object-fit:contain;vertical-align:middle;">` : '';
-                  return `<button type="button" class="tiles-size-pill" data-p-brand="${esc(b)}" style="display:inline-flex;align-items:center;gap:6px;">${logo}<span>${esc(b)} (${cnt})</span></button>`;
+                  const logo = b === 'Simpolo' ? `<img src="/assets/images/brands/simpolo-logo.webp" alt="Simpolo" width="60" height="20">` : '';
+                  return `<button type="button" class="tiles-size-pill" data-p-brand="${esc(b)}">${logo}<span>${esc(b)} (${cnt})</span></button>`;
                 }).join('')}
               </div>
             </div>
@@ -170,7 +172,7 @@
             </div>
 
             <div class="tiles-filter-bar mobile-collapsed" id="plumbFilterBar">
-              <input type="search" id="plumbSearchInput" class="tiles-search-inline" placeholder="Search pipes, taps, basins, tanks, Simpolo...">
+              <input type="search" id="plumbSearchInput" class="tiles-search-inline" placeholder="Search plumbing...">
               <button type="button" class="tiles-mobile-filter-trigger" id="plumbMobileFilterBtn">Filters &#9662;</button>
               <select id="plumbGroupSel" class="tiles-filter-select" aria-label="Filter by Category">
                 <option value="all">Category (All)</option>
@@ -443,6 +445,14 @@
       mountEl.querySelectorAll('[data-p-brand]').forEach(b => b.classList.toggle('active', b === btn));
       applyFilters();
     }));
+    const brandsCard = mountEl.querySelector('#plumbBrandsCard');
+    const brandsToggleBtn = mountEl.querySelector('#plumbBrandsToggleBtn');
+    if (brandsCard && brandsToggleBtn) {
+      brandsToggleBtn.addEventListener('click', () => {
+        const expanded = brandsCard.classList.toggle('is-expanded');
+        brandsToggleBtn.setAttribute('aria-expanded', String(expanded));
+      });
+    }
     mountEl.querySelector('#plumbViewAllCatsBtn')?.addEventListener('click', () => setCategory('all'));
     mountEl.querySelector('#plumbKnowAllBtn')?.addEventListener('click', () => {
       setCategory('all');

@@ -245,7 +245,7 @@ for (const cat of CATEGORIES) {
   const isBricksCat = cat.slug === 'bricks';
   const isSteelCat = cat.slug === 'steel';
   const isPlumbCat = cat.slug === 'plumbing';
-  const extraCatHead = isTilesCat ? '\n  <link rel="stylesheet" href="/css/tiles-redesign.css">' : (isCementCat || isSandAggCat || isBricksCat || isSteelCat || isPlumbCat) ? '\n  <link rel="stylesheet" href="/css/tiles-redesign.css">\n  <link rel="stylesheet" href="/css/cement-redesign.css">' : '';
+  const extraCatHead = (isTilesCat ? '\n  <link rel="stylesheet" href="/css/tiles-redesign.css">' : (isCementCat || isSandAggCat || isBricksCat || isSteelCat || isPlumbCat) ? '\n  <link rel="stylesheet" href="/css/tiles-redesign.css">\n  <link rel="stylesheet" href="/css/cement-redesign.css">' : '') + '\n  <link rel="stylesheet" href="/css/mobile-catalogue.css?v=1">';
   const extraCatScripts = isTilesCat ? `
 <script src="/js/product-cards.js" defer></script>
 <script src="/js/features/tiles-redesign.js" defer></script>

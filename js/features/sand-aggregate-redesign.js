@@ -144,7 +144,7 @@
           </div>
 
           <div class="tiles-filter-bar mobile-collapsed" id="saFilterBar">
-            <input type="search" id="saSearchInput" class="tiles-search-inline" placeholder="Search sand, balu, 10mm, 20mm, ballast...">
+            <input type="search" id="saSearchInput" class="tiles-search-inline" placeholder="Search sand &amp; gitti...">
             <button type="button" class="tiles-mobile-filter-trigger" id="saMobileFilterBtn">Filters &#9662;</button>
             <select id="saMaterial" class="tiles-filter-select" aria-label="Filter by Material">
               <option value="all">Material (All)</option>
