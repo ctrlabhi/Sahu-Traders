@@ -41,6 +41,23 @@
 
 ---
 
-## 5. Remaining Limitations & Scope Compliance
+## 5. Final Release & Live Verification
+
+- **Final Commit ID:** `e08be7fa` (`Optimize responsive mobile catalogue UI across all product categories`)
+- **Deployment Status:** Pushed to `origin/master` (`https://github.com/ctrlabhi/Sahu-Traders.git`) and verified live across all 8 mobile categories at `https://sahutraders.co.in/`.
+- **Generated Page Protection (`scripts/generate_seo_pages.js`):** Added `/css/mobile-catalogue.css?v=1` to `extraCatHead` so future static category page regenerations preserve the mobile catalogue stylesheet.
+- **Service Worker Cache Invalidation (`sw.js`):** Bumped `STATIC_CACHE` to `sahu-traders-static-v8` so returning visitors receive the latest CSS/JS while preserving `localStorage` (`sahu_cart`, `sahu_saved`).
+- **40-Check Mobile Matrix (`8` categories × `5` mobile widths `320, 360, 390, 414, 430`):** `0` failures, `0` horizontal overflow, equal card widths across all checks.
+- **Touch Interaction Verification (`390px` Plumbing):** Category filter (`12 Products`), Brand filter (`247 Products`), Brand expand toggle (`aria-expanded="true"`), Filter bar expand (`mobile-collapsed` removed), Grid/List view switch (`list-view` active), Wishlist & Add to Cart (`sahu_cart` persisted `1` item), `0` page errors.
+- **Regression Suites:**
+  - `scripts/test_order_system.js`: Passed (Subtotal `155000`, 38 Bihar districts, 24 responsive checks, 5-item & 50-item PDF generation, `0` console/page errors).
+  - `scripts/final_verification_suite.js`: Passed (`23` viewports × `9` pages, `0` JS errors).
+  - `scripts/test_construction_calculators.js`: Math unit tests passed (`Area=180, Tiles=52, Cement=10, Sand=100, Steel=106.67`); nav selector check in that legacy script targets `.main-nav a[href="/construction-calculators"]`.
+- **Live Screenshots (`review-screenshots/mobile-catalogue-refinement/live/`):**
+  - `live-{all,tiles,cement,sand,aggregate,bricks,steel,plumbing}-mobile-390.png` — all 8 verified live with `hasMobileCss: true`, `overflow: false`, `equalWidth: true`, `0` page errors.
+
+---
+
+## 6. Remaining Limitations & Scope Compliance
 - **Cross-Browser Coverage:** Automated verification ran on headless Chromium (Microsoft Edge via `puppeteer-core`). Standalone Firefox and WebKit browsers are not installed in this environment.
-- **Scope & Deployment:** Homepage hero, header, navigation, showroom gallery, featured brands, calculators, footer, and SEO configs were untouched. Changes are local only (not committed or pushed, per instructions).
+- **Scope Compliance:** Homepage hero, header, navigation, showroom gallery, featured brands, calculators, footer, and SEO configs were untouched.
