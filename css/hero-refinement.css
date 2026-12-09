@@ -407,16 +407,27 @@
   .hero-slider-section .hero-actions-row,
   .hero-slider-section .hero-slide.active .hero-actions-row {
     width: 100%;
+    flex-wrap: nowrap;
     justify-content: center;
-    gap: 8px;
+    gap: 6px;
   }
 
   .hero-slider-section .hero-actions-row .hero-cta-btn,
   .hero-slider-section .hero-slide.active .hero-actions-row .hero-cta-btn {
-    min-height: 42px;
+    flex: 0 1 auto;
+    min-width: 0;
+    min-height: 40px;
     max-width: 100%;
-    padding: 9px 13px;
-    font-size: clamp(0.74rem, 3vw, 0.86rem);
+    padding: 8px 10px;
+    gap: 5px;
+    white-space: nowrap;
+    font-size: clamp(0.68rem, 2.85vw, 0.82rem);
+  }
+
+  .hero-slider-section .hero-actions-row .hero-cta-btn svg {
+    width: 14px;
+    height: 14px;
+    flex-shrink: 0;
   }
 
   .hero-slider-section .hero-actions-row .hero-cta-btn:not(.hero-cta-secondary) {
@@ -435,6 +446,15 @@
 
   .hero-slider-section .slider-dot.active::after {
     width: 22px;
+  }
+}
+
+@media (max-width: 359px) {
+  .hero-slider-section .hero-actions-row .hero-cta-btn,
+  .hero-slider-section .hero-slide.active .hero-actions-row .hero-cta-btn {
+    padding: 8px 7px;
+    font-size: 0.63rem;
+    gap: 4px;
   }
 }
 
