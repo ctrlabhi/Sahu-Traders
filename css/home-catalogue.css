@@ -278,7 +278,15 @@
   box-shadow: var(--home-shadow);
 }
 
-.home-catalogue .home-about-facts > div { padding: clamp(8px, 1.35vw, 19px) clamp(5px, 1vw, 13px); background: #fffaf3; }
+.home-catalogue .home-about-facts > div {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: clamp(8px, 1.35vw, 19px) clamp(5px, 1vw, 13px);
+  background: #fffaf3;
+  text-align: center;
+}
 .home-catalogue .home-about-facts dt { color: var(--home-wine); font-size: .87rem; font-weight: 800; }
 .home-catalogue .home-about-facts dd { margin: 1px 0 0; font-size: .8rem; line-height: 1.22; }
 
