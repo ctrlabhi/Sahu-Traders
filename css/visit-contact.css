@@ -419,6 +419,18 @@
   .visit-contact .visit-details {
     grid-template-columns: minmax(0, 1.45fr) minmax(0, 1fr);
   }
+
+  .visit-contact .visit-actions {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 10px;
+  }
+
+  .visit-contact .visit-actions .visit-button {
+    min-width: 0;
+    padding-inline: 8px;
+    font-size: clamp(.76rem, 1.3vw, .9rem);
+  }
 }
 
 @media (min-width: 960px) {
@@ -440,15 +452,7 @@
 }
 
 @media (min-width: 1024px) {
-  .visit-contact .visit-actions {
-    display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 10px;
-  }
-
   .visit-contact .visit-actions .visit-button {
-    min-width: 0;
-    padding-inline: 8px;
     font-size: clamp(.78rem, .9vw, .9rem);
   }
 
