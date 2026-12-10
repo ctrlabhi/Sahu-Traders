@@ -217,9 +217,11 @@
 .home-catalogue .promo-banner-card .home-promo-photo { position: absolute; inset: 0; z-index: -2; object-fit: cover; clip-path: none; }
 .home-catalogue .promo-simpolo::after,
 .home-catalogue .promo-cement::after { position: absolute; z-index: -1; inset: 0; content: ''; }
-.home-catalogue .promo-simpolo::after { background: linear-gradient(90deg, #061a2de8 20%, #061a2dcb 38%, #061a2d00 68%); }
-.home-catalogue .promo-cement::after { background: linear-gradient(90deg, #ffd626 20%, #ffd626ed 38%, #ffd62600 69%); }
-.home-catalogue .promo-cement .home-promo-logo { width: clamp(94px, 10vw, 151px); height: auto; object-fit: contain; mix-blend-mode: multiply; }
+.home-catalogue .promo-simpolo::after,
+.home-catalogue .promo-cement::after { background: linear-gradient(90deg, #061a2de8 20%, #061a2dcb 38%, #061a2d00 68%); }
+.home-catalogue .promo-cement .promo-copy { color: #FFFFFF; }
+.home-catalogue .promo-cement .promo-copy h2 { color: #FFFFFF; }
+.home-catalogue .promo-cement .home-promo-logo { width: clamp(94px, 10vw, 151px); height: auto; object-fit: contain; background: #FFFFFF; padding: 4px 8px; border-radius: 8px; }
 .home-catalogue .promo-cement .home-cement-packshot {
   position: absolute;
   z-index: -1;

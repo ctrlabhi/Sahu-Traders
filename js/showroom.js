@@ -284,7 +284,7 @@ function initShowroomViewer() {
     });
   }
 
-  function showSinglePhoto(idx) {
+  function showSinglePhoto(idx, dir = 0) {
     if (!filteredPhotos.length) return;
     selectedIndex = (idx + filteredPhotos.length) % filteredPhotos.length;
     const photo = filteredPhotos[selectedIndex];
@@ -292,6 +292,12 @@ function initShowroomViewer() {
 
     setZoom(1, true);
     dialog.classList.remove('is-ui-hidden');
+
+    singleImage.classList.remove('is-fold-next', 'is-fold-prev');
+    if (dir !== 0) {
+      void singleImage.offsetWidth;
+      singleImage.classList.add(dir > 0 ? 'is-fold-next' : 'is-fold-prev');
+    }
 
     singleCaption.textContent = photo.alt;
     counter.textContent = `${selectedIndex + 1} / ${filteredPhotos.length}`;
@@ -467,8 +473,8 @@ function initShowroomViewer() {
   });
 
   // Navigation & Zoom buttons
-  prevButton.addEventListener('click', () => showSinglePhoto(selectedIndex - 1));
-  nextButton.addEventListener('click', () => showSinglePhoto(selectedIndex + 1));
+  prevButton.addEventListener('click', () => showSinglePhoto(selectedIndex - 1, -1));
+  nextButton.addEventListener('click', () => showSinglePhoto(selectedIndex + 1, 1));
   zoomInButton.addEventListener('click', () => setZoom(zoom + 0.5));
   zoomOutButton.addEventListener('click', () => setZoom(zoom - 0.5));
   zoomResetButton.addEventListener('click', () => setZoom(1, true));
@@ -570,7 +576,7 @@ function initShowroomViewer() {
 
     // Swipe navigation when not zoomed
     if (zoom === 1 && Math.abs(dx) > 48 && Math.abs(dx) > Math.abs(dy) * 1.2) {
-      showSinglePhoto(dx < 0 ? selectedIndex + 1 : selectedIndex - 1);
+      showSinglePhoto(dx < 0 ? selectedIndex + 1 : selectedIndex - 1, dx < 0 ? 1 : -1);
       return;
     }
 
@@ -602,10 +608,10 @@ function initShowroomViewer() {
     if (singleViewer.hidden) return;
     if (event.key === 'ArrowLeft') {
       event.preventDefault();
-      showSinglePhoto(selectedIndex - 1);
+      showSinglePhoto(selectedIndex - 1, -1);
     } else if (event.key === 'ArrowRight') {
       event.preventDefault();
-      showSinglePhoto(selectedIndex + 1);
+      showSinglePhoto(selectedIndex + 1, 1);
     } else if (event.key === '+' || event.key === '=') {
       event.preventDefault();
       setZoom(zoom + 0.5);
@@ -679,6 +685,7 @@ function initShowroomMap() {
 
     map.setAttribute('aria-busy', 'true');
     message.textContent = 'Loading Google Maps…';
+    iframe.loading = 'eager';
     iframe.src = iframe.dataset.src;
     iframe.hidden = false;
   }
@@ -688,7 +695,7 @@ function initShowroomMap() {
       if (!entry.isIntersecting) return;
       observer.disconnect();
       loadMap();
-    }, { rootMargin: '200px 0px' });
+    }, { rootMargin: '400px 0px' });
     observer.observe(map);
   } else {
     loadMap();

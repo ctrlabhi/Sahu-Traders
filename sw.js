@@ -1,6 +1,6 @@
 const CACHE_PREFIX = 'sahu-traders-';
-const STATIC_CACHE = `${CACHE_PREFIX}static-v10`;
-const IMG_CACHE = `${CACHE_PREFIX}img-v1`;
+const STATIC_CACHE = `${CACHE_PREFIX}static-v11`;
+const IMG_CACHE = `${CACHE_PREFIX}img-v2`;
 const MAX_IMG_ENTRIES = 120;
 const ICON_ASSETS = [
   '/favicon.svg',

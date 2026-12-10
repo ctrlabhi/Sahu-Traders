@@ -836,6 +836,7 @@ body.showroom-viewer-open {
   height: 100%;
   min-width: 0;
   min-height: 0;
+  perspective: 1100px;
   touch-action: none;
   cursor: zoom-in;
   transform-origin: center center;
@@ -859,6 +860,28 @@ body.showroom-viewer-open {
   object-fit: contain;
   pointer-events: none;
   transition: opacity 0.18s ease;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  @keyframes showroomPageFoldNext {
+    0% { opacity: 0.45; transform: rotateY(24deg) scale(0.94); }
+    100% { opacity: 1; transform: rotateY(0deg) scale(1); }
+  }
+
+  @keyframes showroomPageFoldPrev {
+    0% { opacity: 0.45; transform: rotateY(-24deg) scale(0.94); }
+    100% { opacity: 1; transform: rotateY(0deg) scale(1); }
+  }
+
+  .showroom-viewer-large.is-fold-next {
+    transform-origin: left center;
+    animation: showroomPageFoldNext 0.34s cubic-bezier(0.22, 1, 0.36, 1) both;
+  }
+
+  .showroom-viewer-large.is-fold-prev {
+    transform-origin: right center;
+    animation: showroomPageFoldPrev 0.34s cubic-bezier(0.22, 1, 0.36, 1) both;
+  }
 }
 
 .showroom-viewer .showroom-viewer-nav {
@@ -1109,17 +1132,7 @@ body.showroom-viewer-open {
   }
 
   .showroom-viewer .showroom-viewer-nav {
-    width: 40px;
-    height: 48px;
-    font-size: 1.5rem;
-  }
-
-  .showroom-viewer .showroom-viewer-prev {
-    left: 6px;
-  }
-
-  .showroom-viewer .showroom-viewer-next {
-    right: 6px;
+    display: none;
   }
 
   .showroom-viewer-hud {
