@@ -933,6 +933,13 @@ input, select, textarea {
   transition: transform var(--transition-fast);
 }
 
+.hero-cta-btn > svg:not(.cta-cart-icon):not(:first-child) {
+  fill: none;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 2;
+}
+
 .hero-cta-btn:hover svg {
   transform: translateX(3px);
 }

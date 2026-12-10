@@ -47,9 +47,13 @@ function initShowroomViewer() {
     return;
   }
 
+  const pageTurnLayer = document.createElement('div');
+  pageTurnLayer.className = 'showroom-viewer-page-turn';
+  pageTurnLayer.setAttribute('aria-hidden', 'true');
+  pageTurnLayer.hidden = true;
+  stage.append(pageTurnLayer);
+
   const CATEGORY_ORDER = [
-    'Storefront',
-    'Showroom Interiors',
     'Tiles Display',
     'Bathroom & Sanitary',
     'Warehouse',
@@ -63,6 +67,7 @@ function initShowroomViewer() {
   let activeCategory = 'All Photos';
   let selectedIndex = -1;
   let closeTimer = null;
+  let pageTurnTimer = 0;
   let isClosing = false;
   let savedScrollY = 0;
   let loadToken = 0;
@@ -284,6 +289,47 @@ function initShowroomViewer() {
     });
   }
 
+  function clearPageTurn() {
+    window.clearTimeout(pageTurnTimer);
+    pageTurnTimer = 0;
+    pageTurnLayer.hidden = true;
+    pageTurnLayer.replaceChildren();
+  }
+
+  function startPageTurn(fromSrc, toSrc, dir) {
+    clearPageTurn();
+
+    const sheet = document.createElement('div');
+    sheet.className = `showroom-viewer-page-turn-sheet ${dir > 0 ? 'is-next' : 'is-prev'}`;
+
+    const makeFace = (className, src) => {
+      const face = document.createElement('div');
+      face.className = `showroom-viewer-page-turn-face ${className}`;
+      const image = new Image();
+      image.src = src;
+      image.alt = '';
+      image.draggable = false;
+      face.append(image);
+      return face;
+    };
+
+    sheet.append(
+      makeFace('showroom-viewer-page-turn-front', fromSrc),
+      makeFace('showroom-viewer-page-turn-back', toSrc)
+    );
+    pageTurnLayer.replaceChildren(sheet);
+    pageTurnLayer.hidden = false;
+    void sheet.offsetWidth;
+    sheet.classList.add('is-turning');
+
+    const finish = () => {
+      if (!sheet.isConnected) return;
+      clearPageTurn();
+    };
+    sheet.addEventListener('animationend', finish, { once: true });
+    pageTurnTimer = window.setTimeout(finish, 1600);
+  }
+
   function showSinglePhoto(idx, dir = 0) {
     if (!filteredPhotos.length) return;
     selectedIndex = (idx + filteredPhotos.length) % filteredPhotos.length;
@@ -292,12 +338,7 @@ function initShowroomViewer() {
 
     setZoom(1, true);
     dialog.classList.remove('is-ui-hidden');
-
-    singleImage.classList.remove('is-fold-next', 'is-fold-prev');
-    if (dir !== 0) {
-      void singleImage.offsetWidth;
-      singleImage.classList.add(dir > 0 ? 'is-fold-next' : 'is-fold-prev');
-    }
+    if (dir === 0) clearPageTurn();
 
     singleCaption.textContent = photo.alt;
     counter.textContent = `${selectedIndex + 1} / ${filteredPhotos.length}`;
@@ -313,7 +354,12 @@ function initShowroomViewer() {
 
     preloadImage(photo.href).then(() => {
       if (token !== loadToken) return;
+      const fromSrc = singleImage.currentSrc || singleImage.src;
       singleImage.src = photo.href;
+      const canAnimate = dir !== 0 && fromSrc && fromSrc !== photo.href &&
+        !window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      if (canAnimate) startPageTurn(fromSrc, photo.href, dir);
+      else clearPageTurn();
     });
 
     prefetchNeighbors(selectedIndex);
@@ -637,6 +683,7 @@ function initShowroomViewer() {
   dialog.addEventListener('close', () => {
     window.clearTimeout(closeTimer);
     window.clearTimeout(tapTimer);
+    clearPageTurn();
     isClosing = false;
     loadToken++;
     dialog.classList.remove('is-closing', 'is-single', 'is-ui-hidden');

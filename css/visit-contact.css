@@ -439,6 +439,42 @@
   }
 }
 
+@media (min-width: 1024px) {
+  .visit-contact .visit-actions {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 10px;
+  }
+
+  .visit-contact .visit-actions .visit-button {
+    min-width: 0;
+    padding-inline: 8px;
+    font-size: clamp(.78rem, .9vw, .9rem);
+  }
+
+  .visit-contact .visit-enquiry {
+    display: flex;
+    flex-direction: column;
+    min-height: 0;
+  }
+
+  .visit-contact .visit-form {
+    flex: 1;
+    min-height: 0;
+    grid-template-rows: auto auto minmax(96px, 1fr) auto;
+  }
+
+  .visit-contact .visit-form .visit-field:nth-child(3) {
+    display: flex;
+    flex-direction: column;
+    min-height: 0;
+  }
+
+  .visit-contact .visit-form textarea {
+    flex: 1;
+  }
+}
+
 @media (max-width: 479px) {
   .visit-contact .visit-business-type span::before {
     content: none;
