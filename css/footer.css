@@ -643,3 +643,9 @@
     transition: none;
   }
 }
+
+@media (max-width: 699px) {
+  .site-footer .footer-site-links {
+    display: none;
+  }
+}
