@@ -1117,3 +1117,9 @@ main { min-width: 0; }
   color: #FFFFFF;
   border-color: #061426;
 }
+
+@media (max-width: 1023px) {
+  .hero-slider-section .hero-slider-track > .hero-slide:first-child .hero-showcase-panel {
+    aspect-ratio: 40 / 27;
+  }
+}
